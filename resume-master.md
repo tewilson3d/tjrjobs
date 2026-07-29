@@ -17,8 +17,9 @@ Technical art director and principal technical artist with 20+ years in games, i
 8+ years leading technical art at Microsoft, Tencent, Riot Games, and Star Atlas. Built
 the character rigging and animation systems behind League of Legends, Valorant, and
 Overwatch. Currently leading AI R&D pipeline development at Series.ai — shipping
-prompt-driven production tooling that runs across Maya, Blender, and the browser. Deep
-character/creature craft paired with current, hands-on generative AI pipeline experience.
+prompt-driven production tooling across Maya, Blender, and the browser, and training
+custom models with PyTorch, diffusers, and LoRA fine-tuning. Deep character craft paired
+with genuine AI engineering, not just AI tool usage.
 
 *Alternate openings by track — pick one per application:*
 
@@ -154,11 +155,11 @@ where the experience bullets already carry these.*
 |---|---|
 | **Technical Art** | Character, creature, weapon, and vehicle rigging; facial rigging; RBF deformation; skinning and correctives; performance capture pipelines |
 | **Pipeline** | Cross-DCC architecture, asset review tooling, procedural pipelines (Unreal PCG), animation libraries, data-transfer systems |
-| **Languages** | Python, TypeScript, JavaScript, HTML5/CSS **[NEED: C#? C++? MEL?]** |
+| **Languages** | Python, C#, C++, TypeScript, JavaScript, HLSL/GLSL, MEL |
 | **DCC** | Maya (incl. Maya API), Blender, Houdini |
 | **Engines** | Unreal Engine (PCG, look-dev tooling), Unity, Three.js, Phaser |
-| **Tools / UI** | Qt, PySide, artist-facing tool development |
-| **AI / Generative** | ComfyUI, prompt-driven production pipelines, AI-augmented content workflows **[NEED: models/APIs?]** |
+| **Tools / UI** | Qt, PySide, artist-facing tool development, Perforce, Git, Jira |
+| **AI / Generative** | ComfyUI, Stable Diffusion, ControlNet, **LoRA training & fine-tuning**, PyTorch, diffusers, transformers, Claude/GPT APIs |
 | **Leadership** | Technical art direction, direct reports, external vendor studio management, cross-studio standards, mentoring |
 
 ---

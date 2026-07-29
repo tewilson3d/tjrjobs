@@ -33,8 +33,13 @@
 • AI-powered production pipelines for narrative, art, character, and marketing teams
 • Prompt-driven content tooling (Avatar Creator running in Maya, Blender, and HTML)
 • Prompt-driven video editing / layout and imagery generation
-• ComfyUI
+• ComfyUI, Stable Diffusion, ControlNet
+• **LoRA training and fine-tuning** — custom models for style/character consistency
+• **PyTorch, diffusers, transformers** — building with the ML stack directly
+• LLM API integration (Claude, GPT) for prompt-driven tooling
 • AI-augmented content workflows for production art teams
+
+*Depth note: this is model training and ML engineering, not just tool usage.*
 
 ## Game Development
 
@@ -56,5 +61,7 @@
 
 ## Programming Languages
 
-Python (primary) · TypeScript · JavaScript · HTML5 / CSS
-**[NEED — confirm: C#? C++? MEL? Any others worth listing?]**
+Python (primary) · C# · C++ · TypeScript · JavaScript · HLSL/GLSL · MEL · HTML5/CSS
+
+*See [technical_programming.md](technical_programming.md) for the full stack and the
+listing philosophy — keep the resume lean, tailor breadth per posting.*

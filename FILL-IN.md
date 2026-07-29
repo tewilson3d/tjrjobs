@@ -105,19 +105,20 @@ Two bullets for a director-level role.
 
 ---
 
-## 4. QUICK CONFIRMATIONS — 5 minutes, unblocks the skills sections
+## 4. QUICK CONFIRMATIONS — ✅ DONE
 
-Never list a skill you can't discuss in an interview.
+- [x] **Languages:** Python, C#, C++, TypeScript/JS, HLSL/GLSL, MEL, HTML5/CSS
+- [x] **Version control:** Perforce + Git
+- [x] **Task tracking:** Jira / Confluence
+- [x] **AI stack:** ComfyUI, Stable Diffusion, ControlNet, **LoRA training/fine-tuning**,
+      Claude/GPT APIs, **PyTorch/diffusers/transformers** ← the differentiator
+- [x] **Shader development:** confirmed real (HLSL/GLSL)
+- [x] **DCC listing philosophy:** don't list everything — keep the master lean, pull
+      specific tools in per-posting during tailoring
 
-- [ ] **Languages:** C#? C++? MEL? Rust? Which, and rank them.
-- [ ] **DCC:** ZBrush? Substance? Photoshop? Nuke? Which are worth listing?
-- [ ] **Version control:** Perforce? Git? Both?
-- [ ] **Task tracking:** Jira? ShotGrid/Shotgun? Confluence?
-- [ ] **CI/CD or build systems** you've used?
-- [ ] **AI stack:** Stable Diffusion? ControlNet? LoRA training? Claude/GPT APIs?
-      PyTorch/diffusers/transformers? Any fine-tuning?
-- [ ] **Shader development** — is this real for you? (currently listed on LinkedIn skills at #43)
-- [ ] Confirm locations: Riot LA? Blizzard Irvine? Microsoft Redmond? Tencent Seattle? Bonfire?
+Still open here:
+- [ ] Confirm office locations: Riot LA? Blizzard Irvine? Microsoft Redmond?
+      Tencent Seattle? Bonfire? EA which studio?
 
 ---
 

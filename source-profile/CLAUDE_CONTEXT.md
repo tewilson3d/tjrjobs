@@ -30,12 +30,24 @@ Technical Artist/Developer hybrid · AI R&D / Generative Content Lead.
 The rare asset is the **combination**, not either half:
 
 > Most people building AI content tools have never rigged a character.
-> Most senior technical artists haven't shipped a production AI pipeline.
-> Te has done both — 20 years of AAA character craft, plus two years of deployed AI
-> production tooling at Series.ai.
+> Most senior technical artists have used ComfyUI at best.
+> Te trains LoRAs, works in PyTorch and diffusers directly, and has 20 years of AAA
+> character craft behind it.
 
-Lead with the intersection. The AI work is a differentiator woven through *every* track,
-not a separate track of its own.
+**The AI depth is real engineering, not tool usage** — LoRA fine-tuning plus
+PyTorch/diffusers/transformers. Say "trains custom models," not "uses AI tools." That
+distinction is what makes Track D viable and what justifies pricing above standard
+games-industry tech-art bands.
+
+Lead with the intersection. The AI work is both its own track *and* a differentiator
+woven through every other track.
+
+## Listing philosophy (Te's stated preference)
+
+**Do not list everything he can do.** Twenty years means the answer to "do you know X"
+is usually yes, and an exhaustive tool wall dilutes signal. Keep master documents lean
+and credible; pull specific tools in per-posting during tailoring. When unsure whether
+to include something, leave it out of the master and add it to the variant that needs it.
 
 ## Emphasis by track
 

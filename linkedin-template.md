@@ -30,9 +30,20 @@ Technical Artist & Pipeline Developer | AI-Powered Content Pipelines | ComfyUI �
 ```
 (152 chars)
 
-**Recommendation:** Option A. It carries the franchise names — the highest-recall
-keywords on your entire profile — plus both the director title and the AI differentiator.
-Recruiters search franchise names directly.
+**Option D — AI R&D track:**
+```
+Technical AI R&D Lead | AI Content Pipelines for Art Teams | PyTorch · LoRA · ComfyUI · Stable Diffusion | 20yr Character TD: League of Legends, Valorant, Overwatch
+```
+(163 chars)
+
+**Recommendation:** **Option A or D.** A carries the franchise names — the
+highest-recall keywords on your profile, and recruiters search studio and title names
+directly. D is the scarcer play: pairing "PyTorch · LoRA" with "20yr Character TD" is a
+combination that almost certainly returns *no one else* in a recruiter search. If you
+want inbound from AI-native companies at the top of the comp range, run D.
+
+*Consider running D for a month and checking Analytics ([Measurement](06-linkedin-guide.md#measurement)).
+The headline is the cheapest thing to A/B test on this whole profile.*
 
 ---
 
@@ -47,10 +58,11 @@ Overwatch, and Dante's Inferno — and right now, AI production pipelines that p
 generative tooling directly in artists' hands.
 
 That combination is the point. Most people building AI content tools have never rigged a
-character; most senior technical artists haven't shipped a production AI pipeline. I've
-spent the last two years doing both — building a prompt-driven Avatar Creator that runs
-in Maya, Blender, and the browser, plus AI tooling for narrative, art, and marketing
-teams at Series.ai.
+character; most senior technical artists have used ComfyUI at best. I've spent the last
+two years doing both — building a prompt-driven Avatar Creator that runs in Maya,
+Blender, and the browser, training custom LoRAs for style and character consistency, and
+working directly in PyTorch and diffusers to build AI tooling for narrative, art, and
+marketing teams at Series.ai.
 
 Before that: technical art director roles at Star Atlas, Tencent TiMi, Bonfire Studios,
 and Microsoft, where I built an RBF-driven system that auto-fit clothing across all 14
@@ -67,8 +79,8 @@ AI-assisted content workflows.
 Open to remote technical art director, principal technical artist, and technical
 artist/developer roles.
 
-Maya · Blender · Houdini · Unreal · Unity · Python · Qt/PySide · Maya API · ComfyUI ·
-Three.js · TypeScript
+Maya · Blender · Houdini · Unreal · Unity · Python · C# · C++ · Qt/PySide · Maya API ·
+ComfyUI · Stable Diffusion · LoRA · PyTorch · Three.js · TypeScript
 ```
 
 *(~1,580 chars — room to expand if you want. The trailing keyword line is deliberate:
@@ -230,24 +242,25 @@ history, but these can be one-liners.*
 ### High priority
 4. Maya · 5. Technical Direction · 6. Unreal Engine · 7. Pipeline Development ·
 8. Blender · 9. Unity · 10. Character TD · 11. Animation Pipeline · 12. Maya API ·
-13. PySide/Qt · 14. Rigging · 15. Tools Development · 16. Game Development ·
-17. Technical Art Direction · 18. Artificial Intelligence · 19. Generative AI ·
-20. ComfyUI
+13. PySide/Qt · 14. Rigging · 15. Tools Development · 16. Generative AI ·
+17. Technical Art Direction · 18. Artificial Intelligence · 19. ComfyUI ·
+20. Stable Diffusion
 
 ### Medium priority
-21. Houdini · 22. TypeScript · 23. JavaScript · 24. Three.js · 25. Facial Rigging ·
-26. Deformation Systems · 27. Skinning · 28. Motion Capture · 29. Performance Capture ·
+21. PyTorch · 22. LoRA / Fine-Tuning · 23. C# · 24. C++ · 25. Houdini ·
+26. Facial Rigging · 27. Deformation Systems · 28. Skinning · 29. Performance Capture ·
 30. Procedural Generation · 31. Team Leadership · 32. Vendor Management ·
-33. Cross-functional Collaboration · 34. Mentoring · 35. Technical Standards
+33. Shader Development · 34. Game Development · 35. Technical Standards
 
 ### Lower priority
-36. Phaser · 37. HTML5 · 38. Real-Time Rendering · 39. Look Development ·
-40. Asset Pipeline · 41. Game Art · 42. Prototyping · 43. Shader Development *(only if true)* ·
-44. Version Control · 45. Agile · 46. Art Direction · 47. Production Pipeline ·
-48. Software Architecture · 49. Automation · 50. Problem Solving
+36. TypeScript · 37. Three.js · 38. Perforce · 39. Real-Time Rendering ·
+40. Look Development · 41. Asset Pipeline · 42. Motion Capture · 43. Prototyping ·
+44. Mentoring · 45. Cross-functional Collaboration · 46. Art Direction ·
+47. Production Pipeline · 48. Software Architecture · 49. Automation · 50. HLSL/GLSL
 
-**[NEED — confirm 43 (shaders) and any others that aren't accurate. Never list a skill
-you can't discuss in an interview.]**
+*Shaders confirmed (HLSL/GLSL) — moved up from provisional. AI/ML terms promoted:
+PyTorch and LoRA are rare enough in tech-art profiles that they surface you in searches
+almost nobody else appears in.*
 
 ---
 

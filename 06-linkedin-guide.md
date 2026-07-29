@@ -56,17 +56,23 @@ Look Development · Procedural Generation
 
 ### Software & Engines
 Maya · Maya API · Blender · Houdini · Unreal Engine · UE5 · Unity · PCG ·
-Three.js · Phaser · ZBrush **[confirm]** · Substance **[confirm]** · Perforce **[confirm]**
+Three.js · Phaser · Perforce · Git · Jira
 
 ### Programming
-Python · PySide · Qt · TypeScript · JavaScript · HTML5 · MEL **[confirm]** ·
-C# **[confirm]** · C++ **[confirm]** · Tools Development · Pipeline Development ·
-Automation
+Python · C# · C++ · HLSL · GLSL · MEL · PySide · Qt · TypeScript · JavaScript ·
+HTML5 · Tools Development · Pipeline Development · Shader Development · Automation
 
-### AI / Generative
-Generative AI · AI Pipeline · ComfyUI · Stable Diffusion **[confirm]** ·
-Prompt Engineering · AI Tooling · Machine Learning **[only if genuinely true]** ·
-AI-Assisted Content Creation
+### AI / Generative — your scarcest keywords
+Generative AI · AI Pipeline · ComfyUI · Stable Diffusion · ControlNet ·
+**LoRA · Fine-Tuning · PyTorch · diffusers · transformers** · LLM · Claude · GPT ·
+Prompt Engineering · AI Tooling · Machine Learning · AI-Assisted Content Creation ·
+Synthetic Data
+
+*The bolded terms are the rarest thing on your profile. Almost no technical artist
+profile contains "LoRA" or "PyTorch." Recruiters at AI-native companies searching for
+someone who understands both art pipelines and model training will find almost nobody —
+make sure they find you. These belong in the headline, the About section, AND the skills
+list, not just one of the three.*
 
 ### Leadership
 Technical Art Direction · Team Leadership · Vendor Management · Outsourcing ·
