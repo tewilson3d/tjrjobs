@@ -33,10 +33,22 @@ Casting wide across three tracks — the market is tight, so breadth beats preci
 • Gameplay Technical Artist
 • Technical Designer
 
-### Not targeting (for now)
-Standalone "AI R&D Lead" / "Head of AI" titles — too few openings to build a search
-around. **The AI pipeline work stays central as a differentiator across all three
-tracks above**, not as its own track.
+### Track D — AI R&D / Generative Content Leadership
+• Technical AI R&D Lead
+• AI Pipeline Lead / Head of AI Tooling
+• AI Content Pipeline Engineer
+• Principal Engineer, Generative Content
+• Creative Technologist (AI)
+• Technical Artist, AI / Synthetic Data
+
+**Rarest positioning, highest comp ceiling, thinnest title pool.** There are fewer
+openings than in Tracks A–C, but the ones that exist are less competitive because almost
+nobody has both halves — and AI-native companies price outside games-industry bands.
+Direct continuation of the Series.ai work.
+
+*Keep all four tracks open.* The AI pipeline work also stays woven through Tracks A–C as
+a differentiator, not only as its own track — so it works whether the title says "AI" or
+not.
 
 ## Preferred Industries
 

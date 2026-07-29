@@ -12,7 +12,8 @@ Overwatch, Xbox Avatars, and Dante's Inferno.
 
 **Search posture (July 2026):** employed at Series.ai, moving soon, discreet.
 **Hard constraints:** fully remote only · $150k floor, targeting $220k+ and asking $260–280k.
-**Tracks:** Technical Art Director · Principal/Lead TA (IC) · Technical Artist/Developer hybrid.
+**Tracks (all four open):** Technical Art Director · Principal/Lead TA (IC) ·
+Technical Artist/Developer hybrid · AI R&D / Generative Content Lead.
 
 ## Using these files
 
@@ -43,6 +44,7 @@ not a separate track of its own.
 | **Technical Art Director** | Vendor management (Star Atlas), cross-studio standards (Tencent HQ), first-party portfolio standards (Microsoft), team leadership (Riot) |
 | **Principal / Lead TA** | LoL rigging toolset, Valorant character+weapon systems, RBF clothing system, UCap facial system, Python/Qt/Maya API depth |
 | **TA / Developer hybrid** | Avatar Creator across three runtimes, five shipped HTML5/mobile prototypes, Three.js/Phaser/Unity, cross-DCC and web range |
+| **AI R&D / Generative** | Series.ai pipelines in production use, Avatar Creator, ComfyUI workflows, AI video/layout tooling — and crucially, 20 years of knowing what artists actually need |
 
 ## Known gaps to keep surfacing
 

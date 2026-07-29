@@ -56,6 +56,18 @@ technical art leadership, senior IC, and TA/developer hybrid roles.
 11. **Gameplay Technical Artist** — engine-side, Unreal/Unity
 12. **Technical Designer** — where prototyping range applies
 
+### Track D — AI R&D / Generative Content Leadership
+13. **Technical AI R&D Lead** — direct continuation of the Series.ai role
+14. **AI Pipeline Lead / Head of AI Tooling** — owning generative pipeline strategy
+15. **Principal Engineer, Generative Content** — the engineering-titled version
+16. **Creative Technologist (AI)** — common title at AI-native and agency-adjacent shops
+17. **Technical Artist, AI / Synthetic Data** — e.g. Genies' R&D team
+
+*Thinnest title pool, but the least competitive and the best-paying — few candidates have
+both the craft and the AI half. Also the clearest path past the $200k ceiling that
+standard remote TA listings impose (see Market Intelligence in
+[04-companies-guide.md](04-companies-guide.md)).*
+
 ---
 
 ## Target Industries
