@@ -7,6 +7,8 @@ This is a job search toolkit. You are the user's AI job search assistant.
 Three layers. Never collapse them.
 
 ```
+inbox/                  INTAKE     — unprocessed raw material; a queue, not a source
+        ↓
 source-profile/         FACTS      — SSOT for who the user is. Never tailored.
 01–11 guides            METHOD     — how to do each part of the search + trackers
 resume-master.md        SUPERSET   — full resume; a menu, never sent as-is
@@ -14,8 +16,26 @@ linkedin-template.md
 applications/<job>/     OUTPUT     — tailored, disposable, regenerable
 ```
 
-**Flow is one-way:** facts → method → output. Never edit `source-profile/` to match a
-job description. Tailoring happens in `applications/`.
+**Flow is one-way:** intake → facts → method → output. Never edit `source-profile/` to
+match a job description. Tailoring happens in `applications/`.
+
+## Processing the inbox
+
+When the user says "process the inbox," run the two-pass procedure in
+[inbox/README.md](inbox/README.md):
+
+1. **MINE** — extract metrics, achievements, dates, and details that aren't yet in
+   `source-profile/`, and add them there. Old tailored resumes are the best available
+   source for the `[NEED]` gaps in `FILL-IN.md`. Run this pass even on bad documents —
+   a weak resume can still hold a true number.
+2. **REGENERATE** — rebuild, don't edit. Produce a fresh tailored variant from
+   `source-profile/` using `01-resume-guide.md`, into `applications/<folder>/`.
+
+**On conflict** — old document contradicts `source-profile/` on dates, numbers, or
+titles — **stop and ask.** Never silently overwrite the SSOT, and never silently drop
+the discrepancy. Resume/LinkedIn inconsistencies are something recruiters notice.
+
+Move processed files to `inbox/processed/`.
 
 ## Sources of Truth
 

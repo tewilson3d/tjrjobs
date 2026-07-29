@@ -30,6 +30,13 @@ Your CV says **what you built** but almost never **at what scale**. That's the s
 biggest weakness in your source material. Every number here converts a flat bullet into
 a hiring signal.
 
+> **⚡ Shortcut: check `inbox/` first.** If you have old resumes written for specific
+> companies, drop them in [inbox/resumes/](inbox/resumes/) and say *"process the inbox."*
+> Tailored resumes usually contain numbers you dug up at the time and never folded back
+> into the master CV — that may answer several of these for free before you have to
+> remember anything. Performance reviews (`inbox/notes/`) are even better, since someone
+> else quantified your impact for you.
+
 ### 🔴 Blizzard / Overwatch (2010–2012) — biggest under-told item
 Two years at Blizzard on a franchise that sold 50M+ copies, currently **one line**.
 - [ ] What tools specifically? Rigging systems, exporters, deformation, retargeting?

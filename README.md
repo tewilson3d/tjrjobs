@@ -87,6 +87,12 @@ job-hunt-package/
 │   ├── experience_01.md          # Work experience (one file per job)
 │   └── project_01.md             # Notable projects (one file per project)
 │
+├── inbox/                       # INTAKE — drop raw material here, then
+│   ├── resumes/                 #   say "process the inbox"
+│   ├── job-descriptions/
+│   ├── notes/
+│   └── processed/
+│
 ├── applications/                # OUTPUT — one folder per application
 │   └── YYYY-MM-DD-company-role/
 │       ├── job-description.md    # Posting saved verbatim
@@ -100,8 +106,9 @@ job-hunt-package/
     └── seen-listings.md
 ```
 
-**The one-way flow:** `source-profile/` (facts) → guides (method) → `applications/` (output).
-Never edit your source profile to match a job posting — tailoring happens in the output.
+**The one-way flow:** `inbox/` (raw) → `source-profile/` (facts) → guides (method) →
+`applications/` (output). Never edit your source profile to match a job posting —
+tailoring happens in the output.
 
 ## Tips
 
