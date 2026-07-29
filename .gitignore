@@ -1,0 +1,28 @@
+# macOS cruft (this package originated on a Mac)
+.DS_Store
+._*
+
+# Windows cruft
+Thumbs.db
+desktop.ini
+
+# Generated exports — regenerate from markdown source
+*.pdf
+*.docx
+export-build/
+
+# ...but keep source documents you actually authored
+!resumes/**
+!templates/**/*.docx
+
+# Claude Code tooling cache
+.claude/tsc-cache/
+
+# Local secrets: API keys, webhooks, Notion tokens, Discord IDs
+.env
+.env.local
+secrets.local.md
+
+# Scratch
+scratch/
+tmp/

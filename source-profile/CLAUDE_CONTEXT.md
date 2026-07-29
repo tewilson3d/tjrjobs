@@ -1,0 +1,64 @@
+
+# Claude Context Instructions
+
+This directory is the **single source of truth** for Te Wilson's career, skills, and goals.
+
+## Who this is
+
+Te Wilson — technical art director and principal technical artist, 20+ years in games.
+Character/creature rigging, animation pipeline architecture, Python/Qt tools engineering,
+and current production AI pipeline work. Credits include League of Legends, Valorant,
+Overwatch, Xbox Avatars, and Dante's Inferno.
+
+**Search posture (July 2026):** employed at Series.ai, moving soon, discreet.
+**Hard constraints:** fully remote only · $150k floor, targeting $220k+ and asking $260–280k.
+**Tracks:** Technical Art Director · Principal/Lead TA (IC) · Technical Artist/Developer hybrid.
+
+## Using these files
+
+1. Treat every file here as factual source material. Never contradict it.
+2. Combine across files when building resumes, cover letters, or interview prep.
+3. **Never fabricate.** If a metric isn't here, ask — don't invent one and don't write a
+   vague bullet to paper over the gap.
+4. Prefer quantified achievements. Where a `[NEED]` marker appears, that's a known gap —
+   surface it to Te rather than working around it.
+5. Adapt emphasis to the target role and company; adapt *emphasis*, never *facts*.
+
+## The positioning thesis
+
+The rare asset is the **combination**, not either half:
+
+> Most people building AI content tools have never rigged a character.
+> Most senior technical artists haven't shipped a production AI pipeline.
+> Te has done both — 20 years of AAA character craft, plus two years of deployed AI
+> production tooling at Series.ai.
+
+Lead with the intersection. The AI work is a differentiator woven through *every* track,
+not a separate track of its own.
+
+## Emphasis by track
+
+| Track | Lead with |
+|---|---|
+| **Technical Art Director** | Vendor management (Star Atlas), cross-studio standards (Tencent HQ), first-party portfolio standards (Microsoft), team leadership (Riot) |
+| **Principal / Lead TA** | LoL rigging toolset, Valorant character+weapon systems, RBF clothing system, UCap facial system, Python/Qt/Maya API depth |
+| **TA / Developer hybrid** | Avatar Creator across three runtimes, five shipped HTML5/mobile prototypes, Three.js/Phaser/Unity, cross-DCC and web range |
+
+## Known gaps to keep surfacing
+
+- **Location** — not on the CV; needed for LinkedIn's location filter
+- **Hard metrics throughout** — most entries describe *what* was built, not *scale or
+  impact*. This is the single biggest weakness in the source material.
+- **Blizzard/Overwatch entry** — two years on a marquee franchise reduced to one line
+- **Riot role dates** — three roles compressed into "2012–2017" hides the progression
+- **2021→2022 gap** — between Tencent and Star Atlas; needs a prepared one-line answer
+- **Portfolio state** — te-wilson.exe.xyz contents unknown; for technical art the
+  portfolio often outweighs the resume
+
+## Primary objectives
+
+• Generate tailored, high-impact resumes per posting
+• Write cover letters matched to specific roles and studios
+• Prepare interview responses grounded in real experience
+• Identify the strongest talking points for each opportunity
+• Keep Te aiming high on compensation — the floor is a walk-away line, not a target
