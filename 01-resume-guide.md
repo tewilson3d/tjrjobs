@@ -156,7 +156,22 @@ Most applications are parsed by software before a human sees them.
 
 | Version | Target Role / Company | Date | Location | Status | Notes |
 |---|---|---|---|---|---|
-| *(none yet)* | | | | | |
+| Sr Technical Artist, Tools & Pipeline | Riot Games — Sydney (REQ-0010078/0009985) | 2026-07-31 | [applications/2026-07-31-riot-games-senior-technical-artist-tools-pipeline-sydney/](applications/2026-07-31-riot-games-senior-technical-artist-tools-pipeline-sydney/resume.md) | Drafted | ★ Best requirement match on file. Senior IC. Tools/pipeline forward, AI-workflows paragraph. |
+| Sr/Lead Technical Animator | Black Shamrock (Virtuos) — Dublin | 2026-07-31 | [applications/2026-07-31-black-shamrock-virtuos-ai-technical-animator/](applications/2026-07-31-black-shamrock-virtuos-ai-technical-animator/resume.md) | Drafted | Rigging craft + ML in one résumé. Tencent pathfinding is the lead. |
+| Senior Rigging Artist | Skydance Animation — Madrid | 2026-07-31 | [applications/2026-07-31-skydance-animation-senior-rigging-artist/](applications/2026-07-31-skydance-animation-senior-rigging-artist/resume.md) | Drafted | Feature-animation framing: crowds/Massive, cinematic rigging, film credits surfaced. |
+| Technical Artist | Playdead — Copenhagen | 2026-07-31 | [applications/2026-07-31-playdead-experienced-technical-artist/](applications/2026-07-31-playdead-experienced-technical-artist/resume.md) | Drafted | Pipeline + art↔eng bridge forward; env-simulation gap disclosed in letter. |
+| Technical Artist | UserWise — Spain (100% remote) | 2026-07-31 | [applications/2026-07-31-userwise-technical-artist/](applications/2026-07-31-userwise-technical-artist/resume.md) | Drafted | Unity/mobile/export-pipeline framing. Lowest priority — VFX gap. |
+| Sr Manager, Tech Art Direction | Riot Games — LoL (Singapore) | 2026-07-30 | [applications/2026-07-30-riot-games-senior-manager-tech-art-direction-lol/](applications/2026-07-30-riot-games-senior-manager-tech-art-direction-lol/resume.md) | Drafted | Track A. Leads on the LoL champion/skins pipeline he authored. |
+| Manager, Tech Art | Riot Games — R&D (Singapore) | 2026-07-30 | [applications/2026-07-30-riot-games-manager-tech-art-rd/](applications/2026-07-30-riot-games-manager-tech-art-rd/resume.md) | Drafted | A/B hybrid. Rigging + dynamics forward; RBF used as the 3D-math credential. |
+| Principal Character TA | 31st Union | 2026-07-30 (regen) | *folder removed 2026-07-31* | **Archived** | Posting closed. Regenerated variant existed briefly; not retained. |
+| Senior Rigger | Arkane Lyon | 2026-07-30 (regen) | *folder removed 2026-07-31* | **Archived** | Posting closed. |
+| Lead Rigger | Escape Velocity | 2026-07-30 (regen) | [applications/2026-06-19-escape-velocity-lead-rigger/](applications/2026-06-19-escape-velocity-lead-rigger/resume.md) | Regenerated | Leadership promoted above craft. |
+| Rigging Artist | AGBO | 2026-07-30 (regen) | *folder removed 2026-07-31* | **Archived** | Posting closed. The film×games framing is worth reusing — see the Skydance variant, which carries it forward. |
+| AI Workflow Developer | *(company unknown)* | 2026-07-30 (regen) | [applications/2026-06-21-ai-technical-designer/](applications/2026-06-21-ai-technical-designer/resume.md) | Regenerated | Non-games AI track. LoRA/PyTorch depth added. |
+
+**Note on the regenerated variants:** the five 2026-06 applications were rebuilt from
+`source-profile/` on 2026-07-30, not edited. The documents actually submitted at the time
+are preserved unchanged in each folder's `submitted/`.
 
 ---
 

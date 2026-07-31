@@ -95,7 +95,28 @@ built reads as coasting on association.*
 
 | Company | Role | Date Sent | Version | Response |
 |---------|------|-----------|---------|----------|
-| *(none yet)* | | | | |
+| **Riot Games** | Sr Technical Artist, Tools & Pipeline (Sydney) | *not sent* | Track B/C — drafted 2026-07-31 | — |
+| **Black Shamrock** (Virtuos) | AI Technical Animator (Dublin) | *not sent* | Track B + AI — drafted 2026-07-31 | — |
+| **Skydance Animation** | Senior Rigging Artist (Madrid) | *not sent* | Track B — drafted 2026-07-31 | — |
+| **Playdead** | Experienced Technical Artist (Copenhagen) | *not sent* | Track C — drafted 2026-07-31 | — |
+| **UserWise** | Technical Artist (Spain, remote) | *not sent* | Track C — drafted 2026-07-31 | — |
+| **Riot Games** | Sr Manager, Tech Art Direction — LoL (Singapore) | *not sent* | Track A — drafted 2026-07-30 | — |
+| **Riot Games** | Manager, Tech Art — R&D (Singapore) | *not sent* | A/B hybrid — drafted 2026-07-30 | — |
+| ~~31st Union~~ | Principal Character TA | 2026-06-19 | *archived — posting closed 2026-07-31* | None |
+| ~~Arkane Lyon~~ | Senior Rigger — *Marvel's Blade* | 2026-06-21 | *archived — posting closed 2026-07-31* | None |
+| Escape Velocity | Lead Rigger | 2026-06-19 | A/B — regenerated 2026-07-30 | None |
+| ~~AGBO~~ | Rigging Artist | ⚠️ **none sent** | *archived — posting closed 2026-07-31* | None |
+| *(company unknown)* | AI Technical Designer | 2026-06-21 | Track C + AI — regenerated 2026-07-30 | None |
+
+**Two things this table is recording, not just logging:**
+
+1. **AGBO went out with a CV and no cover letter.** For a role where the pitch is a
+   film-plus-games background that a job-title list doesn't explain, that was the costliest
+   omission in the batch.
+2. **Both Riot letters disclose the Mandarin gap directly.** That's deliberate — it's a
+   *desired* qualification on one posting and satisfied by "English **or** Mandarin" on the
+   other, so naming it costs nothing and pre-empts an awkward discovery. Revisit if you
+   disagree with the call.
 
 ---
 

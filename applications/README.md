@@ -20,12 +20,26 @@ applications/
 │   ├── cover-letter.md        # Tailored letter for THIS role
 │   ├── application-answers.md # Any custom questions the form asked
 │   ├── prep.md                # Interview prep for this specific company
-│   └── notes.md               # Contacts, timeline, recruiter names, next steps
+│   ├── notes.md               # Contacts, timeline, recruiter names, next steps
+│   └── submitted/             # The exact files actually sent — frozen (see below)
 └── 2026-08-05-stripe-staff-engineer/
     └── ...
 ```
 
 Not every folder needs every file. Minimum is `job-description.md` + `resume.md`.
+
+## `submitted/` — what you actually sent
+
+Markdown in the folder root is **live**: regenerate it any time `source-profile/` improves.
+`submitted/` holds the exact `.docx` / `.pdf` that went to the employer, and is **frozen**.
+
+Never edit or regenerate anything in `submitted/`. If a recruiter replies three months
+later, that folder is the only record of what they actually read — and it will differ from
+the current markdown, by design. The root is what you'd send *today*; `submitted/` is what
+they have.
+
+Exports are gitignored (`*.pdf`, `*.docx`), so `submitted/` lives on disk but not in git.
+The markdown is the tracked source of truth.
 
 ## Why capture the job description verbatim
 
