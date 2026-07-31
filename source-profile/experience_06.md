@@ -27,8 +27,11 @@ Dates: **[NEED — approx. 2012–20??]**
 ### Achievements
 • **Designed and wrote the initial rigging and animation Maya toolset for League of
   Legends** — the foundational pipeline for the champion pipeline
+• Built the character pipeline behind a **free-to-play live-service title with hundreds
+  of millions of players**
 • Maintained and continued contributing alongside direct reports
 • Owned shared tech art infrastructure at company scale (central repo across Riot)
+• **Grew people into senior and lead roles** — mentorship with actual promotion outcomes
 
 **[NEED:]**
 - **How many direct reports?**
@@ -57,6 +60,10 @@ Dates: **[NEED — approx. 20??–2017]**
 • Built the **character and weapon rigging systems and toolset** through pre-production
   and production
 • **Sole rigging technical artist** supporting the animation and modeling teams
+• **Valorant is an Unreal Engine title** — this is a significant and previously unrecorded
+  fact. It means Te's Unreal experience starts at Riot, not at Microsoft in 2017, and that
+  he built shipping-grade character/weapon rigging systems *in Unreal*. Surface this on any
+  Unreal-heavy posting.
 • Left before launch
 
 **[NEED:]**

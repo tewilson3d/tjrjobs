@@ -113,6 +113,26 @@ technical-artist/developer roles.
 
 ---
 
+## 9. mGear 3.0 — Open-Source Contributor
+
+**What:** Contributed to the **mGear 3.0 development team**, helping extend the framework
+— originally more film-focused — toward **game-development workflows**.
+
+**Why this matters more than it looks:** mGear is one of the most widely-adopted
+open-source rigging frameworks in the industry. Contributing to its core development is
+peer-recognized credibility that no amount of self-description on a resume can buy. It
+also demonstrates exactly the film→games translation instinct that shows up throughout
+Te's career.
+
+**This was missing from the master CV entirely** — recovered from prior application
+materials. It belongs on every rigging-focused variant and in the LinkedIn Featured
+section.
+
+**[NEED:]** Which components or modules did you contribute? Is the work public/linkable
+(GitHub PRs, commits)? A link here is worth a great deal.
+
+---
+
 ## Personal / Side Projects
 
 **[NEED — nothing on the CV. Portfolio site is te-wilson.exe.xyz. Questions:]**

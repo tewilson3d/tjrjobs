@@ -95,7 +95,7 @@ and 20 years of AAA character systems.
 ### Principal Technical Artist, Cinematics | Riot Games
 **2012 – 2017** | Los Angeles, CA
 
-- Delivered facial and body rigging for three cinematic productions
+- Delivered facial and body rigging for three cinematic productions (unreleased)
 
 ### Lead Character Technical Artist | Riot Games — *League of Legends*
 **2012 – 2017** | Los Angeles, CA
@@ -119,16 +119,17 @@ and 20 years of AAA character systems.
 - Contributed character rigging and animation tools across *The Simpsons Game*, *The Godfather*, and *Catch of the Day*
 - Shipped across six titles spanning photoreal sports, stylized cartoon, dark fantasy, and crime drama
 
-### Earlier Experience
-**1996 – 2005**
+### Additional Experience
+**1996 – 2009**
 
-- **Cogswell Polytechnical College** (2009, concurrent) — Character TD consultant and mentor; rebuilt the character rig and pipeline, mentored students through final-production setups
-- **Gener8Xion Entertainment** (2004–2005) — Maya and Massive rigs for the feature film *One Night With the King*; built animation libraries for the Massive crowd pipeline
-- **Namco Hometek** (2004) — Cinematic and in-game animation, character setup, tool development on *Kill Switch*
-- **Ronin Entertainment** (2000–2003) — Animated eight martial-arts fighting styles for *Bruce Lee*; contributed to *American McGee's Oz*
-- **CritterPix Studios** (2003–2004) — Animated short pilot for a feature film under aggressive timelines
-- **TribeFX** (1998–1999) — Character setup, animation, modeling, lighting on a five-person team
-- **Intelecon** (1996–1998) — Character, logo, and product animation for broadcast, trade shows, and commercials
+- **mGear 3.0 — Open-Source Contributor** — Contributed to the mGear 3.0 development team, helping extend the framework (originally film-focused) toward game-development workflows
+- **Cogswell Polytechnical College** — Character TD Consultant / Mentor (2009, concurrent with EA) — Rebuilt the character rig and pipeline; mentored students through final-production character setups for *Project X*
+- **Gener8Xion Entertainment** — Character TD / Animator (2004–2005) — Maya and Massive rigs for the feature film *One Night With the King*; built animation libraries for the Massive crowd pipeline
+- **Namco Hometek** — Character TD / Animator (2004) — Cinematic and in-game animation, character setup, and tool development on *Kill Switch*, *Adversary*, and *Displacement: City Under Siege*
+- **CritterPix Studios** — Character TD / Animator (2003–2004) — Animated short pilot for a feature film under aggressive timelines
+- **Ronin Entertainment** — Character TD / Animator (2000–2003) — Animated eight martial-arts fighting styles for *Bruce Lee*; contributed to *American McGee's Oz*
+- **TribeFX** — Character TD / Animator (1998–1999) — Character setup, animation, modeling, and lighting on an architectural fly-through; five-person team
+- **Intelecon** — Animator / Modeler (1996–1998) — Character, logo, and product animation for broadcast, trade shows, commercials, and music videos
 
 ---
 
@@ -153,12 +154,12 @@ where the experience bullets already carry these.*
 
 | Domain | Detail |
 |---|---|
-| **Technical Art** | Character, creature, weapon, and vehicle rigging; facial rigging; RBF deformation; skinning and correctives; performance capture pipelines |
+| **Technical Art** | Character, creature, weapon, and vehicle rigging; facial and body deformation; RBF systems; skinning and weight painting; ragdoll and cloth simulation; performance capture pipelines |
 | **Pipeline** | Cross-DCC architecture, asset review tooling, procedural pipelines (Unreal PCG), animation libraries, data-transfer systems |
 | **Languages** | Python, C#, C++, TypeScript, JavaScript, HLSL/GLSL, MEL |
-| **DCC** | Maya (incl. Maya API), Blender, Houdini |
-| **Engines** | Unreal Engine (PCG, look-dev tooling), Unity, Three.js, Phaser |
-| **Tools / UI** | Qt, PySide, artist-facing tool development, Perforce, Git, Jira |
+| **DCC** | Maya (incl. Maya API), Blender, Houdini, MotionBuilder |
+| **Engines** | Unreal Engine (Control Rig, Anim Dynamics, Rigid Bodies, Cloth, PCG, Blueprints, MetaHuman), Unity, Three.js, Phaser |
+| **Tools / UI** | Qt, PySide, artist-facing tool development, mGear, Perforce, Git, Jira |
 | **AI / Generative** | ComfyUI, Stable Diffusion, ControlNet, **LoRA training & fine-tuning**, PyTorch, diffusers, transformers, Claude/GPT APIs |
 | **Leadership** | Technical art direction, direct reports, external vendor studio management, cross-studio standards, mentoring |
 
