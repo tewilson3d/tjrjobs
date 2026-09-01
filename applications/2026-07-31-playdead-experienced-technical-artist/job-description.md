@@ -70,7 +70,7 @@ Unreal Engine 5 · C++ (preferred)
 | Blueprint-based tooling | Blueprints in stack; extensive Unreal tool building | ✅ |
 | **Stylized realism** | League of Legends, Overwatch, Xbox Avatars — stylized AAA throughout | ✅✅ |
 | Collaborating with animators, programmers, sound, artists | Career-long | ✅✅ |
-| Self-directed, independent | Sole TA across three disciplines at Series.ai | ✅✅ |
+| Self-directed, independent | Sole TA across three disciplines at Series Entertainment | ✅✅ |
 | *Pref:* C++ | Listed | ✅ |
 | *Pref:* other major engines | Unity, Three.js, Phaser | ✅✅ |
 | **Unreal shader graphs** | HLSL/GLSL confirmed; **Unreal material/shader graph work not specifically evidenced** | 🟡 partial |

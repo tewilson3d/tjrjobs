@@ -23,6 +23,10 @@ export-build/
 .env.local
 secrets.local.md
 
+# Personal details for application forms — phone, address, work auth, EEO.
+# Stays local by Te's call (2026-08-17); the shareable half is application-answers.md.
+source-profile/private-answers.md
+
 # Scratch
 scratch/
 tmp/

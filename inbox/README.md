@@ -5,6 +5,33 @@ Drop raw material here in any format. Claude processes it, extracts anything use
 
 **Nothing here is a source of truth.** It's a queue.
 
+## LinkedIn Job-Tracker PDFs (adopted 2026-08-14)
+
+**A PDF export/print of the LinkedIn Job Tracker page is a supported intake format** —
+drop it here or hand it over in chat. One PDF per stage tab (Saved / In Progress /
+Applied) and per pagination page. Two caveats baked into the procedure: LinkedIn's print
+**strips job URLs**, so verification runs against company boards and ATS APIs (Workday
+CXS, Greenhouse, SmartRecruiters, Ashby, Lever) — supply the actual links for anything
+behind a 403 wall (BambooHR, unity.com); and the **logged-out LinkedIn view is a weak
+liveness signal** — the tracker PDF proves you saved it, not that it's still open.
+
+## Second intake source: the Obsidian vault (added 2026-08-02)
+
+"Process the inbox" also sweeps
+**`C:\Users\BooTe\Documents\Obsidian Vault\Career\Inbox\`** — the drop folder
+Te's Hermes agent fills while he's away from the computer (job postings, company leads,
+contacts). Files there get identical treatment to files here, with one difference:
+**⛔ processed vault files are DELETED, not archived** (Te, 2026-08-31: *"remove that job
+from obsidian so we can keep things clean"*). Only that specific folder is watched; the
+rest of the vault is never touched.
+
+**The safety condition:** delete only once the content lives in the repo — the packet's
+`job-description.md` holding the JD verbatim, or a tracker row carrying the full read for
+a listing that never warranted a packet. Verify first. If neither exists, the vault file
+is the last copy: say so instead of deleting.
+
+*(The vault's `processed/` subfolder is the retired mechanism. Drain it and it can go.)*
+
 ```
 inbox/
 ├── README.md
@@ -29,6 +56,8 @@ Any format works — `.docx`, `.pdf`, `.txt`, `.md`, screenshots, pasted text in
 ## What Claude does with them — the two-pass process
 
 ### Pass 1 — MINE (the valuable part)
+
+Before every file is processed, redigest all of the guide.md files to ensure you have the latest information, sometimes I changes things by hand
 
 Old resumes are the best available source of the metrics missing from
 [FILL-IN.md](../FILL-IN.md). When you wrote a resume for a specific role, you probably

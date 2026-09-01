@@ -77,11 +77,11 @@ better than the Spanish location implies. Worth asking about.
 | Bridge art and engineering | Career-long; four TA director roles | ✅✅✅ |
 | Asset creation/export pipelines with custom tools and automation | 20 years of exactly this; data-transfer pipelines at EA | ✅✅✅ |
 | Strong C#, Python for tools and automation | Python primary; C# for Unity tooling | ✅✅ |
-| 3D content tools (Blender, Maya) + export requirements | Maya + Blender daily at Series.ai | ✅✅✅ |
+| 3D content tools (Blender, Maya) + export requirements | Maya + Blender daily at Series Entertainment | ✅✅✅ |
 | Custom shader writing (HLSL/GLSL or node-based) | HLSL/GLSL confirmed | ✅ |
-| Documentation and technical standards for art teams | Series.ai guardrails; standards-setting at 3 studios | ✅✅✅ |
+| Documentation and technical standards for art teams | Series Entertainment guardrails; standards-setting at 3 studios | ✅✅✅ |
 | Troubleshooting across disciplines | Career-long | ✅✅ |
-| Mobile platform constraints | **Shipped five HTML5 / mobile prototypes** in Three.js, Phaser, Unity | 🟡 real but light |
+| Mobile platform constraints | **Built five HTML5 / mobile prototypes (3 shipped)** in Three.js, Phaser, Unity | 🟡 real but light |
 | 3+ years TA | 20+ | ⚠️ **overqualified** |
 
 ### Where he isn't
@@ -89,7 +89,7 @@ better than the Spanish location implies. Worth asking about.
 - 🔴 **Real-time VFX expertise (Shuriken, VFX Graph)** — this is a *required* qualification and
   a core responsibility ("design and implement high-quality visual effects including particle
   systems and post-processing"). **VFX authoring is not Te's discipline.** He has supported
-  VFX teams with tooling at Series.ai; he has not been the person making the effects. Neither
+  VFX teams with tooling at Series Entertainment; he has not been the person making the effects. Neither
   Shuriken nor VFX Graph appears in `source-profile/`.
 - 🟡 **"Expert Unity including rendering pipelines, profiler, memory management"** — his Unity
   is real (artist tools, C#, shipped prototypes, Bonfire pipeline work) but engine-level

@@ -8,22 +8,31 @@ technical art leadership, senior IC, and TA/developer hybrid roles.
 ## Target Criteria
 
 ### Must-Have
-- **Fully remote** — the default requirement.
-  **⚠️ Amended 2026-07-30:** relocation is no longer an absolute no. Te confirmed that
-  **relocating to Singapore is acceptable** for the two Riot roles (REQ-0009514,
-  REQ-0009836). Treat "remote" as the strong default, not an exception-free rule — a
-  compelling enough role and location can override it.
-  **[NEED — confirm the general policy:]** is international relocation open across the
-  board, or was that specific to Riot/Singapore? This materially changes which roles are
-  worth pursuing (e.g. Arkane Lyon in France is currently filed as a remote-only mismatch).
+- **Remote preferred — ✅ but relocation is open. Settled 2026-08-10.**
+  Te: *"I believe it's a remote gig but depends on the offer — I'm willing to relocate."*
+  **Relocation is offer-dependent, not country-gated.** The old "fully remote only"
+  requirement and every per-country question behind it (Singapore, Australia, Ireland,
+  Spain, Denmark, Canada, UK, France, Thailand) are **retired**.
+  **What this changes in practice:** stop filing on-site and hybrid postings as location
+  mismatches — they're in scope. What decides them is the package, so **surface comp and
+  relocation support early** in any non-remote process rather than treating location as
+  the screening question. *(History: remote-only was the original hard rule; softened
+  2026-07-30 for Riot/Singapore; opened generally 2026-08-10.)*
+  ⚠️ **Not a blank cheque** — the offer still has to clear the floor. Asobo (Bordeaux) is
+  in scope on location and out of scope on comp; those are separate tests now.
 - **Base salary $150k floor (private) — targeting $220k+, asking $260–280k.**
   Aim high by default; the floor is a walk-away line, not a goal. Full posture and
   anchoring rules in [09-negotiation-guide.md](09-negotiation-guide.md).
+  **⚠️ Amended 2026-08-01:** a Netflix *Principal Technical Artist* posting states
+  **$310k–$520k** — its floor is above the current stretch ask. For streaming, AI-native,
+  and big-tech game groups the $260–280k ask is **too low**; where a band is published,
+  name no number at all. Games-studio roles stay on the existing target. See the Netflix
+  market-data note in [09-negotiation-guide.md](09-negotiation-guide.md).
 - Work where 20+ years of character/pipeline depth is an asset, not overkill
 - Technical ownership — systems and architecture, not ticket-taking
 
 ### Strong Preference
-- Studio actively investing in AI-assisted art pipelines (direct fit for Series.ai work)
+- Studio actively investing in AI-assisted art pipelines (direct fit for Series Entertainment work)
 - Character/creature-heavy projects (deepest craft area)
 - Unreal or Unity production
 - Autonomy over pipeline and tooling decisions
@@ -36,8 +45,8 @@ technical art leadership, senior IC, and TA/developer hybrid roles.
 - Small-to-mid team where one person's tooling visibly moves the whole art team
 
 ### Deal Breakers
-- On-site or hybrid requirements *(softened 2026-07-30 — see Must-Have above; relocation
-  for the right role is now on the table)*
+- ~~On-site or hybrid requirements~~ — ✅ **no longer a deal breaker (2026-08-10).**
+  Relocation is open and offer-dependent; see Must-Have above.
 - Base below $150k
 - Roles that are pure people-management with no technical ownership
 - Crunch-culture studios (check Glassdoor and industry press before applying)
@@ -65,7 +74,7 @@ technical art leadership, senior IC, and TA/developer hybrid roles.
 12. **Technical Designer** — where prototyping range applies
 
 ### Track D — AI R&D / Generative Content Leadership
-13. **Technical AI R&D Lead** — direct continuation of the Series.ai role
+13. **Technical AI R&D Lead** — direct continuation of the Series Entertainment role
 14. **AI Pipeline Lead / Head of AI Tooling** — owning generative pipeline strategy
 15. **Principal Engineer, Generative Content** — the engineering-titled version
 16. **Creative Technologist (AI)** — common title at AI-native and agency-adjacent shops
@@ -90,8 +99,11 @@ standard remote TA listings impose (see Market Intelligence in
 
 ## Timeline
 - **Target:** new role secured within 3 months (by end of October 2026)
-- **Availability:** 2 weeks notice from Series.ai
-- **Status:** Active but discreet as of July 2026 — currently employed
+- **Availability:** **immediate** — Series Entertainment employment ended June 2026 (runway
+  wind-down). In conversations: "available on short notice," never "available
+  immediately" — same fact, different signal.
+- **Status:** Active as of August 2026 — between roles; discretion no longer required,
+  urgency never shown
 
 ---
 
@@ -129,6 +141,12 @@ traditional studios that happen to post a remote role.
 - [ ] AngelList / Wellfound — AI startups building content tooling
 - [ ] Hacker News "Who's Hiring" — for AI/tools companies
 - [ ] Recruiters specializing in games art/tech art
+- [ ] **Thailand-track boards** — JobsDB TH (highest yield so far), WorkVenture, GetLinks,
+      JobThai, JOBTOPGUN, plus the TGA/TACGA member directories. Full list with URLs in
+      [07-scan-guide.md](07-scan-guide.md) § Thailand-track sources
+- [ ] ⭐ **gamescom asia × Thailand Game Show, Bangkok, 29 Oct – 1 Nov 2026** — a networking
+      *project*, not an event to attend; it lands inside the search window. Action list in
+      [10-outreach-guide.md](10-outreach-guide.md) § Events
 
 ---
 
@@ -138,48 +156,480 @@ Status flags drive [11-automation-guide.md](11-automation-guide.md):
 `needs-resume` · `needs-cover-letter` · `needs-answers` · `needs-prep` →
 `done-*` when generated.
 
+### 🔥 ACTIVE INTERVIEW
+
+| Company | Role | Stage | Date | Notes |
+|---|---|---|---|---|
+| **teamLFG** (PlayStation Studios) | **[Tech Art Lead](https://job-boards.greenhouse.io/teamlfg/jobs/5659232004)** | 🔥 **FINAL LOOP: 2 days, 6 sessions** | **2026-09-09 + 09-10** (R1: 2026-08-11 ✅ advanced) | Sony studio out of Bungie incubation ("Team Gummy Bears"). ✅ **US Remote confirmed**. 🟢 **Comp published: $143k–$215k base** + SIE benefits and bonus — **name no number.** **Round 2 = second main interview with the whole team** (Te, 2026-08-27) — matches the known stage-5 final panel (2–3 hrs: collaboration, live-service cadence, cultural fit). **Prep doc: [round-2-panel.md](interviews/2026-08-11-teamlfg-tech-art-lead/round-2-panel.md)** — waiting on Te's panel roster, his ideas, and his pulled study questions; then per-person reads → mock panel script → refreshed cheat sheets → vault pocket versions. ⚠️ **No paid art test recorded between rounds** (Bungie-lineage pattern expects one) — confirm skipped vs pending. ⏳ Still unlogged: R1 debrief. Role is **Lead + IC** (recruiter: IC-first — build the character rigging pipeline, then tools); he'd be their **first character tech artist**. R1 rehearsal: [mock-interview.md](interviews/2026-08-11-teamlfg-tech-art-lead/mock-interview.md). |
+
+*Surfaced 2026-08-02 — the process predates the tracker; how it originated (recruiter,
+referral, application) isn't recorded. [NEED: origin, interviewer names, stage/format,
+recruiter contact.]*
+
 ### Priority order (drafted, awaiting review)
 
-Ranked by fit strength. **Send in this order** — the top three are meaningfully stronger than
-the rest and shouldn't be delayed by the tail.
+> ### 📌 Standing decision (Te, 2026-08-01): **apply to everything.**
+>
+> **Fit analysis is no longer a gate.** Te applies to every posting that clears the
+> hard constraints (remote-or-acceptable-relocation, above the floor). Do not
+> recommend holding, skipping, or "raising it inside another process" — build the packet.
+>
+> **What ranking is still for:** **send order**, not go/no-go. The top of this table
+> should go out first because attention is finite and early applications land better,
+> not because the tail isn't worth sending.
+>
+> **What gap analysis is still for** — all of this stays valuable, just downstream of
+> the decision rather than upstream of it:
+> - **Cover-letter honesty** — naming a gap directly beats being caught on it
+> - **Interview prep** — the gaps are the questions ([08-interview-guide.md](08-interview-guide.md))
+> - **Never claiming what isn't in `source-profile/`** — this rule does not relax
+> - **Spotting recurring gaps** worth actually closing (e.g. the UE5 shipped-title
+>   question, which now gates multiple postings)
+>
+> A `hold` status should now be rare and needs a hard reason — the posting is dead, the
+> role is below the floor, or applying would actively cost something.
+>
+> **Amendment (Te, 2026-08-14): a posting Te supplies explicitly is NEVER screened out.**
+> *"If I explicitly give you a job posting, I want you to process it. I'm not giving it
+> to you if I haven't already thought this through."* Screening judgment applies only to
+> scan-surfaced finds. For Te's links: build the packet; unmeetable requirements get
+> named in the letter, not used as a gate. *(Reference case: SpinPlay + Netskope,
+> initially screened from his own saved list — reversed same day.)*
+
+Ranked by fit strength. **Send in this order.**
+
+> ### ✅ Below-floor ruling (Te, 2026-08-14): **hold both. "Let's forget those two for now."**
+>
+> **Unknown Worlds** ($113–144k) and **Asobo** (€33–51k) are both `hold` — the two
+> below-floor postings, decided together. Neither is a fit problem; both fail the hard
+> comp constraint, which is one of the two named valid reasons for a hold.
+>
+> **This is the reference case for how below-floor postings get handled:** don't send as a
+> foot-in-the-door, don't run a process that can only end below the floor. Apply-to-everything
+> governs everything *above* the floor; it was never a mandate to chase sub-floor offers.
+>
+> ⏸️ **Reversible — both postings are live, and the packets are built.** If circumstances
+> change (timeline pressure, a strategic reason to be in front of KRAFTON), they're one
+> re-verify away from sending. Don't re-raise them as open questions unless Te does.
+>
+> 🔴 **2026-08-13 liveness sweep gutted the top of this table.** Netflix (was #1) and Riot
+> Sydney (was #2) closed to applications — Te hit both walls attempting to apply, one day
+> after their packets were regenerated and exported. Wargaming (was #3b) and both
+> Zeromatter reqs (#6, #10) died the same sweep. All five moved to
+> [applications/archive/](applications/archive/) and the Archived table below. **Unity is
+> now the top of the send order.** Lesson recorded: verify liveness *at the moment of
+> sending*, not the day before — packets were ready for 12 days while Netflix collected
+> 200+ applicants in its first 7 hours.
 
 | # | Company | Role | Track | Location / Remote | Comp | Status | Why this rank |
 |---|---------|------|-------|-------------------|------|--------|---------------|
-| 1 | **Riot Games** | Senior Technical Artist, Tools & Pipeline — Unpublished R&D (REQ-0010078 / REQ-0009985) | B/C | Sydney, AU — relocation | ⚠️ not stated | `drafted` | ★ **Best requirement-by-requirement match on file, and a Senior IC role.** Maya, Python, PySide/PyQt, UE5, mentoring, art↔eng — all direct. REQ-0010078 explicitly wants AI-workflow curiosity, which he does for a living. Riot alum. **Blocking: confirm Substance Suite.** |
-| 2 | **Riot Games** | Senior Manager, Technical Art Direction — League of Legends (REQ-0009514) | A | Singapore — relocation OK, full package | ⚠️ not stated | `drafted` | Most *prestigious* fit. He wrote the LoL champion pipeline and led the champion/skins ("cosmetics") team. Real JD now captured. **Note: discipline is Rendering *and* Rigging — his rendering half is thinner.** |
-| 3 | **Black Shamrock** (Virtuos) | AI Technical Animator | B + AI | Greater Dublin, IE — ⚠️ policy not stated | ⚠️ not stated | `drafted` | ★ **The only posting that asks for rigging craft AND machine learning as stated quals.** Tencent monster-pathfinding work is the lead. Gaps: motion matching, neural animation (both preferred only). |
-| 4 | **Zeromatter** | Technical Artist: Pipeline Engineer | C + AI | ⚠️ not stated — **ask** | ⚠️ not stated | `drafted` | Best non-games fit. Maya tooling, Python, asset validation, content at scale — all direct. ML is a bonus he exceeds. Gaps: Rust, React (bonus), CI/CD by name. |
-| 5 | **Skydance Animation** | Senior Rigging Artist | B | Madrid, ES — ⚠️ policy not stated | ⚠️ not stated | `drafted` | Craft at/above bar — crowds (Massive), facial deformation, procedural rig components. **Structural gap: animation-industry time is 1996–2005.** Shot-finaling not held. 140 applicants. **Portfolio blocking.** |
-| 6 | **Playdead** | Experienced Technical Artist | C | Copenhagen, DK — **onsite, full relocation support** | ⚠️ not stated | `drafted` | Half the role is his (pipeline, art↔eng bridge, UE5, stylized realism); **half isn't** — environmental simulation (weather/water/sand) is a different specialization. Portfolio blocking. |
-| 7 | Riot Games | Manager, Technical Art — Unpublished R&D (REQ-0009836) | A/B | Singapore — **relocation & visa unstated** | ⚠️ not stated | `drafted` | Near-perfect requirement match but asks 5+ yrs vs his 20+. Secondary to #2. JD is a reconstruction — Te confirmed 2026-07-31 that's acceptable. |
-| 8 | Zeromatter | Technical Artist: Environment Generation | C | ⚠️ not stated | ⚠️ not stated | `drafted — hold` | 🔴 **Vex is a required qual he doesn't hold.** Procedural work is Unreal PCG, not Houdini. Recommend raising inside the #4 process rather than applying separately. |
-| 9 | **UserWise** | Technical Artist | C | **Spain — ✅ 100% remote** | "tax-free USD", no band | `drafted — ask comp first` | **Only remote role in the batch**, which is why it's here at all. But real-time VFX (Shuriken/VFX Graph) is a *required* qual he doesn't hold, and it's half the job. Mid-level posting. |
+| ⭐1 | **Zeromatter** | [Technical Artist: Pipeline Engineer](https://zeromatter.com/job/technical-artist-pipeline-engineer) | C + AI | ⚠️ not stated — **ask** | ⚠️ not stated | 🚀 **`sent` 2026-08-14 — SUBMITTED** (Te moved the packet to applied/) | ★★ Best non-games fit — every scope line maps (Maya tooling, validation systems, massive content libraries, deep Python), ML bonus **exceeded** (LoRA/PyTorch). ✅ **Resume given the top-level Unreal-forward pass 2026-08-14** — Te is near-certain their runtime is Unreal (unstated on site); custom C++ plug-in, PCG, Nanite exporters now lead. ✅ **SUBMITTED 2026-08-14.** Documents frozen as-sent (applied/). Location/comp = first-response questions; engine hunch check (`/job/rendering-engineer`) now interview prep rather than pre-send. Gaps stay honest: Rust, React (bonus), CI/CD by name. Restored from a false 404 death — **verify via `/jobs` index only.** |
+| 10 | Zeromatter | [Technical Artist: Environment Generation](https://zeromatter.com/job/technical-artist-environment-generation) | C | ⚠️ not stated | ⚠️ not stated | `drafted` ✅ restored 2026-08-14 (false death) | 🔴 **Vex is a required qual he doesn't hold.** Procedural work is Unreal PCG, not Houdini. Secondary to ⭐1 — same company, one process; raise inside it. |
+| — | **Unknown Worlds** (KRAFTON) | [Senior Technical Animator — *Subnautica 2*](https://job-boards.greenhouse.io/unknownworlds/jobs/8621850002) | B | ✅ **Fully remote, globally distributed** | 🔴 **$113k – $144k published (CA)** | ⏸️ **`hold` — Te 2026-08-14** ✅ posting live | **Was rank #3.** ★ Still the best pure-craft match in the pipeline — runtime gameplay animation, creature rigging, animator tooling, cloth, Blender — and the only natively-remote role with no relocation conversation. 🔴 **But the URL Te supplied 2026-08-14 published the band, and its ceiling is $6k BELOW the $150k floor.** Fails a hard constraint, so the apply-to-everything decision doesn't cover it. Plus the unchanged hard req: *"shipped UE5 title in a Technical Animator role"* — his shipped Unreal title is UE4. ⚠️ Range is CA-labelled; a WA-specific band is worth one question but CA is usually top-of-band, so don't expect better. ✅ **Ruled 2026-08-14: hold** (with Asobo — see the below-floor ruling above the table). |
+| 5 | **Black Shamrock** (Virtuos) | [AI Technical Animator](https://www.linkedin.com/jobs/view/4433702305/) | B + AI | Greater Dublin, IE — ⚠️ policy not stated | ⚠️ not stated | `drafted` ✅ live 2026-08-13 (LinkedIn, 122 applicants) | ★ **The only posting that asks for rigging craft AND machine learning as stated quals.** Tencent monster-pathfinding work is the lead. Motion matching now hands-on-held (2026-08-03); remaining gap: neural animation (preferred only). |
+| 7 | **Skydance Animation** | [Senior Rigging Artist](https://www.linkedin.com/jobs/view/4379424279/) | B | Madrid, ES — ⚠️ policy not stated | ⚠️ not stated | `drafted` ✅ live 2026-08-13 (LinkedIn, 153 applicants) | Craft at/above bar — crowds (Massive), facial deformation, procedural rig components. **Structural gap: animation-industry time is 1996–2005.** Shot-finaling not held. **Portfolio blocking.** |
+| 8 | **Playdead** | [Experienced Technical Artist](https://www.linkedin.com/jobs/view/4439088861/) | C | Copenhagen, DK — **onsite, full relocation support** | ⚠️ not stated | `drafted` ✅ live 2026-08-13 (LinkedIn) | Half the role is his (pipeline, art↔eng bridge, UE5, stylized realism); **half isn't** — environmental simulation (weather/water/sand) is a different specialization. Portfolio blocking. |
+| 11 | **UserWise** | [Technical Artist](https://www.linkedin.com/jobs/view/4404099739/) | C | **Spain — ✅ 100% remote** | "tax-free USD", no band | `drafted` ✅ live 2026-08-13 (LinkedIn) | **Ask comp early in the process, not before applying.** Remote, and real-time VFX (Shuriken/VFX Graph) is a *required* qual he doesn't hold, and it's half the job. Mid-level posting. |
+
+> ⚠️ **LinkedIn "live" is a weak signal** — Netflix's public LinkedIn view still rendered
+> as live the same day Te's logged-in apply attempt hit "no longer accepting." For the four
+> LinkedIn-verified rows above, the real check is Te's logged-in view at send time.
+
+### Scan finds 2026-08-03 (drafted via ATS APIs)
+
+| # | Company | Role | Where | Comp | Notes |
+|---|---|---|---|---|---|
+| 12 | **Epic Games** | [Senior Technical Artist — Materials, Fortnite](https://epicgames.com/careers/jobs/6098902004) | Cary NC (also Montreal, Porto Alegre) | not stated | ✅ **Live 2026-08-13 (Greenhouse API, updated same day).** Cosmetics-at-scale angle (LoL skins, RBF garments). ✅ **Letter + resume regenerated 2026-08-12 with the Substance working-knowledge answer** — "wrong shape" framing retired; materials-reel gap still named honestly. Still a stretch, meaningfully stronger. |
+| 13 | **Second Dinner** | [Senior Animator, Unannounced Game (Contract)](https://jobs.ashbyhq.com/SecondDinner/a359dce9-0728-41d8-a1fe-4fa83c3ed728) | ✅ US Remote, async | 🟢 **$60–70/hr (USD)** — now published on the posting | ✅ **Live 2026-08-13 (Ashby API, `isListed: true`).** Title says animator; body says single-owner rigging-through-polish builder. Culture text = the five-prototypes story. Strategic: foot in the door at a Tier-2 remote-first studio. Reel + prototype links load-bearing. |
+
+### Intake 2026-08-10 (Te-supplied URLs + inbox processing)
+
+| # | Company | Role | Where | Comp | Notes |
+|---|---|---|---|---|---|
+| 14 | **Unity Technologies** | [Senior Tech Artist — Technical Content Marketing](https://unitytech.wd1.myworkdayjobs.com/Unity/job/Montreal-Canada/Senior-Tech-Artist_JOBREQ-2616167) (JOBREQ-2616167) | Montreal 🇨🇦 · also Brighton 🇬🇧 and Copenhagen 🇩🇰 — **policy not stated** | not published | 🚀 **`sent` 2026-08-14 — SUBMITTED** (packet in applied/, frozen). ⚠️ **Two flags raised 2026-08-21.** ① **Do not re-apply. This req has FOUR known URLs and they are all one job.** Workday mints a separate link per location, and LinkedIn adds its own, so 2616167 keeps resurfacing as if new: `/Montreal-Canada/Senior-Tech-Artist_JOBREQ-2616167`, `/DNK-Copenhagen/Senior-Tech-Artist_JOBREQ-2616167`, the same Copenhagen link with `?source=LinkedIn`, and a Brighton variant. Workday also **reposted it as 2026-08-11**, refreshing its apparent age. 📌 **Rule: the JOBREQ number is the identity, never the URL.** Dedup on `JOBREQ-\d+` before treating any Unity link as new. ⚠️ Do not confuse with **JOBREQ-2615809** (row #32, AI Authoring, Canada) — different job, also surfaces as LinkedIn `4435465794`. ② 🔴 **Status contradiction:** this row says `sent`, but the packet's own `notes.md` header still reads *"Status: Drafted, not sent."* The Torn Banner Lead packet had exactly this shape and turned out never to have been sent. **[NEED — Te]: confirm this one actually went out.** ★★ The req asks *twice* for active AI-assisted creation — "write or vibe code C#", "you actively use AI tools to prototype, build, automate" — which is Track D material inside a Track C title, and almost nobody competing for it will have both halves. Node-based pipeline automation (ComfyUI, PCG), cross-engine pipelines, and web/mobile output are all direct. ✅ **Both AI-assistant and video questions answered 2026-08-10 — letter regenerated:** Claude Code and Codex named directly, and the tool how-to videos claimed as enablement rather than production. 🔴 Remaining gaps: **mechanical CAD** (SolidWorks/Fusion/Inventor, in the core requirement line) and **XR**. 🔴 **Published sample projects are explicitly valued — the missing prototype and GitHub links cost more here than anywhere else in the pipeline.** |
+| 15 | **1 OAK Thailand / Chakrawiu** | [Rigger (Game Development)](https://th.jobsdb.com/job/93437182) | Bangkok (Vadhana) — on-site, ✅ **relocation assistance + visa support stated** | not published; *"AAA market standards"* | ★ **Cleanest requirement-by-requirement rigging match on file.** Unannounced AAA Unreal title (PS5/XSX/PC). Every core req covered, most bonuses too (Control Rig, rigid bodies, C++ Maya/UE, Houdini). Gaps are bonus-only: Chaos Cloth, KineFX, hair. ⏱️ **Listing expires 2026-08-19.** Formally a Thailand-track row (see below) but it does **not** behave like one — it funds relocation and doesn't anchor on the local band. |
+| 16 | **Asobo Studio** | [Rigger H/F (Projet narratif non annoncé)](https://jobs.eu.lever.co/asobostudio/acc9d2ea-17f4-4fbb-b20e-50cf1992e914) — ✅ **re-verified live 2026-08-14**, apply link active | Bordeaux 🇫🇷 — **on-site** *(no longer a blocker — relocation is open)* | 🔴 **€33k – €51k published** | 🔴 **Comp is now the only thing standing in the way, and it's the rare legitimate `hold` candidate.** The ceiling (~US$56k) is roughly a third of the $150k floor — "below the floor" is a stated valid hold reason. Also 2-years-minimum scope. **✅ Location resolved 2026-08-10** (relocation open). **✅ French resolved: Te has none** — letter stays in English and names the gap; no French version. **The craft match is excellent** (rig/skin living beings + objects + vehicles, dynamics, engine constraints, Maya/MotionBuilder/Python) and the studio is Microsoft Flight Simulator + A Plague Tale. Packet built. **[NEED — Te]: send it anyway, or hold?** |
+
+### Intake 2026-08-12 (vault inbox — Hermes drops)
+
+| # | Company | Role | Where | Comp | Notes |
+|---|---|---|---|---|---|
+| 17 | **Section 9 Interactive** | Open application → jobs@section9interactive.com | Malmö, Sweden — policy unknown | ⚠️ not published; Swedish indie band likely below floor — **low send-order rank, not a skip** | Small independent UE studio (Epic MegaGrants); **End of Abyss** (sci-fi action-adventure) **ships Oct 1, 2026** on PS5/XSX/PC — the letter leads with post-launch/next-project timing. ✅ Site + email route verified live 2026-08-12; ⚠️ their Teamtailor board 404s from automation — **Te: click Apply Now in a browser; a real posted role beats the open application.** Packet: [applications/2026-08-12-section9-interactive-open-application/](applications/2026-08-12-section9-interactive-open-application/notes.md). |
+
+**Side income (not a pipeline row):** **DataAnnotation — Coding Expert** ($50–$100+/hr
+advertised, task-based contractor, remote). No résumé — application is a **~60-min
+assessment Te planned for today** (2026-08-12, post-teamLFG). Verified live 2026-08-12.
+Record: [applications/2026-08-12-dataannotation-coding-expert/](applications/2026-08-12-dataannotation-coding-expert/notes.md).
+
+### Scan 2026-08-25 — six-arm parallel sweep ⚠️ **INCOMPLETE, 2 of 6 arms finished**
+
+> ⚠️ **This scan was cut short by an API session limit, not by exhausting the sources.**
+> Two arms completed (games/remote boards, web search + LinkedIn) and a third delivered its
+> most valuable half before dying (Thailand expiry re-verification). **Three arms produced
+> nothing and must be re-run: the ATS token sweep, the major-studio boards, and Track D /
+> AI companies.** All three died mid-sentence with finds in hand, so the numbers below are a
+> floor, not a total. **Re-run those three before treating this scan as done.**
+
+**45 new verified-live listings** across the two complete arms, every one confirmed at the
+company's own board or ATS API rather than an aggregator.
+
+#### ⭐⭐ The finds that matter most
+
+| Company | Role | Where | Comp | Why |
+|---|---|---|---|---|
+| **Magnopus** | [AI Tech Artist](https://jobs.lever.co/magnopus/b3a286d3-67c8-4111-9770-22b530563d65) | Downtown LA, **onsite 5 d/wk** · project term to Sep 2026, extension anticipated to Feb 2027 | not published | ⭐ **Strongest Track D match on record.** The req asks for **node-based generative AI workflows**, **custom Python scripts and nodes to extend graph functionality**, API integration, and making complex workflows reliable for artists in production. That is the Series Entertainment ComfyUI work described almost verbatim |
+| **Epic Games** | [Senior Technical Artist](https://epicgames.com/careers/jobs/6143677004) | CA / NYC / WA 🇺🇸 | **CA $166,744–277,906** | **Highest published band of the scan.** Ceiling is above the $260–280k stretch ask |
+| **Epic Games** | [Senior TA, World and Content Creation](https://epicgames.com/careers/jobs/6144080004) | CA / NY / WA 🇺🇸 | **CA $166,744–244,558** | UE **PCG**, Houdini, Maya, procedural content. ⚠️ jid `6144329004` is the **Vancouver** twin (CAD band, Canada gate) — easy to conflate |
+| **Netflix** | [Technical Director, Unannounced Cloud Game](https://explore.jobs.netflix.net/careers/job/790315772163) (JR40381) | **USA Remote** | not published | ✅ **Remote confirmed 2026-08-25** — see the resolved contradiction below. The only true US-remote senior req in the whole scan |
+| **Ubisoft** | [Technical Animation Director](https://jobs.smartrecruiters.com/Ubisoft2/744000140063175) (AAA Project) | Annecy, France, office-based | not published | Closest **discipline** match found: Animation TD, MotionBuilder/Maya, advanced Python, rigging + Havok ragdoll, body and facial mocap |
+| **Ubisoft** | [Technical Art Director (Unreal)](https://jobs.smartrecruiters.com/Ubisoft2/744000137122146) | Montreal, office-based | not published | Exact Track A title, leads 3 TAs + 1 Principal TA. 🔴 Canada work-rights gate |
+| **Tripledot Studios** | [Principal Technical Artist](https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4952612101) | Dallas, TX 🇺🇸 | **$150,000–170,000** | Only other above-floor published band. ⚠️ Quals lead with **casual-mobile pedigree**, which he does not have |
+| **2K Games** | [Senior TA (**Rigger**), NBA 2K](https://job-boards.greenhouse.io/2k/jobs/7930922003) | Novato CA, on-site, **temporary** | 🔴 **$54–75/hr** | ⭐ **Purest title match on record** — Maya Python API, PyMel, Qt, ngSkinTools, **FACS**, skinweight maps. Blocked only by being temp and hourly. *(Also posted under Visual Concepts, `visualconcepts/jobs/7930598003` — same req, two boards)* |
+
+Also above floor and verified: **Fauna Robotics / Amazon**, Design Technologist Robot
+Animation, NYC, **$145,000–196,100**; **ILM / Disney**, Senior TA (EOI), San Francisco,
+**$134,300–171,800**, posted 2026-08-24.
+
+Further verified live and worth a look: 2K **Principal Technical Animator (Gameplay)**
+Brighton/Prague/Brno, 2K **Technical Director, Tools** Montréal (the only AAA tools-leadership
+req this scan naming **foundation models**), Magnopus **Unreal Cinematic Pipeline Engineer**
+(hybrid, 2 d/wk, the best flexibility of the three Magnopus reqs), Rockstar **Sr TA Procedural
+Art** ×3, Epic ×9 including two **Technical Designer in Animation** reqs refreshed 2026-08-24,
+Naughty Dog ×2, Riot **Rendering TA II** Singapore (🔴 no sponsorship), and Netflix Animation
+TDs ×5 (all Vancouver, 🔴 Canada gate).
+
+#### ✅ Resolved: the Netflix "remote or onsite?" contradiction
+
+The search arm flagged that JR40381 reads `USA - Remote` in location but `Onsite` in work
+type. **Checked directly against Netflix's Eightfold API 2026-08-25: `work_location_option`
+returns `onsite` on *every* Netflix position, including ones located `USA - Remote`.** The
+field is a board-wide default and carries no information. **Location is the only truthful
+field, so the req is remote.** Recorded in [07-scan-guide.md](07-scan-guide.md).
+
+#### 🔴 12 phantoms killed, and one source that manufactures them
+
+- **workwithindies.com's homepage is not a listing feed.** All **6 of 6** tech-art / rigging /
+  tools roles it surfaced are closed, each confirmed on its own `/careers/<slug>` page.
+- **hitmarker.net silently ignores search parameters** — every query returns the same ~6
+  featured jobs. Any prior scan that "searched Hitmarker" was reading a static list.
+- **Netflix "Principal Technical Artist" is a phantom for the second consecutive scan.**
+  Netflix's board carries zero postings titled Technical Artist.
+- Also killed: **Riot "Technical Art Director, TFT"** (their Art board has 20 openings and no
+  TAD at all — the second phantom Riot senior-TA-leadership title after REQ-0009514),
+  **Bungie "TA Rigging Remote"** (their board has exactly 2 openings, neither TA; page
+  self-reports expired, posted ~4 years ago), **Meshy "TA Sunnyvale/US Remote"** (absent from
+  their own Ashby board, Greenhouse URL 404s), plus Blizzard and Activision reqs Grackle
+  listed as recent that both return "has been filled," and Bifrost, Nfinite, Disbelief.
+- **Search engines went 0-for-10 on live reqs** while boards and APIs went 22-for-22. Search
+  earned its keep exactly once and sideways: a *dead* builtin.com Magnopus listing pointed to
+  Magnopus's real Lever board, which produced the best Track D find of the run.
+
+#### ⚠️ Needs a browser check from Te
+
+**Blizzard, "Senior Technical Artist I, Pipeline," Irvine** is genuinely unresolved and is
+**not** in the phantom list. careers.blizzard.com returned an un-rendered JS template with
+literal `${pageStateData.searchKeyword}` in the body, which is a shell rather than an empty
+result set; their Eightfold API answers `"Tenant not identified"` and Workday `activision`
+returns 422. Per the Zeromatter rule, a fetched non-answer on a client-rendered site is not a
+death. It is a pipeline TA req at a major studio and worth thirty seconds in a real browser.
+Also needing a browser: **hitmarker.net** and **Amir Satvat's resource hub** (Notion shell +
+gated Google Sheet).
+
+#### 🔴 Thailand: 8 of 11 listings expired, and one of them cost us a packet
+
+All 11 JobsDB rows were re-fetched against the authoritative `isExpired` flag. **Eight have
+expired.** The one that matters: **1 OAK Thailand / Chakrawiu, Rigger (Game Development)** was
+**the closest title match in the entire Thai market**, offered **relocation and visa support**,
+was **packeted on 2026-08-10, and its 30-day window closed on 2026-08-19 with the packet never
+sent.** The other three 1 OAK reqs died the same day, along with Matin HR, Dasamut, T&B Media,
+and ICE&A. **Three remain live and all expire within five days:** COLENGO ASIA Technical 3D
+Artist (⏰ 2026-08-28), Parich Fertilizer (⏰ 2026-08-28), Spotlight Creation (⏰ 2026-08-30).
+
+*This is the second time Thai liveness decay has bitten (three expired between 2026-08-02 and
+2026-08-10). **A Thai packet that is not sent within about two weeks of listing is wasted
+work.***
+
+### Intake 2026-08-25 — vault inbox (1 posting, Hermes drop)
+
+*Processed 2026-08-25 during a job scan. The MINE pass produced **nothing new for
+`source-profile/`**, but it surfaced two genuine tool gaps the profile has never covered:
+**ZBrush** and **Advanced Skeleton** appear nowhere in `source-profile/` or
+`resume-master.md`. Both were named honestly in the letter. **No bullet was authored to
+answer either**, per the standing rule.*
+
+| # | Company | Role | Where | Comp | Status | Notes |
+|---|---|---|---|---|---|---|
+| 50 | **Hyperverse Studios** (Chennai 🇮🇳 — founded 2025, **2–10 people**) | [3D Character & Rigging Artist](https://tally.so/r/BzJXQ7) — **contract** | **Remote** (per their LinkedIn post; the form states no location) | 🔴 **asked in INR/month** — India market, far below the $150k floor | 🟡 **`drafted` 2026-08-25 — ranked LOW. Never exported** | ✅ **Verified live 2026-08-25**: Tally form HTTP 200 and accepting; LinkedIn company page confirms Chennai / Computer Games / founded 2025 / 2–10 employees; hiring post ~2026-08-19 says remote contract. ⚠️ **Studio site `hyper-verse.in` does not resolve** (HTTP 000, four variants). ⭐ **The rigging half is one of the cleanest matches in the funnel** — they ask for creatures, **outfits**, anatomy, deformation, facial topology, and UE5 character pipelines, which the Microsoft RBF garment system (all 14 Xbox Avatar proportions), the Riot joint-based FACS tool, Tencent creature rigging, and the Valorant runtime rig answer point for point. 🔴 **But it is a hybrid character-artist + rigger req and Te is only the rigger half**: it wants modeling, sculpting, and texturing too, and **ZBrush and Advanced Skeleton are both absent from the profile** (mGear 3.0 contributor is the honest analogue for the latter). 🔴 **Two blockers need Te:** the form *requires* current and expected **INR/month** figures and `application-answers.md` has neither, and they state **portfolio quality outranks formal qualifications** while blocker #2 still has the site unfinished and the reel unfinal. |
+
+### Intake 2026-08-24 — vault inbox (1 posting, Hermes drop)
+
+*Processed 2026-08-24. One item, dropped 2026-08-22. **The MINE pass produced something for the
+first time in a while**, but not from the JD: answering their blendshape requirement surfaced
+that the **joint-based FACS facial tool** Te confirmed on 2026-08-14 had **never reached
+`resume-master.md`**, so no variant could ever select it. It is now in the master and in this
+packet. Every facial-facing application before today was answered with deformation language
+alone.*
+
+| # | Company | Role | Where | Comp | Status | Notes |
+|---|---|---|---|---|---|---|
+| 49 | **Sony Corporation of America** (SCA, *not* SIE) | [Senior 3D Visualization and Animation Technical Artist](https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Culver-City/Senior-3D-Visualization-and-Animation-Technical-Artist_JR-118922) (JR-118922) | Culver City, CA 🇺🇸 — **flexible/hybrid arrangements stated** | 🔴🟡 **$140,000–155,000 published** | 🟡 **`drafted` 2026-08-24 — packet built, ranked LOW. Never exported** | ✅ **Verified live 2026-08-24 via the Sony Workday CXS API (`canApply: true`, `posted: true`)** — the authoritative check; seven aggregator mirrors exist and all are downstream of this one req. 🔴 **Two things hold it back and neither is craft:** the band's **ceiling is only $5k above the $150k floor** (midpoint $147.5k is *below* it), and it is **fixed-term for one year**, not permanent. Not a `hold` though: Unknown Worlds was held because its *ceiling* fell under the floor, and this one clears, so apply-to-everything governs. Also a Hermes drop, therefore Te-supplied and never screened out. ⭐ **The craft read is genuinely good.** *"Character animation workflow such as blendshapes, rigging and simulation (hair, garment)"* is answered three-for-four: rigging is his career, **blendshapes** by the newly-promoted joint-based FACS tool, **garment** by the RBF system across all 14 Xbox Avatar proportions plus Blizzard's cloth tools. Maya/Unreal/Blender all deep; Python and MEL both preferred and both held; and their **R&D preference is literally the last two years at Series Entertainment**. 🔴 **Four gaps, none claimed:** **hair simulation** (the only unevidenced item on their *required* list), **4D/volumetric capture** (the actual subject of the job, nearest true claim is **UCap at EA**, which is why the letter opens on it), **3D human modeling geometry & texture**, and **M.S. degree** (preferred only). ⚠️ **Strategic: this is the second live Sony-family application.** [teamLFG](interviews/2026-08-11-teamlfg-tech-art-lead/notes.md) is PlayStation Studios and is Te's active interview. Different entity, different ATS (Greenhouse vs Sony Global Workday), so **not** a double-apply, **but teamLFG is the better seat on every axis** (permanent, $143–215k, remote-US, already at stage 2). ⏱️ Posted **2026-07-09**, ~7 weeks open, **200+ applicants**. ⚠️ Workday **questionnaire attached** to this req, expect supplemental questions. Packet: [applications/2026-08-24-sony-senior-3d-visualization-animation-technical-artist/](applications/2026-08-24-sony-senior-3d-visualization-animation-technical-artist/notes.md) |
+
+> 📍 **Los Angeles is now a cluster, and it deserves one decision rather than three.**
+> Culver City joins **EA / Respawn's LA (Chatsworth)** site, where rows 46 and 47 are both
+> `ready-to-export` and both pay substantially more (CA $165–256k and $143.8–217.2k against
+> this req's $140–155k). **[NEED — Te]: is LA on the table?** Answer it once and it settles
+> the send question on three reqs at the same time.
+
+### Intake 2026-08-22 — job scan (EA sweep)
+
+*⭐ **The best scan result on record.** Two live US roles with **published bands above the
+floor**, at the company where Te spent 1996–2010, so he applies as an alum. EA's board carries
+**20 open TA reqs**; most are Vancouver-only and therefore dead on the Canadian work-rights gate
+confirmed 2026-08-21. The US-viable ones are below. Search engines produced only stale
+aggregator hits (Netflix "Sr TA Character & Animation Pipeline" does not exist on their board;
+Insomniac has 3 openings and none are TA) — **the board sweep is what found these.***
+
+| # | Company | Role | Where | Comp | Status | Notes |
+|---|---|---|---|---|---|---|
+| 46 | **Electronic Arts** — Respawn / Apex Legends | [**Principal Technical Artist, Tools**](https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Artist-Tools-Apex-Legends/213480) (213480) | LA (Chatsworth) 🇺🇸 · Madison WI 🇺🇸 · Vancouver 🇨🇦 — **hybrid** | 🟢🟢 **California $165,000–256,000** · BC CAD 141.4–204.4k | 🟢 **`ready-to-submit` — EXPORTED 2026-08-24 (4 files, 2pp+1pp, content-verified). ⭐⭐⭐ top of the pipeline. 🔄 REBUILT under the selection-only rule (28/28 bullets master-verbatim); 🔴 fabricated "EA 1996–2010" corrected to 2005–2010. ⛔ NOT SENT** | ✅ **Verified live 2026-08-22** (Apply active). **Their requirement list is a description of him:** 8+ years ✓ (20), **Python, MEL, C#, Qt** ✓ (his exact stack, two decades), Maya ✓, and *"has built a large workflow/tool and supported it through the ship of a title"* — **which is the League of Legends toolset, still shipping champions a decade after he left.** Responsibilities are pipeline and custom tools, workflow automation and validation, and supporting teams through workflow transitions: his career. 🟢 **Band tops out near his $260–280k ask**, the first req since Netflix to do so. 📌 **EA alum 2005–2010, five years, six titles** (career since 1996) — a real referral surface. ⚠️ Hybrid, and LA/Madison are the US sites |
+| 47 | **Electronic Arts** — Respawn / Apex Legends | [Senior Technical Artist](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-Apex-Legends/215737) (215737) | LA 🇺🇸 · Madison WI 🇺🇸 · Vancouver 🇨🇦 — **hybrid** | 🟢 **California $143,800–217,200** · BC CAD 122.3–170.7k | 🟢 **`ready-to-submit` — EXPORTED 2026-08-24 (4 files, 2pp+1pp, content-verified). ⭐⭐ send alongside #46, Principal first. 🔄 REBUILT (26/26 master-verbatim); EA-tenure fabrication corrected. ⛔ NOT SENT** | ✅ **Verified live 2026-08-22.** *"Ensure exceptional quality in character rigging and skinning… deformation integrity and runtime performance"* is the centre of his craft; **Maya rigging and skinning, tools for large production environments, and Python are all required and all held.** Mentoring junior and mid TAs matches his lead history (5 reports at Riot). 🟡 *"5 years working in proprietary game engines"* — LoL and Overwatch were proprietary, so this clears, but say so explicitly. **Same team as #46 at a lower level: applying to both is normal, and #46 is the one to lead with** |
+| 48 | **Sparx*** (A Virtuos Studio — 550+ staff, HCMC, Virtuos group since 2011) | Technical Art, **management-forward** — no formal JD; role known via inbound recruiter + first HR call. Exact title **[NEED — Te]** | Ho Chi Minh City 🇻🇳 — location expectation **[NEED — Te]** | not discussed / **[NEED — Te]**; Vietnam market, but Virtuos leadership seats may price differently, and **they approached him** | 🟢 **`ready-to-send` — EXPORTED 2026-08-25 (resume-only by design, 2pp, content-verified). ⛔ NOT SENT** | ⭐⭐ **The only inbound lead in the pipeline, and the only management-shaped one.** HR asked for *"best stuff... majority management, client communication, team management, less IC."* Track A resume, management-forward selection, 28/28 bullets master-verbatim, Leadership row leads the skills table. ★ **The pitch: he has sat on the client side of Sparx's exact business** — 4 external vendor studios managed at Star Atlas on daily approvals, first-party developer support at Microsoft. ★ **Sparx's client list includes Riot** (verified sparx.com 2026-08-25), where he built the LoL toolset. No letter, deliberately: inbound HR conversation, resume goes to the recruiter. Packet: [applications/2026-08-25-sparx-technical-art-director-vietnam/](applications/2026-08-25-sparx-technical-art-director-vietnam/notes.md) |
+| 48 | **Electronic Arts** | [Senior Procedural Technical Artist (Apex Legends)](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Procedural-Technical-Artist-Apex-Legends/214775) (214775) · [Senior TA, EA SPORTS Technology](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-EA-SPORTS-Tech/215687) (215687) | LA · Madison · Vancouver / Orlando 🇺🇸 · Vancouver | not yet pulled | 🟡 **`lead` — verify + rank** | Two more US-viable EA reqs found in the same sweep, **not yet fetched individually.** Procedural TA pairs with his **Unreal PCG** environment-pipeline work at Star Atlas; EA SPORTS Technology (Orlando) is a US site. Pull bands and JDs before ranking |
+| ⛔ | **Electronic Arts** | ~~Senior TA (**Rigging**), EA SPORTS Technology · Principal TA Montreal · ~10 more EA SPORTS reqs~~ | Vancouver / Montreal 🇨🇦 only | — | 🔴 **`closed` — Canada-only** | **Painful one: [Senior Technical Artist (Rigging)](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-Rigging-EA-SPORTS-Technology/215840) is the purest title match on EA's whole board and is Vancouver-only *and* temporary.** Dead on the same gate as rows 32/42/45: no Canadian work rights, and EA is not offering relocation on these. Reopen only if Te's Canadian status changes |
+
+### Intake 2026-08-21 — Te-supplied URLs (4 postings: 2 Unity, 2 LinkedIn)
+
+*Processed 2026-08-21. **The Canada pattern is now the story of this intake.** Three of the four
+reqs across today's batch require existing Canadian work rights, and none offer sponsorship or
+relocation. That single unanswered fact, `[NEED — Te]` on the full work-authorization list, is
+now gating more of the pipeline than any skill gap.*
+
+| # | Company | Role | Where | Comp | Status | Notes |
+|---|---|---|---|---|---|---|
+| 42 | **Blackbird Interactive** (*Homeworld 3*, *Minecraft Legends*) | [Technical Animator](https://www.linkedin.com/jobs/view/4430796998/) — **12-month contract** | Vancouver 🇨🇦 — *"remote and hybrid across Canada"* | 🔴 **CA$80–100k** (≈US$58–73k, below floor) | 🔴 **`closed` 2026-08-21 — no Canadian work rights** | ⛔ **CLOSED 2026-08-21.** Te holds no existing Canadian work rights, and this req demands eligibility **plus current residence** in Canada, the strictest gate of the three. Willingness to relocate does not reach it. ★★ **Craft fit is excellent, arguably the cleanest of this batch.** *"Develop and maintain Maya and Unreal-based pipelines for animation, rigging, and content export"* is his career sentence; game-ready skeleton design, skinning, scene structure, Perforce, UE5 all clear, and 4+ years against his 20. **The animating half is covered too** — five years as a working animator, and he still animates with the rigs he builds. ⛔ **Gate is stricter than the other Canada reqs:** *"legally eligible to work in Canada **and reside within Canada**"*, so eligibility alone is not enough, he would have to already live there. 🔴 Also **contract, not permanent**, and the band sits well below floor. ⏱️ ~2 months old, **130 applicants** |
+| 44 | **Side** (formerly PTW — 20 studios, 14 countries) | [Senior Technical Artist, CoDev](https://apply.workable.com/sideinc/j/1E1E93F4AE) | Fort Lauderdale FL 🇺🇸 — **REMOTE** | *"competitive"*, no range published; **third-party estimate US$130–170k, unverified** | 🟢 **`ready-to-submit` 2026-08-24 — highest-value new lead in this batch. ✅ RE-EXPORTED with the JD-facing summary (4 files, resume 2pp + letter 1pp, content-verified). ⛔ NOT SENT** | ⭐⭐ **The only req in three days with no work-authorization gate, remote, US-based, and plausibly at or above floor.** ✅ **Digested 2026-08-24: re-verified live via the Workable API (`state: published`, `remote: true`), export gate passed (em-dash 0/0, ~2pp + 1pp), and every resume bullet re-checked verbatim against `resume-master.md` after the 2026-08-23 fabrication rebuild.** Never exported, never sent. ⚠️ **NEW: the req now returns a second location, Montreal, Quebec 🇨🇦, alongside Fort Lauderdale.** Doesn't break it — US primary + `remote: true`, and he's US-authorized — but Side runs a Montreal studio, and rows 42/45 both died on the Canada residence gate. **Ask which entity is hiring in the first exchange, alongside comp.** 📌 A Workable req can carry multiple locations the human-readable page renders as one; re-verify location at send, not just published state. ★ Large-scale **open-world AAA optimization**: LOD/HLOD, materials, textures, asset streaming, CPU/GPU/memory profiling. 🟢 **Star Atlas is the direct answer** — he set the quality and performance benchmarks for an entire UE5 open-world pipeline, built procedural environment pipelines in PCG, and profiles with RenderDoc, Nsight, and Unreal Insights. ✅ **Both former gaps closed 2026-08-22, row text updated 2026-08-24.** ① *"environment seat, character-side depth"* → **reframed, not conceded**, in Te's own words: what he does is facilitate content pipelines, and budget/streaming/LOD/runtime cost are the same conversation whether the object is a character or a rock. ⭐ Reusable framing for any environment req. ② *"C++ is real but Python is first"* → **World Partition, Nanite, Chaos, C++-driven Blueprints, and draw-call profiling all confirmed**, which is what their LOD/HLOD/streaming line is describing by generic name. Python-first is still stated plainly in the letter. ⚠️ Comp estimate came with the lead and is **not** stated by Side; treat as unverified and surface comp early. Posted 2026-08-19, fresh. Packet: [applications/2026-08-21-side-senior-technical-artist-remote/](applications/2026-08-21-side-senior-technical-artist-remote/notes.md) |
+| 45 | **Blackbird Interactive** | [Technical Artist](https://jobs.lever.co/blackbirdinteractive/56cf2bcb-952d-473a-80a5-8ac0a8c89972) — **6-month contract** | Vancouver 🇨🇦 — remote-first | 🔴 **CAD 85–115k** (below floor) | 🔴 **`closed` 2026-08-21 — no Canadian work rights** | ⛔ **Second Blackbird req, distinct from row 42** (that one is a 12-month *Technical Animator*; this is a 6-month *Technical Artist*, Lever not LinkedIn). Same absolute gate: *"legally eligible to work in Canada and reside within Canada."* 🟢 Fit was good and broader than row 42 — 3+ years asked, tools in Python/C#/C++, Maya, engine integration, documentation, and **pluses on shaders, animation systems, profiling, and Perforce that he holds**. Adapting an established simulation game for new platforms. Dead on the same gate; reopen only if Blackbird sponsors |
+| ↪ | ~~**Blackbird Interactive**~~ | ~~Technical Animator, 12-month~~ | | | **duplicate** | 🧹 **Deduped 2026-08-21.** The vault drop *2026-08-20 - Blackbird Interactive - Technical Animator - 12 Month Contract* is the same req Te supplied by LinkedIn URL the next day. **Row 42 is authoritative.** |
+| 43 | **Konkan Coast Studios** | [Unity3D Technical Artist](https://www.linkedin.com/jobs/view/4452384023/) — contract, *Totally Normal Pharmacy Simulator* | Remote 🇮🇳 — **IST, GMT+5:30** | not shown | 🟡 **`drafted` 2026-08-21 — packet built, ranked low** | **Requirement line reads *"1–2 years professional experience as a technical artist (Unity)"*** despite the Mid-Senior label, so **the risk here is level, not skill**: a studio hiring at 1–2 years reads a twenty-year director CV as unaffordable and filters before the craft registers. **Documents are deliberately de-escalated** — titled *Technical Artist*, hands-on craft leads (engine integration, optimisation, shaders, artist support, documentation), every director title still intact in the experience section. 🟢 Their responsibility list actually clears well: asset optimisation, profiling, DCC-to-engine integration, artist support, and **documentation** (the LoL toolset still shipping a decade on is the proof). 🟡 **Unity-led and Unity is his shallowest engine**; no shipped Unity title claimed. 🔴 VFX workflow is a stated nice-to-have and a real gap. ⛔ **Application requires a self-written paragraph; the studio bans AI-authored text with automatic disqualification. Te writes it, Claude proofs it** (clarified 2026-08-21: proofreading his own words is fine, inventing the opinion is not). **[NEED — Te]: does the letter's level paragraph stay?** It pre-empts the objection most likely to kill this, but could also talk them out of him. Packet: [applications/2026-08-21-konkan-coast-unity3d-technical-artist-remote-india/](applications/2026-08-21-konkan-coast-unity3d-technical-artist-remote-india/notes.md) |
+
+### Intake 2026-08-20 — vault inbox (4 postings, Hermes drops)
+
+*Processed 2026-08-20. All four are **job postings, not personal material**, so the MINE pass
+yielded keywords and comp data rather than new `source-profile/` facts. **Headline finding: all
+four fail a hard gate**, three of them on location or money rather than on craft. This is the
+first intake batch where nothing is straightforwardly sendable, and two of the gates trace back
+to the same unanswered question: **where does Te actually live?** (`[NEED — Te]`, this file
+line ~342, open since 2026-08-02).*
+
+| # | Company | Role | Where | Comp | Status | Notes |
+|---|---|---|---|---|---|---|
+| 38 | **Scopely** (*MONOPOLY GO!*, *Pokémon GO*) | [Lead Technical Artist](https://careers.scopely.com/us/en/job/5256146008/Lead-Technical-Artist) · JR106354 | Shanghai 🇨🇳 — **hybrid, 5 days in office** | not published | 🔴 **`blocked` — Mandarin required** | ⛔ **Hard gate: *"Professional proficiency in both Mandarin and English"* sits in *What We're Looking For*, not in bonuses.** Te has **no Mandarin** (confirmed 2026-08-17), and this is 5-days-on-site Shanghai, so there is no remote workaround. Craft otherwise reads well: 8+ years ✓ (20), HLSL/GLSL ✓, C# ✓, broad tech-art foundation ✓✓, leadership ✓✓. 🟡 Two softer gaps: the role is **Unity mobile**, where his depth is UE, and **mobile performance profiling** is a stated strength requirement with no direct evidence in `source-profile/`. Posted 2026-06-15, so it has been open ~9 weeks. **Different req from the archived Scopely AI Game Developer** (filled 2026-08-19); same company, unrelated seat. 📌 Posting also asks for an **English-language CV and an art portfolio link**, both of which he has |
+| 39 | **Fool's Theory** (*The Thaumaturge*, *Seven*) | [Technical Artist (Regular/Senior)](https://careers.foolstheory.com/jobs/8137759-technical-artist-regular-senior) | Bielsko-Biała 🇵🇱 — **remote, but only within ±2h of GMT+1** | **14,300–22,300 PLN** (period unstated) | 🔴 **`blocked` — timezone gate** | ⛔ **Hard gate: remote allowed only from ±2 hours of GMT+1.** That is Europe and West Africa. Neither the US nor Bangkok qualifies, so this needs relocation to Europe. 🔴 **Comp is almost certainly below floor**: if the band is monthly it lands near **US$43–67k/yr**, and if annual it is far worse. ★ **The draw is the project, not the package**: *The Witcher 3 — Songs of the Past*, made with CD PROJEKT RED. 🟡 **Role type is also off-centre** — this is rendering and art-pipeline TA (PIX/RenderDoc profiling, scene-rendering pipelines, materials, shaders, lighting), not character or rigging. His tool-authoring, HLSL, C++, and Python all clear the *nice-to-haves*, but the core asks are not his lane. ⚠️ LinkedIn mislabels it "Internship", contradicting the title and salary; the official posting does not |
+| 40 | **Little Red Zombies** (LRZ) | Technical Artist | Hyderabad 🇮🇳 — **on-site** | not stated | 🟡 **`needs-decision` — no JD exists** | **No job description was ever published.** The LinkedIn hiring post lists Technical Artist alongside Hair Artist, Outfit Artist, and Project Coordinator, but unlike those it carries no role link, and the careers page did not list it under *Current Openings* on 2026-08-20. Route is **email to careers@littleredzombies.com** with resume and portfolio. 🟢 **Cheapest application in the whole pipeline** — one email, no ATS, no account. 🔴 On-site Hyderabad, and Indian local-market comp sits far below the US floor, so this behaves like the Thailand track: **a different market where the floor does not apply**. Studio does 3D character art (their other openings are Hair and Outfit Artist), which is adjacent to his rigging and deformation work |
+| 41 | **StudioBAKKI / SB Production** | 3D Artists incl. **Rigging Artist** | not specified | 🔴 **profit share only, no salary** | 🔴 **`recommend skip`** | ⛔ **No compensation is offered.** *"An agreed percentage of the project profit based on your role and contribution"*, with no salary, no guarantee, no location, no company careers page, and a **gmail contact address**. Rigging Artist is on the list and matches him, but a speculative revenue share against a $150k floor is not an offer, and the posting carries none of the markers of a funded studio. **Recommend declining to engage.** Kept on the tracker only so it is not re-surfaced as new by a future scan |
+
+### Intake 2026-08-18 — 2 Hermes drops + 1 Te URL
+
+*🧹 **Reconciled 2026-08-19.** The two Hermes drops in this section were the same two postings
+already logged under the watcher-tick section below, so they were double-counted. Rows #36 and
+#37 there are authoritative; the rows here are now pointers. Only the Te-supplied Scopely row
+originated here, and that role has since been filled.*
+
+| # | Company | Role | Where | Comp | Status | Notes |
+|---|---|---|---|---|---|---|
+| ~~⭐⭐~~ | ~~**Scopely**~~ | [AI Game Developer (Designer, Artist, or Engineer)](https://www.linkedin.com/jobs/view/4448712065/) | Culver City CA, **remote US** | **$169,600–253,000** | 🔴 **`closed` — role already filled (Te, 2026-08-19)**, never sent → [Archived](#archived--rejected) | ★★★ **Was the best-paid row in the pipeline and one of the best-fitting.** Wants "prior experience integrating AI into creative workflows" *plus* "rapidly build playable prototypes" — Te has two years of ComfyUI production work **and** five prototypes with 3 shipped, which almost no technical artist can pair. ⚠️ LinkedIn labels it "Entry level," almost certainly a form error given the band. 🔴 Honest gap: "own a game concept through public launch," addressed in one paragraph of the letter. **Do not name a number, the band is published.** Packet retained as a regeneration base: [applications/archive/2026-08-18-scopely-ai-game-developer/](applications/archive/2026-08-18-scopely-ai-game-developer/notes.md) |
+| ↪ | ~~**Torn Banner Studios**~~ | Character Rigging & Tools Artist | | | **duplicate row** | 🧹 **Deduped 2026-08-19.** The same posting was logged twice on 2026-08-18, once here and once in the watcher-tick section below. **Row #36 is authoritative** — see *Intake 2026-08-18 — vault inbox (2 postings, watcher tick)*. |
+| ↪ | ~~**Keywords Studios**~~ | Technical Artist | | | **duplicate row** | 🧹 **Deduped 2026-08-19.** Same posting as **row #37** below, which is authoritative. Both rows carried the identical blocker (Malaysian work rights, no sponsorship or relocation). |
+
+### Intake 2026-08-17 — vault drop, 63 postings (NetEase 39 · Tencent 23 · SDG 1)
+
+*Hermes captured these 2026-08-14; they synced to the vault on 2026-08-17 and were processed
+the same night. Two standing decisions were set during this intake and both are now in
+[CLAUDE_CONTEXT.md](source-profile/CLAUDE_CONTEXT.md): **Te has no Mandarin but applies
+anyway** ("let the studio screen for language, don't self-reject"), and **mainland China
+relocation is open, offer-dependent**.*
+
+| # | Company | Role | Where | Comp | Status | Notes |
+|---|---|---|---|---|---|---|
+| ⭐ | **Social Discovery Group** | [Lead AI Generative Designer](https://social-discovery-ventures.breezy.hr/p/277fdcff2c6d01-lead-ai-generative-designer) | **Worldwide, fully remote** | ⚠️ lead estimate $120–170k — **midpoint below floor**; their posting says pay is discussed in process, so let them open | `drafted` 2026-08-17 | ★★★ **The best fit in the entire drop, and arguably in the pipeline.** Their requirement line literally says "avatars, AI personas" and "transition the team from one-off generation to a reliable production system," which is the Series Entertainment job described back to him. ComfyUI, Flux, and Nano Banana are all named and all in his daily stack. Gaps are n8n and WaveSpeed by name, disclosed in one line. Packet: [applications/2026-08-17-social-discovery-group-lead-ai-generative-designer/](applications/2026-08-17-social-discovery-group-lead-ai-generative-designer/notes.md) |
+| 🔥 | **Tencent — J3 (IEG)** | [技术美术组长 / Tech Art Lead, 逆战](https://careers.tencent.com/jobdesc.html?postId=2046558434547101696) | 深圳 (Shenzhen) | not stated | covered by the [lead cluster packet](applications/2026-08-17-netease-tencent-tech-art-lead-china/notes.md) | ★★ Te clears the bar on paper: 8+ years and a AAA title shipped as tech art lead. ⚠️ **Do not claim "same studio" without checking.** Te's Tencent role was **TiMi J3, Seattle**; this posting is **IEG**, on 逆战, in Shenzhen. TiMi and IEG are different business groups and "J3" appears in both, so the internal-return framing was pulled from the letters until Te confirms. What is safe and still strong: he worked inside Tencent at TiMi and drove rigging standardization with HQ. **[NEED — Te]:** does his J3 connect to this one, and are there people there he can reach? A referral beats the form. |
+| — | **NetEase** + **Tencent** — 56 reqs in **4 cluster packets** | AI/generative · rigging & animation · pipeline/engine · lead/expert | 广州 19 · 深圳 18 · 杭州 15 · 上海 6 · 北京 1 | not stated on any req | `drafted` 2026-08-17 | ✅ **All 56 non-intern reqs are covered by send-ready documents.** One resume plus a per-company cover letter serves each cluster, because the requirements are near-identical and 56 bespoke packets would be unmaintainable. Every JD is captured verbatim, and every req is listed with a live apply link in its cluster's `roles.md`. 3 intern/新人 reqs excluded. Packets: [AI/generative ×15](applications/2026-08-17-netease-tencent-ai-technical-artist-china/notes.md) · [rigging & animation ×14](applications/2026-08-17-netease-tencent-rigging-animation-ta-china/notes.md) · [pipeline/engine ×23](applications/2026-08-17-netease-tencent-pipeline-ta-china/notes.md) · [lead/expert ×4](applications/2026-08-17-netease-tencent-tech-art-lead-china/notes.md) |
+| — | **Tencent Japan** ×3 | TA Tokyo · Motion TA Osaka · Rigging TA Osaka | 東京 / 大阪 | not stated | **duplicate** | Already packeted 2026-08-14. The drop adds `careers.tencent.com` URLs where the packets carry Workday ones — **a useful second route when one 403s**, now recorded in each packet. |
+
+### Intake 2026-08-18 — vault inbox (2 postings, watcher tick)
+
+*Two LinkedIn postings dropped to the vault inbox by Hermes and processed by the unattended
+watcher 2026-08-18. Both packeted; neither sent (watcher never sends). Each carries a
+`[NEED — Te]` the watcher would not guess.*
+
+| # | Company | Role | Where | Comp | Status | Notes |
+|---|---|---|---|---|---|---|
+| 36 | **Torn Banner Studios** (*Chivalry 2* + *NMRiH2*) | [Character Rigging & Tools Artist](https://www.linkedin.com/jobs/view/4435230998/) | Ontario 🇨🇦 — **remote / hybrid / on-site, candidate's choice**, but 🔴 **corrected 2026-08-19: this req DOES carry the Ontario residency clause** (*"required to be current Ontario residents or willing to relocate"*, printed on the BambooHR page but **absent from the LinkedIn mirror**, which is how it was missed). ✅ **Te's answer: open to either, remote preferred**, which satisfies it | 🔴 **CAD $100–130k published** (≈ US$73–95k, below floor) | 🟡 **`ready-to-submit` 2026-08-19** — every blocker closed, letter rewritten, PDFs re-exported (2pp + 1pp, em-dash 0/0, content-verified). 🔴 **`rejected` 2026-08-20 → [Archived](#archived--rejected) row 0j.** ✅ **Sent by Te 2026-08-19/20 via BambooHR, response came back in about a day.** History below kept as the record. ✅ **Form FILLED 2026-08-19, stopped before Submit** (hard rule). Done without the Playwright MCP by attaching to Te's logged-in Chrome over CDP with the Python `playwright` package (`connect_over_cdp("http://127.0.0.1:9222")`) — **the MCP is not a prerequisite for ATS filling; this is the reusable path.** Filled: name, email, Desired Pay `Competitive`, portfolio, LinkedIn, `20` years, Ontario-resident **No**, open-to-relocate **Yes**. Left to Te: phone/address/city/state/ZIP (all `[NEED — Te]` in `private-answers.md`, never guessed), resume upload, reCAPTCHA. **Awaiting Te's manual submit**. 🔗 **Apply route corrected 2026-08-19: BambooHR, not LinkedIn** — that listing is not Easy Apply, its button only opens a login wall. Direct req from Te: **`careers/50`** (https://tornbanner.bamboohr.com/careers/50?source=linkedin_premium), unverified server-side since BambooHR 403s every fetch; **`careers/51` is the Senior TA**, so the title gets eyeballed before attaching. Being an ordinary ATS it *is* automatable once the connector is loaded | ★ **Cleanest rigging match on file, and it hits BOTH stated bonuses** (Control Rig + mGear, he's a 3.0 contributor). Every core req clears. ✅ **Posting verified live 2026-08-19** (Apply active, 156 applicants, ~2wks old). **Decisions closed 2026-08-19:** ① **comp** — letter now anchors on Torn Banner's own *"increased salaries may be achievable for those who have achieved mastery and deep industry knowledge"* clause (the same above-band door the Lead req carries) instead of apologizing for the floor; ② **not a double-apply** — the Lead TA packet was **never sent**, so this is a clean single application (filing corrected, that packet moved back out of `applied/`); ③ **MotionBuilder stays in the honest framing** (deep Maya tool authoring; MoBu on the animation/mocap side), now an **interview item**, not a document one, since it's their #2 req; ④ **location** — the letter's earlier unhedged *"willing to relocate to Ontario"* was **wrong against the SSOT** ([application-answers.md](source-profile/application-answers.md): remote preferred, relocation offer-dependent) and has been rewritten to lead with remote, which is what this posting actually offers, while keeping relocation open. 🔎 **Strategic read: the Lead TA req (row #21, *Intake 2026-08-14*) is the seat that can actually pay** (CAD 180–210k vs 100–130k). Reaching the floor here needs ~CAD 205k, 58% over a published band, so **the win condition is being routed to the higher req** — ask for it in the first exchange. ⚠️ **Te closed the Lead TA question 2026-08-19: this req only, #21 does not go.** That makes the routing ask load-bearing rather than opportunistic, since the paying seat is now reachable only through this application. Packet: [applications/2026-08-18-torn-banner-character-rigging-tools-artist/](applications/2026-08-18-torn-banner-character-rigging-tools-artist/notes.md) |
+| 37 | **Keywords Studios** | [Technical Artist](https://www.linkedin.com/jobs/view/4452796594/) | **Malaysia** — fixed-term contract | not published (Malaysian-market, below US floor; different market, US floor does not apply) | 🟢 **`ready-to-submit` — EXPORTED 2026-08-24 (4 files, 2pp+1pp, content-verified). ⛔ NOT SENT; verify liveness at send** | ✅ **Work-auth gate cleared 2026-08-21: Te holds Malaysian work rights** (recorded in `private-answers.md`), which unblocked the packet. Letter written 2026-08-21, opens by stating work rights since it is their printed disqualifier; VFX-gap paragraph removed 2026-08-24 under the honest-but-vague rule. 🔄 **Resume REBUILT 2026-08-24 under the selection-only rule** — the watcher's 08-18 draft predated the fabrication incident (paraphrased bullets, authored additions, merged Riot block, Series under-filled); now **28/28 bullets master-verbatim**, skills in Te's row order, 1030 words / em-dash 0/0. 🔴 **Provenance corrected: the claimed 2026-08-20 export never happened** — no files exist; never exported. Fit solid on tools/shaders/pipeline; **real-time VFX/particle authoring stays the craft gap** (not claimed, prepped as screen answer in notes), MAXScript/3ds Max not held or claimed. ⚠️ Liveness is a weak 08-18 logged-out signal; re-verify in Te's browser at send. Packet: [applications/2026-08-18-keywords-studios-technical-artist-malaysia/](applications/2026-08-18-keywords-studios-technical-artist-malaysia/notes.md) |
+
+### Intake 2026-08-14 — Te's LinkedIn Saved Jobs (14 items, 12 new)
+
+*Te screenshotted his LinkedIn saved list (27 saved · 1 in progress · 1 applied). No URLs
+in screenshots, so everything was verified via company boards. 🔍 **The LinkedIn
+"Applied · 1" tab may identify the mystery 2026-06-21 AI Technical Designer recipient —
+Te: click it and report back.***
+
+| # | Company | Role | Where | Status | Notes |
+|---|---|---|---|---|---|
+| 18 | **Riot Games** | [Sr Technical Artist, Animation — Unpublished R&D (REQ-0010170)](https://www.riotgames.com/en/j/8082804) | Shanghai — relocation | `drafted` ✅ **live, posted ~1d ago — FRESH, send first** | ★★ **The preferred-qualifications list is his biography**: LoL familiarity (wrote the toolset), led character rigging systems (Lead TA, 5 reports), Maya Python, stylized rigging, film/performance (3 cinematics + UCap). Tencent-HQ China coordination = documented Shanghai-compatible history. Mandarin gap disclosed. Packet: [applications/2026-08-14-riot-games-senior-technical-artist-animation-shanghai/](applications/2026-08-14-riot-games-senior-technical-artist-animation-shanghai/notes.md) |
+| 19 | **AGBO** | [Expression of Interest — Rigging Artist (VFX)](https://agbo.breezy.hr/p/4f6087db7f59-expression-of-interest-rigging-artist) | LA pref, **remote consideration** | `drafted` ✅ live (talent pool, temporary) | **The June do-over** — 2026-06-19 went CV-only, no letter; this one is done right. All 3 preferred skills held (mentoring, MetaHuman, Python). ⭐ **Their board also lists a real Tools & Pipeline Engineer req (Games dept)** — possibly stronger; not packeted, Te's call. Packet: [applications/2026-08-14-agbo-expression-of-interest-rigging-artist/](applications/2026-08-14-agbo-expression-of-interest-rigging-artist/notes.md) |
+| 20 | **Veles Productions** | [3D Character Rigging Artist (**freelancer**)](https://jobs.smartrecruiters.com/VelesProductionsSpZOo/743999909941063-3d-character-rigging-artist-freelancer-) | Warsaw — **remote work available** | ✅ live via SmartRecruiters API 2026-08-14 | **Freelance/contract pool** (posting dates to 2023 — perpetually open). Metaverse/virtual production; UE blendshape imports; bipeds/quadrupeds/creatures. Side-income track, like DataAnnotation — not a pipeline row. Packet only if Te wants the freelance lane |
+| 21 | **Torn Banner Studios** (*Chivalry 2* + *NMRiH2*, ~100 devs) | [**Lead Technical Artist**](https://www.linkedin.com/jobs/view/4437045371/) + Senior TA (careers/51 — still 403s; Te has JD access) | **Remote — but Ontario residents / willing to relocate** | `drafted` ✅ **verbatim JD pasted by Te 2026-08-14**; 44 applicants | 🟢 **$180–210k CAD ≈ US$131–153k — AND their JD's own words open the door above band:** *"Increased salaries may be achievable for those who have achieved mastery and deep industry knowledge."* Package: 6.5wk vacation, stock options, 16wk parental top-up. Every req clears; ⚠️ **Niagara sits inside the required UE5 list** — knowledge-not-authoring answer prepped in notes (teamLFG A8 pattern). 🔴 **Confirmed never sent (Te, 2026-08-19)** — the packet had drifted into `applied/` with exported PDFs despite no submission; **filing corrected the same day**, it is back in the active set. **This is the Torn Banner seat that can actually pay: CAD 180–210k here vs 100–130k on the rigging req (#36).** Both are live, both packets are built, neither has gone. ✅ **[NEED — Te] closed 2026-08-19: hold this one, send #36 only.** ⚠️ **That plan is now spent: #36 was sent and rejected 2026-08-20**, so the hoped-for routing to this higher-paying seat never got a chance to happen. **[NEED — Te]: does the Lead TA packet still go?** Arguments both ways: the rejection came from the same studio and likely the same recruiting team, which usually reads across reqs; but this is a **different level with a different band (CAD 180–210k vs 100–130k)**, and if the rigging no was an over-levelled read, this req is the one that actually fits. The packet is built, current, and em-dash clean. **Default if unanswered: leave it held.** Packet: [applications/2026-08-14-torn-banner-lead-technical-artist/](applications/2026-08-14-torn-banner-lead-technical-artist/notes.md) |
+| 22 | **Monks** (Mediamonks) | [Senior Technical Artist](https://www.monks.com/careers/warsaw/6104588004/senior-technical-artist) | Warsaw — policy unstated | ✅ **live 2026-08-14, JD captured** | UE Blueprints tools dev, C++/Python, premium-brand/automotive. ⚠️ **USD (Universal Scene Description) is a stated essential he doesn't hold by name** — packet on request with that gap disclosed |
+| 23 | **Eyeline Studios** (Netflix/Scanline) | [Lead Rigger (JR40931)](https://apply.eyelinestudios.com/careers/job/790316170423) | Seoul — on-site | `drafted` ✅ live 2026-08-14; **JD recovered via [LinkedIn view](https://www.linkedin.com/jobs/view/4422640528/)** (<25 applicants) | Creature deformation + puppet rigging + Python + mentoring — craft clears everywhere; **structural gap = film-VFX recency** (named + converted via the virtual-production/Unreal angle). ⚠️ **Reel gates this send hard.** Packet: [applications/2026-08-14-eyeline-studios-lead-rigger-seoul/](applications/2026-08-14-eyeline-studios-lead-rigger-seoul/notes.md) |
+| 24 | **Mob Entertainment** (*Poppy Playtime*) | Senior Technical Character Artist | US Remote | ⚠️ **zombie-suspect** — not on their Greenhouse board (only "Senior Character Artist", on-site) | Te: open your LinkedIn save and check the apply target |
+| 25 | **Pixofix** | [Senior AI Technical Artist (Fashion)](https://www.linkedin.com/jobs/view/4433835251/) | ✅ **"Full-time, fully remote"** (Madrid listing; Greece office optional) | `drafted` ✅ accepting per LinkedIn 2026-08-14, **<25 applicants** — Easy Apply | ⭐ **Track D: the must-have list is the Series Entertainment job** (commercial AI imagery/video, workflows beyond prompting, batch consistency = his LoRA work, docs). Both named nice-to-haves held: **ComfyUI** + **AI-assisted coding** (Claude Code/Codex). Fashion gap converted via the RBF garment system. ⚠️ Role absent from their own careers page (conflict on record) — Easy Apply costs a click; fallback people@pixofix.com. Packet: [applications/2026-08-14-pixofix-senior-ai-technical-artist/](applications/2026-08-14-pixofix-senior-ai-technical-artist/notes.md) |
+| 26 | Streamline Studios (25-yr co-dev house; Sony/Microsoft clients) | [3D Rigger — **freelance, fully remote, per-work-order**](https://streamlinestudios.bamboohr.com/careers/168) | ✅ Fully remote (KL-listed) | `drafted` ✅ verbatim JD pasted by Te 2026-08-14 | **Side-income track.** ⭐ Their "highly valued" list names **mGear — he's on the 3.0 dev team.** All five production-ready skills held; client-side vendor experience (Star Atlas) is the delivery pitch. Evergreen pool (~8mo) — send-and-forget. Packet: [applications/2026-08-14-streamline-studios-3d-rigger-freelance/](applications/2026-08-14-streamline-studios-3d-rigger-freelance/notes.md) |
+| 27 | DragonFly Studio | Senior Technical Animator | Varna, BG | `unverified` — 1yr old, stale risk, no URL | Lowest priority of the batch |
+| 28 | **Tencent — LightSpeed Japan** (Itsuno studio) | [**Rigging TA, Osaka R105688** ⭐ strongest](https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/Japan-Osaka/-Rigging-Technical-Artist_R105688-6) · [Motion TA, Osaka R105686](https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/Japan-Osaka/-Motion-Technical-Artist_R105686-4) · [TA, Tokyo R107229](https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/Japan-Tokyo-Business-Tower/-Technical-Artist_R107229-3) | Japan — on-site; **LinkedIn notes Tokyo/Osaka flexibility**; comp negotiable + fixed OT + bonus | ✅ **all THREE live 2026-08-14** (Workday API); `drafted` ×3 | ⭐⭐ **Itsuno's AAA action studio; Te is ex-Tencent (warm lane); all reqs <25 applicants on LinkedIn.** The Rigging TA is effectively a **Rigging Lead** seat (rig specs + vendor quality + tools — his Riot+Star Atlas history; every preferred item hits incl. UE plugin dev and pose drivers/RBF). **Send order: Rigging → Motion → Tokyo; consolidate if any recruiter engages.** Packets: [Rigging](applications/2026-08-14-tencent-lightspeed-japan-rigging-technical-artist-osaka/notes.md) · [Motion](applications/2026-08-14-tencent-lightspeed-japan-motion-technical-artist-osaka/notes.md) · [Tokyo](applications/2026-08-14-tencent-lightspeed-japan-technical-artist-tokyo/notes.md) |
+| 29 | **SciPlay** (Light & Wonder) | [Senior Technical Artist (R322369)](https://lnw.wd5.myworkdayjobs.com/SciPlayExternalCareersSite/job/Austin-Texas/Senior-Technical-Artist_R322369) | Austin, TX — on-site | ✅ live 2026-08-14 (Workday API) | Social-casino mobile; Unity + 3DS Max + Photoshop, 2D/UI-heavy, 3+ yrs scope. Real but junior-shaped and 2D-leaning — low rank; packet on request |
+| 30 | **Alderon Games** (*Path of Titans*) | [Technical Artist](https://alderongames.com/work-with-us/technical-artist) | ✅ **Remote — contract, full-time hours** | ✅ live 2026-08-14; `drafted` | ★ Every stated req clears; **creature game meets his creature-roster history.** Google Form apply — **resume + letter mandatory** (both drafted). Rate unstated — anchor off Second Dinner's $60–70/hr. Packet: [applications/2026-08-14-alderon-games-technical-artist/](applications/2026-08-14-alderon-games-technical-artist/notes.md) |
+| 31 | **Publicis Groupe Poland** | AI Creative Technical Artist (**ComfyUI / Python**) | Warsaw (Hybrid) | 🔴 **URL needed** — not findable via search; reposted 1w per LinkedIn | ⭐ **Track D, his exact stack by name.** Publicis Production is building an AI studio (ComfyUI/Flux/Runway workflows). **Te: send your LinkedIn saved link — this one's worth chasing fast** |
+| 32 | **Unity** | [Senior Technical Artist — AI Authoring team](https://unitytech.wd1.myworkdayjobs.com/Unity/job/Remote-British-Columbia-Canada/Senior-Technical-Artist_JOBREQ-2615809) (**JOBREQ-2615809**) | **Remote British Columbia · Montreal · Remote Ontario** — all 🇨🇦 | not published | 🔴 **`closed` 2026-08-21 — no Canadian work rights** → the gate is unpassable | ⛔ **CLOSED 2026-08-21.** Te confirmed he holds **no existing Canadian work rights**, and this posting rules out **both** relocation support and visa sponsorship. His willingness to relocate to Canada cannot satisfy it. **Painful, because the fit was the best AI-track match in the pipeline** (see below) — but there is no route in. **Reopen only if Unity adds sponsorship or posts this team outside Canada.** ✅ **JD CAPTURED 2026-08-21** from a Te-supplied URL via the Workday CXS endpoint, closing the 403 blocker this row carried since 2026-08-14. ⛔ **Hard gate:** *"Relocation support is not available"* **and** *"A work visa or immigration sponsorship is not available"*, with every location in Canada. Willingness to relocate does not satisfy it; this needs existing eligibility. **[NEED — Te]: Canadian work rights?** ⭐⭐ **If the gate clears this is the strongest AI-track match in the pipeline.** *"Strong experience designing and building AI-driven workflows"* is the headline requirement and is literally his last two years at Series; rapid AI prototyping, asset integration for AI agents, Maya/Blender, 3D optimization, and rigging all clear. 🟡 Honest gaps: **LLM benchmarking** (training and datasets yes, benchmarking no) and **Unity depth** vs Unreal, though Unity is only "preferably". **Here the AI half is the primary requirement and the rigging depth is the differentiator**, which inverts every other req in the pipeline. Packet: [applications/2026-08-21-unity-senior-technical-artist-ai-authoring-canada/](applications/2026-08-21-unity-senior-technical-artist-ai-authoring-canada/notes.md) |
+| 33 | Beach Bum (Voodoo) | Tech Artist | Raanana, IL (Remote) | 🔴 URL needed — not on public boards | Mobile classic-games studio; Te: send the LinkedIn link if interested |
+| 34 | **SpinPlay Games** | [Senior Technical Animator](https://www.linkedin.com/jobs/view/4449029174/) | NV/TX (Remote w/ residency req) | `drafted` ✅ accepting, 28 applicants | **Processed at Te's explicit instruction** (standing rule 2026-08-14). 🔴 Spine 6+yrs + mandatory 2D drawing portfolio not held — letter leads with the gap, converts the adjacencies (animator origin, pixel-art tooling, shipped Phaser 2D games), and asks directly whether his portfolio shape is admissible. Packet: [applications/2026-08-14-spinplay-games-senior-technical-animator/](applications/2026-08-14-spinplay-games-senior-technical-animator/notes.md) |
+| 35 | **Netskope** | [AI Agent Developer](https://www.linkedin.com/jobs/view/4443781763/) | Taguig, PH — on-site | `drafted` ✅ accepting, 119 applicants/day | **Processed at Te's explicit instruction.** Leads with the two rare true claims: **MCP as daily working infrastructure** + prompt pipelines with versioning/testing (Series Entertainment). Gaps named: LangGraph/CrewAI/AgentCore, AWS, backend-shape. Manila comp/relocation = first-exchange questions. Packet: [applications/2026-08-14-netskope-ai-agent-developer/](applications/2026-08-14-netskope-ai-agent-developer/notes.md) |
+
+*(Already tracked from this list: UserWise — row 11, drafted ⚠️ LinkedIn shows "Poland
+(Remote)" vs the packet's Spain — reconcile before sending; Riot Shanghai — was a lead,
+now row 18.)*
+
+### Thailand local track (added 2026-08-02)
+
+> **A deliberately separate track.** Te supplied these Bangkok studios directly ("local
+> Thailand studios"). Local-market comp sits far below the US $150k floor — **the floor
+> does not apply to this track**, and these rows are not ranked against the main table.
+> Most are open-call applications with no JD; tailoring lives in the letters.
+> All packets drafted + exported 2026-08-02.
+> **[NEED — Te]: the Thailand connection** (living there? moving? visa?) — shapes how
+> "local" gets played in every one of these conversations.
+
+| # | Studio | Role / Route | Verified | Priority | Notes |
+|---|--------|--------------|----------|----------|-------|
+| T1 | **Yggdrazil Group** | Technical Artist (Unity & Unreal) / Technical Director / Rigger — 30+ role board | ✅ 2026-08-02 | **High** | Games+VFX+animation triple matches his spread. Letter offers IC or director seat. |
+| T2 | **Bit Egg** | Open application → hello@bitegginc.com | ✅ (no roles posted) | **High** | Outsourcing studio (Square Enix, WayForward clients) — his client-side vendor-management history is the pitch. ⚠️ FB photo link was a login wall; if it named a role, say so. |
+| T3 | **The Monk Studios** | **Pipeline Engineer — real JD captured** | ✅ 2026-08-02 | **High** | Exceeds every technical req. ⚠️ Role scoped junior (1 yr min); ⚠️ "Thai and English" required — letter addresses it head-on. |
+| T4 | **RiFF Studio** | Rigging / Technical Animator (per Te; page is JS, uncaptured) | ⚠️ Te's eyes only | Med | Craft dead-center; **reel gates this one** — finish it first. |
+| T5 | **FairPlay Studios** | Open application → hr@fairplaystudios.net | ✅ (no roles posted) | Med | Indie; the five playable prototypes carry it — prototype links load-bearing. |
+| T6 | **CORECELL** | Open application (site invites unsolicited resumes) | ✅ 2026-08-02 | Med | Console dev (AeternoBlade); EA/Microsoft console lineage is the angle. |
+| T7 | **Debuz** | Technical Artist — **listing currently closed**; applying anyway per Te | ✅ 2026-08-02 | Low | Get-in-the-drawer note. Sibling channel: GameIndy careers. |
+| T8 | **Garena Thailand** | Open application — **no dev/art roles exist**; office is publisher/ops | ✅ 2026-08-02 | Low | Pure long-shot intro; LoL/Valorant lineage is the only hook. Send, don't chase. |
+| **T9** | **1 OAK Thailand / Chakrawiu** ⭐ | **Rigger (Game Development) — real JD captured** | ✅ **2026-08-10** | **Highest on this track** | Unannounced **AAA Unreal** title, PS5/XSX/PC. ✅ **Relocation + visa support stated**, comp described as *"AAA market standards"* — the only row here that funds a move and doesn't assume the local band. Packet built; see row 15 above. ⏱️ **Expires 2026-08-19.** Studio also posted VFX / Cinematic / Animator the same day — **apply to the Rigger req only.** |
+
+**Leads verified 2026-08-10 but not packeted** (off-discipline or same-studio duplicates —
+recorded in [scan-state/seen-listings.md](scan-state/seen-listings.md), not here as rows):
+COLENGO ASIA Technical 3D Artist (Chiang Mai, ฿35–50k — web-3D/product configurators from
+CAD; note the overlap with the Unity industry req) · Matin HR Senior Motion Designer, AI
+Content & VFX (฿40–55k — After Effects agency work, not pipeline engineering) · Chakrawiu
+VFX / Cinematic / Animator · Dasamut, Spotlight Creation, Parich, T&B Media, ICE&A.
+
+⚠️ **Three of the 14 Hermes JobsDB leads had expired by 2026-08-10** — Artinian 3D Lighting
+Artist, 3DTVTech Digital Artist, classy games Unity Gameplay Developer. JobsDB postings
+carry a hard 30-day expiry; re-verify anything on this track older than about a week.
 
 ### Sent — awaiting/no response
 
 | # | Company | Role | Track | Applied | Status | Notes |
 |---|---------|------|-------|---------|--------|-------|
-| 10 | Escape Velocity | Lead Rigger | A/B | 2026-06-19 | `sent — no response` | JD was never captured and is still a reconstruction. Direct-report counts are the missing piece. Packet retained. |
-| 11 | ⚠️ *(company unidentified)* | AI Technical Designer | C + AI | 2026-06-21 | `sent — company unknown` | **Recipient still unrecoverable from the submitted files.** Likely commerce/catalog AI, not games — see folder notes. Gmail search around 2026-06-21 is the best remaining lead. |
+| 12 | Escape Velocity | Lead Rigger | A/B | 2026-06-19 | `sent — no response` | JD was never captured and is still a reconstruction. Direct-report counts are the missing piece. Packet retained. |
+| 13 | ⚠️ *(company unidentified)* | AI Technical Designer | C + AI | 2026-06-21 | `sent — company unknown` | **Recipient still unrecoverable from the submitted files.** Likely commerce/catalog AI, not games — see folder notes. Gmail search around 2026-06-21 is the best remaining lead. |
 
-**Legend:** `drafted` = packet built, not submitted · `sent` = submitted · `hold` = built but
-not recommended for submission as-is.
-Folders: [applications/](applications/) — one per row, named `YYYY-MM-DD-company-role`.
+**Legend:** `drafted` = packet built, not submitted · `sent` = submitted · `hold` = **rare**
+(dead posting, below floor, or applying would actively cost something — see the standing
+decision above).
+
+**Folder structure (Te, 2026-08-13):** one folder per row, named `YYYY-MM-DD-company-role`:
+- [applications/](applications/) (root) — **active**: drafted, awaiting review/send
+- [applications/applied/](applications/applied/) — **applied or in process**: submitted
+  applications and live interview pipelines (teamLFG, Escape Velocity, AI Technical Designer)
+- [applications/archive/](applications/archive/) — **dead**: posting closed/removed before
+  sending; packets retained as regeneration bases
 
 ### ⚠️ Cross-cutting blockers
 
 These affect multiple applications and are worth clearing once rather than per-application:
 
-1. **City, State** — missing from every résumé contact line (`FILL-IN.md` §1).
-2. **Portfolio audit** — `te-wilson.exe.xyz` status unknown (`FILL-IN.md` §5). **Explicitly
-   required by Skydance and Playdead**, standard for every TA role.
-3. **Substance Suite** — yes/no decides which Riot Sydney req to target (#1).
-4. **Did Star Atlas ship while he was there (2022–2024)?** Decides eligibility wherever "a
-   shipped UE5 title" is required.
-5. **General relocation policy** — Singapore confirmed 2026-07-30; Australia, Ireland, Spain,
-   and Denmark all now in play and unconfirmed.
-6. **Riot role dates** — all three still show 2012–2017. Matters most when applying *to Riot*,
-   which is now three of the top seven.
+1. ~~**City, State**~~ — ✅ **resolved 2026-08-01.** Location is now deliberately omitted
+   from every résumé and cover letter. Relocation willingness lives in the letter body.
+2. **Portfolio** — ⚠️ **partially resolved.** Site is up but unfinished; demo reel almost
+   done; **prototypes are public and playable but the links are missing**; GitHub exists
+   but is unlinked; **the Avatar Creator local version works** (web limited — keys expired, unrenewed by choice; record the local demo). **Explicitly
+   required by Skydance and Playdead**, standard for every TA role. See
+   [source-profile/project_01.md](source-profile/project_01.md).
+3. ~~**Substance Suite**~~ — ✅ **resolved 2026-08-11.** **Production exposure, tech-art
+   shaped:** used Painter in production, organized and shared **smart materials** across a
+   team, wrote small tools around the artist workflow. **Not a power user; never claim hero
+   material authoring.** Correct framing is *tech art enables the Substance workflow, artists
+   author in it* — see
+   [source-profile/technical_programming.md](source-profile/technical_programming.md).
+   ✅ **Action completed 2026-08-12: Wargaming, Epic, and Riot Sydney letters + resume DCC
+   lines regenerated with the working-knowledge answer.** Wargaming's `blocked` status
+   lifted; all three await Te's review.
+4. **Did Star Atlas ship while he was there?** Decides eligibility wherever "a shipped
+   **UE5** title" is required. *(Valorant now supplies a shipped **Unreal** credit — see
+   #7 — but it's UE4.)*
+5. ~~**General relocation policy**~~ — ✅ **resolved 2026-08-10: relocation is open,
+   offer-dependent, not country-gated.** This unblocked nine postings at once. See the
+   amended Must-Have at the top of this file. Remote stays the preference; location is no
+   longer a screen.
+6. ~~**Riot role dates**~~ — ✅ **resolved 2026-08-01.** **Two roles, not three:** Lead on
+   *League of Legends* **~2012–2014**, then **Principal ~2014–2017** covering cinematics
+   and *Valorant*. Applied everywhere with the tilde intact. The promotion arc is now
+   visible, which matters most on the three Riot applications in the pipeline.
+7. ~~**2021→2022 gap**~~ — ✅ **resolved 2026-08-01: there is no gap.** Tencent ran to
+   **2022**, not 2021. Dates are continuous. Drop the prepared answer from interview prep.
+8. **The Thailand connection** — ⚠️ **partially answered 2026-08-10.** Relocation is open
+   and Te is willing to move, so the Chakrawiu req (relocation + visa support) is fully in
+   scope. **Still unanswered:** is he currently living in Thailand, moving there, or does
+   he hold any Thai residency/visa status? That's what shapes how "local" gets played in
+   the eight open-call Thailand conversations — a different question from willingness.
+9. ~~**AI coding assistants**~~ — ✅ **resolved 2026-08-10: yes — Claude Code and Codex.**
+   Recorded in [source-profile/technical_programming.md](source-profile/technical_programming.md).
+   Applied to the Unity packet. **Put it on every AI-forward application** — reqs have
+   started asking for it by name and it is a different claim from the AI-product work.
+10. ~~**Technical-video history**~~ — ✅ **answered 2026-08-10, with a framing rule.** Te has
+    made how-to videos for tools he built — *"not a ton, but I can do it."* **Claim it as
+    tool documentation and enablement, never as end-to-end video production.** The Unity
+    letter uses exactly that line. The gamescom talk title/link is still missing and is a
+    separate open item.
+
+### ✅ New ammunition as of 2026-08-01
+
+Worth re-reading the top of the pipeline against these — several applications were
+written before this material existed:
+
+- **"Over a week → ~5 minutes"** for avatar creation. The strongest number in the whole
+  profile. Belongs in every AI-adjacent application.
+- **Valorant shipped on his rigging systems.** "Left before launch" is retired — this is
+  now a shipped-Unreal-title credit.
+- **Two previously unrecorded Valorant systems:** a **pre-Control-Rig runtime rig** (UE4)
+  and a **bidirectional Maya↔Unreal environment tool with a custom UE4 plug-in.** These
+  open up **environment/world-tools** and **runtime/gameplay** postings the CV previously
+  gave no evidence for — including ZeroMatter's environment-generation req.
+- **Darius (#87) was the first champion through his LoL toolset**, and every champion
+  since has shipped on it.
+- **8 characters he rigged during Titan shipped in Overwatch** (Tracer, Reaper,
+  Soldier: 76, Widowmaker, Reinhardt).
+
+### ✅ New ammunition as of 2026-08-10
+
+- **He codes with Claude Code and Codex.** Only the Unity packet carries this so far.
+  **It belongs on every AI-forward application in the pipeline** — Netflix (#1),
+  Black Shamrock (#5), Zeromatter (#6, #10), and the AI Technical Designer variant were all
+  written before this fact existed, and it is a *separate* claim from the Series Entertainment
+  AI-product work. Reqs have started naming it explicitly. **Fold it in at regeneration.**
+- **He has recorded how-to videos for his own tools.** Small but genuinely useful wherever a
+  posting mentions documentation, enablement, developer-facing explanation, or technical
+  content. **Claim it as enablement, never as video production.**
+- **Location is no longer a filter.** Every previously location-flagged row is now live on
+  its merits — see the amended Must-Have. Playdead, Wargaming, Riot Sydney/Singapore, Epic
+  Cary, Asobo, and Chakrawiu all stop being location conversations and start being comp
+  conversations.
 
 ---
 
@@ -187,11 +637,23 @@ These affect multiple applications and are worth clearing once rather than per-a
 
 | # | Company | Role | Reason | Date |
 |---|---------|------|--------|------|
+| 0j | **Torn Banner Studios** | Character Rigging & Tools Artist — Ontario, CAD 100–130k | 🔴 **Rejected** (Te, 2026-08-20). ✅ **Actually sent** — Te applied via BambooHR `careers/50` and heard back, making this **the first confirmed end-to-end send-and-response in the pipeline**. Turnaround was ~1 day. 📌 **Worth carrying forward:** it was the *cleanest rigging match on file* (hit both stated bonuses, Control Rig + mGear 3.0 contributor) and still got a fast no, on a req paying **well below the floor**. Two candidate reads: the **CAD 100–130k band vs. a twenty-year profile** made him read as over-levelled, or the **Ontario residency requirement** decided it (he answered *not currently a resident, willing to relocate*). ⚠️ **The letter argued above-band using their own "mastery" clause** — if that framing contributed, it matters for every future below-band application. Packet: [applications/archive/2026-08-18-torn-banner-character-rigging-tools-artist/](applications/archive/2026-08-18-torn-banner-character-rigging-tools-artist/notes.md) | 2026-08-20 |
+| 0i | **Scopely** | AI Game Developer (Designer, Artist, or Engineer) — remote US, $169,600–253,000 | 🔴 **Role already taken** (Te, 2026-08-19). Was the highest-paid row in the pipeline and one of the strongest fits (ComfyUI production work + 5 prototypes, 3 shipped); `drafted` 2026-08-18, **never sent**. Packet retained as a regeneration base — the AI-prototyping framing in it is reusable for the next AI-hybrid req: [applications/archive/2026-08-18-scopely-ai-game-developer/](applications/archive/2026-08-18-scopely-ai-game-developer/notes.md) | 2026-08-19 |
+| 0c | **Netflix** | **Principal** Technical Artist, Games R&D – Tech Lab ($310–520k) | 🔴 **No longer accepting applications** — Te hit the closed state attempting to apply; the public LinkedIn view still rendered "live" to automation the same day (known staleness — logged-in view is authoritative). Was rank #1; regenerated + exported 2026-08-13, **never sent**. 200+ applicants in its first 7 hours; open ~12 days. Packet: [applications/archive/2026-08-01-netflix-games-rd-principal-technical-artist/](applications/archive/2026-08-01-netflix-games-rd-principal-technical-artist/notes.md) | 2026-08-13 |
+| 0d | **Riot Games** | Sr Technical Artist, Tools & Pipeline — Unpublished R&D (REQ-0010078, Sydney) | 🔴 **Not accepting applications per Te's apply attempt** — ⚠️ discrepancy on record: the riotgames.com page still rendered with JD + Apply button to automation the same day; Te's firsthand attempt is ground truth. Was rank #2, best req-by-req match on file; regenerated + exported 2026-08-13, **never sent**. If intake re-opens, the packet is current — re-verify and send. Packet: [applications/archive/2026-07-31-riot-games-senior-technical-artist-tools-pipeline-sydney/](applications/archive/2026-07-31-riot-games-senior-technical-artist-tools-pipeline-sydney/notes.md) | 2026-08-13 |
+| 0e | **Wargaming** | Technical Artist — World of Tanks Console (Nicosia) | 🔴 **Vacancy removed** — URL redirects to the careers index (45 openings, this role absent). Died one day after the Substance unblock; never sent. Packet: [applications/archive/2026-08-02-wargaming-technical-artist-wot-console/](applications/archive/2026-08-02-wargaming-technical-artist-wot-console/notes.md) | 2026-08-13 |
+| ~~0f~~ | ~~Zeromatter~~ | ~~both TA reqs — "404"~~ | ✅ **FALSE DEATH — reversed 2026-08-14.** Zeromatter's Next.js site serves a not-found shell to automated fetchers on every `/job/*` URL; both postings are listed live on their `/jobs` index. Both packets restored to the active table. **Rule: verify Zeromatter via the `/jobs` index only.** | ~~2026-08-13~~ |
+| 0g | Epic Games | Sr Technical Artist — Materials, Fortnite (6098902004) | **Withdrawn — folder deleted by Te 2026-08-14 (confirmed deliberate).** Never sent; posting was live. Regenerable from source-profile if ever wanted. | 2026-08-14 |
+| 0h | Second Dinner | Senior Animator, Unannounced Game (Contract, $60–70/hr) | **Withdrawn — folder deleted by Te 2026-08-14 (confirmed deliberate).** Never sent; posting was live. | 2026-08-14 |
+| 0a | Riot Games | Senior Manager, Technical Art Direction — LoL (REQ-0009514, Singapore) | **Posting removed from Riot's board** — job URL redirects to the listings index; req absent from all 162 openings (verified 2026-08-13). Was rank #4, `drafted`, never sent. Packet retained: [applications/archive/2026-07-30-riot-games-senior-manager-tech-art-direction-lol/](applications/archive/2026-07-30-riot-games-senior-manager-tech-art-direction-lol/notes.md). | 2026-08-13 |
+| 0b | Riot Games | Manager, Technical Art — Unpublished R&D (REQ-0009836, Singapore) | **Withdrawn by Te — folder removed 2026-08-12.** Was rank #9, `drafted`, never sent; JD was a reconstruction. A sibling req now exists in Sydney (Technical Art Manager — Unpublished R&D, job/8001082, seen live 2026-08-13) if the track ever reopens. | 2026-08-13 |
 | 1 | 31st Union (2K) | Principal Character Technical Artist | **Posting no longer valid/open** — folder removed by Te 2026-07-31 after checking the live listing. Applied 2026-06-19, no response. | 2026-07-31 |
 | 2 | Arkane Lyon | Senior Rigger — *Marvel's Blade* | **Posting no longer valid/open** — folder removed by Te 2026-07-31. Applied 2026-06-19, no response. | 2026-07-31 |
 | 3 | AGBO | Rigging Artist | **Posting no longer valid/open** — folder removed by Te 2026-07-31. Applied 2026-06-19 (CV only, no cover letter), no response. | 2026-07-31 |
 | 4 | Live Play Mobile Inc. | AI-First App and Tools Developer | **Screened out — level and location mismatch.** Posting is *entry level*, "newly graduated candidates strongly encouraged", remote **within the Philippines**. Te is 20+ years with a $150k floor. No packet built. [Source](https://www.linkedin.com/jobs/view/4436218780/) | 2026-07-31 |
 | 5 | Colacy | Unity Game Developer (Remote) | **Screened out — level mismatch.** Asks 2+ years Unity/C# gameplay programming, 200+ applicants, Vietnam-based remote. Junior gameplay-programmer role, not technical art. No packet built. [Source](https://www.linkedin.com/jobs/view/4439411983/) | 2026-07-31 |
+| ~~6~~ | ~~SpinPlay Games~~ | ~~Senior Technical Animator~~ | ✅ **SCREEN-OUT REVERSED same day — Te's standing rule established:** *"If I explicitly give you a job posting, I want you to process it."* Packeted with the Spine/2D-portfolio gap led honestly and the portfolio gate turned into a direct question. → Intake row 34 | 2026-08-14 |
+| ~~7~~ | ~~Netskope~~ | ~~AI Agent Developer~~ | ✅ **SCREEN-OUT REVERSED same day — same rule.** Packeted; MCP + versioned-prompting lead, LangGraph/AWS gaps named; Manila comp/location = first-exchange questions. → Intake row 35 | 2026-08-14 |
 
 > **Note on the three removed folders:** deleting them also removed their `submitted/`
 > directories, which held the only copies of the `.docx`/`.pdf` actually sent in June. Those
@@ -204,6 +666,6 @@ These affect multiple applications and are worth clearing once rather than per-a
 ## Next Steps
 1. Fill the metric gaps in `source-profile/` — resume can't be strong without numbers
 2. Build the network inventory in [10-outreach-guide.md](10-outreach-guide.md)
-3. Optimize LinkedIn (recruiters-only visibility — currently employed)
+3. Optimize LinkedIn (recruiters-only visibility — no green banner; see linkedin-template.md status note)
 4. Build target company list in [04-companies-guide.md](04-companies-guide.md)
 5. Begin applications at volume

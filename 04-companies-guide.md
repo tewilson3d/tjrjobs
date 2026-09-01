@@ -52,8 +52,8 @@ disqualifier on otherwise perfect roles.
 | Factor | Weight | What to look for |
 |--------|--------|-----------------|
 | **Fully remote** | Must-have | Contractually remote, not "remote-friendly" |
-| **Compensation** | High | $150k floor; push toward $220k+ |
-| AI/generative investment | High | Where the Series.ai work is a premium, not a curiosity |
+| **Compensation** | High | $120k floor; push toward $220k+ |
+| AI/generative investment | High | Where the Series Entertainment work is a premium, not a curiosity |
 | Character/creature focus | High | Deepest craft area — rigging, deformation, pipeline |
 | Your edge | High | Do they need craft *and* AI, or just one? |
 | Growth | High | Director track or principal ladder depth |
@@ -69,7 +69,7 @@ These sit on Te's exact intersection. Highest priority.
 
 ### Genies
 - **What:** Avatar technology and AI companions for creators and developers. $200M raised (Silver Lake, BOND, NEA, Bob Iger). LA + SF.
-- **Why you fit:** Their "Technical Artist: Avatar Systems" role explicitly asks for character rigging + geometry processing + real-time pipelines + **AI-assisted workflows**. That is a near-verbatim description of your Series.ai Avatar Creator work plus 20 years of rigging. They also run a Synthetic Data Generation & Pipeline R&D team.
+- **Why you fit:** Their "Technical Artist: Avatar Systems" role explicitly asks for character rigging + geometry processing + real-time pipelines + **AI-assisted workflows**. That is a near-verbatim description of your Series Entertainment Avatar Creator work plus 20 years of rigging. They also run a Synthetic Data Generation & Pipeline R&D team.
 - **Trade-off:** Roles observed are **LA/SF hybrid**, not remote. One fully-remote rigging role was contract at $45–65k — far below floor.
 - **Action:** Highest-value outreach target even without a remote posting. Go direct to the hiring manager and pitch remote ([10-outreach-guide.md](10-outreach-guide.md)). Your profile is unusual enough to justify an exception ask.
 - **Verify:** jobs.ashbyhq.com/genies — *JS-rendered, did not load; check manually*
@@ -145,13 +145,58 @@ These sit on Te's exact intersection. Highest priority.
 - Technical artist roles posted (seen via ArtStation job board). Unreal is core to your last three roles. Mostly Cary, NC — verify remote.
 
 ### Unity
-- Distributed workforce; you've shipped Unity tooling at Bonfire and Series.ai.
+- Distributed workforce; you've shipped Unity tooling at Bonfire and Series Entertainment.
+- ✅ **Live req as of 2026-08-10 — packet built.** *Senior Tech Artist, Technical Content
+  Marketing* (JOBREQ-2616167), Montreal with Brighton and Copenhagen as alternates. Builds
+  the demos, samples, and pipeline showcases behind Unity's **industry** verticals —
+  robotics, digital twins, manufacturing, automotive, healthcare, AEC.
+  **The AI ask in this req is unusually explicit** ("write or vibe code C#", "you actively
+  use AI tools to prototype, build, automate"), which makes it the closest thing in the
+  pipeline to a Track D req wearing a Track C title. Gaps are mechanical CAD, XR, and
+  end-to-end video production — see
+  [the packet notes](applications/2026-08-10-unity-senior-tech-artist-montreal/notes.md).
+- **No comp published**, and the req carries the standard Unity equity/bonus boilerplate.
+  Onsite/hybrid policy is not stated either — ask both early.
 
 ### Nvidia
 - Omniverse and AI character work; tech-company comp scale; strong remote history.
 
 ### SideFX
 - Houdini. You list Houdini — confirm depth before targeting. Toronto-based.
+
+---
+
+## Thailand Track — Studios (separate market terms; added 2026-08-10)
+
+*The company-research half of the Thailand track in [03-jobs-guide.md](03-jobs-guide.md).
+The US $150k floor does not apply here. Discovery sources are listed in
+[07-scan-guide.md](07-scan-guide.md) § Thailand-track sources.*
+
+### 1 OAK Thailand Co., Ltd — trading as **Chakrawiu** ⭐ new 2026-08-10
+- **Bangkok (Vadhana), unannounced AAA Unreal Engine title** targeting PS5 / Xbox Series / PC.
+- **Posted four character-pipeline roles on the same day (2026-07-20)** — Rigger, VFX Artist
+  (Niagara), Cinematic Artist (Sequencer), Game Animator. That's a ramp, not a backfill.
+- 🟢 **Offers relocation assistance and visa support for international candidates**, and
+  describes comp as *"tailored to your experience and AAA market standards"* — the only
+  Thailand-track company found so far that does either. This is what separates it from the
+  rest of the track: it funds the move and doesn't anchor on the local band.
+- Packet built against the Rigger req:
+  [applications/2026-08-10-chakrawiu-1oak-thailand-rigger/](applications/2026-08-10-chakrawiu-1oak-thailand-rigger/notes.md).
+  **Listing expires 2026-08-19.**
+- **[NEED]** Who is behind Chakrawiu — leadership, funding, publisher? Nothing beyond the
+  JobsDB listings has been verified. Worth a check before an interview.
+
+### Previously logged (see the Thailand track table in 03-jobs-guide.md)
+Yggdrazil Group · Bit Egg · The Monk Studios · RiFF Studio · FairPlay Studios · CORECELL ·
+Debuz · Garena Thailand — all verified 2026-08-02, packets drafted.
+
+### Also live on JobsDB, recorded as leads not packets (verified 2026-08-10)
+- **COLENGO ASIA** — Technical 3D Artist, Chiang Mai, ฿35–50k/mo. Web-3D and **product
+  configurators** via Verge3D, works from **CAD files**. Off Te's core discipline, but note
+  the overlap with the Unity industry req — the same CAD-to-realtime problem.
+- **Matin HR Partners** (recruiting for an unnamed creative agency) — Senior Motion Designer
+  (AI Content & VFX), Bangkok hybrid, ฿40–55k/mo. AI-forward, but After Effects motion
+  design rather than pipeline engineering.
 
 ---
 
@@ -169,7 +214,7 @@ is also the most reliable way to get a remote exception on a hybrid-posted role.
 | Riot Games | 2012–2017 | *(fill in — note: Riot has a Senior Principal Technical Artist role posted)* | |
 | Blizzard | 2010–2012 | | |
 | Microsoft / Xbox | 2017–2019 | | |
-| Tencent TiMi | 2020–2021 | | |
+| Tencent TiMi | 2020–2022 | | |
 | EA | 2005–2010 | | |
 | Star Atlas | 2022–2024 | | |
 | Bonfire Studios | 2019–2020 | | |

@@ -20,20 +20,23 @@ Senior Character TD at Electronic Arts across *Dante's Inferno*, *Tiger Woods PG
 data-transfer pipeline to in-game characters. Then Senior Technical Artist at Blizzard
 building rigging and animation tools for *Overwatch* during its Titan-era origins.
 
-**Phase 3 — Technical Art Leadership (2012–2021):**
-Five years at Riot Games across three roles: Lead Character TA on *League of Legends*
-(led tech art for champions and skins, authored the original rigging/animation Maya
-toolset, managed direct reports and the central tech art repo), Principal TA on
-cinematics, then Principal TA and sole rigging TA on *Valorant* through pre-production
-and production. Moved into Technical Art Director roles at Microsoft (Xbox Avatars /
-first-party publishing support), Bonfire Studios, and Tencent TiMi Seattle.
+**Phase 3 — Technical Art Leadership (2012–2022):**
+Five years at Riot Games across two roles: Lead Character TA on *League of Legends*
+(~2012–2014 — led tech art for champions and skins with 5 direct reports, authored the
+original rigging/animation Maya toolset that Darius and every champion since shipped
+through, and managed the central tech art repo used by 60+ artists), then **promoted to
+Principal** (~2014–2017) for cinematics and *Valorant* — sole rigging TA on the character
+and weapon systems Valorant shipped on, plus a pre-Control-Rig runtime rig and a
+bidirectional Maya↔Unreal environment tool with a custom UE4 plug-in. Moved into
+Technical Art Director roles at Microsoft (Xbox Avatars / first-party publishing
+support), Bonfire Studios, and Tencent TiMi Seattle.
 
 **Phase 4 — AI Pipeline R&D (2022–Present):**
-Technical Art Director at Star Atlas managing external vendor studios and building
+Technical Art Director at Star Atlas managing four external vendor studios and building
 Unreal PCG and vehicle rigging pipelines. Now Technical AI R&D Pipeline Lead at
-Series.ai, building prompt-driven AI production tooling — an Avatar Creator running
-across Maya, Blender, and HTML, AI video editing tools, and five shipped HTML5/mobile
-game prototypes.
+Series Entertainment, building prompt-driven AI production tooling — an Avatar Creator running
+across Maya, Blender, and HTML that **cut avatar creation from over a week to roughly
+five minutes**, AI video editing tools, and games prototyped for mobile and HTML5, three taken to public release.
 
 ## Key Strengths
 

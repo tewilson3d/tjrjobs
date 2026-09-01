@@ -104,6 +104,23 @@ Every candidate has them. Prepared answers beat improvised defensiveness.
 
 Have 8–10 ready; you'll use 3–4. Tailor per interviewer type.
 
+### The standard: two or three must be questions you actually want answered
+*(Te, 2026-08-12.)* A bank of polished questions is preparation theater. Before every
+interview, develop **two or three questions you're genuinely uncertain about** — one on the
+**project**, one on the **team or decision culture**, one on the **company's long-term
+commitment**. Run each candidate through four tests:
+
+1. What am I honestly uncertain or curious about here?
+2. Why would their answer change whether I join, or how I'd lead?
+3. Does it invite a real story, tension, tradeoff, or belief — rather than a rehearsed answer?
+4. Could I ask a good follow-up to whatever they say?
+
+**If their answer wouldn't change how you think about the role or how you'd approach the
+work, the question isn't deep enough.** The best ones usually come from something real in
+Te's own history — a question rooted in why he actually cares reads as candor, not diligence.
+Worked example: [teamLFG mock-interview.md](interviews/2026-08-11-teamlfg-tech-art-lead/mock-interview.md)
+§ "The three you actually ask."
+
 ### For the hiring manager
 - [e.g., "What does success look like in the first 90 days?"]
 - [e.g., "What's the hardest problem the team is facing right now?"]
@@ -158,7 +175,8 @@ Do this before every interview. Save output to the application folder as `prep.m
 
 | Company | Role | Round | Date | Interviewer(s) | Format | Outcome | Notes |
 |---|---|---|---|---|---|---|---|
-| *(none yet)* | | | | | | | |
+| teamLFG (PlayStation Studios) | Tech Art Lead | 1 — hiring manager + rigging lead | 2026-08-11 | Shiek Wang, Javier Burgos | Video, 60–90 min | ✅ **Advanced** | 🔴 Debrief never logged — [NEED — Te], even 5 lines. Prep: packet cheat sheets + [mock-interview.md](interviews/2026-08-11-teamlfg-tech-art-lead/mock-interview.md) |
+| teamLFG (PlayStation Studios) | Tech Art Lead | **2 — FINAL LOOP, 6 sessions over 2 days** | **2026-09-09 + 09-10** | Day 1: origin host (Russell or Allen TBC), Kris Muller, M.E. Chung + Shiek Wang. Day 2: Javier Burgos + Anthony Partridge, Dimitri Sid, Greg Peng | MS Teams; Day 1 opens with **Te presenting 15–18 min** | ⏳ upcoming | **Loop Binder from Felipe's agent** (59pp) + digest: [round-2-panel.md](interviews/2026-08-11-teamlfg-tech-art-lead/round-2-panel.md). 🔴 6 binder-vs-SSOT conflicts to resolve before rehearsing. Mocks with Felipe Aug 31 / Sep 4 / 7 / 8 |
 
 ---
 

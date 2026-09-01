@@ -4,6 +4,21 @@ Every application gets its own folder here. This is the only place generated,
 role-specific documents live. Nothing in here is a source of truth — all of it is
 derived from `source-profile/` and the numbered guides, and can be regenerated.
 
+## Layout — three tiers (Te, 2026-08-13)
+
+```
+applications/
+├── <packet>/       ACTIVE   — drafted, awaiting review or send
+├── applied/        APPLIED  — submitted, or in process (interviews, tests)
+└── archive/        DEAD     — posting closed/removed before sending
+```
+
+A packet moves **root → applied/** when it's actually submitted (or the process is live,
+e.g. teamLFG's interview pipeline), and **root → archive/** when its posting dies
+unsent. Archived packets are kept as regeneration bases — the tailoring work survives
+the posting. When moving a folder, fix its internal relative links (`../../` becomes
+`../../../`) and update the paths in the trackers.
+
 ## Naming Convention
 
 ```

@@ -20,7 +20,7 @@ Two required qualifications sit outside Te's practice, and one of them is half t
   Te has *supported* VFX teams with tooling; he has not authored effects. Neither tool appears
   anywhere in `source-profile/`.
 - 🟡 **"Expert Unity including rendering pipelines, profiler, memory management"** — his Unity
-  is real (Bonfire pipeline, artist tooling in C#, five shipped prototypes) but engine-internals
+  is real (Bonfire pipeline, artist tooling in C#, five prototypes, 3 shipped) but engine-internals
   expertise isn't evidenced. His deep engine is Unreal.
 
 Add that it's a **3+ years, mid-senior mobile posting** and the level mismatch is significant
@@ -57,3 +57,10 @@ effects, URP/HDRP internals, profiler/memory expertise.
 - [ ] Residency requirement (blocking, above)
 - [ ] City, State on the resume
 - [ ] Portfolio — not explicitly required here, but standard for TA roles
+
+## Letter strategy (moved 2026-08-02 from the letter footer)
+
+*Track C. Drafted 2026-07-31. VFX gap disclosed deliberately — it's a required qualification,
+so the letter cannot work around it.*
+
+*(Was an italic footer inside cover-letter.md; the exporter only strips blockquotes, so it leaked into the exported PDFs. Editorial notes now live here or in `>` blockquotes only.)*

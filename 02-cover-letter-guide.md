@@ -10,6 +10,24 @@ Create compelling, personalized cover letters that connect your unique experienc
 - Keep to 3-4 paragraphs, under one page
 - Match the company's tone (startup casual vs enterprise professional)
 - Emphasize what makes your combination of skills rare and valuable
+- **Te's voice rule (2026-08-14): keep it simple, don't over-embellish, don't sound
+  like AI.** Short plain sentences; no clever parallel constructions or chiasmus;
+  enthusiasm stated the way Te would say it out loud, not elevated. And **gaps get one
+  plain honest sentence, not a featured paragraph** — disclosure stays truthful, the
+  spotlight stays on what he brings. Test: read each sentence and ask "would Te say
+  this out loud?"
+- **No aphorisms (Te, 2026-08-16).** State what was built and what it did, then stop. Cut
+  any sentence whose job is to sound insightful: *"the part I'd underline," "a workflow
+  only counts when someone who didn't build it gets the right result," "that's the
+  difference between a clever graph and a production tool."* This is the letter-side twin
+  of the resume rule against rationale appendages in
+  [01-resume-guide.md](01-resume-guide.md) § "Te's bullet cadence" — same failure, longer
+  form. Te's tell for it: *"it just sounds like AI."* **This is the second time he has
+  raised the AI-voice problem** (see the 2026-08-14 rule directly above), so treat it as
+  a hard gate, not a preference.
+- **No em dashes, anywhere (Te, 2026-08-16).** Comma, colon, parentheses, or a second
+  sentence. Full rule and the pre-export check in
+  [01-resume-guide.md](01-resume-guide.md) § "Te's bullet cadence."
 
 ---
 
@@ -63,8 +81,8 @@ Tracks match [03-jobs-guide.md](03-jobs-guide.md).
 - Rigging range across characters, creatures, monsters, weapons, vehicles, and facial
 
 ### Track C — Technical Artist / Developer Hybrid
-- Ships tools *and* games — five HTML5/mobile prototypes in Three.js, Phaser, and Unity
-  alongside 20 years of production pipeline work
+- Ships tools *and* games: prototyped games for mobile and HTML5 in Three.js, Phaser,
+  and Unity, taking three to public release, alongside 20 years of production pipeline work
 - Cross-runtime engineering: a prompt-driven Avatar Creator running in Maya, Blender,
   *and* the browser
 - Full stack across the content pipeline — DCC tooling, engine integration, and web
@@ -73,7 +91,7 @@ Tracks match [03-jobs-guide.md](03-jobs-guide.md).
 
 ### The AI Angle — weave into any track
 *Use this whenever the company touches AI content tooling. It's the rarest thing you have.*
-- Currently building production AI pipelines at Series.ai for narrative, art, character,
+- Currently building production AI pipelines at Series Entertainment for narrative, art, character,
   and marketing teams — deployed and in use, not a prototype
 - Prompt-driven Avatar Creator and AI video/layout tooling built for working artists
 - ComfyUI and generative workflows integrated into real DCC production pipelines
@@ -95,13 +113,21 @@ built reads as coasting on association.*
 
 | Company | Role | Date Sent | Version | Response |
 |---------|------|-----------|---------|----------|
-| **Riot Games** | Sr Technical Artist, Tools & Pipeline (Sydney) | *not sent* | Track B/C — drafted 2026-07-31 | — |
+| **Sony Corporation of America** | Senior 3D Visualization and Animation Technical Artist (Culver City, JR-118922) | *not sent* | Track B — drafted 2026-08-24. **Opens on UCap**, the one true performance-capture-of-people credit, which is a deliberate exception to the 2026-08-14 call retiring UCap as the headline facial credential: this posting is literally 3D photography and 4D video capture of talent. The Riot FACS tool leads paragraph two. ✅ No gap paragraph (opt-in rule); hair sim and volumetric capture prepped as screen answers instead | — |
+| **Torn Banner Studios** | Character Rigging & Tools Artist (Ontario) | *not sent* | Track B — drafted 2026-08-18 (watcher). 🔴 below-floor comp + same-studio-as-Lead + ⚠️ MotionBuilder claim needs Te's accuracy check (see packet notes) | — |
+| **Keywords Studios** | Technical Artist (Malaysia) | *not drafted* | 🔴 **blocked on work authorization** — letter deliberately held until Te confirms Malaysian work rights (see packet notes) | — |
+| **Section 9 Interactive** | Open application (email) | *not sent* | Track B/C + AI — drafted 2026-08-12; leads with End of Abyss Oct 1 launch timing | — |
+| 🚀 **Zeromatter** | Technical Artist: Pipeline Engineer | **2026-08-14** | Track C/D — Unreal-forward pass; sent via careers@ email | — |
+| 🚀 **Unity Technologies** | Senior Tech Artist — Technical Content Marketing | **2026-08-14** | Track C + AI — drafted 2026-08-10 | — |
+| **1 OAK Thailand / Chakrawiu** | Rigger (Game Development), Bangkok | *not sent* | Track B — drafted 2026-08-10 | — |
+| **Asobo Studio** | Rigger H/F, Bordeaux | *not sent* | Track B — drafted 2026-08-10 🔴 **English; posting is French-only** | — |
+| ~~Riot Games~~ | Sr Technical Artist, Tools & Pipeline (Sydney) | *never sent* | *archived — closed to applications 2026-08-13* | — |
 | **Black Shamrock** (Virtuos) | AI Technical Animator (Dublin) | *not sent* | Track B + AI — drafted 2026-07-31 | — |
 | **Skydance Animation** | Senior Rigging Artist (Madrid) | *not sent* | Track B — drafted 2026-07-31 | — |
 | **Playdead** | Experienced Technical Artist (Copenhagen) | *not sent* | Track C — drafted 2026-07-31 | — |
 | **UserWise** | Technical Artist (Spain, remote) | *not sent* | Track C — drafted 2026-07-31 | — |
-| **Riot Games** | Sr Manager, Tech Art Direction — LoL (Singapore) | *not sent* | Track A — drafted 2026-07-30 | — |
-| **Riot Games** | Manager, Tech Art — R&D (Singapore) | *not sent* | A/B hybrid — drafted 2026-07-30 | — |
+| ~~Riot Games~~ | Sr Manager, Tech Art Direction — LoL (Singapore) | *never sent* | *archived — posting dead, verified 2026-08-13* | — |
+| ~~Riot Games~~ | Manager, Tech Art — R&D (Singapore) | *never sent* | *archived — folder removed by Te 2026-08-12* | — |
 | ~~31st Union~~ | Principal Character TA | 2026-06-19 | *archived — posting closed 2026-07-31* | None |
 | ~~Arkane Lyon~~ | Senior Rigger — *Marvel's Blade* | 2026-06-21 | *archived — posting closed 2026-07-31* | None |
 | Escape Velocity | Lead Rigger | 2026-06-19 | A/B — regenerated 2026-07-30 | None |
@@ -117,6 +143,11 @@ built reads as coasting on association.*
    *desired* qualification on one posting and satisfied by "English **or** Mandarin" on the
    other, so naming it costs nothing and pre-empts an awkward discovery. Revisit if you
    disagree with the call.
+3. **The Asobo letter is in English against a French-only posting** that asks for a *lettre
+   de motivation*, and it names the French gap in the body. A French version is one word
+   away — but a fluent French letter would invite a French-language onsite interview in
+   Bordeaux, so it should only be produced if Te can hold that conversation. **His call, not
+   a default.**
 
 ---
 

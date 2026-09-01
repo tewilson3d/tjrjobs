@@ -29,12 +29,49 @@ It is not what you aim at, and it is never a number you say out loud.
 | **Target** | **$220k+** | What you're actually working toward |
 | **Stretch / ask** | **$260–280k** | Your opening number. Always open here. |
 | **Range you quote** | **"$230–280k, depending on total package"** | The bottom of a quoted range is what you get — so quote high |
-| Current comp at Series.ai | **[NEED]** | *You are not obligated to disclose this* |
+| Final comp at Series Entertainment (ended June 2026) | **[NEED]** | *You are not obligated to disclose this* |
+
+> **⚠️ Between roles since June 2026 — the leverage rules tighten (2026-08-02).**
+> Being between roles only weakens a negotiation if it leaks. Concretely:
+> - **Never volunteer it.** Answer date questions honestly; steer to the work.
+> - "Available on short notice," never "available immediately."
+> - **Parallel processes are now the whole leverage story** — run them, and let
+>   recruiters know (without names) that other processes exist.
+> - No urgency discounts: the floor and targets are unchanged. Accepting fast and
+>   accepting low are different things; only the first is on the table.
 | Minimum acceptable equity | **[NEED]** | |
 | Minimum sign-on | **[NEED]** | Use to bridge a gap when base is capped |
 
 **Full package targets:** base · bonus % · equity value & vesting · sign-on ·
 401(k) match · PTO days · **remote terms in writing** · learning budget · home office stipend
+
+### 🟢 Market data point — Netflix, 2026-08-01
+
+**A Netflix Games R&D *Principal Technical Artist* posting states a band of
+$310,000 – $520,000.** Captured verbatim in
+[applications/archive/2026-08-01-netflix-games-rd-principal-technical-artist/job-description.md](../applications/archive/2026-08-01-netflix-games-rd-principal-technical-artist/job-description.md).
+
+**The bottom of that band is above the current stretch ask ($260–280k).**
+
+What this should change:
+
+- **It confirms the AI/tech-company premium is real**, not aspirational. The reasoning
+  below about pricing above games-industry bands now has an external number behind it.
+- **For streaming, AI-native, and big-tech game groups, the $230–280k quoted range is
+  too low.** Against a company with a published band in this territory, quoting $230–280k
+  anchors *below* their floor and gives away six figures for nothing.
+- **Where a band is published, do not name a number at all.** Let them place you in it.
+  The anchoring rule below exists to avoid capping yourself; a published band already
+  sets the ceiling higher than you would have.
+- **Games-studio roles are a different market.** Riot, Playdead, Unknown Worlds, and
+  Skydance should still be worked against the $220k target and $260–280k ask. Do not
+  carry the Netflix number into a mid-size studio conversation as an expectation — carry
+  it as *information about what your profile is worth somewhere else*, which is leverage
+  only if you actually have a competing process running.
+
+**Caveat:** one posting is one data point, and Netflix pays at the top of the market by
+policy — it is not the median. Treat it as the ceiling of what's reachable, not the new
+baseline.
 
 ### Why aim well above the floor
 

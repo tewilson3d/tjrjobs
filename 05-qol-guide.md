@@ -49,7 +49,7 @@ Games-specific and worth screening deliberately:
 
 ### Timeline
 - Role secured within **3 months** (by end of October 2026)
-- Available to start: **2 weeks notice** from Series.ai
+- Available to start: **2 weeks notice** from Series Entertainment
 
 ### Security Clearance
 - N/A

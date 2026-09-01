@@ -1,10 +1,43 @@
 # Notes — Playdead, Experienced Technical Artist (Copenhagen)
 
-**Status:** Drafted, not sent
+**Status:** Drafted — ⭐ **reworked 2026-08-14 around the Huddle-talk angle at Te's
+request. Te: "a game studio that I really would love to work at… everyone there is very
+multi-disciplined."** His stated desire elevates this in *attention* priority even where
+the fit analysis stays honest.
 **Created:** 2026-07-31
 **JD capture:** ✅ Verbatim from LinkedIn
 
 ---
+
+## ⭐ The 2026-08-14 rework — the Huddle angle
+
+Te supplied Playdead's GDC 2017 talk (*"Huddle up! Making the [SPOILER] of INSIDE"* —
+Grøntved / Trautner Madsen / Fuglsang Pedersen / Bogeskov Svendsen). Two load-bearing
+facts from it now drive the whole packet:
+
+1. **The Huddle is "dynamic arms imposed on a sack of physics bodies, moved by physics
+   and animation as one, and glued together by shading."** That is *character-side
+   simulation* — Te's exact seam (runtime rig, cloth/ragdoll/Anim Dynamics, RBF
+   deformation, creature feel work). The letter now opens with their own sentence and
+   claims the seam, not the substrate.
+2. **It was built by ~⅓ of the company jamming across disciplines with no formal
+   hierarchy.** That's the multi-disciplined culture Te wants — and his shape matches:
+   animator → rigger → tools → director → ships solo games, art + code in one head.
+
+**The gap handling (final, per Te 2026-08-14):** *"Let's not bring to surface too much
+about the things I haven't done."* The letter now carries exactly **one plain sentence**
+— "Some of your world-simulation areas would be new ground for me, but making simulated
+things feel intentional is the part I know well" — no featured gap paragraph. Honesty
+kept, spotlight removed. **Voice note, also Te's:** keep it simple, don't over-embellish,
+don't sound like AI — the letter was rewritten plainer (short sentences, no rhetorical
+flourishes) and the talk is framed in his words: "one of the most inspiring talks I've
+seen… a big part of why Playdead is a studio I've wanted to work at."
+
+**Resume changes to match:** summary rebuilt around physics+animation+rendering-as-one;
+runtime-rig bullet promoted to the top of Valorant with "procedural motion and authored
+animation applied as one"; new **Simulation & Motion** skills row leads; new
+**Performance (open-world scale)** row (profiling was missing from this variant
+entirely); title simplified to "Technical Artist."
 
 ## The honest assessment
 
@@ -24,13 +57,23 @@ For a studio of Playdead's size and craft culture, an honest application is more
 land than a stretched one — but this **is** a real gap on a required qualification, and it
 should be priced accordingly.
 
-## Ranking
+## Ranking — updated 2026-08-14
 
-Below Riot Sydney and Black Shamrock. Roughly level with Skydance, for different reasons:
-Skydance is craft-strong but industry-mismatched, Playdead is context-strong but
-specialization-mismatched.
+*(The old benchmark rows are gone: Riot Sydney closed 08-13.)* Fit-wise this remains
+"context-strong, specialization-partial" — but **Te has named Playdead a
+love-to-work-there studio**, and desire is send-order fuel: a letter this specific to
+their culture reads best while the posting is fresh. **Move it up the send queue; pair
+it with the portfolio/reel question below, because Playdead is the studio where the
+portfolio carries the most weight per applicant of anything on the board.**
 
-**Send it, but don't let it displace the two stronger applications.**
+## Interview prep seeds (from the Huddle angle)
+
+- Their talk's thesis — physics and animation as one, glued by shading — maps to his B4b
+  melee-feel material and the runtime-rig story; rehearse the crossover.
+- INSIDE's animation feel (weight, delay, restraint) ↔ his animator-first origin.
+- Have a view on "Playdead goes open world" — what survives of their authored feel at
+  open-world scale? His answer: simulation with authored intent; budgets that protect
+  feel. This is exactly the conversation the studio will want to have.
 
 ## Blocking
 
@@ -60,3 +103,10 @@ departure for them. Worth researching what's publicly known before an interview;
 come up, and having a view on it is the kind of thing this studio notices.
 
 - [ ] Add to `04-companies-guide.md` if pursuing
+
+## Letter strategy (moved 2026-08-02 from the letter footer)
+
+*Track C. Drafted 2026-07-31. Environmental-simulation gap disclosed deliberately — this is
+roughly half the role, so it can't be papered over. See notes.md.*
+
+*(Was an italic footer inside cover-letter.md; the exporter only strips blockquotes, so it leaked into the exported PDFs. Editorial notes now live here or in `>` blockquotes only.)*

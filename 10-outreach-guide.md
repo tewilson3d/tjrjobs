@@ -169,6 +169,59 @@ Good agency recruiters are worth cultivating; bad ones spam you. Keep the good o
 
 ---
 
+## Events — networking projects, not calendar entries
+
+An industry event only pays off if it's worked like a pipeline: register, research, request
+meetings *before* you arrive, then follow up. Attending is the cheap part.
+
+### ⭐ gamescom asia × Thailand Game Show 2026 — Bangkok
+
+**Verified against the live official site 2026-08-02** (via Hermes). Filed here 2026-08-10.
+
+| | |
+|---|---|
+| **Dates** | 29 October – 1 November 2026 |
+| **Career-relevant days** | **29–30 October** (business area + conference) |
+| **Venue** | Queen Sirikit National Convention Center (QSNCC), Bangkok |
+| **Scale** | The 2025 edition reported **5,590 business professionals and 294 exhibitors/pavilions** |
+| **Tickets** | https://gamescom.asia/tickets · B2B: https://gamescom.asia/biz/b2b-networking |
+
+**Why this outranks a job board.** It is the strongest verified game-industry networking hub
+in Bangkok for the rest of 2026, and it lands inside the search window (target: role secured
+by end of October). Registered business attendees get **gamescom biz** — discover attendees,
+message them, schedule appointments, and use the onsite networking lounge. That is a
+referral-generation machine, and referrals are Channel 1 in this guide.
+
+**Direct line to the Thailand track:** cross-reference the exhibitor list against the
+Thailand studio table in [03-jobs-guide.md](03-jobs-guide.md) and the Thailand studios in
+[04-companies-guide.md](04-companies-guide.md). Several of those studios have no job board
+presence at all — this is how you reach them.
+
+**Action list:**
+
+- [ ] Evaluate and purchase the **business-area** ticket (the consumer weekend is not the point)
+- [ ] Block 29–30 October for the conference and B2B area
+- [ ] Complete the gamescom biz profile — target roles, portfolio, engines, tools, **work authorization**
+- [ ] Review speakers and exhibitors when the final lists publish (https://gamescom.asia/conference/speakers, https://gamescom.asia/agenda)
+- [ ] Cross-reference exhibitors against the TGA member directory and the Thailand studio target list
+- [ ] Request meetings with studios, publishers, outsourcing companies, and recruiters **before** the event
+- [ ] Prepare the intro, a QR link to portfolio/resume, and a follow-up workflow
+- [ ] Attend the mixers, sessions, and networking-lounge meetings
+
+**Other official links:** [dates/areas](https://gamescom.asia/about/gamescom-asia/date-time) ·
+[venue](https://gamescom.asia/about/gamescom-asia/venue) ·
+[Invest Circle / VIP mixer](https://gamescom.asia/conference/invest-circle) ·
+[LinkedIn](https://www.linkedin.com/showcase/gamescom-asia) · [Discord](https://discord.gg/yYRCyaCqVV)
+
+⚠️ **Older pages describing gamescom asia in Singapore, or Thailand Game Show as a separate
+event, are historical.** 2026 is the combined Bangkok event; don't plan against the old ones.
+
+**[NEED — Te]:** the QR/portfolio link and work-authorization answer are both blockers for
+the biz profile, and both are open questions elsewhere in this repo. This event gives them
+a deadline.
+
+---
+
 ## Weekly Cadence
 
 An active search should hit these numbers. Adjust to your intensity.

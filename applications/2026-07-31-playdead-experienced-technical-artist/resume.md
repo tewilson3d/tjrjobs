@@ -1,35 +1,34 @@
 # TE WILSON
 
-**Technical Artist — Art Pipeline & Unreal Tooling**
+**Technical Artist**
 
-United States — willing to relocate to Copenhagen | tewilson3d@gmail.com | te-wilson.exe.xyz | linkedin.com/in/te-wilson
+tewilson3d@gmail.com | tewilson.exe.xyz | linkedin.com/in/te-wilson
 
 ---
 
 ## Summary
 
-Technical artist with 20+ years in 3D game production, working as the bridge between art and
-engineering across stylized AAA titles including League of Legends, Valorant, and Overwatch.
-Unreal Engine 5 production experience — procedural environment pipelines with PCG, look-dev
-tooling, and Blueprint-based artist tools — backed by two decades of Python and Maya API tool
-development supporting art teams. Comfortable owning ambiguous problems independently, and
-used to being the person artists bring a technical problem to when it doesn't belong to
-anyone else.
+Technical artist with 20+ years making physics, animation, and rendering behave as one
+thing on screen: cloth, ragdoll, and deformation systems, and a procedural runtime rig
+built in Unreal before Control Rig existed, across stylized-realism titles including
+League of Legends, Valorant, and Overwatch. Started as an animator; now also ships small
+games solo, art and code together. Unreal Engine 5 production, PCG procedural
+environment pipelines, Blueprint tooling, a custom C++ plug-in, whole-game performance
+budgets; on top of two decades of Python and Maya API tools built for artists.
+Comfortable owning ambiguous problems that don't cleanly belong to anyone.
 
 ---
 
 ## Experience
 
-### Technical AI R&D Pipeline Lead / Game Developer | Series.ai
-**2024 – Present** | Remote
+### Technical AI R&D Pipeline Lead / Game Developer | Series Entertainment
+**2024 – 2026** | Remote
 
-- **Sole technical artist supporting the character, environment, and VFX teams** — owning all
-  Maya and Blender tooling across three disciplines, self-directed
-- Architected a prompt-driven Avatar Creator running in Maya, Blender, and the browser
-- Built and maintain the team's daily-use creative tools with documentation and guardrails
-- Shipped five HTML5 / mobile game prototypes in Three.js, Phaser, and Unity, plus custom
+- **Supported the character and environment teams**: developed and managed the Maya and Blender tools, self-directed
+- Architected a prompt-driven Avatar Creator running in Maya, Blender, and the browser,
+  cutting avatar creation from over a week to about 5 minutes
+- Prototyped games for mobile and HTML5 in Three.js, Phaser, and Unity, taking three to public release, plus custom
   pixel-art tooling
-- Train custom models in PyTorch and productionize generative workflows for the art team
 
 ### Technical Art Director | Star Atlas
 **2022 – 2024** | Remote
@@ -37,90 +36,94 @@ anyone else.
 - Directed technical art on a **UE5** title across characters, vehicles, environments, and
   outsourced production
 - **Built procedural environment pipelines using Unreal's PCG system**
-- Built an **Unreal look-dev review tool** carrying daily asset approvals — working directly
-  against rendering and lighting output
-- Built the vehicle rigging toolset covering all DCC and Unreal vehicle assets
+- Built an **Unreal look-dev review tool** carrying daily asset approvals, working directly
+  against rendering and lighting output, one quality bar across 4 vendor studios
+- Built the vehicle rigging toolset covering all DCC and Unreal vehicle assets, 15+ vehicles
 - Set quality and performance benchmarks for the entire art pipeline
 
-### Technical Art Director | Tencent — TiMi Seattle / Studio J3
-**2020 – 2021** | Seattle, WA
+### Technical Art Director | Tencent, TiMi Seattle / Studio J3
+**2020 – 2022** | Seattle, WA
 
-- **Partnered with engineering on monster pathfinding** to define movement and game feel —
-  art and code solving one problem together
+- **Partnered with engineering on monster pathfinding** to define movement and game feel
 - Designed and built the complete rigging and animation pipeline toolset
 - Set the studio's technical art standards with the Art and Tech Directors
 - **Set Unreal quality and performance standards**
 
-### Technical Art Director | Bonfire Studios — *Arkheron*
-**2019 – 2020**
+### Technical Art Director | Bonfire Studios, *Arkheron*
+**2019 – 2020** | Irvine, CA
 
-- Built and owned the character pipeline across all DCC applications and Unity
-- Built Unity tooling for artists and technical artists
+- Built and managed the character pipeline across all DCC applications and Unity for a
+  5-person team
+- Built the Unity tooling that carried content into the game through a shipped milestone
 
-### Technical Art Director | Microsoft — Global Publishing / Xbox Avatars
+### Technical Art Director | Microsoft, Global Publishing / Xbox Avatars
 **2017 – 2019** | Redmond, WA
 
 - **Ran the game-content creation pipeline across DCC and Unreal tooling**, supporting
   first-party developers
-- Built an RBF-driven clothing system that auto-fit garments across all 14 Xbox Avatar
-  proportions
+- Built an RBF-driven clothing system that auto-fit **every garment** across all 14 Xbox
+  Avatar proportions, removing the art team's biggest manual bottleneck
 - Set visual quality and technical standards across Microsoft's first-party portfolio
 
-### Principal Technical Artist | Riot Games — *Valorant*
-**2012 – 2017** | Los Angeles, CA
+### Principal Technical Artist | Riot Games, *Valorant* / Cinematics
+**~2014 – 2017** | Los Angeles, CA
 
-- Architected the character and weapon rigging systems and toolset for an **Unreal Engine**
-  title through pre-production into production
-
-### Lead Character Technical Artist | Riot Games — *League of Legends*
-**2012 – 2017** | Los Angeles, CA
-
-- Designed and wrote the initial rigging and animation Maya toolset for League of Legends
-- Led technical art for the champion and skins teams — **stylized art direction at scale**
-- Managed and contributed to the central tech art code repository used across Riot
-
-### Principal Technical Artist, Cinematics | Riot Games
-**2012 – 2017** | Los Angeles, CA
-
+- Wrote a **parameter-driven runtime rig in Unreal** driving recoil, lean, and most
+  first-person actions, **procedural motion and authored animation applied as one**,
+  built before Control Rig existed; became the team's standard way of building weapon feel
+- Built the character and weapon rigging systems for **all agents and all weapons** on an
+  **Unreal Engine** title, **the foundation Valorant shipped on**
+- **Designed and built an asynchronous, bidirectional Maya-to-Unreal environment tool**
+  with a **custom Unreal C++ plug-in**, the placement system behind essentially every
+  object in the environment
 - Delivered facial and body rigging for three cinematic productions (unreleased)
 
-### Senior Technical Artist | Blizzard Entertainment — *Overwatch* / Titan
+### Lead Character Technical Artist | Riot Games, *League of Legends*
+**~2012 – 2014** | Los Angeles, CA
+
+- Designed and wrote the initial rigging and animation Maya toolset, **every champion
+  since Darius (#87) has shipped through it**
+- Led technical art for the champion and skins teams, **stylized art direction at scale**,
+  5 direct reports
+- Managed the central tech art code repository used by 60+ artists across Riot
+
+### Senior Technical Artist | Blizzard Entertainment, *Overwatch* / Titan
 **2010 – 2012** | Irvine, CA
 
-- Built rigging and animation tools for Overwatch during its Titan-era development —
-  **stylized realism at franchise scale**
+- Built modular rigging components, cloth tools, animation workflow tools, and
+  importers/exporters for an 8–12 person team, **stylized realism at franchise scale**
+- **8 characters rigged in that system shipped in Overwatch**, including Tracer, Reaper,
+  Genji, and Reinhardt
 
 ### Senior Character TD / Animator | Electronic Arts
 **2005 – 2010**
 
-- Built a UCap facial system with 80 joints plus a data-transfer pipeline to in-game
-  characters for *Tiger Woods PGA Tour*
-- Delivered rigging and animation tools for in-game and cinematic production on
-  *Dante's Inferno*; character and prop rigging on *Godfather II*
-- Shipped across six titles spanning photoreal sports, stylized cartoon, dark fantasy, and
-  crime drama
+- Built a UCap facial system with a data-transfer pipeline to in-game
+  characters for *Tiger Woods PGA Tour*; shipped six titles including *Dante's Inferno*
 
 ### Additional Experience
 **1996 – 2009**
 
-**mGear 3.0 — Open-Source Contributor:** contributed to the mGear 3.0 development team.
-Earlier character TD and animator roles at Cogswell Polytechnical College, Gener8Xion
-(*One Night With the King*, Maya/Massive), Namco Hometek (*Kill Switch*), Ronin Entertainment
-(*Bruce Lee*, *American McGee's Oz*), CritterPix, TribeFX, and Intelecon.
+- mGear open-source contributor. Character TD and animator across film, broadcast, and games: Bruce Lee, American McGee's Oz, Kill Switch, and the feature film One Night With the King (Massive crowd pipeline).
 
 ---
 
 ## Skills
 
-**Unreal Engine:** UE5 and UE4 — **PCG procedural generation**, Blueprints, Control Rig,
-Anim Dynamics, Rigid Bodies, Cloth, MetaHuman, look-dev tooling, performance standards
+**Simulation & Motion:** **Cloth, ragdoll, Anim Dynamics, Rigid Bodies**, character-side
+simulation as production systems; **physics-driven procedural motion blended with
+authored animation** (the Valorant runtime rig); RBF deformation solvers
 
-**Art Pipeline:** Artist-facing tool development; cross-DCC pipeline architecture; asset
-review and validation systems; content pipeline ownership across multiple disciplines;
-documentation and handoff
+**Unreal Engine:** UE5 and UE4, **PCG procedural generation**, Blueprints, custom C++
+plug-in development, Control Rig, MetaHuman, look-dev tooling
 
-**Cross-Discipline:** Bridging art and engineering; supporting artists, animators, and
-programmers through technical problems; cross-studio and vendor standards
+**Performance (open-world scale):** **RenderDoc, NVIDIA Nsight, Unreal Insights**,
+whole-game profiling; **streaming, memory, and content budgets**; studio-wide Unreal
+performance standards at two companies
+
+**Art Pipeline & Cross-Discipline:** Artist-facing tool development; cross-DCC pipeline
+architecture; look-dev and validation systems; bridging art, animation, engineering, and
+sound; documentation and handoff
 
 **Languages:** Python, C++, C#, **HLSL/GLSL**, TypeScript, JavaScript, MEL
 
@@ -128,18 +131,12 @@ programmers through technical problems; cross-studio and vendor standards
 
 **Other Engines:** Unity, Three.js, Phaser
 
-**Technical Art:** Character, creature, and vehicle rigging; facial and body deformation;
-RBF systems; skinning; cloth and ragdoll simulation; runtime performance optimization
-
-**AI / Generative:** LoRA training and fine-tuning; PyTorch, diffusers; ComfyUI production
-pipelines; Claude/GPT APIs
-
 ---
 
 ## Selected Credits
 
-League of Legends · Valorant · Overwatch · Xbox Avatars · Dante's Inferno ·
-Tiger Woods PGA Tour · Godfather II · The Simpsons Game · The Godfather ·
+League of Legends · Valorant · Overwatch · Xbox Avatars · Star Atlas · Dante's Inferno ·
+Tiger Woods PGA Tour · Godfather II · The Simpsons Game ·
 Bruce Lee · American McGee's Oz · Kill Switch · One Night With the King
 
 ---

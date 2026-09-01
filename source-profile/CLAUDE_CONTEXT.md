@@ -10,8 +10,26 @@ Character/creature rigging, animation pipeline architecture, Python/Qt tools eng
 and current production AI pipeline work. Credits include League of Legends, Valorant,
 Overwatch, Xbox Avatars, and Dante's Inferno.
 
-**Search posture (July 2026):** employed at Series.ai, moving soon, discreet.
-**Hard constraints:** fully remote only · $150k floor, targeting $220k+ and asking $260–280k.
+**Search posture (updated 2026-08-02):** **Series Entertainment employment ended June 2026**
+(runway wind-down). Between roles — the discretion constraint is gone, but **never let
+that read as urgency**: parallel processes are the leverage, dates get answered honestly,
+and being between roles is never volunteered. Resume format: `2024 – 2026`, year-only,
+no notes. All documents use past tense for Series Entertainment.
+**Hard constraints:** $150k floor, targeting $220k+ and asking $260–280k · Thailand local
+track runs on separate market terms.
+**✅ Relocation — settled 2026-08-10.** Te: *"I'm willing to relocate."* **Remote is the
+preference, not a gate**, and relocation is **offer-dependent** rather than country-gated.
+The old "fully remote only" constraint and the per-country questions (Singapore, Australia,
+Ireland, Spain, Denmark, Canada, UK, France, Thailand) are all retired — stop treating
+on-site postings as mismatches. What still decides it is the offer, so **surface comp and
+relocation support early** in any non-remote process.
+**No French** (confirmed 2026-08-10) — relevant to Quebec and France postings.
+**No Mandarin** (confirmed 2026-08-17). **This does not gate applying** — Te's call on the
+NetEase/Tencent China drop: *"no, but apply anyway."* Chinese-language postings at domestic
+studios get applications; the studio screens for language, he doesn't self-reject. Unlike the
+French case, this is not a disclosure line in the letter either — say nothing unless asked.
+**Mainland China relocation: open, offer-dependent** (2026-08-17), consistent with the
+2026-08-10 relocation decision.
 **Tracks (all four open):** Technical Art Director · Principal/Lead TA (IC) ·
 Technical Artist/Developer hybrid · AI R&D / Generative Content Lead.
 
@@ -55,19 +73,65 @@ to include something, leave it out of the master and add it to the variant that 
 |---|---|
 | **Technical Art Director** | Vendor management (Star Atlas), cross-studio standards (Tencent HQ), first-party portfolio standards (Microsoft), team leadership (Riot) |
 | **Principal / Lead TA** | LoL rigging toolset, Valorant character+weapon systems, RBF clothing system, UCap facial system, Python/Qt/Maya API depth |
-| **TA / Developer hybrid** | Avatar Creator across three runtimes, five shipped HTML5/mobile prototypes, Three.js/Phaser/Unity, cross-DCC and web range |
-| **AI R&D / Generative** | Series.ai pipelines in production use, Avatar Creator, ComfyUI workflows, AI video/layout tooling — and crucially, 20 years of knowing what artists actually need |
+| **TA / Developer hybrid** | Avatar Creator across three runtimes, games prototyped for mobile and HTML5 with three taken to **public** release, Three.js/Phaser/Unity, cross-DCC and web range |
+| **AI R&D / Generative** | Series Entertainment pipelines in production use, Avatar Creator, ComfyUI workflows, AI video/layout tooling — and crucially, 20 years of knowing what artists actually need |
+
+## Headline facts (confirmed 2026-08-01 — use these)
+
+- **Avatar creation: over a week → ~5 minutes.** The strongest number in the material.
+  Lead with it on anything AI-adjacent.
+- **Darius (champion #87) was the first champion built in Te's League of Legends rigging
+  system; every champion since has shipped through it.**
+- **Valorant shipped on his rigging foundation.** "Left before launch" is retired.
+- **Valorant also included a pre-Control-Rig *runtime* weapon/character rig and a
+  bidirectional Maya↔Unreal environment tool with a custom UE4 plug-in.** This widens the
+  profile into runtime systems, engine extension, and environment pipeline.
+- **Characters Te rigged during Titan shipped in Overwatch** — Tracer, Reaper,
+  Soldier: 76, Widowmaker, Reinhardt among 8.
+- **EA's UCap lineage traces to ESC Entertainment**, the team behind *The Matrix*
+  Universal Capture work.
+- **Profiling is hands-on, whole-game** (confirmed 2026-08-03): RenderDoc, NVIDIA Nsight,
+  Unreal Insights; materials/texture optimization, per-tick, long-running game logic.
+  Claim only those three tools by name.
+- **Animation Blueprints: built them.** Plus Unreal Motion Matching and Lyra — he tracks
+  every new Unreal animation feature hands-on. Neural animation (DeepMimic/PFNN) still
+  not held.
+- **AI-assisted development: Claude Code and Codex** (confirmed 2026-08-10). Distinct from
+  the AI-product work — this is Te *coding with* agents, and postings have begun asking for
+  it by name. Put it on any AI-forward application; it is now a stated requirement on some
+  reqs, not a nice-to-have.
+- **Tool how-to videos: yes, but frame them as enablement.** Te has recorded walkthroughs
+  explaining his own tools — *"not a ton, but I can do it."* **Never inflate this into
+  end-to-end video production** (planning, editing, voiceover, delivery). See
+  [02_core_capabilities.md](02_core_capabilities.md) § Documentation & Enablement.
+
+## Standing rules
+
+- **No location on resumes or cover letters** (Te's call, 2026-08-01). LinkedIn's profile
+  location field is the deliberate exception. Relocation willingness goes in the cover
+  letter body when a posting needs it.
+- **Portfolio URL is https://tewilson.exe.xyz/** (no hyphen — changed 2026-08-01).
+
+## Dates — settled 2026-08-01
+
+- **Tencent TiMi is 2020 – 2022** (was 2020–2021). **There is no employment gap** between
+  Tencent and Star Atlas — the old "2021→2022 gap" question is retired.
+- **Star Atlas stays 2022 – 2024.**
+- **Riot is two roles, not three:** Lead, *League of Legends* **~2012 – 2014**, then
+  **Principal ~2014 – 2017** covering cinematics and *Valorant*. **Keep the tilde** —
+  Te confirmed the split and authorized approximate years, not exact boundaries.
 
 ## Known gaps to keep surfacing
 
-- **Location** — not on the CV; needed for LinkedIn's location filter
-- **Hard metrics throughout** — most entries describe *what* was built, not *scale or
-  impact*. This is the single biggest weakness in the source material.
-- **Blizzard/Overwatch entry** — two years on a marquee franchise reduced to one line
-- **Riot role dates** — three roles compressed into "2012–2017" hides the progression
-- **2021→2022 gap** — between Tencent and Star Atlas; needs a prepared one-line answer
-- **Portfolio state** — te-wilson.exe.xyz contents unknown; for technical art the
-  portfolio often outweighs the resume
+- **Portfolio** — site unfinished, demo reel almost done, **Avatar Creator: local works, web limited (keys expired, unrenewed by choice; GitHub + URL page exist, links needed)**, prototype and GitHub links missing. See
+  [project_01.md](project_01.md); this is the highest-leverage remaining work.
+- **The gamescom talk** — confirmed to exist, but title/year/link unknown. A conference
+  talk is Principal/Director-ladder credibility and it's invisible on every document.
+- **Unknown by design** — Xbox Avatars user reach, RBF garment count, Series Entertainment
+  generation volume. Te can't defend these; **do not estimate them.**
+- **Application packets predate all of the above.** The 11 folders in `applications/` have
+  had the factual corrections applied (dates, location, URL) but were *written* against
+  the old, thinner source profile. Regenerate before sending any of them.
 
 ## Primary objectives
 

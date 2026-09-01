@@ -23,12 +23,39 @@ standards across Microsoft's portfolio and owned the Xbox Avatars content pipeli
   proportions** — a genuinely hard deformation problem, solved once, applied at platform scale
 • Served as technical art authority across a multi-studio first-party portfolio
 
-**[NEED — the metrics:]**
-- **How many studios** did you support? Which ones (if not NDA)?
-- **How many garments/assets** ran through the RBF clothing system?
-- Xbox Avatars shipped to how many users? (This is a *platform-scale* number — if you
-  can attach even an order of magnitude it's the biggest number on your resume.)
-- How much artist time did auto-fit replace vs. manual fitting per garment?
+## The metrics — what came back (Te, 2026-08-01)
+
+Most of the numbers here are genuinely unknown, and that's fine. What did come back is
+the *qualitative* answer, and it turns out to be the more useful one:
+
+• **Garment count:** unknown — but **every garment ran through it.** "All Xbox Avatar
+  clothing" is a complete-coverage claim and needs no count.
+• **What it replaced:** manual per-proportion fitting was **the single biggest bottleneck
+  and the number-one complaint from the artists.** This is the framing to use. A system
+  that removes the thing artists complain about most is a better story than a percentage.
+• **Xbox Avatars user reach:** unknown. **Do not estimate this one.** Xbox Avatars was a
+  console-platform feature with a plausible reach in the tens of millions, but Te has no
+  figure he can defend and a wrong platform number is exactly the kind of claim an
+  interviewer at Microsoft would catch. Say *"platform-wide on Xbox"* and stop.
+• **First-party studios supported:** unknown. Te believes **the whole effort was
+  eventually killed.**
+
+## On the program being cancelled
+
+Xbox Avatars being shut down does **not** weaken this entry, and it should not be hedged
+around. The RBF system solved a hard deformation problem correctly and shipped; platform
+strategy changed above it. That's a normal outcome for platform work at a company that
+size, and every senior person interviewing him will read it that way. **State it plainly
+if it comes up; never lead with it.**
+
+**Usable claim, with no unverifiable numbers in it:**
+
+> *"Built an RBF-driven system that auto-fit every garment across all 14 Xbox Avatar body
+> proportions — removing the manual per-proportion fitting that was the art team's single
+> biggest bottleneck."*
+
+That sentence contains one hard number (14), one complete-coverage claim (every garment),
+and one impact claim Te can defend from memory. It needs nothing further.
 
 ## Technical Scope
 

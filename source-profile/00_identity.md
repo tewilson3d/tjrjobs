@@ -1,10 +1,15 @@
 
 # Te Wilson
 
-Location: **[NEED — city, state. Not on the CV. Required for job search and LinkedIn.]**
 Email: tewilson3d@gmail.com
-Website / Portfolio: te-wilson.exe.xyz
+Website / Portfolio: https://tewilson.exe.xyz/
 LinkedIn: linkedin.com/in/te-wilson
+
+**Location is deliberately omitted** from resumes and cover letters (Te's call,
+2026-08-01). Do not add a city/state line to any generated document. Remote-only is
+the posture; relocation willingness, when it applies to a specific posting, belongs in
+the cover letter body, not in a header location field.
+*(LinkedIn is the one exception — see [06-linkedin-guide.md](../06-linkedin-guide.md).)*
 Professional Credential: *(none listed — see education.md)*
 
 ## Overview
@@ -28,8 +33,22 @@ content creation that very few technical artists have.
 
 ## Franchise Credits
 
-League of Legends · Valorant · Overwatch · Dante's Inferno · Tiger Woods PGA Tour ·
+League of Legends · Valorant · Overwatch · Star Atlas · Dante's Inferno · Tiger Woods PGA Tour ·
 The Godfather / Godfather II · The Simpsons · Bruce Lee · American McGee's Oz ·
 Kill Switch · Xbox Avatars
 
 *Franchise recognition is a real differentiator in games hiring — lead with it.*
+
+## Player perspective
+
+**Three maxed League of Legends accounts** — a decade-plus as a long-term player of a game
+he also built pipeline for (confirmed by Te, 2026-08-12).
+
+This is a separate credential from the Riot work and it is worth deploying deliberately:
+it's firsthand evidence of the *long-term player* experience and its recurring pain points,
+which is what lets him judge a technical decision by whether it fixes something players
+actually feel. **Interview material, not resume material** — it belongs in conversation about
+player focus, readability, responsiveness, or how he decides what to build.
+
+⚠️ **Always attach it to a specific pain point.** Stated alone it's a playtime brag; the pain
+point is the argument. And never use it to critique Riot — he helped build that pipeline.

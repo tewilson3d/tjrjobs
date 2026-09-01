@@ -29,7 +29,7 @@ is what stops the two from drifting out of sync.
 
 ## Who This Is For
 
-- Software engineers looking for their next role
+- Technical Artist looking for their next role
 - Career changers moving into tech, engineering leadership, or adjacent fields
 - Technical professionals who want a systematic, AI-assisted approach to job searching
 - Anyone who wants their AI assistant to have deep context on their background

@@ -5,7 +5,7 @@ Te Wilson is targeting **remote technical art leadership and senior IC roles** w
 20+ years of character/rigging craft, pipeline architecture, and current AI production
 tooling combine into a rare profile.
 
-**Search posture (as of July 2026):** employed at Series.ai, actively looking to move.
+**Search posture (updated 2026-08-02):** Series Entertainment ended June 2026 (runway wind-down); between roles and actively searching. Never presented as urgency.
 Discreet — no public "Open to Work" banner, recruiters-only visibility.
 
 ## Target Roles
@@ -44,7 +44,7 @@ Casting wide across three tracks — the market is tight, so breadth beats preci
 **Rarest positioning, highest comp ceiling, thinnest title pool.** There are fewer
 openings than in Tracks A–C, but the ones that exist are less competitive because almost
 nobody has both halves — and AI-native companies price outside games-industry bands.
-Direct continuation of the Series.ai work.
+Direct continuation of the Series Entertainment work.
 
 *Keep all four tracks open.* The AI pipeline work also stays woven through Tracks A–C as
 a differentiator, not only as its own track — so it works whether the title says "AI" or
@@ -77,4 +77,5 @@ understands both the craft and the tooling. That's the pitch.
 
 • **Remote only** — hard requirement
 • **$150–200k base** target
-• Location: **[NEED — city/state for LinkedIn location field and tax/timezone]**
+• Location: **omitted from all resumes and cover letters by choice** (2026-08-01).
+  Still needed for the LinkedIn profile field only — see [../06-linkedin-guide.md](../06-linkedin-guide.md).
