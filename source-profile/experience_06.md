@@ -72,6 +72,14 @@ later technical artists could have replaced parts of it in the years since. Phra
 *"still the foundation of the champion pipeline as far as I know"* — defensible, and
 strictly stronger than saying nothing.
 
+**Reach beyond League (Te, 2026-09-02):** *"I wrote the rigging and animation toolset for
+League of Legends which was also used 100% on Valorant and was also used in the internal
+Riot Cinematics team."* The **same toolset carried into Valorant (100% of it) and Riot's
+internal Cinematics team** — one toolset spanning both of his Riot roles. This makes the
+LoL toolset a Riot-wide claim, distinct from the central-repo claim (keep them separate
+per the note above). It also answers part of the B1 [NEED]: the Valorant-era pipeline was
+fed by this toolset.
+
 **[NEED — nice-to-have, not blocking:]**
 - Total champions/skins shipped through it. Darius was #87 and LoL has continued shipping
   champions for 14 years since, so the number is large — but **verify the current champion
@@ -95,9 +103,15 @@ League of Legends. **Cinematics and Valorant are both within this one role.**
   Experience bullet keeps it). Standing phrasing: *"facial rigging across FACS-based and
   feature-animation-style systems, including a custom tool that mimics a blendshape FACS
   system using joints."*
-  **[NEED: tool name · what drove joints-instead-of-blendshapes (performance? pipeline?)
-  · did it feed the Valorant-era pipeline · any numbers (rig count, controls, time
-  saved)]**
+  **Confirmed (Te, 2026-09-02): the tool is a Maya plug-in for FACS-based facial rigs**,
+  mimicking a blendshape FACS setup using joints; it drove the facial rigs for the internal
+  Cinematics team. It has no special name, per Te: *"it's just a FACS tool, a plug-in for
+  FACS-based facial rigs"* (which retires the tool-name [NEED]). Te's ranking, same date:
+  **this beats UCap as the facial/mocap headline** — *"the UCAP is so old and 80 joints
+  these days is not that much."* Never lead a letter with the 80-joint UCap number again;
+  UCap stays as an EA Experience bullet only.
+  **[NEED: what drove joints-instead-of-blendshapes (performance? pipeline?)
+  · any numbers (rig count, controls, time saved)]**
 
 **[NEED — anything more here? Unreleased work is hard to show, but the *technique* is
 still discussable. What was hard about it?]**

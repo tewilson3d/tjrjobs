@@ -149,7 +149,7 @@ Principal Technical Artist" when the posting is AI-first rather than games-first
 **2010 – 2012** | Irvine, CA
 
 - Built the modular rigging components, cloth tools, animation workflow tooling, and DCC↔engine importers/exporters for Overwatch during its Titan-era development
-- **8 characters rigged in that system survived Titan and shipped in Overwatch**, including Tracer, Reaper, Soldier: 76, Genji, Zenyatta, Widowmaker, and Reinhardt
+- **Out of all the characters worked on, 8 shipped in Overwatch**, including Tracer, Reaper, Soldier: 76, Genji, Zenyatta, Widowmaker, and Reinhardt
 - Delivered the daily toolset for an 8–12 person animation and art team, working across the tech art, design, animation, and engineering groups
 
 ### Senior Character TD / Animator | Electronic Arts

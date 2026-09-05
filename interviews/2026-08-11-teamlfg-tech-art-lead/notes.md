@@ -5,9 +5,24 @@ outranks everything else in the pipeline. A 59-page **Loop Binder** arrived 2026
 Felipe (the friend) and his agent — full schedule, seven interviewer dossiers, mock kit,
 14-day plan: [Te-teamLFG-Loop-Binder.pdf](Te-teamLFG-Loop-Binder.pdf).
 **Operational digest + SSOT verification: [round-2-panel.md](round-2-panel.md)** — the
-binder has 🔴 **six fact-conflicts/unknowns vs the record** (Dead Space credit, iAnimate,
-Squid Validator, Tell Me Why, Microsoft dates, "grew the function to N") that Te must
-resolve before rehearsing its model answers. Day 1 opens with **Te presenting on teamLFG's own template**
+binder has 🔴 **eight fact-conflicts/unknowns vs the record** (Dead Space credit, iAnimate,
+Squid Validator, Tell Me Why, Microsoft dates, "grew the function to N", plus two found
+2026-09-01: the spine opens at Namco 2004 when the first game job is **Ronin 2000**, and
+**Bonfire Studios 2019–2020 is missing from the career spine entirely**) that Te must
+resolve before rehearsing its model answers.
+
+✅ **The mock question set is complete (2026-09-01): all six sessions, 47 questions.**
+Reorganized 2026-09-02 into **six numbered sheets matching the loop order**, teardown
+drills folded in:
+[sheet-1-origin-story.md](sheet-1-origin-story.md) ·
+[sheet-2-production-leadership.md](sheet-2-production-leadership.md) ·
+[sheet-3-product-alignment.md](sheet-3-product-alignment.md) ·
+[sheet-4-rigging-tech-art.md](sheet-4-rigging-tech-art.md) ·
+[sheet-5-engineering.md](sheet-5-engineering.md) ·
+[sheet-6-design.md](sheet-6-design.md). Each is
+self-sufficient — questions, answer beats, Te's verified material, landmines, and the
+questions to ask — so any one can be handed to Felipe to run cold. The 🔴 **master open-questions
+table** (22 items, all Te's to answer) lives at the end of `round-2-panel.md`. Day 1 opens with **Te presenting on teamLFG's own template**
 (authored by interviewer M.E. Chung): ~10 min, four sections (Road to Games · Recent Gig ·
 Why teamLFG · Career Goals), ~1 hour of build by their instruction. **Full spec recorded in
 the prep doc**; Te keeps the working .pptx outside the repo. Four mocks with Felipe: Aug 31, Sep 4, 7, 8.

@@ -27,6 +27,32 @@ lead who closes, to Kris/M.E./Greg/Dimitri.
 authors; boring middle only) · console-shipping recency · tenure pattern since 2017 · Star
 Atlas web3 framing · Bungie sensitivity (four interviewers just lived through June 2026).
 
+## ✅ THE MOCK QUESTION SET — complete, 2026-09-01
+
+**All six sessions now have a drillable practice file.** Same format throughout: the question in
+the panelist's voice · what a strong answer contains · Te's verified material cited to
+`source-profile/` · the boundary or line the answer must land · 🔴 gap flags where the binder
+claims more than the record holds.
+
+| File | Blocks | Session | Questions |
+|---|---|---|---|
+| [sheet-1-origin-story.md](sheet-1-origin-story.md) | **A** | Sep 9, 1:00–1:30 — Origin Story | 5 |
+| [sheet-2-production-leadership.md](sheet-2-production-leadership.md) | **B** | Sep 9, 1:30–2:30 — Kris Muller | 8 |
+| [sheet-3-product-alignment.md](sheet-3-product-alignment.md) | **C** | Sep 9, 3:00–4:00 — M.E. Chung + Shiek Wang | 10 |
+| [sheet-4-rigging-tech-art.md](sheet-4-rigging-tech-art.md) | **D** | Sep 10, 10:00–11:00 — Javier Burgos + Anthony Partridge | 12 + 15 teardown + 11 Control Rig / Dataflow (incl. the 5.6 workshop watch plan) |
+| [sheet-5-engineering.md](sheet-5-engineering.md) | **E** | Sep 10, 11:00–12:00 — Dimitri Sid | 6 + 7 teardown |
+| [sheet-6-design.md](sheet-6-design.md) | **F** | Sep 10, 1:00–2:00 — Greg Peng | 6 + 4 teardown |
+
+**47 questions in the six core files, plus 26 teardown drills** grounded in live UE 5.8
+projects Te audited this week — every answer there can end on a concrete example he inspected
+himself, and the Motion Matching section is the direct kill for the currency risk. Each file
+carries that block's per-interviewer questions-to-ask and its own landmine list, so any one of
+them can be handed to Felipe to run a session cold.
+
+**Drill order, given the calendar:** D and E+F first (craft depth is 60% of the offer per the
+binder's own weighting, and Day 2 has the two rooms that can catch a bluff), then C, then A+B.
+The Origin Story deck is a build task, not a drill task, and it blocks A.
+
 ## 🔴 Where the binder conflicts with the record — resolve BEFORE rehearsing
 
 The binder is externally researched and puts specifics in Te's mouth that `source-profile/`
@@ -42,10 +68,14 @@ check most of these.
 | **"Squid Validator"** (from a LinkedIn snippet; binder says "ask him") | Unknown to the repo | **[NEED — Te]: what is it?** If it's a real validation tool, it's the exact artifact this loop rewards |
 | *Tell Me Why* (2020) Xbox credit | Not in master | **[NEED — Te]: confirm**; harmless but should be known before someone else mentions it |
 | "five years animating before the technical side" (used in R1 letters too) | Tracker lore, not `source-profile/` | Roles 1996–2005 were TD/Animator hybrids; "I started as a working animator" is safe. Confirm the "five years" number or drop it |
+| **Career spine opens at "Namco/EA character TD"** — first job 2004 | **Ronin Entertainment, 2000** is the first game job: animator, *Bruce Lee* (eight martial-arts fighting styles) and *American McGee's Oz*. Namco Hometek is 2004. Te's own Aug-31 read-through says *"moved to California for my first game job in 2000"* | **Open at 2000.** Four years earlier, true, and the better story: he rigged his own characters because the discipline did not exist yet |
+| **Bonfire Studios (2019–2020) is absent** from the binder's spine and from its tenure answer | Master and `experience_04.md`: TAD on *Arkheron*, Unity, 5-person team, **contract, offered full-time, declined to go stand up Tencent Seattle with a colleague who followed him** | **Put it back in.** A missing year reads as concealment; the real story is a strength, and it is the bridge into Tencent |
 
-Everything else in the binder's Te-facts checked out against the master (Namco/kill.switch,
-Titan-not-Overwatch precision, Riot split, Blizzard dates, EA 2005–2010 five years ✓ — the
-binder even independently confirms the EA-tenure correction made here on 2026-08-24).
+*(Both found 2026-09-01 while building the Block A/B drill. The earlier note that "everything
+else checked out" is superseded by these two rows.)* The rest of the binder's Te-facts do hold
+against the master — Titan-not-Overwatch precision, the Riot Lead→Principal split, Blizzard
+dates, EA 2005–2010 ✓ — and it independently confirms the EA-tenure correction made here on
+2026-08-24.
 
 ## THE PRESENTATION — teamLFG's own template
 
@@ -182,15 +212,15 @@ PCG · Nanite · World Partition · Chaos · C++ that creates and drives Bluepri
 (leveraged engineer-authored core, built own abilities on top) · AngelScript (child variants).
 ⚠️ Explicitly thin: **owning a 3C module as a named responsibility.**
 
-✅ **BUILT 2026-09-01: [practice-engineering-design.md](practice-engineering-design.md)** —
+✅ **BUILT 2026-09-01, now split into sheets [5](sheet-5-engineering.md) and [6](sheet-6-design.md)** —
 12 drillable questions (6 Engineering, 6 Design) with answer beats, his verified material, the
 boundary line each must land, and 🔴 gap flags where the binder claims more than the record
 holds. **Practice with that file; this section is planning only.** Six open questions are
 tabled at its end to fill while drilling rather than before starting.
 
-### Shape of that file
+### Shape of the practice files
 
-`mock-engineering-design.md`, per-question:
+*(Established here for E+F, then used for all four. Per question:)*
 1. **The question**, in the panelist's voice
 2. **What a strong answer contains** — the beats, not a script to memorize
 3. **Te's verified material** for it, cited to `source-profile/`
@@ -231,10 +261,47 @@ Doubles as the Unreal study guide for binder days 3–4, so the technical readin
   run**, or does Te want to run E+F against Claude as extra reps?
 - E+F only, or extend to the other blocks after?
 
+## 🔴 MASTER OPEN QUESTIONS — every [NEED] across all six blocks
+
+Consolidated 2026-09-01 from the four practice files. **Ordered by how many answers each one
+unblocks.** Everything here is Te's to answer; nothing in it can be inferred, and the
+selection-only rule means an unanswered row stays unrehearsed.
+
+| # | Question | Blocks | Why it matters |
+|---|---|---|---|
+| 1 | **R1 debrief** — what Shiek and Javier asked on Aug 11, what wobbled, whether Substance came up and what was said | A, C, D | Their own deck template demands a *"based on Hiring Manager interview"* callback, and every Day-1 answer has to match what he already said |
+| 2 | **Dead Space — a credit or not?** | A, D | The binder puts it in his mouth repeatedly; Javier is credit-literate and ex-Crystal Dynamics |
+| 3 | **The deformation bug that shipped**, its root cause, and the validation added after | D12 | Javier's likeliest question and the highest-value answer in the craft room |
+| 4 | **Which of these are actually held:** IK Rig / IK Retargeter · Skeletal Editor · Nanite skeletal · Mutable · ML Deformer | D1, D4, C6, E6 | Four binder answers assume them; one follow-up exposes a bluff |
+| 5 | **Squid Validator — what is it?** | D6 | If it is a real validation tool he built, it is the most on-target artifact in the loop |
+| 6 | Did validation tooling ever run **in CI**, or local / at-publish only? | D6, E1, E5 | Decides whether "validation in CI" is a claim or a plan |
+| 7 | **The disagreement story** that ends in commitment, not vindication | B8, C4 | Asked in two rooms, one of them with the creative director present |
+| 8 | One **measured before/after** — rig rebuild time or skin throughput | B5, B2, D2 | The binder leaves a blank in three places for the same missing number |
+| 9 | The **"feel not look"** story — Valorant runtime rig, or something else? | F6 | Greg's closing question |
+| 10 | Have you built authoring tools for gameplay **timing**? | D8, F1, F3 | Both Day-2 afternoon rooms |
+| 11 | A **vendor throughput or rejection number**, before and after a kit | B3 | Kris is the one person who will notice its absence |
+| 12 | A **console memory war story** with a number | E6 | Without it the answer is generic |
+| 13 | **Horde / UnrealGameSync** — administered, consumer, or neither? | E5 | |
+| 14 | Your **module system's name**, and one thing you'd never do again | D1 | |
+| 15 | Your own **picker / pose-library** story — did the LoL toolset include one? | D7 | Shared reference with Anthony |
+| 16 | One time you were **wrong about your own rig** | D11 | |
+| 17 | The **design-idea-through-tooling** story, with an iteration number | C3 | |
+| 18 | A **systemic "hilarious moment"** you enabled, even from a prototype | C2 | |
+| 19 | One **concrete remote rhythm**, named | B6 | |
+| 20 | The team-building **lesson you'd do differently** | B8 | |
+| 21 | **"How do you want to be seen?"** and **"one thing you'd change about your small team"** — written, in his words | A5 | Both are teamLFG's own template questions; the Aug-31 read-through stalled on the first |
+| 22 | **iAnimate 2013** workshop · *Tell Me Why* credit · the "five years animating" number | A | Small, but each is currently unverifiable and two of them are in the binder's model answers |
+
 ## Repo follow-ups
 
-- [ ] Mock sessions are with Felipe; if Te wants extra reps, `mock-interview-2.md` can be
-  generated per block in the R1 style — on his ask
-- [ ] Cheat sheets + vault pocket versions regenerate once the Te-only slots are filled
+- [x] ✅ **Mock question set complete 2026-09-01** — all six blocks drillable, 47 questions.
+  Any file can be handed to Felipe to run a session cold
+- [ ] **The Origin Story deck needs a rebuild** before it is drillable: cut to 10 minutes per
+  their own template, and put the missing twenty years back in (the Aug-31 read-through goes
+  2000 → Series Entertainment with EA, Blizzard, Riot, Microsoft, Bonfire, Tencent and Star
+  Atlas absent). Detail in [sheet-1-origin-story.md](sheet-1-origin-story.md) § A0b
+- [ ] **Deliverables that gate specific answers:** the 60–90s reel and the mini-deck gate C8
+  ("show me something"); the printed 90-day plan and staffing model gate B1 and B3
+- [ ] Cheat sheets + vault pocket versions regenerate once the master open questions are answered
 - [ ] After the loop: debrief within the hour (both days), thank-yous, tracker update on Te's
   word only

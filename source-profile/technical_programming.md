@@ -232,7 +232,9 @@ know what to cut** — most candidates have one side.
 ## Tools & Frameworks
 
 • Qt / PySide — artist-facing tool UIs
-• Maya API
+• Maya API — including **custom physics solvers written in plug-in format** (Te,
+  2026-09-02: *"I've also built custom physics solvers inside of Maya so in a plug-in
+  format"*). **[NEED: which solver(s), what they simulated, which studio/era, any numbers]**
 • **mGear** — contributor to the mGear 3.0 development team
 • **Perforce** and **Git** — version control
 • **Jira / Confluence** — task tracking and documentation

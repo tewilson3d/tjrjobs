@@ -1,13 +1,10 @@
-# Practice Drill — Engineering (Dimitri) + Design (Greg)
+# Sheet 5 — Engineering (Block E, Dimitri Sid)
 
-**Day 2, Sep 10:** Engineering 11:00–12:00 (Dimitri Sid) · Design 1:00–2:00 (Greg Peng)
+**Sep 10, 11:00–12:00 · session 5 of 6.** Dimitri Sid — Sr Gameplay Engineering Lead,
+ex-Ubisoft (XDefiant TD, Far Cry 4/5), NetEase/FPC, DONTNOD.
 
-**How to use this:** read the question, answer it out loud *before* reading the beats. Then
-check yourself against them. The beats are what a strong answer contains, not a script —
-memorized answers are audible. Score 1–4 on: specific · structured (answer first) · shaped to
-their game · humble-confident · under 2 minutes.
-
----
+**How to use this:** answer out loud before reading the beats, score 1–4 on: specific ·
+structured (answer first) · shaped to their game · humble-confident · under 2 minutes.
 
 ## ⭐ The one idea both rooms are testing
 
@@ -186,155 +183,106 @@ This answer is generic without one.
 
 ---
 
-# BLOCK F — Design + Design Implementation (Greg Peng)
-
-*Ex-Ready At Dawn (God of War, The Order: 1886 weapon tuning, recoil, hit reactions), Bungie
-2015–24 (weapons feature lead, designed the Forsaken bow, Principal on Incubation + Marathon).
-Sandbox Gameplay Director. GDC 2022: "Design Sandbox: Analog vs Digital Systems."*
-
-## F1. "A designer sketches a stretchy grab-and-bonk verb on Monday. How is it playable Tuesday?"
-
-**Beats — walk the clock, it's more convincing than a principle:**
-- **Monday 10am:** read the sketch with the designer and ask **what the playtest needs to
-  learn** — does the grab read, is the bonk funny, does the range feel fair. That decides how
-  rough you can be
-- **Monday noon:** the move exists **as data** — a frame-data asset with startup, active,
-  recovery windows and a grab shape — on the archetype's prototype hero, using placeholder
-  animation from the shared set. Gameplay can hit and grab with a capsule before any art exists
-- **Monday afternoon:** an animator blocks the grab and bonk on the template rig, which already
-  stretches because it was built for it. Notifies hooked for the visual: a stretch curve on
-  Control Rig, a placeholder Niagara bonk, a camera shake. Publish and import are scripted, so
-  it's in the build in minutes each time
-- **Tuesday morning:** playable behind a prototype flag so the main build isn't at risk, with
-  frame data tunable live by the designer **without re-exporting animation**
-- **What's rough on purpose:** no polish, placeholder VFX, no skin support, no audio.
-  **What is not rough: the frame data** — the question is about feel and fairness, and the
-  hitbox has to be honest for the answer to mean anything
-
-**Your material:** scripted publish→import (the Maya↔Unreal environment tool is your proof
-you build round-trip automation) · template-rig thinking · Riot's champion cadence
 
 ---
 
-## F2. "How do rigs and animation serve readability at the MOBA camera?"
+# PART TWO — Teardown drills (built 2026-09-02)
 
-**Beats:**
-- **Built for the camera you have, not the turntable.** At a high camera a character is a small
-  shape making a big gesture
-- So the rig makes **big gestures easy**: exaggerated anticipation poses, bendy limbs that
-  overshoot, a spine that can arch into a silhouette
-- **Read on the top-down axes** — shoulders, head, weapon or hands. Feet matter less than you'd
-  think from the front
-- **Timing:** hold key poses longer than a cinematic animator would; hit-stop freezes the
-  readable pose; recovery reads as *vulnerable* from above
-- **Secondary motion is dangerous at this angle** — it becomes noise. Physics and follow-through
-  get limits; team color and clean silhouette do the identification work
-- **The only test that counts is the game camera at target resolution** — every rig and
-  animation review happens in that scene, not Maya's perspective view. That's a kit you'd set
-  up in week one
+*From the three UE 5.8 live-project teardown artifacts. Boundaries and read-method*
+*caveats for all teardown material: [sheet-4-rigging-tech-art.md](sheet-4-rigging-tech-art.md) § Boundaries.*
 
-**Your material:** Valorant readability and low-spec discipline · the look-dev review tool
-(reviewing at the real camera is the same instinct)
+The twin-stick teardown is the material: Blueprint architecture, communication patterns,
+and a bug hunt with verified root causes.
 
----
+### E-T1. "How should Blueprints talk to each other? Casts, interfaces, dispatchers?"
 
-## F3. "Hit-stop, knockback curves, recovery frames — what does tech art own there?"
+**Strong answer contains:**
+- The teardown's architecture as the worked example: **one Blueprint Interface, five
+  events, zero hard class references** — projectile never casts to NPC, NPC never casts to
+  player, UI casts to nothing. Damage, score, ammo, interaction all cross actor boundaries
+  by message.
+- The honest cost: interface calls **don't validate their payloads** and unimplemented
+  calls fail silently — which is exactly how the knockback bug shipped (E-T2).
+- When he'd reach for each: interfaces for cross-type messages, dispatchers for
+  one-to-many notification, casts when the dependency is real and intended.
 
-⭐ **The single best question in this block for you.** It is the boundary question in its
-purest form.
+### E-T2. "QA says knockback doesn't work, but the hit effect plays fine. Diagnose it."
 
-**Beats — the ownership map, said as a map:**
-- **Design owns the numbers. Animation owns the picture. Tech art owns the machinery that keeps
-  them agreeing.**
-- **Hit-stop:** design sets duration per move in the frame-data asset; animation decides what
-  the freeze looks like; **tech art builds the Control Rig or additive that does the shake
-  without touching gameplay state**, plus the notify plumbing triggered *from the gameplay
-  event, not from the animation*
-- **Knockback:** launch angle and damage scaling are gameplay data (Smash-like: base knockback
-  plus growth by percentage). Tech art provides the tumble and lean blend spaces **driven by
-  real velocity**, and a tuning view where a designer can scrub a knockback and watch the
-  animation react
-- **Recovery:** design decides how many frames; animation makes them look vulnerable; tech art
-  **validates that the animation's recovery region matches the data** and that the actionable
-  frame is honest
+**Strong answer contains:**
+- The reasoning chain: effect plays → the event **is** arriving → so the failure is in the
+  payload or the consumer math. Inspect the send site: the knockback **direction parameter
+  is never set**. Impulse = `KnockbackStrength (2500) × (0,0,0)`. The time-dilation effect
+  firing is what masked it — the hit *looked* like it worked.
+- The process point Dimitri will care about: unvalidated interface payloads are contract
+  bugs; the fix is an assert/ensure on consume, or a payload builder that can't emit a
+  zero vector. One sentence on prevention, not just the find.
 
-**Land this:** *"When a playtest says the bonk feels weak, each of us knows which knob is ours,
-and nobody reaches for someone else's."*
+### E-T3. "Where does enemy behaviour live in a modern UE project, and where do people look for it?"
 
----
+**Strong answer contains:**
+- The trap he verified: the AIController is **completely empty** — it exists to host a
+  **StateTree**. All behaviour is `ST_TwinStickNPC` (MoveTo → Wait 1s → loop) plus a custom
+  task (`STTask_GetPlayer`) resolving the player every frame.
+- StateTree vs Behavior Tree in one line each, and when a per-frame poll task is fine
+  versus when perception/events earn their keep.
 
-## F4. "Analog vs digital — where does expressiveness live in a rig?"
+### E-T4. "Who should destroy an actor?"
 
-⭐ **This is Greg's own GDC 2022 thesis.** Use his frame; it signals you did the reading.
-**Worth actually watching the talk before Sep 10.**
+**Strong answer contains:**
+- The teardown's counter-example: the pickup sends `Interaction` and **relies on the
+  receiver to destroy it**; its own destroy path only runs for non-player overlaps.
+  Inverted lifetime ownership — works today, breaks the day someone reorders the
+  receiver's graph.
+- The rule: the actor that owns the lifetime owns the `DestroyActor`. Senders notify;
+  owners clean up.
 
-**Beats:**
-- **Digital = the rules:** frame windows, hitboxes, states, who wins
-- **Analog = everything continuous** that makes those rules feel like a character: squash,
-  overshoot, lean, weight, the curve of an anticipation
-- **The rig's job is to let animators push analog as far as they want without ever touching
-  digital.** Deformation, secondary motion, procedural follow-through, face — all free, all
-  exaggerated, all cosmetic. The digital layer stays locked to the skeleton and the data:
-  **the hurtbox capsule doesn't stretch when the arm does; the active window doesn't move
-  because the animator held a pose longer**
-- **Concretely:** a stretchy grab where the arm extends two body-lengths is analog — the hitbox
-  is a capsule on a bone moving on a curve the designer owns. A hit-react that tumbles
-  differently at 30% and 150% is analog reacting to a digital number. A taunt cancellable on
-  frame twelve is digital, and the animation is built so frame twelve *reads* as ready
+### E-T5. "What's your read on where game state should live?"
 
-**Land this:** *"That's also where comedy lives — exaggerating the analog while the digital
-stays fair is why a cartoon punch can be both hilarious and tournament-legal."*
+**Strong answer contains:**
+- The project's answer, endorsed: **GameMode as single authority** — score, streak, alive
+  count. The spawner asks it for permission; the UI renders what it pushes; nothing else
+  stores state.
+- The one-sentence extension that shows range: in multiplayer that split becomes
+  GameMode (server-only authority) vs GameState/PlayerState (replicated view) — same
+  principle, different objects.
 
----
+### E-T6. "What's the worst bug you found this week, and why that one?"
 
-## F5. "How do you sit in a playtest debrief? What do you look for?"
+**Strong answer contains:**
+- The Game Animation Sample traversal bug, picked for its **failure asymmetry**:
+  `PerformTraversalAction` sets movement mode to Flying and disables collision against the
+  obstacle, but only the montage's `OnCompleted` pin restores either — **`OnInterrupted` is
+  wired to nothing.** Any interrupted traversal strands the character flying with collision
+  off.
+- The engineering lesson Dimitri will recognize: montage callbacks are a contract, and
+  cleanup that only lives on the happy path is a latent bug even when it "works." The fix is
+  routing both pins (or better, scoped cleanup that can't be skipped).
 
-**Beats:**
-- **Watch the players, not the build.** Where their eyes go; what they say out loud when
-  confused — *"what hit me?", "was I stunned?", "which one is mine?"* — and **where they laugh**,
-  because that tells you the comedy is reading
-- Note every moment **animation or VFX lied**: a hit that connected on a frame that didn't sell
-  it, a knockback that read as a stumble, a pose that disappeared into the ground
-- **Log with timestamps against the capture**, tagged by kind — rig, animation, VFX, camera,
-  look — and bring **proposals with a cost on each**: this one's a notify fix, that one's a rig
-  change touching four heroes, this one is design's call
-- Fixes that touch the pipeline **become validation rules** so you don't re-learn them
-- **Keep your mouth shut about what's fun.** That's the room's call; yours is whether they
-  could see it
+### E-T7. "How do you catch dead code and unreachable data in Blueprint projects?"
+
+**Strong answer contains:**
+- Three specimens from one project, each needing a different detector: **Sprint can never
+  engage** (both branches of `GetDesiredGait()`'s sprint check return the Run literal, so
+  SprintSpeeds 700/700/700 is unreachable data) · **crouch is an empty stub** (the input
+  event exists and is bound, exec wired to nothing, while CrouchSpeeds, a stance enum, and a
+  chooser column all wait for it) · **aim latches strafe on** (sets the flag on press, never
+  restores on release — asymmetric input state).
+- The point: none of these throw, log, or fail a test. They're found by reading reachability
+  and symmetry — which is what a TA's validation tooling should automate (ties to D-T8).
 
 ---
 
-## F6. "What have you shipped that made the game feel better, not look better?"
-
-🔴 **GAP — this one is yours and the binder leaves it blank.** It's Greg's closing question and
-the highest-value answer in the block.
-
-⭐ **Strongest candidate from your record: the Valorant runtime rig.** A runtime rig in UE4
-driving **recoil, lean, and most first-person actions**, written before Control Rig existed
-because the engine offered no equivalent — on a game where **weapon feel is the game**. That is
-feel, not look, in a competitive shooter. Tell it as: what players felt before, what you built,
-what they felt after.
-
-**[NEED, Te]: is that the story you want, and what's the before/after in concrete terms?**
-Alternatives if you'd rather: a tooling story (a frame-data or pose tool that let designers
-iterate hit reactions N times a day instead of once), or a pipeline story (retarget + additive
-giving every character a hit-react per direction without new animation).
-
-**Close with one sentence tying it to a fighter:** feel is timing plus honesty, and tech art
-owns the machinery for both.
 
 ---
 
-# Still open — fill while drilling
+# Still open — Block E
 
 | # | Question | Blocks |
 |---|---|---|
 | 1 | Horde / UnrealGameSync — administered, consumer, or neither? | E5 |
 | 2 | Did any validation tooling run in CI, or local/at-publish only? | E5, E1 |
 | 3 | A real console memory war story with a number | E6 |
-| 4 | Mutable · ML Deformer · IK Rig/Retargeter · Skeletal Editor · Nanite skeletal — which are actually held? | E6, and block D |
-| 5 | Have you built authoring tools for gameplay *timing*, or is that transfer from rigging? | F1, F3 |
-| 6 | The "feel not look" story — Valorant runtime rig, or something else? | F6 |
+| 4 | Mutable · ML Deformer · IK Rig/Retargeter · Skeletal Editor · Nanite skeletal — which are actually held? | E6, and sheet 4 |
 
-**Study before Sep 10:** the five replication items in E2 · Greg's GDC 2022 talk (F4) · UE 5.8
-Substrate Toon trade-offs and the stylization decision tree (E3).
+**Study before Sep 10:** the five replication items in E2 · UE 5.8 Substrate Toon trade-offs
+and the stylization decision tree (E3).
