@@ -1,93 +1,285 @@
 # Sheet 2 — Production / Leadership (Block B, Kris Muller)
 
-**Sep 9, 1:30–2:30 · session 2 of 6.** Kris Muller — EP, ex-Bungie Production Director,
-ex-Disney Imagineering R&D.
+**Sep 9, 1:30–2:30 · session 2 of 6.** Kris Muller, EP.
 
-**How to use this:** answer out loud before reading the beats, score 1–4 on: specific ·
-structured (answer first) · shaped to their studio · humble-confident · under 2 minutes.
+**Focus: how you lead people and work with the rest of the team.** Prepare to explain
+what someone experiences when they report to you, disagree with you, need help, or bring
+you bad news. Use production examples to show those behaviors.
 
-🔴 **The fact corrections in [sheet-1-origin-story.md](sheet-1-origin-story.md) bind this
-session too** — read them before this room.
+**How to rehearse:** answer out loud before reading the beats. Give your approach in one
+sentence, then a real situation: what the other person needed, what you said or did,
+what changed, and what you learned. Aim for under two minutes. Score for a specific
+example, clear actions, respect for others, and an honest outcome.
+
+⭐ **Tactic (Te, 2026-09-10): talk like your audience.** With producers, talk like a
+producer; with animators, talk like an animator. Kris is an EP, so in this room that means
+producer language: dependencies, commitments, what moves and what it costs.
+
+**The beats are prompts, not a record of things you have done.** Only the passages labeled
+**Your material** are established evidence. Where a story is missing, fill it from memory;
+do not turn a suggested approach into a past event. An observable change in someone's
+work or a working relationship is a valid result; do not invent a metric.
+
+🔴 The fact corrections in [sheet-1-origin-story.md](sheet-1-origin-story.md) apply here.
+Keep the three leadership experiences distinct:
+
+- **Riot:** five direct reports on the champion and skins teams; people grew into senior
+  and lead roles.
+- **Tencent Kaiju:** essentially the second hire; helped hire four directors and took
+  part in every engineering and art hire as the studio grew to approximately 25.
+- **Star Atlas:** four external vendor studios, zero internal reports.
+
+**Rehearse first:** management style → coaching → difficult feedback → cross-discipline
+conflict → delegation → a mistake of your own. Then practice the hiring, remote-team,
+vendor, and production-pressure questions. Roadmap, cost, and AI questions are backups.
+Question IDs stay stable so references from the other sheets still work.
 
 ---
-# BLOCK B — Production / Leadership (Kris Muller)
 
-*EP, teamLFG, she/her. Bungie Production Director 2021–2026, scope grew to Audio, Narrative and
-Cinematics — all rig- and pipeline-dependent. Before that ~9 years at Walt Disney Imagineering
-R&D, teams up to 40 across software, research, ME/EE, creative; vendor scoping and contract
-negotiation. Before that she was a working environment and lighting artist.*
+# People leadership and collaboration
 
-**Her own language:** *"translating ambitious, blue-sky creative visions into clear, actionable
-roadmaps"* · *"analyze asset costs, uncover seven-figure savings, and define when to leverage
-outsource or co-dev partners"* · *"clear communication rhythms, structured decision frameworks."*
+## B9. "How would you describe your management style? What is it like to report to you?"
 
-> **She is an org designer and a cost-of-content person who used to make the assets herself.**
-> She will not be impressed by craft and she will not be fooled by process vocabulary.
+**Lead with your philosophy (Te, 2026-09-10):**
+- **Fair, even-handed, predictable.** People on the team can anticipate how leadership
+  will respond.
+- **A manager's job is to facilitate the team's goals.** You blend your style to what the
+  team needs to get there.
 
-**Landmines:** vague process answers · sounding allergic to structure (*"I just build cool
-tools"*) · overpromising AI savings without measurement.
+**Beats:**
+- Explain what you make clear: the goal, the quality expected, the decisions the person
+  can make, and when you need to hear about a problem.
+- Describe how you learn what each person needs. A newer TA may need a worked example;
+  an experienced TA may need context, room to decide, and someone to remove a blocker.
+- Explain how people get help and how you stay involved without checking every step.
+  Give the actual practice you use, rather than just calling yourself collaborative.
+- Include accountability: being approachable also means addressing a missed commitment
+  or poor work clearly and following up.
+- Finish with one example of how your approach affected a person or the team.
 
-**Bring to this session:** the one-page 90-day plan (printed) and the staffing model.
+**Your material:** [Riot leadership](../../source-profile/experience_06.md), five direct
+reports and development into senior and lead roles. The Discord virtual office in B6 is
+evidence of accessibility, but its employer is not recorded.
 
-## B1. "You're the only tech artist. Give me your first 90 days."
+**Follow-ups:** "What would your reports say you should improve?" · "How does your
+approach change for a junior versus someone more experienced than you in a specialty?"
 
-⭐ **The question she came for. It should be the most rehearsed answer in the loop.**
+**Story to supply:** one person's needs, how you adapted, and what they would say you did.
 
-**Beats — three phases, each with an output:**
-- **Weeks 1–2, audit and contract.** Play the build, sit in playtests, read one character from
-  Maya to Unreal end to end: how many rigs exist, how they were built, how they get in, what
-  breaks. Write the rig/animation contract with the animation lead and gameplay engineering —
-  skeleton policy, naming, sockets, LOD counts, bone budgets, who owns AnimBPs and notifies —
-  and get it signed off. **Output: a one-page state-of-the-pipeline memo with the top five
-  risks, and a roadmap draft for her.**
-- **Weeks 3–6, the template rig and the boring path.** A modular rig template for the primary
-  archetype, built by tool, with guides so a new character is hours not days. A publish step
-  with validation that refuses to export junk. A zero-manual-steps import into Unreal.
-  **Output: one existing hero rebuilt on the template and a second built fresh, both playable.**
-- **Weeks 7–12, the look-dev kit and the outsourcing kit.** With Shiek and the graphics
-  engineer if hired: master materials, light rig, review map at the game camera and target
-  resolution, written style guide. In parallel the vendor kit. **Output: a staffing plan — who
-  he hires second and when.**
-- **Definition of done for the quarter:** *"a new character goes from concept sign-off to
-  running in the game in two weeks, with no hand-fixing in between."*
+## B10. "Tell me about someone you helped grow. What did you actually do?"
 
-**Your material:** Tencent — stood up a brand-new studio's technical art practice from zero,
-~25 people, no existing standards or pipeline · Star Atlas — DCC and Unreal tooling from zero
-for a fully remote team · Riot — the initial LoL rigging and animation Maya toolset, **Darius,
-champion #87, was the first champion built in it and every champion since has shipped through
-it.**
+**Beats:**
+- Pick one person; describe their starting point and what they wanted to get better at.
+  Names are optional.
+- Identify the specific next step: technical judgment, communication, independence,
+  helping others, or taking a larger piece of work through to completion.
+- Explain the opportunity you gave them, the feedback you provided, and how your
+  involvement changed as they became more capable.
+- Show the person's contribution to their own growth. Be precise about your part in a
+  promotion or expanded responsibility.
+- End with what they could do afterward that they could not do before.
 
-**Land this:** *"The first thing I build is never a tool. It's the contract."*
+**Your material:** Riot's senior/lead growth outcomes; the
+[Cogswell mentorship](../../source-profile/experience_09_earlier.md) is another option.
+The record does not yet contain an individual coaching story or the steps you took.
 
-## B2. "Roadmap through alpha, beta and ship. What do you cut first?"
+**Follow-ups:** "What if they want a promotion before they are ready?" · "How do you
+make time for their development when delivery is under pressure?"
 
-**Beats — milestones as capabilities, not a tools wish-list:**
-- **Alpha: the character factory works.** Template rigs per archetype, validated publish,
-  automatic import, a shared animation set for the hub via retargeting, frame-data authoring
-  that survives a skin swap, a nightly perf baseline on a fixed test map.
-- **Beta: the look is locked and cheap.** Look-dev kit adopted by every asset, style validation
-  in the pipeline, outlines and post finalized, hub customization pipeline, console at target
-  frame rate with headroom, vendors delivering skins on the kit.
-- **Ship: a live cadence.** Skin production is a checklist, not a project. Validation catches
-  regressions before submit. Rig and animation versioning lets a hero change without
-  re-animating.
-- **The cut order, said as an order:** bespoke cinematic rigging first (Sequencer with game rigs
-  is fine early), then facial complexity beyond what the camera sees, then procedural
-  environment tooling, then any engine-level rendering work not proven necessary at 60.
-- **What never gets cut: validation, and the perf capture.**
+## B11. "Someone on your team is struggling or repeatedly missing expectations. How do you handle it?"
 
-**Your material:** Star Atlas — set quality and performance benchmarks for an entire art
-pipeline · Riot — the live champion and skins cadence, which is what "ship" means here.
+**Beats:**
+- Speak privately and early. Describe a specific missed expectation and its effect,
+  then ask for their account before deciding what the problem is.
+- Separate unclear direction, workload, dependencies, and missing skills from a pattern
+  of not following through. Include whether your own instructions contributed.
+- Agree on what needs to change, what support you will provide, and when you will review
+  it together. Make the expectation concrete enough that both of you can assess it.
+- Follow up directly. If progress is not sufficient, explain that clearly and use the
+  studio's management process with the appropriate manager or people partner.
+- Explain how you protect teammates from repeatedly absorbing the unfinished work.
 
-**Land this:** *"I'd rather cut a feature than cut the thing that tells us the feature broke
-something."*
+**Follow-ups:** "Give me the opening sentence of that conversation." · "What if they
+disagree with your feedback?" · "What if they are excellent technically but dismissive
+of other people?" For the last one, address the behavior and its impact explicitly.
+
+**Story to supply:** a real difficult-feedback conversation, what you said, what they
+said, and the outcome. No underperformance or dismissal case is established in the
+profile; if you lack that example, say so and describe your approach as hypothetical.
+
+## B12. "How do you work with art, animation, design, engineering, and production when their priorities conflict?"
+
+**Beats:**
+- Start with the people and the shared problem. Ask each discipline what it needs to
+  achieve and what constraint it is working under before proposing a solution.
+- Describe how you make the issue understandable to everyone: look at the same asset,
+  play the same moment, or walk through the broken workflow together.
+- Respect their judgment. Ask the animator about control and performance, design about
+  intent and feel, engineering about integration and runtime constraints, and production
+  about dependencies and commitments. Bring your technical-art recommendation too.
+- **Talk like the discipline you are talking to** (Te, 2026-09-10): like a producer with
+  producers, like an animator with animators. The same constraint lands differently in
+  each language.
+- If two colleagues are in conflict, give both room to explain their concerns and keep
+  the discussion on the work. Distinguish a technical disagreement from disrespectful
+  behavior; the latter needs direct attention.
+- Agree on the decision with the responsible lead, explain the tradeoff to affected
+  teammates, and check afterward whether the solution worked for them.
+
+**Your material:** [Tencent's monster-pathfinding collaboration with engineering](../../source-profile/experience_03.md);
+[Riot's roughly 3.5–4 day playable-character loop](../../source-profile/experience_06.md)
+across modeling, rigging, animation, design, and art direction. Your
+[animator-first practice](../../source-profile/02_core_capabilities.md) is also concrete:
+animate with your rigs, find the pain points, and respect the animator's creative decisions.
+These are collaboration examples; neither is documented as a conflict story.
+
+**Follow-ups:** "Tell me about a time another discipline changed your mind." · "How do
+you handle someone bypassing you and assigning work directly to your team?" · "How do
+you explain a technical constraint to a producer without burying them in detail?"
+
+**Story to supply:** one specific disagreement, the other person's valid concern, and
+what you changed. Use B8 for committing after a decision goes against your recommendation.
+
+## B13. "How do you delegate when you could do the work faster yourself?"
+
+**Beats:**
+- Choose work with a clear outcome and enough room for the person to make decisions.
+  Consider both delivery risk and what they are ready to learn.
+- Agree on the result, constraints, dependencies, review points, and when to ask for
+  help. Explain why the work matters.
+- Let them choose the implementation within those boundaries. Review against the
+  agreed goal; distinguish a different approach from an actual problem.
+- If work goes off track, talk through it and adjust support before taking it back.
+  If a deadline requires intervention, explain why and give them a path back into the work.
+- As a lead who also builds tools, explain how you keep your own implementation work
+  from making everyone wait for answers, reviews, or decisions.
+
+**Your material:** Riot's five reports and mentorship outcomes establish the management
+scope. Valorant's sole-rigger role and Star Atlas's vendor work are different arrangements;
+do not present either as a direct-report delegation example.
+
+**Follow-ups:** "What decisions would you expect a senior TA to make without you?" ·
+"Tell me about work you handed over that came back different from how you would do it."
+
+**Story to supply:** a task you delegated, the decisions the other person made, and how
+you handled review. The details are not yet recorded.
+
+## B14. "Tell me about a leadership mistake, or feedback that changed how you work."
+
+**Beats:**
+- Choose an actual management or collaboration mistake: an unclear expectation, a
+  conversation delayed too long, taking work back, or not listening. These are prompts
+  to search your memory, not suggested claims.
+- State your part plainly and describe who it affected. Give the other person's
+  perspective fairly.
+- Explain what you said when you recognized the problem and what you did to repair it.
+- Name the behavior you changed, then a later example showing that change lasted.
+- Acknowledge anything you could not repair. The outcome does not have to be a success.
+
+**Follow-ups:** "How do you make it safe for a report to challenge you?" · "When did
+you last apologize to a teammate?" · "What are you still working on as a manager?"
+
+**Story to supply:** no specific leadership-failure or feedback episode is established
+in the profile. A difficult project outcome by itself does not answer this question.
+Keep this distinct from B8: here the focus is your behavior and what you changed.
+
+
+## B8. "Tell me about building a team. How do you work with a leadership decision you disagree with?"
+
+**Building a team — treat this as its own answer:**
+- Start with the people the studio needed and how you worked with the other leaders to
+  assess candidates. Explain what you looked for in collaboration as well as craft.
+- Describe your actual contribution to hiring and to the studio's values. Give one
+  example of how a value affected a hiring or working decision, if you have one.
+- Explain how you would help a new hire build relationships, understand expectations,
+  and get useful work through the pipeline. Present this as your approach unless you
+  can attach it to a real onboarding example.
+- End with what you would repeat and what you would change.
+
+**Your material:** Tencent Kaiju, essentially the second hire; helped hire four directors
+(art, technical, environment art, character art); sat in on every engineering and art
+hire; co-authored the studio's values with the Art and Technical Directors. The studio
+grew to approximately 25. You brought in former colleagues, including some ex-Bungie.
+Riot is the separate direct-report development example: five reports, people advancing
+into senior and lead roles.
+
+**Follow-ups:** "What do you look for beyond technical ability?" · "How do you assess
+someone you have not worked with before?" · "What did you get wrong in building the team?"
+
+**Disagreeing with leadership — a separate story, also used in C4:**
+- Explain the decision, why you disagreed, and the other leader's reasoning fairly.
+- Describe how you raised your concern and made your recommendation.
+- Explain what you did after the decision, including how you communicated it to your
+  team and supported the agreed work.
+- If new evidence justified revisiting it, explain how you brought that back without
+  continually reopening the same argument.
+
+**Story to supply:** the specific hiring lesson and the real disagreement case remain
+open. The older draft's prototype, director decision, and subsequent commitment were
+an answer outline, not a verified event. Do not rehearse them as something that happened.
+
+⛔ Do not say "I grew the function to N people." Studio size, direct reports, and vendor
+studios are different facts.
+
+
+---
+
+## B6. "How do you run a remote or hybrid discipline day to day?"
+
+**Lead with your actual practice — Discord virtual office (confirmed by Te):**
+- Helped establish a team Discord server with a dedicated voice channel for each person's
+  "cube." Being in your channel meant you were in your virtual office and working.
+- An open-door policy let teammates hop in to ask questions, look at work together, or
+  share a screen. This was an ongoing working practice, not scheduled office hours.
+- Te considers it the best remote collaboration tool he has used. No measured productivity
+  increase is claimed; the concrete value was easy access to colleagues and their work.
+
+**Say it:** *"One thing I'm proud of helping establish was a Discord server that worked
+like a virtual office. Everyone had their own voice channel, their cube. If you were in
+your cube, you were in the office and working. We had an open-door policy, so someone could
+hop in, ask a question, show their work, or share a screen. It brought back that ability
+to walk over to someone's desk. It's probably the best remote collaboration setup I've
+used."*
+
+**People-leadership follow-ups:**
+- "How do you notice someone is stuck or withdrawing when you cannot see them?"
+- "How do quieter teammates or people in other time zones get heard?"
+- "How do you protect focused work when you have an open-door setup?"
+- "How do you handle a sensitive feedback conversation remotely?"
+
+Discuss private check-ins, agreed availability, ways to raise concerns in writing, and
+following up after difficult conversations as approaches. The Discord example proves
+accessibility; channel presence alone does not show workload, wellbeing, or performance.
+
+**Supporting practices to discuss as proposals, not an established past cadence:**
+- **Written:** a pipeline doc that is the source of truth, changelogs for every tool release, a
+  decision log so other time zones do not re-litigate. Tools ship through code review.
+- **Visible:** a board of what tech art is doing and why, and a known-issues page the whole
+  studio can read.
+
+**Your material:** fully remote at Star Atlas and Series, hybrid at Riot and Tencent. Cross-org
+standards work with Tencent HQ was remote coordination across a language and time-zone gap. The
+JD's "clear technical documentation, simplify complex topics" maps to his **how-to walkthrough
+videos for his own tools.**
+
+**Resolved:** the Discord virtual office is the concrete example. Employer and exact hours
+were not specified; do not assign it to Star Atlas or Series or invent a meeting cadence.
+
+---
 
 ## B3. "Internal vs external: what goes to vendors, when, and how do you keep quality?"
 
 ⭐ **Her Bungie job included co-dev strategy and seven-figure asset-cost analysis. This is her
 home turf, and it is also the JD's "overseeing external Tech Art work."**
 
-**Beats:**
+**People-management follow-ups first:**
+- "A vendor lead disagrees with your feedback. How do you resolve it?"
+- "How do you keep internal direction changes from being blamed on the vendor team?"
+- "What do you do when delivery slips?" Explain how you discuss the cause with their
+  lead and production, agree on a recovery plan, and follow up. This is an approach to
+  discuss; use a real incident before presenting it as past practice.
+
+**Production beats if asked for the operating model:**
 - **What goes out:** well-specified repeatable work — skin variants on an existing rig, LOD
   generation and cleanup, texture and material conformance, retargeted hub-animation cleanup,
   environment modules once the kit exists.
@@ -113,19 +305,40 @@ Riot, where the skins machine worked because the base meshes and rules were rock
 *"it was more about setting standards than speed."* Consistency across distributed vendors is
 the claim, and it is the harder one.
 
-🔴 **[NEED — Te]: a vendor number.** Throughput or rejection rate, before and after the kit. The
-binder asks for one and the record holds none. Kris is the one person in the loop who will
-notice its absence.
+**Delivery context — clarified by Te, 2026-09-05:** two main vendors carried most of the
+production work within the four-studio setup. Vehicles, environments, and characters had
+different turnaround times. Te felt delivery was slower than it should have been, and
+substantial iteration from internal leadership complicated the schedule. There is no
+defensible before/after throughput or rejection-rate number to claim here.
+
+**Say it neutrally:** *"Two main vendors handled most of the production work. Turnaround
+varied by asset type, and there was substantial iteration from our internal leadership,
+so delivery time alone wouldn't tell you how well a vendor was performing. My tooling
+work focused on a consistent technical quality bar across the studios."*
+
+**Lesson to discuss, not a claimed past intervention:** distinguish technical corrections
+from changes in creative direction when assessing vendor performance. If asked for a
+measured improvement, be clear that you do not have a reliable before/after figure.
+
+---
 
 ## B4. "A director wants a brand-new rig feature two weeks before a playtest. Walk me through it."
 
-**Beats:**
+**Lead with the conversation:** explain how you understand the director's need, involve
+the people doing the work, and make the effect on existing commitments visible to
+production. Discuss options together before promising a date. Your team should hear
+the reason for a priority change and which work can move.
+
+**Follow-ups:** "What if the director insists?" · "What if your team has already said
+the workload is too much?" · "How do you deliver bad news without blaming the team?"
+
+**Production beats, after the people and decision:**
 - **First, ask what the playtest needs to learn.** The feature is usually a proxy for a
   question. If the question is *"does this stretchy grab read?"*, he does not need the shipping
   rig feature, he needs a version good enough to test the read.
 - **Then three options with costs, in the open, with the director and producer in the same
   thread:** cheap (prototype on a duplicate rig, animation-side only, not merged into the main
-  skeleton, two days) · medium (the feature on the template with validation, which risks every
+  skeleton, with an estimate agreed with the people doing it) · medium (the feature on the template with validation, which risks every
   character using it) · not-for-this-playtest, with a date. Recommend the cheap one.
 - **Protect the build:** the prototype goes behind a branch or a data toggle; the validated
   pipeline does not move two weeks before a test.
@@ -139,137 +352,136 @@ so a run and an attack were in game in **roughly 3.5–4 days**. Gray-model on p
 the art director could *play* the character while the real asset work continued in parallel.
 That is this exact instinct, already institutionalized once.
 
-🔴 **[NEED — Te]: a real instance of the two-weeks-out ask.** The cadence proves the philosophy;
-a specific "a director asked, I offered three options, here is what we did" proves the judgment.
+**Concrete prototype approach — proposed by Te, 2026-09-05:** if the request needs a new
+character skeleton, use Unreal Dataflow's mesh-derived skeleton generation for a first
+pass, then custom scripts to establish naming and the conventions the modular rigging
+system expects. Check hierarchy, joint orientation, module mapping, and deformation
+before treating it as connected. Naming alone does not guarantee compatibility.
+
+**Say it:** *"First I'd establish what we need to learn in the playtest. If we need a new
+skeleton, I'd use Unreal's Dataflow tools to generate a starting point from the mesh,
+then use custom scripts to put it into the conventions my modular rigging system expects.
+I'd check the joints and deformation, build the controls needed for the test, and get it
+in front of design. I'd time-box that prototype and keep it separate from the production
+rig. If the ask is just a feature on an existing character, I'd extend that rig instead."*
+
+**Technical reference:** Epic's [Dataflow node reference](https://dev.epicgames.com/documentation/unreal-engine/node-reference/Dataflow?lang=en-US)
+documents `MeshMedialSkeletonSampling`, `MedialToAnimSkeleton`, and
+`SkinMeshViaMedialSkeleton` for mesh-derived skeleton generation and skinning. This is a
+starting skeleton and skinning workflow, not automatic completion of an animator-ready
+control rig. Confirm availability in the project's engine version; use the existing
+template workflow if adopting the feature would put the playtest at risk.
+
+**Past example still optional to add:** this is what Te would do, not a claim that he
+already delivered this Dataflow workflow under a two-week deadline. The Riot cadence
+above remains the confirmed production example.
+
+---
+
+# Production follow-ups
+
+Use these when the conversation turns to delivery planning. Start with who you would
+work with and how you would agree on priorities; give the technical detail when asked.
+
+## B1. "You're the only tech artist. Give me your first 90 days."
+
+**Beats:**
+- **Listen and establish priorities:** meet the discipline leads and the people using
+  the tools, play the build, and follow a character from Maya into Unreal. Learn what
+  already works and where people lose time. Agree on the first priorities with production.
+- **Deliver a useful first improvement:** choose a real bottleneck with animation and
+  engineering, build or improve the workflow, and test it with the people who use it.
+  A template rig and validated publish/import path are candidates, not commitments
+  made before seeing the project.
+- **Make the next decisions together:** review results, remaining risks, vendor needs,
+  and whether the next capacity gap calls for a hire. Share a roadmap that the team
+  has helped shape.
+
+**Your material:** Tencent's new-studio setup; Star Atlas's DCC/Unreal tooling; Riot's
+rigging and animation toolset, beginning with Darius, champion #87.
+
+**Boundary:** do not promise a two-week character turnaround or a zero-manual-step
+pipeline before measuring their starting point and agreeing on scope.
+
+## B2. "Roadmap through alpha, beta and ship. What do you cut first?"
+
+**Beats:**
+- Agree with the leads on what each milestone needs to prove and which work enables it.
+- Make capacity and dependencies visible, including support and review work.
+- Bring a recommendation on scope: what can simplify or wait, what it costs to defer,
+  and who is affected. Ask the people doing the work to challenge the estimate.
+- Explain changed priorities to the team and update commitments with production.
+  Protect checks that catch broken content and performance regressions.
+
+**Your material:** Star Atlas quality/performance standards; Riot champion and skins
+production. A detailed milestone plan for teamLFG is a proposal, not a past achievement.
 
 ## B5. "How do you estimate the cost of a character? How would you reduce it by 30%?"
 
 **Beats:**
-- **The model:** discipline-days by stage — concept, model, rig, animation set, VFX, audio,
-  skins — with **the animation set as the dominant term in a fighter**, because every hero has
-  a bespoke move list. Rigging and integration are where tech art either saves or wastes
-  everyone else's time.
-- **The 30% comes from removing waste, not from artists working faster:** template rig built by
-  tool (rig build days → hours, and re-rigging after a model change stops being a project) ·
-  base-mesh and shared-skeleton policy (skins and hub animation reuse instead of re-author) ·
-  validation at publish (the three-day-late broken-export loop disappears) · frame-data
-  authoring tools (designers tune windows without re-exporting animation) · automated LODs,
-  physics assets and import (zero manual integration steps).
-- **Then measure it:** pick two heroes, track days per stage before and after, report the delta
-  to her. She will hear that as the answer.
+- Build the estimate with the disciplines doing the work: effort by stage, dependencies,
+  iteration, and integration. Separate time waiting for decisions from asset work.
+- Ask where reuse, better tools, or clearer direction could remove repeated effort.
+  Make the cost of changing scope visible alongside the proposed savings.
+- Test an improvement on comparable work and measure time and corrections. A 30%
+  reduction is a target to evaluate, not a promise to extract from the team.
 
-**Your material:** the 3.5–4 day playable-character cadence from Riot is a real, defensible
-number for the cheap end of the curve. Riot's own published figure for a full champion rework
-(~9 months, 15–20 people) is **public data, usable as public data** — never as his own.
+**Your material:** Riot's roughly 3.5–4 day loop got a gray-model character with a run
+and attack playable. It is a prototype cadence, not a finished-character cost.
 
-🔴 **[NEED — Te]: one measured before/after of your own.** Rig rebuild time or skin throughput
-before and after tooling. This is open question #3 in the master list and it appears in three
-different blocks.
-
-## B6. "How do you run a remote or hybrid discipline day to day?"
-
-**Beats:**
-- **Async by default, a few fixed live moments, everything written down.**
-- **Rhythms:** a weekly 30-minute tech-art sync with animation, design and engineering leads,
-  agenda and recorded decisions · twice-weekly open office hours where anyone brings a broken
-  thing · dailies with the AD for look work, because look decisions need a shared screen.
-- **Written:** a pipeline doc that is the source of truth, changelogs for every tool release, a
-  decision log so other time zones do not re-litigate. Tools ship through code review.
-- **Visible:** a board of what tech art is doing and why, and a known-issues page the whole
-  studio can read. *"The worst thing a remote tech-art team can be is invisible; the second
-  worst is a black box that's always almost done."*
-
-**Your material:** fully remote at Star Atlas and Series, hybrid at Riot and Tencent. Cross-org
-standards work with Tencent HQ was remote coordination across a language and time-zone gap. The
-JD's "clear technical documentation, simplify complex topics" maps to his **how-to walkthrough
-videos for his own tools.**
-
-🔴 **[NEED — Te]: one concrete rhythm you're proud of**, with its name and cadence.
+**Still needed:** a measured rig-rebuild or skin-throughput before/after of your own.
+Star Atlas's vendor example supports consistent standards, not a measured speed gain.
 
 ## B7. "Where would you use AI, and how would you measure whether it helped?"
 
-⚠️ **Read the room by room.** Kris lists AI/ML in her own Imagineering breadth and will
-understand a grounded, measured answer. **Shiek and M.E., two hours later, are the opposite** —
-see [sheet-3-product-alignment.md](sheet-3-product-alignment.md). Same principle both times,
-different weight. **Never lead with AI in any session.**
-
 **Beats:**
-- **The principle in one line: in the boring middle, never in the drawing.**
-- **Concretely:** mocap cleanup and retarget QA, batch generation of texture and material
-  variants from artist-made sources, search over the studio's own asset library, first-draft
-  documentation, code assistants for tools development.
-- **Where he would not:** concept, models, animation performance, or anything that becomes a
-  shipped player-facing asset without an artist authoring it and a disclosure policy.
-- **Measuring, which is the half she cares about:** time studies. Pick a task, measure
-  artist-hours with and without over a sprint, count the corrections, report both. *"If the tool
-  saves an hour and costs forty minutes of fixing, it's not a win, and I'll say so."*
-- **Policy:** follow Sony's guidance and the team's comfort, track provenance, and know that
-  Steam requires disclosure of shipped AI-generated content.
-- **Close by putting it in its place:** *"Artists are the authors. The reason to hire me is
-  rigs, pipelines and the look, not AI."*
+- Start with the team's actual problem and listen to the people who would use the tool.
+  Discuss concerns and follow the studio's current policy before proposing a trial.
+- Pick a bounded workflow; compare time spent and correction work, then review the
+  result with the team. Drop it if the benefit does not justify the cost.
+- Explain the human review and responsibility for the result. Keep the answer grounded
+  in what you built and learned at Series.
 
-**Your material:** Series Entertainment — the prompt-driven Avatar Creator that cut avatar
-creation **from over a week to roughly five minutes**, running in Maya, Blender and the browser;
-AI production pipelines for narrative, art, character and marketing teams; comparative
-evaluation across Stable Diffusion, Flux, Gemini image and three separate mesh-generation
-models. The honest lesson he actually holds: which parts of ML give artists time back and which
-do not.
+**Your material:** Series Entertainment's Avatar Creator cut creation from over a week
+to roughly five minutes across Maya, Blender, and the browser; production AI workflows
+also served narrative, art, character, and marketing teams.
 
-⛔ **Never say**, here or anywhere: that Claude generated a base GAS blueprint in his personal
-work. Recorded in `source-profile/` as permanently off-limits.
-
-## B8. "Tell me about a time you built or reorganized a team. And a time you shipped something you disagreed with."
-
-**Beats — building:**
-- ⭐ **Tencent Kaiju is the story.** Essentially the **second hire** at Tencent's new Seattle
-  studio under TiMi. **Helped hire four directors** — art, technical, environment art, character
-  art. **Sat in on every hire in the studio, engineering and art alike.** Co-authored the
-  studio's values with the Art and Technical Directors. Owned the whole tech-art initiative, the
-  art pipeline and performance from day one. The studio grew to ~25. **He brought in people he
-  had worked with before, some of them ex-Bungie** — worth saying in this room.
-- **The sequence he would repeat:** write the pipeline first so hires arrive into a system; hire
-  a generalist rigger second because rigs are the bottleneck; a shader/VFX-leaning TA third once
-  the look is defined.
-- **Riot is the direct-report story:** 5 direct reports on the champion and skins teams, grown
-  into senior and lead roles.
-
-⛔ **Never say "I grew the function to N people."** It is the binder's line and it is not true.
-
-🔴 **[NEED — Te]: the honest what-I'd-do-differently.** Hiring a specialist too early?
-Under-investing in documentation? The answer is weaker without one, and Kris is listening for it.
-
-**Beats — disagreeing:**
-- Made the case with a prototype and a cost · the director chose the other path for reasons that
-  were legitimately theirs · **he committed** — built their version as well as he would have
-  built his, and told his team why · *"Strong ideas, loosely held."*
-- **The self-aware close:** what he watches for in himself is arguing past the decision; what he
-  watches for in a team is people who sandbag what they did not vote for.
-
-🔴 **[NEED — Te]: the real disagreement case.** A rig feature, a pipeline shortcut, or a look
-decision. **The story must end in commitment, not vindication.** This is the same gap as C4.
+**Boundary:** do not assume teamLFG wants the same approach or savings. This is a follow-up
+topic; your opening in this session is people leadership. The source-profile restriction
+on discussing Claude-generated GAS Blueprint work still applies.
 
 ## Ask her (Kris)
 
-1. What does the production rhythm look like today — sprints, milestones, playtest cadence —
-   and where does tech art most often become the critical path?
-2. What is the co-dev strategy for art, and what has worked or hurt so far?
-3. What would make you say in six months that hiring this role was clearly right?
+Choose two or three you actually want answered:
+
+1. How do the discipline leads work through disagreements here, and where would you
+   want this lead to make a decision versus bring the group together?
+2. What does the team need most from this person as a colleague and a lead in the first
+   few months?
+3. How do you see the balance between hands-on work, mentoring, and direct management
+   changing as the team grows?
+4. How do you and the leads handle a milestone that no longer fits the team's capacity?
+5. What is working well in the team's collaboration that you want the next hire to preserve?
 
 ---
 
+# Stories to fill before rehearsing
 
----
+Keep each to a few notes: situation · other person's perspective · your action or words ·
+outcome · what changed in your approach. One real story can answer several questions.
 
-# Still open — Block B
-
-| # | Question | Where it bites |
+| Story | What is established / what is missing | Questions |
 |---|---|---|
-| 5 | A vendor throughput or rejection number, before and after a kit | B3 |
-| 6 | A real "director asked two weeks out" instance | B4 |
-| 7 | One measured rig-rebuild or skin-throughput before/after | B5, and B2 |
-| 8 | One concrete remote rhythm, named | B6 |
-| 9 | The team-building lesson he would do differently | B8 |
-| 10 | The disagreement story that ends in commitment | B8, C4 |
+| A report you helped grow | Riot's five reports and senior/lead outcomes are established; choose one person's development and your specific actions | B9, B10, B13 |
+| Difficult feedback | Need the actual conversation, the support you gave, and what happened afterward | B11 |
+| Cross-discipline disagreement | Collaboration at Tencent and Riot is established; need a specific disagreement and the other person's reasoning | B12, B4, B8; also C4 |
+| Leadership mistake or feedback you received | Need your part, the impact on someone else, and a change you made | B14 |
+| Hiring lesson | Tencent founding-team hiring is established; need a specific choice and what you would do differently | B8 |
+| Delegation | Need a task, agreed expectations, how you reviewed it, and what the other person decided | B13 |
+| Vendor challenge | Four studios, two main production vendors, and internal iteration are established; an individual incident is optional, no throughput gain claimed | B3 |
+| Remote collaboration | Discord virtual office is established; employer and exact hours are unspecified | B6 |
+| Late production request | Riot prototype cadence is established; Dataflow is a proposed approach, not a past deadline story | B4 |
+| Measured production improvement | Need your own rig-rebuild or skin-throughput before/after | B5, B2 |
 
-**Deliverable this session depends on:** the printed one-page 90-day plan and staffing model
-for Kris.
+**Optional supporting material:** the one-page 90-day plan and staffing model if useful
+for the planning questions. The leadership answers should stand on concrete experience.

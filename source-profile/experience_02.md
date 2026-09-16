@@ -73,6 +73,15 @@ gap to hide.
 **[NEED — still open, low priority:]**
 - Total artist count across the four vendor studios (studio count alone is usable).
 
+### Delivery context (Te clarification, 2026-09-05)
+
+Two main vendors carried most of the production work within the four-studio vendor
+setup. Delivery time varied across vehicles, environments, and characters. Te felt
+production was slower than it should have been, with substantial iteration from
+internal leadership complicating delivery. This is qualitative context, not a measured
+vendor throughput or rejection-rate result. Do not attribute delays solely to vendors
+or invent a before/after improvement from the tooling.
+
 ## Technical Scope
 
 • Unreal Engine 5, PCG procedural generation

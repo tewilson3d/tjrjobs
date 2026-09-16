@@ -175,6 +175,7 @@ Do this before every interview. Save output to the application folder as `prep.m
 
 | Company | Role | Round | Date | Interviewer(s) | Format | Outcome | Notes |
 |---|---|---|---|---|---|---|---|
+| Sparx* (Virtuos) | Technical Art, management-forward; exact title TBC | GM conversation (round number TBC) | 2026-09-17, inferred from ?tomorrow? on Sep 16 | Camille Thomas, General Manager | Time, timezone, duration, format TBC | Scheduled; prep started | [Prep and mock opening](interviews/2026-08-25-sparx-technical-art-director-vietnam/prep.md). HR call already completed. |
 | teamLFG (PlayStation Studios) | Tech Art Lead | 1 — hiring manager + rigging lead | 2026-08-11 | Shiek Wang, Javier Burgos | Video, 60–90 min | ✅ **Advanced** | 🔴 Debrief never logged — [NEED — Te], even 5 lines. Prep: packet cheat sheets + [mock-interview.md](interviews/2026-08-11-teamlfg-tech-art-lead/mock-interview.md) |
 | teamLFG (PlayStation Studios) | Tech Art Lead | **2 — FINAL LOOP, 6 sessions over 2 days** | **2026-09-09 + 09-10** | Day 1: origin host (Russell or Allen TBC), Kris Muller, M.E. Chung + Shiek Wang. Day 2: Javier Burgos + Anthony Partridge, Dimitri Sid, Greg Peng | MS Teams; Day 1 opens with **Te presenting 15–18 min** | ⏳ upcoming | **Loop Binder from Felipe's agent** (59pp) + digest: [round-2-panel.md](interviews/2026-08-11-teamlfg-tech-art-lead/round-2-panel.md). 🔴 6 binder-vs-SSOT conflicts to resolve before rehearsing. Mocks with Felipe Aug 31 / Sep 4 / 7 / 8 |
 

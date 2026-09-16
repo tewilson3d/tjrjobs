@@ -1,11 +1,13 @@
 # Notes — Sparx* (A Virtuos Studio), Technical Art — management-forward (Vietnam)
 
-**Status:** ✅ **`ready-to-send` — EXPORTED 2026-08-25 on Te's call** (`Te Wilson - Resume - Sparx.docx/.pdf`, 2pp, content verified 0 invented / 0 dropped). **Resume-only by design** (inbound HR conversation, letter deliberately absent, Te approved at export). ⛔ NOT SENT. INBOUND LEAD, first HR call already done.
+**Status:** **LIVE INTERVIEW, prep started 2026-09-16.** Te reports a meeting tomorrow with **Camille Thomas, General Manager**. Recorded as **2026-09-17**, inferred from that wording; time, timezone, duration, and format unconfirmed. [Interview prep](prep.md).
+
+**Packet history:** Resume exported 2026-08-25 (resume-only by design, 2 pages). Whether that version was sent is not confirmed. Moved from applications/ to interviews/ on 2026-09-16; exported files preserved.
 Resume built on Te's direction from that call; **no formal JD exists.**
 **Company:** Sparx*, Virtuos Group member since 2011; **550+ staff in Ho Chi Minh City**,
 established 1995; 24+ studios in the Virtuos network
 **Source:** Recruiter contacted Te through LinkedIn; first HR call completed
-**Tracker:** row 48
+**Tracker:** 03-jobs-guide.md, ACTIVE INTERVIEW (formerly row 48)
 
 ## Why this lead is different from everything else in the pipeline
 
@@ -37,7 +39,7 @@ studio-founding (Kaiju, second hire) to shipped titles.
 - **Comp discussed?** Vietnam is a different market (like the Thailand and LRZ precedents,
   the US floor may not map) — but Virtuos leadership seats may be priced differently, and
   they approached him. Surface comp expectations early in the next call
-- **HR contact name / next step** (second call? hiring manager? portfolio?)
+- **HR contact name:** unconfirmed. **Next step:** GM conversation with Camille Thomas, recorded for September 17; calendar details unconfirmed.
 - **Timeline** they're working against
 
 ## No cover letter, deliberately
@@ -53,13 +55,13 @@ A Black Shamrock (Virtuos) AI Technical Animator packet existed 2026-07-31 (sinc
 from the active set). If that application went anywhere, Virtuos may have him in their ATS
 already — worth remembering if their recruiting systems connect.
 
-## Before sending
+## Historical export checklist (August 25)
 
 - [ ] Confirm the open facts above from the HR call / next call
 - [x] ~~Export gate, then export~~ ✅ **EXPORTED 2026-08-25 on Te's call** (resume-only, deliberate; 2pp, content-verified)
 - [ ] Te reviews the PDF page break before attaching
 
-## After sending
+## Process follow-up
 
 - [ ] Tracker row 48 → update **only on Te's word**
 - [ ] Log what HR says about title, location, comp

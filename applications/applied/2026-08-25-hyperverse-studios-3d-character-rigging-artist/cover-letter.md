@@ -1,6 +1,5 @@
-# Cover Letter: Hyperverse Studios, 3D Character & Rigging Artist
+# Te Wilson
 
-**Te Wilson**
 tewilson3d@gmail.com | tewilson.exe.xyz | linkedin.com/in/te-wilson
 
 ---
@@ -25,22 +24,19 @@ removed the manual per-proportion fitting that was the art team's biggest bottle
 topology and deformation: at Riot I built a custom joint-based facial tool that mimics a
 blendshape FACS system, so that is craft I have owned rather than inherited.
 
-On your named tools, I work in Maya daily and contributed to the mGear 3.0 development team,
-helping extend that framework toward game workflows. I have shipped Unreal character pipelines
+On your named tools, I work in Maya daily. I have shipped Unreal character pipelines
 using Control Rig, Animation Blueprints, and MetaHuman. I have not used Advanced Skeleton
-specifically. mGear is its closest analogue and I know that class of modular auto-rigging
-system from the inside, so the ramp there is short.
+specifically, but I have built modular rigging systems for production.
 
-I want to be straight about scope, because your posting spans modeling through to engine. I am
-a character technical artist rather than a character modeler. Sculpting and texturing sit
-adjacent to my work rather than at its center, and I have not worked in ZBrush. If this
-contract needs one person to carry a character from sculpt to engine, I am the strong half of
-that range and not the complete one. If the pressure is actually on rigging, skinning,
-deformation quality, and Unreal integration, that is what I have done for 20+ years.
+Modeling is not my day-to-day responsibility, but I am comfortable working with edge flow,
+adjusting topology for deformation, and kitbashing assets. I have also done extensive
+sculpting, with my comfort depending on the visual style; high-frequency surface detail is
+where I have less experience. I also use AI-assisted workflows to generate models and
+textures and bring them into my pipeline. My deepest experience remains rigging, skinning,
+deformation quality, Unreal integration, and building the pipelines that support them.
 
 I am glad to complete the practical assessment, and happy to talk about scope and rates.
 
 Te Wilson
-tewilson3d@gmail.com
-tewilson.exe.xyz
-linkedin.com/in/te-wilson
+
+tewilson3d@gmail.com | tewilson.exe.xyz | linkedin.com/in/te-wilson

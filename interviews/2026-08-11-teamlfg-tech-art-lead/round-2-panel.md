@@ -37,13 +37,13 @@ claims more than the record holds.
 | File | Blocks | Session | Questions |
 |---|---|---|---|
 | [sheet-1-origin-story.md](sheet-1-origin-story.md) | **A** | Sep 9, 1:00–1:30 — Origin Story | 5 |
-| [sheet-2-production-leadership.md](sheet-2-production-leadership.md) | **B** | Sep 9, 1:30–2:30 — Kris Muller | 8 |
+| [sheet-2-production-leadership.md](sheet-2-production-leadership.md) | **B** | Sep 9, 1:30–2:30 — Kris Muller | 10 people/collaboration + 4 production follow-ups |
 | [sheet-3-product-alignment.md](sheet-3-product-alignment.md) | **C** | Sep 9, 3:00–4:00 — M.E. Chung + Shiek Wang | 10 |
 | [sheet-4-rigging-tech-art.md](sheet-4-rigging-tech-art.md) | **D** | Sep 10, 10:00–11:00 — Javier Burgos + Anthony Partridge | 12 + 15 teardown + 11 Control Rig / Dataflow (incl. the 5.6 workshop watch plan) |
-| [sheet-5-engineering.md](sheet-5-engineering.md) | **E** | Sep 10, 11:00–12:00 — Dimitri Sid | 6 + 7 teardown |
-| [sheet-6-design.md](sheet-6-design.md) | **F** | Sep 10, 1:00–2:00 — Greg Peng | 6 + 4 teardown |
+| [sheet-5-engineering.md](sheet-5-engineering.md) | **E** | Sep 10, 11:00–12:00 — Dimitri Sid | 9 + 7 teardown |
+| [sheet-6-design.md](sheet-6-design.md) | **F** | Sep 10, 1:00–2:00 — Greg Peng | 9 + 4 teardown |
 
-**47 questions in the six core files, plus 26 teardown drills** grounded in live UE 5.8
+**59 questions in the six core files, plus 26 teardown drills** grounded in live UE 5.8
 projects Te audited this week — every answer there can end on a concrete example he inspected
 himself, and the Motion Matching section is the direct kill for the currency risk. Each file
 carries that block's per-interviewer questions-to-ask and its own landmine list, so any one of
@@ -174,32 +174,24 @@ Binder's day-numbering slips one; the four mocks with Felipe are the fixed point
 Design block (Greg Peng, Sep 10 1:00–2:00), heavy on Unreal and design-implementation, and
 "helping implement that."
 
-### What these two rooms actually test — and why it is not block D
+### Engineering and design practice — updated September 9
 
-Javier and Anthony grade **craft**: can he rig. Dimitri and Greg are **not technical artists**.
-An engineer and a designer are testing something narrower and more dangerous:
+Sheets [5](sheet-5-engineering.md) and [6](sheet-6-design.md) now emphasize shared
+problem-solving: agreeing on responsibilities, implementing and testing ideas, discussing
+tradeoffs, and responding to player feedback. The older binder's strict data-versus-animation
+slogan is not the recommended opening. Presentation and gameplay influence each other;
+the team needs clear collaboration and authoritative implementation, not isolated disciplines.
 
-> **Does he know where tech art stops and my discipline starts?**
+Valorant's runtime rig is a strong technical-art example. Describe what Te built and
+how collaborators used it, without inferring design ownership or a measured feel improvement.
+Te should contribute gameplay feedback as a player, consistent with his recorded approach.
 
-Every question in both blocks is a boundary question wearing different clothes. Who owns the
-animation blueprint. Who owns hit-stop. What happens when a skin could change a hitbox. Whether
-he will put gameplay logic in an animation asset.
+### Experience boundaries for the mock
 
-**The single best line for both rooms is already in the binder** (§F3): *"anything that decides
-who wins is data; anything that decides how it looks is animation."* That sentence answers
-Dimitri's replication questions and Greg's frame-data questions with the same idea, and it is
-the thing a non-TA panelist most wants to hear a tech artist say unprompted.
-
-**His strongest true asset here is Valorant**: a competitive shooter where the rig *was* a
-gameplay contract, plus the runtime rig driving recoil and lean. That is the credential these
-two rooms respect.
-
-### 🔴 The gap that blocks an honest mock
-
-`source-profile/` has **zero** on netcode, replication, rollback, or deterministic simulation
-(grepped 2026-09-01). **Block E question 2 is entirely about networked animation.** The binder
-writes him a confident model answer there; under the selection-only rule that answer cannot be
-rehearsed until Te confirms what is real.
+**Replication was confirmed September 1:** parameters consumed by AnimBPs, Blueprint
+replication, and configuring relevant actors/components. Netcode architecture, rollback,
+and deterministic simulation remain unclaimed. Sheet 5 E2 distinguishes that experience
+from proposed approaches and corrects the older blanket claims about montages/root motion.
 
 Same cluster, unevidenced: **Horde/UGS** (binder assumes "consumer, not administrator"),
 **Mutable**, **ML Deformer**, **IK Rig / IK Retargeter**, **Skeletal Editor**, **Nanite
@@ -212,11 +204,10 @@ PCG · Nanite · World Partition · Chaos · C++ that creates and drives Bluepri
 (leveraged engineer-authored core, built own abilities on top) · AngelScript (child variants).
 ⚠️ Explicitly thin: **owning a 3C module as a named responsibility.**
 
-✅ **BUILT 2026-09-01, now split into sheets [5](sheet-5-engineering.md) and [6](sheet-6-design.md)** —
-12 drillable questions (6 Engineering, 6 Design) with answer beats, his verified material, the
-boundary line each must land, and 🔴 gap flags where the binder claims more than the record
-holds. **Practice with that file; this section is planning only.** Six open questions are
-tabled at its end to fill while drilling rather than before starting.
+✅ **Updated September 9:** sheets [5](sheet-5-engineering.md) and
+[6](sheet-6-design.md) each contain nine core questions, plus seven engineering and four
+design teardown drills. Use the sheets for current beats and their open-story lists.
+The teardown findings remain analysis of Epic sample content, not shipped work by Te.
 
 ### Shape of the practice files
 

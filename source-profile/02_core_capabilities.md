@@ -153,6 +153,17 @@ to any JD that says the rigs should *delight animators*.
 
 *Depth note: this is model training and ML engineering, not just tool usage.*
 
+## Modeling & Sculpting
+
+Confirmed by Te, 2026-09-05:
+
+• Modeling is not his day-to-day responsibility, but he has hands-on modeling experience
+  and is comfortable controlling edge flow and kitbashing assets
+• Extensive sculpting experience, with comfort depending on the visual style; less
+  experience with high-frequency surface detail
+• Comfortable using AI-assisted techniques to generate models and textures and bring
+  them into his workflow
+
 ## Game Development
 
 • Prototyped games for mobile and HTML5 in Three.js, Phaser, and Unity, taking three to
@@ -172,6 +183,15 @@ to any JD that says the rigs should *delight animators*.
 • Cross-studio standardization (Tencent HQ rigging standards)
 • First-party developer support and technical evaluation
 • Mentoring — including a college-level character TD mentorship program
+
+### Remote collaboration: Discord virtual office
+
+Confirmed by Te, 2026-09-05: helped establish a remote-team Discord server where each
+person had a dedicated voice channel, described as their "cube." Being in the channel
+meant being in the office and working. The team had an open-door policy: colleagues could
+hop in to ask questions, review work together, or share a screen. Te considers this the
+best remote collaboration setup he has used. Employer, exact hours, and measured
+productivity results were not specified; do not infer them.
 
 ## Programming Languages
 

@@ -11,8 +11,8 @@ tewilson3d@gmail.com | tewilson.exe.xyz | linkedin.com/in/te-wilson
 Principal technical artist with 20+ years building game content pipelines for some of the
 biggest games, including League of Legends, Valorant, and Overwatch. Character, creature,
 and garment rigging from first principles: facial and body deformation, skinning, cloth,
-and the DCC-to-engine tooling that carries it all into production. Python and Qt tools
-engineering across Maya, Blender, Houdini, Unreal, and Unity.
+and the DCC-to-engine tooling that carries it all into production. Develop Python and Qt
+tools and DCC/engine plugins across Maya, Blender, Unreal, and Unity.
 
 Unreal: Control Rig, Animation Blueprints, Blueprints, MetaHuman, Chaos, Anim Dynamics,
 Rigid Bodies, and Cloth.
@@ -91,14 +91,18 @@ Rigid Bodies, and Cloth.
 
 ## Technical Skills
 
-| Domain | Detail |
-|---|---|
-| **Technical Art** | Character, creature, weapon, and vehicle rigging; facial and body deformation; blendshape and FACS-based facial systems; RBF systems; skinning and weight painting; ragdoll and cloth simulation; performance capture pipelines |
-| **Engines** | Unreal Engine 4 & 5 (Control Rig, Animation Blueprints, Blueprints, MetaHuman, Chaos, Anim Dynamics, Rigid Bodies, Cloth, custom C++ plug-in development), Unity, proprietary engines (EA, Blizzard, Riot; 2005–2017) |
-| **DCC** | Maya (incl. Maya API, scene assembly), Blender, Houdini, MotionBuilder; Substance Painter & Designer; Adobe Creative Cloud |
-| **Pipeline** | Cross-DCC architecture, asynchronous DCC↔engine sync, Unreal and Unity tool development, animation libraries, data-transfer systems |
-| **Languages** | Python, C#, C++, MEL, HLSL/GLSL |
-| **Tools / UI** | Qt, PySide, artist-facing tool development, mGear, Perforce, Git, Jira |
+**Technical Art**: Character, creature, weapon, and vehicle rigging; facial and body deformation; blendshape and FACS-based facial systems; RBF systems; skinning and weight painting; ragdoll and cloth simulation; performance capture pipelines
+
+**Engines**: Unreal Engine 4 & 5 (Control Rig, Animation Blueprints, Blueprints, MetaHuman, Chaos, Anim Dynamics, Rigid Bodies, Cloth, custom C++ plug-in development), Unity, proprietary engines (EA, Blizzard, Riot; 2005–2017)
+
+**DCC**: Maya (incl. Maya API, scene assembly), Blender, MotionBuilder; Substance Painter & Designer; Adobe Creative Cloud
+
+**Pipeline**: Cross-DCC architecture, asynchronous DCC↔engine sync, Unreal and Unity tool development, animation libraries, data-transfer systems
+
+**Languages**: Python, C#, C++, MEL, HLSL/GLSL
+
+**Tools / UI**: Qt, PySide, artist-facing tool development, mGear, Perforce, Git, Jira
+
 
 ---
 

@@ -34,13 +34,74 @@ one company board directly, while both web searches returned only stale aggregat
 exist on Netflix's board, and an Insomniac "TA Pipeline/Animation" whose Greenhouse board has
 3 openings and no TA). **Search engines produce leads; boards and APIs produce truth.**
 
+> 🔴🔴 **SEND A BROWSER USER-AGENT ON EVERY ATS PROBE. Learned 2026-09-11 and it is the most
+> expensive lesson in this file.**
+> **Ashby's API silently returns 403 when no `User-Agent` header is present.** No error text,
+> no redirect, just a refusal that looks exactly like a dead board. It cost a full scan pass
+> and made **38 live boards read as dead.** A "dead token" list built without a UA header is
+> worthless.
+> ```
+> curl -s -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" <endpoint>
+> ```
+> The same applies to `gamesjobsdirect.com` (403 to WebFetch, 200 to a direct request with a
+> UA) and to `careers.blizzard.com`. **Before recording any token as dead, re-probe it with a
+> UA.**
+
 - `https://boards-api.greenhouse.io/v1/boards/<token>/jobs` — bypasses the 403/JS walls
-- `https://api.ashbyhq.com/posting-api/job-board/<token>`
+- `https://api.ashbyhq.com/posting-api/job-board/<token>` — add `?includeCompensation=true`
+  to get published bands in the payload; **requires a User-Agent header, see the warning above**
 - Workday CXS: `https://<tenant>.wd1.myworkdayjobs.com/wday/cxs/<tenant>/<site>/job/<path>`
 - `https://jobs.ea.com/en_US/careers/SearchJobs/<query>` — EA's own board, fetchable, **20 TA
   reqs at last sweep**, publishes US state pay bands
 - ⚠️ Verified-dead Greenhouse tokens: `insomniacgames`, `playstation`, `sonyinteractive`,
   `possibilityspace`, `studiowildcard`. Working: `insomniac`
+
+**⭐ Token map, built 2026-09-11 from 1,452 probes across Greenhouse, Ashby and both Lever
+hosts.** 61 boards resolved live. Guessing a studio's token from its name fails more often
+than it works, and a 404 has repeatedly been misread as "no openings" — it usually means
+**the token is wrong**, not that the board is empty.
+
+**Tokens that were wrong in earlier scans, with the real one:**
+
+| Guessed | Actually live |
+|---|---|
+| `behaviour`, `behaviourinteractive` | **`bhvr`** — Lever |
+| `larianstudios` | **`larian`** — Lever |
+| `netease` | **`neteasegames`** — Greenhouse |
+| `wizardsofthecoast` | **`hasbro`** — Greenhouse (the WotC and Archetype reqs live here) |
+| `take2` (Ashby: corporate only) | **`2k`** — Greenhouse, where every TA req actually is |
+| `tripledot` | **`tripledotstudios`** — ⚠️ on the **EU** host, `job-boards.eu.greenhouse.io` |
+| `arenanet`, `ncsoft` (Greenhouse: 404) | **`arenanet`** — **Ashby** |
+
+⚠️ **Two hosts, not one.** `frontier` and `tripledotstudios` answer only on the EU hosts
+(`jobs.eu.lever.co`, `job-boards.eu.greenhouse.io`). Try both before calling a token dead.
+
+**Confirmed-working tokens — use this as the standing sweep list:** `2k`, `bhvr`, `hasbro`,
+`neteasegames`, `tripledotstudios`, `larian`, `rockstargames`, `roblox`, `krafton`,
+`naughtydog`, `nintendo`, `supercell`, `worldlabs`, `bethesda`, `tangogameworks`, `arkane`,
+`paradox`, `frontier` (Lever EU), `jamcity`, `blackbirdinteractive`, `kabam`,
+`avalanchestudios`, `skydance`, `voodoo`, `moonactive`, `thatgamecompany`, `bulletfarm`,
+`secondDinner`, `gardens`, `bungie`, `firaxis`, `firesprite`, `housemarque`, `haven`,
+`laika`, `digitalextremes`, `remedy`, `gearbox`, `unknownworlds`, `discord`, `bandainamco`,
+`gravity`, `raven`, `undeadlabsllc`, `arenanet` (Ashby), `insomniac`, `teamlfg`,
+`epicgames`, `scopely`, `figure`, `stabilityai`, `hedra`, `pika`, `runway`, `synthesia`,
+`physicalintelligence`, `icon`, `midjourney`, `lightspeed`.
+
+**404 on all three ATS as of 2026-09-11 — do not retry without a new lead:**
+`embark-studios`, `sharkmob`, `frost-giant`, `dreamhaven`, `probablymonsters`,
+`singularity6`, `striking-distance`, `cloudimperiumgames`, `funcom`, `rare`, `splashdamage`,
+`rocksteady`, `supermassive`, `jagex`, `respawn`, `ea`, `electronicarts`, `activision`,
+`blizzard`, `zenimax`, `ubisoft`, `cdprojektred`, `sega`, `capcom`, `squareenix`,
+`obsidian`, `inxile`, `nexon`, `pearlabyss`, `phoenixlabs`, `proletariat`, `mediamolecule`,
+`firewalkstudios`, `wildlight`, `creativeassembly`, `sumodigital`, `thqnordic`,
+`starbreeze`, `saberinteractive`, `keywordsstudios`, `weta`, `dneg`, `framestore`,
+`digitaldomain`, `pixar`, `dreamworksanimation`, `ilm`, `unity`, `niantic`, `amazongames`,
+`netflix`, `inworld`, `scenario`, `leonardoai`, `lumalabs`, `deepmotion`, `wonderdynamics`,
+`moveai`, `ziva`.
+
+*Several of those have real boards on other systems — EA on `jobs.ea.com`, Unity and Sony on
+Workday, Netflix on Eightfold, Riot on their own site. **A 404 here means "not on this ATS,"
+never "not hiring."***
 
 **LinkedIn** (added as an explicit source 2026-08-22 — it had only ever appeared in Key
 Findings, so scans never searched it proactively):
@@ -53,17 +114,25 @@ Findings, so scans never searched it proactively):
 - ⚠️ Logged-out view is a **weak liveness signal**; confirm on the company board before
   building a packet
 
-**Games-industry job boards** (higher yield than general search for this discipline):
+**Games-industry job boards.** ⚠️ **Re-audited 2026-09-11 and most of this list does not
+work.** Ranked by what actually returned live reqs:
 
-- https://hitmarker.net/jobs — search "technical artist", filter Remote
-- https://www.workwithindies.com/ — strong remote filter
-- https://tech-artists.org/ — the discipline's own community board
-- https://www.artstation.com/jobs — filter Technical Art
-- https://remoteok.com/ and https://weworkremotely.com/ — remote-native
-- Amir Satvat's games job resources — community-maintained, widely used post-layoffs
-- https://www.gamesjobsdirect.com/ — global game-development positions
-- https://gracklehq.com/ — game-industry job discovery
-- https://remotegamejobs.com/ — remote game-industry openings
+| Source | Status 2026-09-11 | How to use it |
+|---|---|---|
+| ⭐ **https://remotegamejobs.com/** | ✅ **Best board source.** Index renders; detail pages state live vs expired explicitly | Use its **own index and category pages only.** 🔴 Its *search-engine-indexed* URLs are badly stale: a PlayStation Studios Lead TA that looked ideal was **~5 years expired**, and VOID Interactive and CI Games Lead TA reqs were dead too |
+| **https://www.gamesjobsdirect.com/** | ✅ Works, **but only with a browser User-Agent via direct HTTP** — WebFetch gets 403 on every path | No working search endpoint; category pages cap around 10 jobs each |
+| **https://remoteok.com/** | ⚠️ Works **via `/api` only** (HTML 403s). General remote board, not a games one | Low value here: 100 most recent jobs held **zero** technical-art or games-art roles |
+| **https://tech-artists.org/** | ⚠️ Partial, low volume. 🔴 **The Discourse JSON API returns 0 topics** — `/c/jobs/9.json` and `/latest.json?category=9` do not work | Read the category page in a browser. Threads auto-close after ~90 days, so "closed" is a forum setting, **not** a dead req |
+| 🔴 **https://www.workwithindies.com/** | 🔴 **Effectively unusable, and worse than the 2026-08-25 record.** **11 of 11** detail pages opened read *"This position has been closed."* `/careers` is JS-only, and the sitemap is an archive of dead listings with unreliable `lastmod` ordering | **Live discovery here is unavailable.** Do not spend scan time on it |
+| 🔴 **https://hitmarker.net/jobs** | 🔴 **Lies, confirmed twice.** `?search=` is silently ignored; every query returns the same ~6 featured jobs | **Recommend dropping it from the scan entirely** |
+| 🔴 **https://gracklehq.com/** | 🔴 **Lies — new finding 2026-09-11.** `?q=` ignored; returns an identical generic 30-job feed for "technical artist" and "rigging" alike, containing no TA roles. Then 503s | Drop it, alongside hitmarker |
+| **https://www.artstation.com/jobs** | 🔴 **Blocked.** 403 to WebFetch and direct; `api/v2/jobs/search.json` returns 500 | Needs a browser session from Te |
+| **https://weworkremotely.com/** | 🔴 **Blocked.** 403 on every path, both methods | Needs a browser |
+| **Amir Satvat's resources** | 🔴 **Not reachable** — gated behind LinkedIn posts and Sheets/Notion links | Needs Te to open manually |
+
+🔴 **The pattern is now unambiguous: aggregator search boxes lie, and aggregator indexes go
+stale.** Three of the nine silently ignore their own search parameters. **Company boards and
+ATS APIs remain the only sources that have never produced a phantom.**
 
 **Thailand-track sources** (added 2026-08-10 from the Hermes vault research; the Thailand
 track runs on separate market terms — see [03-jobs-guide.md](03-jobs-guide.md)):
@@ -204,11 +273,46 @@ Track patterns from your scans here:
   returns a `positions[]` array with `id`, `name`, `location`, and a `count` of total matches.
   ⚠️ Some reqs return an **empty `job_description`** — that is not a dead posting; the req's
   presence in `positions[]` is the liveness signal.
-- **Blizzard is not verifiable yet, and "no results" there is a false read.**
-  careers.blizzard.com returns an **un-rendered JS template** with literal
-  `${pageStateData.searchKeyword}` in the body — a shell, not an empty result set. Their
-  Eightfold API answers `"Tenant not identified"` and Workday `activision` returns 422. Per
-  the Zeromatter rule, **do not call a Blizzard req dead from these responses.**
+  ✅ **Fix found 2026-09-11 — the empty description has a per-job endpoint:**
+  `https://explore.jobs.netflix.net/api/apply/v2/jobs/<id>?domain=netflix.com` returns the
+  **full JD** even when the list payload's `job_description` is `""`.
+  🔴 **`num=50` is ignored — the list returns 10 per page.** Page with `start=` or you will
+  read the first 10 as the whole result set.
+  ⚠️ **No comp field exists in either payload.** Verified 2026-09-11 on JR40381: neither the
+  API nor the rendered careers page publishes a band. **If a scan reports a Netflix salary
+  range, it is unverified** — one did on 2026-09-11 and the number was not on the page.
+- ~~**Blizzard is not verifiable yet**~~ → ✅ **SOLVED 2026-09-11. Blizzard is verifiable.**
+  The old failure stands as a warning: careers.blizzard.com returns an **un-rendered JS
+  template** with literal `${pageStateData.searchKeyword}` to a plain GET, which is a shell,
+  not an empty result set. **Three working routes now:**
+  - `POST https://careers.blizzard.com/widgets` (Phenom People) returns full job JSON with a
+    `totalHits` count
+  - Job pages at `careers.blizzard.com/global/en/job/<reqId>/<slug>` render a real JD **and a
+    pay band**
+  - The real ATS is **Workday tenant `xboxgaming`**, sites `Blizzard_External_Careers`,
+    `External` (= Activision), `King_External_Careers`. ⚠️ `ZeniMax_*` and `Xbox*` 404
+  ⚠️ **Known index discrepancy:** req R027921 serves a full JD and band on careers.blizzard.com
+  but returns 0 from the `xboxgaming` Workday search index and is absent from all 38 Blizzard
+  postings CXS returns. **Trust the req page over the index**, and browser-confirm before a packet.
+
+- ⭐ **PlayStation's real Greenhouse tokens, found 2026-09-11** (this supersedes the
+  "verified-dead `playstation` / `sonyinteractive`" note above — those tokens are dead, but
+  **the boards were never missing, only misnamed**):
+  **`sonyinteractiveentertainmentglobal`** (181 jobs) and **`siei`** (62), plus the studio
+  boards `naughtydog`, `pdi`, `firesprite`, `haven`, `havenenglish`, `insomniac`, `bungie`.
+  Guerrilla, Sucker Punch, Bend and Santa Monica have **no standalone boards** — their reqs
+  route through the two global tokens. *Discovered by grepping `careers.playstation.com` for
+  `greenhouse.io/<token>` — **the trick generalizes: grep a careers page for its own ATS token
+  instead of guessing it.***
+
+- **Ubisoft is Algolia, not SmartRecruiters** (2026-09-11). Every SmartRecruiters company-id
+  guess returns `totalFound: 0`. App `AVCVYSEJS1`, search key
+  `d2ec5782c4eb549092cfa4ed5062599a`, index **`jobs_en-us_default`** — 155 postings.
+
+- 🔴 **EA's board silently truncates at 20 results per query, with no pagination in the HTML**
+  (2026-09-11). One query returned 20 reqs; six rotated queries returned **79 unique**.
+  **Always rotate queries against jobs.ea.com** or you will read a truncation as a complete
+  result set.
 - **Highest-yield verified channels so far:** LinkedIn job URLs supplied directly (Te or
   Hermes), studio career pages on plain HTML (Monk, Wargaming, workwithindies), and
   Hermes's JobsDB sweeps for the Thailand track.

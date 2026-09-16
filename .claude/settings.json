@@ -17,7 +17,18 @@
       "PowerShell(python \"C:\\\\Users\\\\BooTe\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\e--Apps-job-hunter\\\\d8fe07a2-28bb-42f8-8b12-f956703fb13c\\\\scratchpad\\\\verify_exports.py\")",
       "PowerShell(python scripts\\\\export_doc.py \"applications\\\\2026-07-31-zeromatter-technical-artist-pipeline-engineer\\\\resume.md\" --company Zeromatter --size 9.8 --margin 0.5)",
       "PowerShell(python scripts\\\\export_doc.py \"applications\\\\2026-07-31-zeromatter-technical-artist-pipeline-engineer\\\\cover-letter.md\" --company Zeromatter)",
-      "Bash(python -)"
+      "Bash(python -)",
+      "WebFetch(domain:www.workventure.com)",
+      "WebFetch(domain:careers.roblox.com)",
+      "WebFetch(domain:job-boards.greenhouse.io)",
+      "WebFetch(domain:www.chakrawiu.com)",
+      "WebFetch(domain:www.jobthai.com)",
+      "WebFetch(domain:series.inc)",
+      "WebFetch(domain:builtin.com)",
+      "WebFetch(domain:www.valicy.com)",
+      "WebFetch(domain:www.jobtopgun.com)",
+      "WebFetch(domain:jobs.ashbyhq.com)",
+      "WebFetch(domain:tacga.or.th)"
     ],
     "additionalDirectories": [
       "C:\\Users\\BooTe\\.claude-shared-config\\skills",
