@@ -12,15 +12,21 @@ Prepared September 16, 2026. Meeting: **September 17, 2026**, inferred from Te's
 
 ## Your strongest positioning
 
-You understand technical art from the client's side of outsourced production. At Star Atlas you managed four vendor studios and established a consistent quality bar. Pair that with actual people management at Riot and hands-on pipeline architecture. Keep those scopes distinct: four vendor studios at Star Atlas; five direct reports at Riot.
+Lead with three complementary kinds of management: **developing people at Riot, building a studio and its leadership team at Tencent, and managing external production at Star Atlas.** Your technical depth supports each of those responsibilities.
+
+- **Riot:** led champion and skins technical art, managed five direct reports, and mentored people into senior and lead roles.
+- **Tencent / TiMi Seattle (Kaiju):** essentially the second hire; helped hire four directors, participated in every engineering and art hire, and helped define studio values with the Art and Technical Directors. Owned technical art, the art pipeline, and performance as the studio grew to approximately 25 people.
+- **Star Atlas:** directed technical art across four external vendor studios and established a consistent quality bar.
+
+Keep the scopes distinct: five direct reports at Riot; founding-team and hiring leadership at Tencent (direct-report count not recorded); four vendor studios and no internal direct reports at Star Atlas. Tencent's approximately 25 people were the studio size, not your reporting line.
 
 ### Opening answer to rehearse
 
-“I'm a technical art director with more than twenty years in games, with a foundation in character rigging, animation pipelines, and tools. At Riot I led character technical art for League of Legends, managed five direct reports, and built the original rigging and animation toolset. At Star Atlas I directed technical art across four external vendor studios, setting quality and performance standards and building tools for asset review and production. That experience is especially relevant here because I understand the expectations from the client side of outsourced art production. Most recently, my work at Series Entertainment focused on AI production tools. I'd like to understand where Sparx needs technical art leadership most, and how my experience could help the team deliver consistently while developing its people.”
+“I'm a technical art director with more than twenty years in games. My background combines hands-on pipeline work with developing teams and setting technical direction. At Riot I led character technical art for League of Legends, managed five direct reports, and helped people grow into senior and lead roles. At Tencent's new Seattle studio under TiMi, I was essentially the second hire. I helped hire four directors, participated in hiring across engineering and art, and helped shape the studio's values while owning technical art, the pipeline, and performance. At Star Atlas I managed technical art across four external vendor studios, so I also understand production from the client's side. What interests me about the role you've described at Sparx is bringing that experience together: supporting the team, communicating clearly with clients, and giving people the standards and tools to deliver good work consistently.”
 
 Draft for Te to adapt aloud. Don't imply Series is a current employer. Don't claim you have already led a commercial outsourcing studio or owned its P&L.
 
-## Three evidence-backed stories
+## Leadership stories and a technical backup
 
 ### 1. Star Atlas: consistent standards across four vendors
 
@@ -42,7 +48,19 @@ Draft for Te to adapt aloud. Don't imply Series is a current employer. Don't cla
 - Practice gap: one specific coaching example and your contribution to that person's growth.
 - Source: [Riot experience](../../source-profile/experience_06.md).
 
-### 3. Valorant: remove a handoff that slows iteration
+### 3. Tencent: build the team and establish technical direction
+
+- Situation: a new Seattle studio under Tencent's TiMi umbrella, with no established technical art practice or pipeline.
+- Responsibility: essentially the second hire; owned the technical art initiative, art pipeline, and performance.
+- Leadership actions: helped hire the Art Director, Technical Director, Environment Art Director, and Character Art Director; sat in on every engineering and art hire; helped build studio values alongside the Art and Technical Directors.
+- Technical leadership: established studio-wide standards and worked with Tencent HQ on rigging standardization adopted by two central teams.
+- Supported outcome: helped build a studio that grew to approximately 25 people and established its technical art practice; standards reached beyond the Seattle team.
+- GM-level point: experience choosing leaders, aligning disciplines, shaping culture, and establishing technical ownership while an organization is forming.
+- Boundaries: hiring participation does not mean all hires reported to you or that you made every final hiring decision. The project was cancelled and the studio closed; do not imply a shipped title. Your Tencent direct-report count is not yet recorded.
+- Practice gap: choose one real hiring decision or disagreement over standards. Explain your criteria, your contribution, and what you learned; those incident details still need your account.
+- Source: [Tencent experience](../../source-profile/experience_03.md).
+
+### Technical backup: Valorant, remove a handoff that slows iteration
 
 - Situation: design requested recoil changes through animation, creating a serial handoff.
 - Action: built an Unreal Blueprint system using curves to drive additive recoil, allowing design to tune in engine before animation polish.
@@ -56,11 +74,13 @@ Draft for Te to adapt aloud. Don't imply Series is a current employer. Don't cla
 1. **Why Sparx?** Connect client-side vendor experience, team leadership, and production tooling to the role HR described. Explain what you want to learn about this particular opportunity.
 2. **How do you handle an unhappy client?** Proposed approach: clarify the acceptance criteria, inspect examples, distinguish defects from changed scope, align with production on options and dates, and communicate early. Then supply a real incident; don't present the approach as a past event.
 3. **How do you manage competing projects?** Proposed approach: assess delivery risk, blocked people, deadlines, and dependencies with production; make tradeoffs visible and reserve capacity for urgent support.
-4. **How do you develop people?** Use Riot's five direct reports and one concrete coaching story. Explain how you delegate ownership and review progress.
+4. **How do you develop people?** Lead with Riot's five direct reports and growth into senior and lead roles. Add one concrete coaching story: what the person needed, how you supported them, and what changed.
 5. **How do you balance management and hands-on work?** Explain when a prototype or technical review helps the team and when your job is to delegate, coach, and remove blockers.
 6. **What would you do in your first 90 days?** First understand clients, leads, team capability, and bottlenecks; agree on priorities; pilot one improvement; measure and adjust before broad rollout. This is a proposal, not a promise made without context.
 7. **What went wrong on a project?** Prepare one real incident with your own decision, consequences, and lesson. Still needs Te's detail; no invented failure story.
 8. **How would you use AI?** Discuss a narrow production problem, quality criteria, client permissions, data handling, and evidence from a pilot. Don't promise studio-wide savings from a prototype metric.
+9. **How do you hire and build a leadership team?** Use Tencent: four director hires, participation across engineering and art, and shared studio values. Prepare your actual evaluation criteria and one hiring decision.
+10. **How do you align senior leaders or other studios?** Use your partnership with Tencent's Art and Technical Directors and rigging standards work with HQ. Explain one actual disagreement, how you found agreement, and how adoption worked.
 
 ## Three questions worth asking Camille
 
@@ -84,7 +104,7 @@ Also clarify exact title, reporting line, direct reports, hands-on expectations,
 
 **Camille:** “Te, could you walk me through your background and what interests you about this opportunity at Sparx?”
 
-Answer aloud in 60–90 seconds. Feedback criteria: clear throughline, accurate leadership scope, concrete results, and a specific reason this role fits. Then move to the vendor-management story and a client-conflict follow-up.
+Answer aloud in 60–90 seconds. Feedback criteria: clear throughline, accurate leadership scope, concrete results, and a specific reason this role fits. Follow with: “Tell me about someone you developed at Riot,” then “How did you help build the team at Tencent?” Finish with the Star Atlas vendor-management story and a client-conflict follow-up.
 
 ## Debrief after the meeting
 
