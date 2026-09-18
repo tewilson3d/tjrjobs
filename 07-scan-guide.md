@@ -72,6 +72,7 @@ than it works, and a 404 has repeatedly been misread as "no openings" — it usu
 | `take2` (Ashby: corporate only) | **`2k`** — Greenhouse, where every TA req actually is |
 | `tripledot` | **`tripledotstudios`** — ⚠️ on the **EU** host, `job-boards.eu.greenhouse.io` |
 | `arenanet`, `ncsoft` (Greenhouse: 404) | **`arenanet`** — **Ashby** |
+| `riot` (404) | **`riotgames`** — Greenhouse, **154 jobs** (found 2026-09-18) |
 
 ⚠️ **Two hosts, not one.** `frontier` and `tripledotstudios` answer only on the EU hosts
 (`jobs.eu.lever.co`, `job-boards.eu.greenhouse.io`). Try both before calling a token dead.
@@ -85,7 +86,15 @@ than it works, and a 404 has repeatedly been misread as "no openings" — it usu
 `laika`, `digitalextremes`, `remedy`, `gearbox`, `unknownworlds`, `discord`, `bandainamco`,
 `gravity`, `raven`, `undeadlabsllc`, `arenanet` (Ashby), `insomniac`, `teamlfg`,
 `epicgames`, `scopely`, `figure`, `stabilityai`, `hedra`, `pika`, `runway`, `synthesia`,
-`physicalintelligence`, `icon`, `midjourney`, `lightspeed`.
+`physicalintelligence`, `icon`, `midjourney`, `lightspeed`, plus the PlayStation family
+`sonyinteractiveentertainmentglobal`, `siei`, `pdi`, `havenenglish`, and (added 2026-09-18)
+**`riotgames`** (Greenhouse, 154 jobs) and **`paralleldomain`** (Lever).
+
+✅ **Re-confirmed 2026-09-18: 62 of these boards answered live, returning 2,080 jobs.** Probing
+every token against all five endpoints (Greenhouse US + EU, Ashby, Lever US + EU) and keeping
+whatever answers is cheaper than remembering which ATS each studio uses, and it catches
+migrations for free. ⚠️ Two tokens answer on **more than one** system (`gravity` on both
+Greenhouse and Ashby), so key results by `(ats, token)`, not by token alone.
 
 **404 on all three ATS as of 2026-09-11 — do not retry without a new lead:**
 `embark-studios`, `sharkmob`, `frost-giant`, `dreamhaven`, `probablymonsters`,
@@ -234,6 +243,68 @@ Previously seen listings still active: [count] on file.
 ## Key Findings
 
 Track patterns from your scans here:
+- 🔴 **2026-09-18 — write BOTH state files, every scan.** Three finds this run
+  (Rockstar Carlsbad, 2K NBA rigger, Seismic Squirrel) resurfaced as "new" because the
+  2026-09-11 scan recorded them **only in `03-jobs-guide.md`**, in its *Below floor but
+  verified live* paragraph, and never in `scan-state/seen-listings.md`. **Step 5 is not
+  optional for below-floor or off-lane finds** — those are exactly the ones a later scan
+  will re-surface and re-verify at full cost. The tracker is the narrative; the dedup file
+  is the state.
+- 🔴 **2026-09-18 — dedup on the requisition ID, never the title or the posted date.**
+  Blizzard's *"Technical Artist, Pipeline | StarCraft"*, posted 2026-09-16, is **req
+  R027921** — the "Senior TA I, Pipeline, **Unannounced Game**" logged 2026-09-11, whose
+  `datePublished` is still 2026-02-10. The game was revealed and the index re-dated the
+  posting. That is the **third** identity shift on record: Tencent R105688 under two
+  LinkedIn IDs, and the 2K NBA rigger seat under both `7930922003` and `7978391003`.
+- 🔴 **2026-09-18 — EA's search results do not carry location; only the req body does.**
+  Four fresh req IDs (`216152` Sr Technical Artist, `216149`/`216148` Tools Engineer,
+  `216153` Pipeline Engineer) read as a US tech-art cluster and are **every one of them EA
+  SPORTS FC Mobile Shanghai.** Fetch the body before reporting any EA title. Note also that
+  `jobs.ea.com/en_US/careers/JobDetail/<id>` needs the **full slug**
+  (`/216152-Sr-Technical-Artist/216152`); the bare-ID form returns a shell.
+- ✅ **2026-09-18 — Rockstar IS readable, and the "needs a browser" note is retired for it.**
+  The careers site is still a SystemJS micro-frontend with no JSON endpoint, but the
+  Greenhouse board at token **`rockstargames`** serves full JDs **and published bands**.
+  ⚠️ **Microsoft / Xbox first-party remains genuinely unreadable** (TLS cert mismatch).
+- 🔴 **2026-09-18 — Greenhouse returns `content` HTML-ESCAPED.** If a JD-capture script
+  strips tags *before* unescaping, the strip matches nothing and the final `unescape`
+  **resurrects raw HTML into the saved file**. **Unescape first, then convert.** The same
+  escaping hides published bands from a naive regex: Rockstar's `$105,000 — $140,000` lives
+  in separate `<span>`s inside a `div.pay-range`, split by an `&mdash;`, so a
+  `\$[\d,]+\s*-\s*\$[\d,]+` pattern finds **nothing on a req that does publish a band.**
+  Search the `pay-range` block, not the prose.
+- **2026-09-18 — remotegamejobs' working shape is `/jobs/<slug>-remote-job`**, discovered
+  from its **category** pages (`/remote-game-art-and-animation-jobs`,
+  `/remote-game-it-jobs`, `/remote-game-jobs/<tag>`). The index links are the reliable half,
+  as recorded 2026-09-11. Detail pages state live status and usually carry comp. It produced
+  3 of that scan's rows, the best board yield again.
+- 🔴 **2026-09-18 — gamesjobsdirect degraded further:** category paths now **404 even with a
+  browser User-Agent**, where 2026-09-11 recorded 403-to-WebFetch but 200-to-direct.
+- 🔴 **2026-09-18 — jobthai and jobtopgun silently ignore their search keyword.** **jobthai**
+  returned 20 listings for "technical artist", every one unrelated (Sales Engineer, IT
+  Operations, CNC Engineer): **zero real matches.** **jobtopgun** claimed **1,202 results** and
+  showed BIM, automotive training and promotional design: **zero real matches.** That is now
+  **five** confirmed keyword-ignoring sources — hitmarker, gracklehq, workwithindies, jobthai,
+  jobtopgun. **Assume a Thai job board ignores its search box until proven otherwise; verify by
+  checking whether the returned titles contain the query at all.**
+- 🔴 **2026-09-18 — a phantom killed in one scan is resurrected by the next web search.** The
+  10 rotating queries returned only aggregators (Indeed, ZipRecruiter, Glassdoor, BuiltIn,
+  startup.jobs, ingamejob) and **re-surfaced the Netflix "Senior TA, Character and Animation
+  Pipeline" that the 2026-09-11 scan already proved absent from Netflix's board.** Search's one
+  real contribution was as a **company pointer** (it named Parallel Domain, which converted into
+  a verified req, and PeopleFun, which resolved to no findable ATS token). **Treat every search
+  result as a company name to look up, never as a req.**
+- ✅ **2026-09-18 — `riotgames` is the Riot Greenhouse token** (`riot` 404s), 154 jobs. Earlier
+  sweeps read Riot only through its rendered careers page, whose `/job/<id>` links do not appear
+  in the HTML. **Riot has now shown zero US technical-art reqs in two consecutive scans.**
+- 🔴 **2026-09-18 — tech-artists.org and remoteok have produced nothing in two consecutive
+  scans.** tech-artists.org's Discourse API returns **0 topics on all four path forms**, and
+  remoteok's `/api` carries **zero** technical-art, games, 3D or pipeline roles in its full feed.
+  **Both are candidates for dropping from the scan.**
+- 🔴 **2026-09-18 — Netflix has zero US technical-art reqs.** All four Technical Directors
+  (Core Assets, PaFX Houdini, Lighting, Pre-Production) are **Vancouver**; supervisors are
+  **Sydney**. 37 hits for "technical artist", 74 for "pipeline", 22 for "rigging", none
+  usable. The US-located reqs are Visual Development, Story, and CG Experimental Artist.
 - **2026-08-03:** Search-engine-indexed postings for this discipline are uniformly stale
   — every "live" result found via search was 2–6 months old and already closed. Search
   engines locate *companies that hire TAs*, not *open reqs*.

@@ -476,6 +476,133 @@ studios that never post to a board. **Neither has worked in over five weeks.**
 automation. Activision, Blizzard and King **are** covered via `xboxgaming`. **Amazon Games is a
 true zero**, not a failure: its search API answers correctly and carries no technical-art reqs.
 
+### Scan 2026-09-18 — ATS token sweep ✅ **62 boards, 2,080 jobs, 1 packet**
+
+> ✅ **Rockstar is no longer unreadable.** The "needs a browser" note directly above is
+> **superseded for Rockstar**: its careers site is still a SystemJS micro-frontend, but the
+> studio's Greenhouse board answers normally at token `rockstargames` and serves full JDs
+> **and published bands**. The site was never the way in. **Microsoft / Xbox first-party
+> remains genuinely unreadable.**
+>
+> 🔴 **This scan also found that the tracker and the dedup file had drifted apart.** Three of
+> its "new" finds (Rockstar Carlsbad, 2K NBA rigger, Seismic Squirrel) were **already recorded
+> in the 2026-09-11 § Below floor but verified live paragraph** and had never been written into
+> [scan-state/seen-listings.md](scan-state/seen-listings.md). The 2026-09-18 rows close the gap,
+> but the lesson stands: **a find that only reaches the tracker will resurface as new.** Both
+> files get written, every scan.
+
+#### ⭐ The one genuinely new find
+
+| Company | Role | Where | Comp | Status |
+|---|---|---|---|---|
+| ⭐⭐ **NetEase Games** | [**Lead Animation Technical Artist**](https://job-boards.greenhouse.io/neteasegames/jobs/5238470007) | 🇺🇸 **Bothell · Irvine · Mountain View** (+ Vancouver), onsite | not stated | **`drafted` 2026-09-18** — [packet](applications/2026-09-18-netease-lead-animation-technical-artist/) |
+
+**First published 2026-09-15, three days old at capture, and a *second* req distinct from the
+Singapore Lead Animation TA (`5226056007`) logged 2026-09-11.** Lead-level with explicit matrix
+management authority over an animation TA team, setting technical standards, review criteria and
+problem-diagnosis methods.
+
+🔴 **The gap is named in the packet rather than papered over:** the body is *runtime* animation
+systems for a dual-perspective shooter, aiming and weapon-handling feel, animation graphs and
+state orchestration, and it prefers *"runtime animation development for Call of Duty PvP or
+equivalent-level shooting projects."* **The leadership half matches and the runtime-shooter
+specialist half does not.**
+
+#### ⏸️ Two strong matches held on comp, both with JDs captured
+
+| Company | Role | Where | Comp | Why held |
+|---|---|---|---|---|
+| **Rockstar Games** | [Senior TA: Procedural Art](https://job-boards.greenhouse.io/rockstargames/jobs/7700435003) | Carlsbad CA, **in-office** | 🔴 **$105,000–$140,000** | **Ceiling is $10k under the floor.** Exactly the Unknown Worlds shape. [Hold record](applications/2026-09-18-rockstar-senior-technical-artist-procedural-art/notes.md) |
+| **2K / Visual Concepts** | [Senior Artist, Technical (Rigger), NBA 2K](https://job-boards.greenhouse.io/2k/jobs/7978391003) | Novato CA, no remote language | 🔴 **$54–75/hr CA, TEMPORARY** | Band **straddles** the floor (ceiling ≈ $156k, midpoint ≈ $134k). **[NEED — Te]: is a temp hourly seat in scope at all?** [Hold record](applications/2026-09-18-2k-visual-concepts-senior-technical-artist-rigger/notes.md) |
+
+**Rockstar was the closest scope match of the whole sweep** (photogrammetry pipelines and live
+scan sessions, DCC and standalone tooling, Python, Jenkins/Airflow/Celery, colour management,
+with **Gaussian Splats and NeRFs** as pluses), and **2K is the purest craft match on file**
+(FACS, blendshapes and correctives, skinweights, math node networks, Maya Python API). Both JDs
+are captured verbatim so either packet is one ruling away from being built.
+
+#### 🔴 Two false leads killed by verification
+
+- **EA's four fresh req IDs are all Shanghai.** `216152` Sr Technical Artist, `216149` Tools
+  Engineer III, `216148` Tools Engineer II, `216153` Pipeline Engineer II read as a US tech-art
+  cluster in the search results and are **every one of them EA SPORTS FC Mobile 🇨🇳 Shanghai.**
+  📌 **EA's search results do not carry location; only the req body does.**
+- **Blizzard's "new" StarCraft pipeline TA is req R027921 retitled.** The Phenom index shows
+  *"Technical Artist, Pipeline | StarCraft"* posted **2026-09-16**, but the req page's
+  `datePublished` is still **2026-02-10**: the unannounced game was simply revealed. 🔴 **Dedup
+  on req ID, never on title or posted date.** That is now three identity-shift cases in this
+  pipeline (Blizzard R027921, Tencent R105688 under two LinkedIn IDs, and the 2K rigger seat
+  appearing under both `7930922003` and `7978391003`).
+
+#### 📋 Everything else, recorded for dedup
+
+**US, below floor or off-lane:** Seismic Squirrel **Senior Unity TA** (✅ the *only* genuinely
+US-remote TA req found anywhere, and its $55–70/hr ceiling is under the floor) · Nintendo /
+Retro **Tools Engineer - Systems** (Austin TX, unchanged since 2026-06-26) · Jam City
+**Technical Animator** (SF, onsite, demo reel required) · Speedway Games **Vehicle TA**
+(remote, but Roblox Studio and Blender).
+
+**Non-US, work-rights gated:** 2K Lead TA Shaders (Brno, Brighton), Principal Technical
+Animator (Brighton), Senior Technical Animator (Burnaby) · Rockstar Animation Tools Programmer
+and Sr TA Procedural Art siblings (Oakville, Leeds, Edinburgh, Dundee) · Behaviour Senior
+Technical Animator ×2 and Build Pipeline Programmer (Montreal) · Tripledot Lead TA (Toronto)
+and TA (Jakarta) · Larian Lead Tools Programmer (Warsaw, Quebec) and Senior Tools Programmer
+(KL) · Voodoo TD New Games (Paris, Istanbul, Lisboa) · Moonactive TA ×2 (Tel Aviv) · Scopely TA
+(Barcelona) · Tanglewood **Open Application Tech Art** (UK, £68.5k/£80.5k) · Ubisoft Senior TA
+Tool & Art Pipelines (Saint-Mandé), UI TA (Montreal), Technical Animation Director (Annecy).
+
+📌 **Larian's "Any"-location open applications** for Technical Animator/Rigger and Technical
+Artist are the quietly useful row there: an ungated intake channel at a studio whose Barcelona
+TA req is already tracked.
+
+#### 🔄 Second pass — the arms the first pass left unfinished
+
+*The first pass covered ATS tokens, EA, Netflix, Blizzard, Ubisoft and remotegamejobs. It had
+**not** run tech-artists.org, remoteok, Riot, the Workday tenants, the web-search arm, or the
+Thailand track beyond a partial JobsDB probe. All of those ran here.*
+
+| Find | Where | Status |
+|---|---|---|
+| ⭐ **Riot's Greenhouse token is `riotgames`, not `riot`** (154 jobs) | token-map correction | **Technical Art Manager** (`8001082`) is an exact Track A title, refreshed 2026-09-14, but 🔴 **Sydney**. ✅ Riot has now shown **zero US technical-art reqs in two consecutive scans** |
+| ⭐ **Parallel Domain, Principal Technical Artist** | [Lever](https://jobs.lever.co/paralleldomain/d427e0c6-30f4-40f6-8dc8-9b0d68fbb53c) | 🔥 **Track D, non-games**: high-fidelity virtual environments as validation testbeds for autonomous systems. Exact Track B title, `workplaceType: remote`, but 🔴 **anchored Vancouver BC** and work rights are absent. **The remote scope is the question to ask** |
+| **Unity Sr TA (JOBREQ-2615809) still live** | Workday CXS | Open since it was first logged **2026-08-10**, 5+ weeks. Unity also has a **Staff Quality Engineering Lead, Gaming AI** in Mountain View, Track D adjacent and US-located |
+
+🔴 **The web-search arm re-surfaced a phantom the last scan already killed.** Ten rotating
+queries returned only aggregators, and among them the **Netflix "Senior TA, Character and
+Animation Pipeline"** that 2026-09-11 proved absent from Netflix's own board. Search's only real
+contribution was as a **company pointer**: it named Parallel Domain (which converted into the
+verified req above) and PeopleFun (no findable ATS token). **Every search result is a company
+name to look up, never a req.**
+
+🇹🇭 **Thailand, now disproven by inspection rather than by title filtering.** Six JobsDB queries
+returned **42 unique TA-adjacent titles**, and the only real candidate, *Technical 3D Artist*
+(`94417826`, live), is **Colengo Asia in Chiang Mai doing product configurators** for furniture
+and aircraft, ฿35,000–50,000/mo, not games. The other 41 were event, exhibition, packaging and
+motion-graphics designers. 🔴 **And two more sources were caught lying:** **jobthai** returned 20
+unrelated engineering and sales jobs for "technical artist", **jobtopgun** claimed **1,202
+results** with zero real matches. That is **five** keyword-ignoring sources on record.
+`tacga.or.th` still fails outright, unresolved since 2026-08-02.
+
+🔴 **tech-artists.org and remoteok produced nothing, for the second scan running.** The Discourse
+API returns **0 topics on all four path forms**; remoteok's full `/api` feed carries zero
+technical-art, games, 3D or pipeline roles. **Both are now candidates for dropping.**
+
+#### 🔴 Source health
+
+- **Netflix has zero US technical-art reqs.** All four Technical Directors (Core Assets, PaFX
+  Houdini, Lighting, Pre-Production) are **Vancouver**; supervisors are **Sydney**. The
+  US-located reqs are Visual Development, Story Artist and CG Experimental Artist, none of them
+  TA. 37 hits for "technical artist", 74 for "pipeline", 22 for "rigging", and not one usable.
+- **remotegamejobs' working shape is `/jobs/<slug>-remote-job`, reachable from its category
+  pages** (`/remote-game-art-and-animation-jobs` and friends). Detail pages state live status
+  and often carry comp. It produced 3 of this scan's rows, the best board yield again.
+- 🔴 **gamesjobsdirect has degraded further:** category paths now **404 even with a browser
+  User-Agent**, where 2026-09-11 recorded 403-to-WebFetch but 200-to-direct.
+- 🇹🇭 **Thailand still empty of tech art** — one "Technical 3D Artist" on JobsDB and nothing
+  else, six-plus weeks running.
+- ✅ **The 2026-09-11 User-Agent rule held.** Every Ashby board answered on the first probe;
+  zero of the 38 false-dead boards recurred.
+
 ### Intake 2026-09-11 — vault inbox (6 files, **3 new reqs**, Hermes drops)
 
 *Six files in the vault drop folder. **Two were the Keywords duplicate pair already packeted
