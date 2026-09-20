@@ -89,8 +89,8 @@ teams at Riot, Microsoft, Tencent, and Star Atlas built against.
 ### Senior Character TD / Animator | Electronic Arts
 **2005 – 2010**
 
-- Built a UCap facial system with a **data-transfer pipeline** to in-game
-  characters for *Tiger Woods PGA Tour*
+- Worked with the UCap (Universal Capture) performance-capture facial system on
+  *Tiger Woods PGA Tour*
 - Delivered rigging and animation tools for in-game and cinematic production on
   *Dante's Inferno*
 

@@ -199,6 +199,12 @@ answer — see [01-resume-guide.md](01-resume-guide.md).
    half-sentences as their own paragraphs.
 2. A trailing `Spacer` after the final paragraph emitting a phantom blank page when the
    last real page is nearly full. Symptom: "3 pages" where the third page is empty.
+3. **CJK text renders as boxes in the PDF** (found 2026-09-18 on the Tencent 技术动画专家
+   letter). The PDF font has no CJK glyphs, so any Chinese, Japanese, or Korean in a sendable
+   file comes out as ■■■ in the `.pdf` while the `.docx` looks fine. **Not fixed in the
+   script**: keep Chinese-language req titles in `notes.md` and `job-description.md`, and
+   write the sendable title in English. The page-render check (`pdftoppm -r 60 -png`) is
+   what catches it; page counts and the 6-word window check both pass on a boxed title.
 
 If a page count ever looks impossible for the word count, suspect the parser before the
 content — that's exactly how both of these presented.

@@ -5,8 +5,9 @@
 
 • Character, creature, and monster rigging (games + cinematics)
 • Facial rigging — **FACS-based and feature-animation-style systems; custom joint-based
-  tool mimicking blendshape/FACS behavior (Riot cinematics era)**; historically also the
-  80-joint UCap capture system with data transfer to in-game
+  tool mimicking blendshape/FACS behavior (Riot cinematics era)**; historically also
+  worked with the UCap performance-capture system at EA *(worked with, not built: Te,
+  2026-09-18, see [experience_08.md](experience_08.md))*
 • Weapon rigging systems
 • Vehicle rigging across DCC and Unreal
 • RBF-driven deformation systems (auto-fit clothing across 14 avatar proportions)

@@ -115,7 +115,7 @@ teams.
 Architected a prompt-driven Avatar Creator that runs in Maya, Blender, and HTML: one
 system targeting two DCC runtimes and the browser. It cut avatar creation from over a
 week to roughly five minutes, serves all game teams, and was designed for community use.
-Built a prompt-driven video editing tool for generating layouts and imagery. Developed and managed the Maya and Blender tools for the character and environment teams.
+Developed and managed the Maya and Blender tools for the character and environment teams.
 
 Evaluated and productionized across Stable Diffusion, Flux, Gemini image, Tripo,
 Meshy.ai, and Hunyuan3D, image and 3D mesh generation both.
@@ -229,8 +229,7 @@ Maya · Python · modular rigging · cloth · animation tooling · importers/exp
 ```
 Five years across six shipped titles.
 
-Built a UCap facial system with 80 joints and a data-transfer pipeline to in-game
-characters for Tiger Woods PGA Tour, covering 10 characters. Delivered rigging and animation tools for in-game
+Worked with the UCap performance-capture facial system on Tiger Woods PGA Tour. Delivered rigging and animation tools for in-game
 and cinematic production on Dante's Inferno. Character and prop rigging on Godfather II,
 plus character rigging and animation tools across The Simpsons Game, The Godfather, and
 Catch of the Day.

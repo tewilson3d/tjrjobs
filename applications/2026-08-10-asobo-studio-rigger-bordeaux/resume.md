@@ -70,7 +70,7 @@ Rigger and character technical artist with 20+ years across AA and AAA productio
 ### Senior Character TD / Animator | Electronic Arts
 **2005 – 2010** | Redwood Shores, CA
 
-- Built a UCap facial system with a data-transfer pipeline to in-game characters for Tiger Woods PGA Tour, 10 characters through it
+- Worked with the UCap (Universal Capture) performance-capture facial system on Tiger Woods PGA Tour
 - Shipped six titles including Dante's Inferno, Godfather II, and The Simpsons Game
 
 ### Earlier Experience

@@ -16,8 +16,9 @@ aggressive timelines.
 
 **Phase 2 — AAA Character TD (2005–2012):**
 Senior Character TD at Electronic Arts across *Dante's Inferno*, *Tiger Woods PGA Tour*,
-*Godfather II*, and *The Simpsons* — including a UCap facial system with 80 joints and a
-data-transfer pipeline to in-game characters. Then Senior Technical Artist at Blizzard
+*Godfather II*, and *The Simpsons* — including hands-on work with the UCap
+performance-capture facial system on *Tiger Woods* (worked with, not built: Te,
+2026-09-18). Then Senior Technical Artist at Blizzard
 building rigging and animation tools for *Overwatch* during its Titan-era origins.
 
 **Phase 3 — Technical Art Leadership (2012–2022):**

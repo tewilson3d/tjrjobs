@@ -15,7 +15,7 @@ tewilson3d@gmail.com | tewilson.exe.xyz | linkedin.com/in/te-wilson
 
 ## Summary
 
-Technical art director and principal technical artist with 20+ years in games, including 8+ years leading technical art at Microsoft, Tencent, Riot Games, and Star Atlas. Built the character rigging and animation systems behind League of Legends, Valorant, and Overwatch. Most recently led AI R&D pipeline development at Series Entertainment, where a prompt-driven Avatar Creator cut character creation from over a week to roughly five minutes. Deep character craft paired with genuine AI engineering (PyTorch, diffusers, and LoRA fine-tuning), not just AI tool usage.
+Technical art director and principal technical artist with 20+ years in games, including 8+ years leading technical art at Microsoft, Tencent, Riot Games, and Star Atlas. Built the character rigging and animation systems behind League of Legends, Valorant, and Overwatch. Most recently led AI R&D pipeline development at Series Entertainment, where a prompt-driven Avatar Creator cut character creation from over a week to roughly five minutes. Deep experience in rigging and animation systems across DCC and game engines.
 
 ---
 
@@ -82,7 +82,7 @@ Technical art director and principal technical artist with 20+ years in games, i
 ### Senior Character TD / Animator | Electronic Arts
 **2005 – 2010** | Redwood Shores, CA
 
-- Built an 80-joint UCap facial system plus a data-transfer pipeline to in-game characters for Tiger Woods PGA Tour, covering 10 characters
+- Worked with the UCap (Universal Capture) performance-capture facial system on Tiger Woods PGA Tour
 - Delivered rigging and animation tools for in-game and cinematic production on Dante's Inferno
 - Shipped six titles spanning photoreal sports, stylized cartoon, dark fantasy, and crime drama
 

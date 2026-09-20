@@ -175,6 +175,12 @@ every box — went through this tool.
 
 ## 5. UCap 80-Joint Facial System — Electronic Arts (2005–2010)
 
+> ⚠️ **Corrected 2026-09-18 (Te): he worked with UCap; he did not build it.** *"It's an
+> invention from another person."* This entry is kept as the historical record and as
+> conversation context, but **it is no longer a project claim** and does not feed any
+> document. Attribution of the 80 joints, the data-transfer pipeline, and the 10-character
+> count is open: see [experience_08.md](experience_08.md) § UCap correction.
+
 **Purpose:** Performance-capture facial system with 80 joints plus a data-transfer
 pipeline into in-game characters, for *Tiger Woods PGA Tour*.
 

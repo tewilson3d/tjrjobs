@@ -72,7 +72,7 @@ to include something, leave it out of the master and add it to the variant that 
 | Track | Lead with |
 |---|---|
 | **Technical Art Director** | Vendor management (Star Atlas), cross-studio standards (Tencent HQ), first-party portfolio standards (Microsoft), team leadership (Riot) |
-| **Principal / Lead TA** | LoL rigging toolset, Valorant character+weapon systems, RBF clothing system, UCap facial system, Python/Qt/Maya API depth |
+| **Principal / Lead TA** | LoL rigging toolset, Valorant character+weapon systems, RBF clothing system, the joint-based FACS facial tool, Python/Qt/Maya API depth *(UCap is "worked with", never "built": Te, 2026-09-18)* |
 | **TA / Developer hybrid** | Avatar Creator across three runtimes, games prototyped for mobile and HTML5 with three taken to **public** release, Three.js/Phaser/Unity, cross-DCC and web range |
 | **AI R&D / Generative** | Series Entertainment pipelines in production use, Avatar Creator, ComfyUI workflows, AI video/layout tooling — and crucially, 20 years of knowing what artists actually need |
 

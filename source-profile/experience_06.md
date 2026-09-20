@@ -80,6 +80,12 @@ LoL toolset a Riot-wide claim, distinct from the central-repo claim (keep them s
 per the note above). It also answers part of the B1 [NEED]: the Valorant-era pipeline was
 fed by this toolset.
 
+**Letter phrasing, Te's own words (2026-09-18, on the 2K / Visual Concepts letter):** *"I
+extended my system to support the entire character and weapon pipeline."* Use this shape in
+letters: the League toolset is the system, and Valorant is where he **extended** it to cover
+every character and weapon. It is stronger than "built the Valorant rigging systems" because
+it makes the two Riot roles one continuous piece of work. The resume bullet is unchanged.
+
 **[NEED — nice-to-have, not blocking:]**
 - Total champions/skins shipped through it. Darius was #87 and LoL has continued shipping
   champions for 14 years since, so the number is large — but **verify the current champion
@@ -146,6 +152,14 @@ Dates: within **~2014 – 2017**
      character and rigging — directly relevant to environment-art and world-tools postings.
   2. It is **cross-application asynchronous data sync with a custom engine plug-in**,
      which is a tools-engineering claim, not an artist-tooling claim.
+
+**Clarification from Te, 2026-09-20:** The character and weapon work covered the full
+rigging and animation pipeline, including both Maya/DCC and engine-side systems. For the
+Mob cover letter, describe that full scope instead of leading with recoil and lean.
+The environment/world-building tool used Maya Scene Assembly for modular building blocks,
+storing scene data and transforms in JSON. A custom Unreal plug-in read that data to
+build the scene automatically. Edits made in Unreal could update Maya, completing the
+round-trip workflow. This is a framing clarification, not a retraction of the runtime rig.
 
 • **Valorant is an Unreal Engine title** — Te's Unreal experience starts at Riot, not at
   Microsoft in 2017, and he built **shipping-grade character, weapon, and environment

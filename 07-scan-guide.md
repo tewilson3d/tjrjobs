@@ -256,6 +256,16 @@ Track patterns from your scans here:
   `datePublished` is still 2026-02-10. The game was revealed and the index re-dated the
   posting. That is the **third** identity shift on record: Tencent R105688 under two
   LinkedIn IDs, and the 2K NBA rigger seat under both `7930922003` and `7978391003`.
+  - ✅ **Confirmed the same day on the 2K case, and it gives the general rule: on Greenhouse,
+    pull `requisition_id` from the API and dedup on that.** The board job ID in the URL is a
+    per-posting number, not the requisition. `2k/7978391003` and `visualconcepts/7964938003`
+    both return requisition **`R_118611`** with the same 2026-08-26 first-published date, so
+    they are **one seat on two boards**, while the older `7930922003` / `7930598003` pair now
+    returns nothing at all. 🔴 **The public job page never prints `requisition_id`** — only
+    `boards-api.greenhouse.io/v1/boards/<token>/jobs/<id>` does, so a scan that reads only
+    rendered pages cannot catch this class of duplicate. Where a company runs both a
+    parent-label board and a studio board (2K/Visual Concepts, and check others), expect
+    double-posting by default and **apply once.**
 - 🔴 **2026-09-18 — EA's search results do not carry location; only the req body does.**
   Four fresh req IDs (`216152` Sr Technical Artist, `216149`/`216148` Tools Engineer,
   `216153` Pipeline Engineer) read as a US tech-art cluster and are **every one of them EA

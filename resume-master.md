@@ -13,16 +13,13 @@ tewilson3d@gmail.com | tewilson.exe.xyz | linkedin.com/in/te-wilson
 
 ## Summary
 
-Technical art director and principal technical artist with 20+ years in games, including
-8+ years leading technical art at Microsoft, Tencent, Riot Games, and Star Atlas. Built
-the character rigging and animation systems behind League of Legends, Valorant, and
-Overwatch. Most recently led AI R&D pipeline development at Series Entertainment, where a prompt-driven Avatar Creator cut character creation from **over a week to roughly five minutes** across Maya, Blender, and the browser. Develop AI-powered generative workflows for content creators across all disciplines, including artists, designers, and marketing teams. Deep character craft paired with genuine AI engineering, not just AI tool usage.
+Technical art director and principal technical artist with 20+ years in games. Deep experience in rigging and animation systems across DCC and game engines, building tools and supporting artists from hands-on production through technical leadership. Most recently led AI R&D pipeline development at Series Entertainment, developing creative tools and releasing games for mobile and HTML5.
 
 *Alternate openings by track, pick one per application:*
 
 **Track A (Director):** Technical art director with 20+ years in games and 8+ years
 leading technical art at Microsoft, Tencent, Riot, and Star Atlas. Set studio and
-cross-studio technical standards, managed external vendor studios, and owned character
+cross-studio technical standards, managed external vendor studios, and ran the character
 pipelines on League of Legends, Valorant, and Overwatch.
 
 **Track B (IC, multi-hat):** Principal technical artist with 20+ years building game
@@ -68,18 +65,24 @@ Principal Technical Artist" when the posting is AI-first rather than games-first
 ### Technical AI R&D Pipeline Lead / Game Developer | Series Entertainment
 **2024 – 2026** | Remote
 
-- Cut avatar creation from **over a week to roughly 5 minutes** with a prompt-driven Avatar Creator running in Maya, Blender, and HTML: one system across two DCC runtimes and the browser, serving all game teams and designed for community use
+- Built a prompt-driven Avatar Creator for Maya, Blender, and HTML, cutting avatar creation from **over a week to roughly 5 minutes**
 - Built AI-powered production pipelines for the narrative, art, character, and marketing teams
-- Evaluated and productionized across Stable Diffusion, Flux, Gemini image, Tripo, Meshy.ai, and Hunyuan3D: image *and* 3D mesh generation, not single-vendor dependence
-- Built a prompt-driven video editing tool generating layouts and imagery for production and marketing
-- Prototyped games for mobile and HTML5 in Three.js, Phaser, and Unity, taking three to public release, plus custom pixel-art tooling
+- Evaluated and integrated image and 3D mesh generation models into production workflows, including Stable Diffusion, Flux, Gemini image, Tripo, Meshy.ai, and Hunyuan3D
+- Prototyped games for mobile and HTML5 in Three.js, Phaser, and Unity, taking three to public release
+- Built custom pixel-art tooling
 - Developed and managed the Maya and Blender tools for the character and environment teams
+
+> **Removed 2026-09-18 (Te):** the *"Built a prompt-driven video editing tool generating
+> layouts and imagery for production and marketing"* bullet. The fact stays in
+> [experience_01.md](source-profile/experience_01.md) (SSOT is never trimmed); it is no longer
+> a resume bullet and must not be selected into variants. Active packets were swept the same
+> day; `interviews/` and frozen packets were left as they were.
 
 ### Technical Art Director | Star Atlas
 **2022 – 2024** | Remote
 
 - Directed technical art across vehicles, environments, and outsourced production for a UE5 open-world space title
-- Managed **4 external vendor studios** across the animation, rigging, and vehicle teams; the entire span of control was external, with no internal reports
+- Managed **4 external vendor studios** across the animation, rigging, and vehicle teams
 - Built a modular rigging toolset supporting all characters and vehicles
 - Built the DCC exporters for skinned and **Nanite** Unreal assets
 - Supported vehicle rigging across **15+ vehicle assets** in DCC and Unreal
@@ -91,7 +94,7 @@ Principal Technical Artist" when the posting is AI-first rather than games-first
 **2020 – 2022** | Seattle, WA
 
 - Second hire at Kaiju, Tencent's new Seattle studio under TiMi, which grew to ~25: helped hire four directors (art, technical, environment art, character art) and sat in on every engineering and art hire
-- Co-authored the studio's values with the Art and Technical Directors and owned the technical art initiative, art pipeline, and performance from day one
+- Co-authored the studio's values with the Art and Technical Directors and ran the technical art initiative, art pipeline, and performance from day one
 - Designed and built the complete rigging and animation pipeline toolset
 - Handled all monster and creature rigging
 - Partnered with engineering on monster pathfinding to define movement and game feel
@@ -109,7 +112,7 @@ Principal Technical Artist" when the posting is AI-first rather than games-first
 
 - Set visual quality and technical standards across Microsoft's first-party game portfolio
 - Ran the game-content creation pipeline across DCC and Unreal tooling for first-party developer support
-- Built an RBF-driven clothing system that auto-fit **every garment across all 14 Xbox Avatar proportions**, removing the manual per-proportion fitting that was the art team's single biggest bottleneck
+- Built an RBF-driven clothing system that auto-fit **every garment across all 14 Xbox Avatar proportions**, replacing manual per-proportion fitting
 
 > **Two roles at Riot, not three** (confirmed 2026-08-01). Lead on *League of Legends*,
 > then **promoted to Principal at the move off League** — covering the cinematics work and
@@ -142,7 +145,7 @@ Principal Technical Artist" when the posting is AI-first rather than games-first
 **~2012 – 2014** | Los Angeles, CA
 
 - Led technical art for the champion and skins teams with **5 direct reports**, growing people into senior and lead roles
-- Designed and wrote the initial rigging and animation Maya toolset for League of Legends, **Darius, champion #87, was the first champion built in it, and every champion since has shipped through it**
+- Designed and wrote the initial Maya rigging and animation toolset for League of Legends, used for **Darius (#87) and every champion since**
 - Managed and contributed to the central tech art code repository used by **60+ artists across Riot**
 
 ### Senior Technical Artist | Blizzard Entertainment, *Overwatch* / Titan
@@ -155,8 +158,17 @@ Principal Technical Artist" when the posting is AI-first rather than games-first
 ### Senior Character TD / Animator | Electronic Arts
 **2005 – 2010** | Redwood Shores, CA
 
-- Built a UCap facial system with 80 joints plus a data-transfer pipeline to in-game characters for *Tiger Woods PGA Tour*, covering **10 characters**, developed with engineering alongside the team that brought Universal Capture to games from its film origins
+- Worked with the UCap (Universal Capture) performance-capture facial system on *Tiger Woods PGA Tour*
 - Delivered rigging and animation tools for in-game and cinematic production on *Dante's Inferno*
+
+> ⚠️ **UCap corrected 2026-09-18 (Te):** *"I didn't build the UCAP system. I just worked
+> with it. It's an invention from another person."* The former bullet, *"Built a UCap facial
+> system with 80 joints plus a data-transfer pipeline to in-game characters … covering 10
+> characters"*, is retired and must not be selected into any variant. The bullet above is
+> the conservative replacement. **[NEED: Te]** whether any of the 80-joint game-side rig,
+> the data-transfer pipeline, or the 10-character count was his own work; until he says so,
+> none of it goes on a document. Packets in `applied/` still carry the old wording and are
+> frozen; see [experience_08.md](source-profile/experience_08.md) for the full record.
 - Handled character and prop rigging on *Godfather II*
 - Contributed character rigging and animation tools across *The Simpsons Game*, *The Godfather*, and *Catch of the Day*
 - Shipped across six titles spanning photoreal sports, stylized cartoon, dark fantasy, and crime drama
@@ -190,7 +202,8 @@ where the experience bullets already carry these.*
 
 **League of Legends Rigging Toolset** (Riot), Original Maya rigging and animation toolset for the champion pipeline. Darius (#87) was the first champion built in it; every champion since has shipped through it.
 
-**UCap Facial System** (EA), 80-joint performance-capture facial rig with a data-transfer pipeline into in-game characters.
+> **UCap Facial System (EA) removed from Selected Systems 2026-09-18.** Te worked with the
+> system; he did not build it. See the correction note under the EA experience block.
 
 **Unreal Look-Dev Review Tool** (Star Atlas), Consistent quality bar enforced across four outsourced vendor studios on daily asset approvals.
 

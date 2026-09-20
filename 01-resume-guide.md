@@ -20,8 +20,7 @@ source-profile/*.md   →   resume-master.md   →   applications/<job>/resume.m
 - **`source-profile/`** holds every fact, unfiltered. Never trimmed for a job.
 - **`resume-master.md`** is the complete resume — longer than 2 pages is fine.
   It's a menu, not a document you send.
-- **`applications/<job>/resume.md`** is what you actually send: selected, reordered,
-  and reworded from the master for one specific posting.
+- **`applications/<job>/resume.md`** is what you actually send: selected and reordered from the master for one specific posting.
 
 **You never send `resume-master.md`.** It exists so tailoring is selection, not writing.
 
@@ -37,6 +36,15 @@ source-profile/*.md   →   resume-master.md   →   applications/<job>/resume.m
 - **Cut ruthlessly.** Every line that doesn't sell you for *this* role is costing you.
 
 ---
+
+## Editorial structure (Te, 2026-09-19)
+
+Use a short professional introduction, chronological experience, compact skills, and
+education. The introduction describes the person's experience and working scope; detailed
+project examples and metrics belong under the relevant employer. Each achievement appears
+once. Preserve distinct evidence and career progression before adding promotional framing.
+A master summary can itself need editing: copying it is a consistency check, not a quality
+check. Make editorial improvements in the master first, then select from it.
 
 ## The Bullet Formula
 
@@ -149,8 +157,8 @@ both sides, became the standing style. **His cadence + the metrics:**
 - **No rationale appendages.** Clauses like *"— letting a small team punch above its
   weight"* or *"— art and code solving one problem together"* explain what a technical
   reader already sees. They read as padding. Difficulty is self-evident to the audience.
-- **JD keyword mirroring is allowed in one or two bullets per resume, not six.** A
-  mirrored phrase earns its keep once; applied everywhere it reads as stuffing.
+- **Select relevant master bullets; do not rewrite them to mirror JD keywords.**
+  Improve unclear wording in the master first, using source facts and Te's voice.
 - **The metric rides the bullet** after a comma, as a participial clause:
   *"Built a prompt-driven Avatar Creator running in Maya, Blender, and HTML, cutting avatar
   creation from over a week to about 5 minutes."*
@@ -196,8 +204,8 @@ Run this for every application. It takes about 15 minutes and is the highest-ROI
 step in the whole process.
 
 > **⛔ The prime rule (Te, 2026-08-23): bullets are SELECTED from `resume-master.md`,
-> never written for the posting.** "Mirror their language" governs the summary, section
-> headers, and skills ordering — **it never licenses authoring a new bullet to answer a JD
+> never written for the posting.** Matching the posting governs the opening title and
+> selection of relevant material — **it never licenses authoring a new bullet to answer a JD
 > line.** That is the fabrication mechanism, and it produced a made-up "shipped a custom C++
 > plug-in on Valorant" claim across three packets before Te caught it. A requirement no
 > master bullet answers is a gap: name it in the cover letter or notes, or add a new bullet
@@ -207,7 +215,7 @@ step in the whole process.
 1. **Save the JD** to `applications/<job>/job-description.md` — verbatim, with URL and date.
 2. **Extract their top 8 keywords** — the nouns and skills repeated in the posting,
    especially in "requirements."
-3. **Pick the track opening** from the master's Summary block (A, B, or D — C was folded into B, 2026-08-24); adapt at most lightly.
+3. **Copy the summary** or a track opening from the master's Summary block (A, B, or D). Only the leading title may change.
    **The self-description level MUST match the posting's title** (Te, 2026-08-23: *"if the job
    application is senior technical artist then the summary should say senior technical artist,
    not principal technical artist. The verbiage should match."*): a Senior req opens "Senior
@@ -215,18 +223,20 @@ step in the whole process.
    "Technical artist…". A summary pitched above the posting reads as expensive and
    flight-risky; below it, as underqualified. Historical job titles in the Experience section
    stay as they were, only the self-description adapts.
-   **The summary speaks to the posting, not from the track's default emphasis** (Te,
-   2026-08-24, caught on Side): the Track B opening shipped verbatim into an Unreal
-   environment-optimization packet still selling Three.js/Phaser/Unity, and read as written
-   from the AI's perspective rather than at their JD. Composing the summary means:
-   - **Surface the JD's system nouns** from the master's Unreal paragraph, filtered through
-     the [per-role subset table](source-profile/technical_programming.md) (for Side:
-     World Partition, Nanite, Chaos, PCG, whole-game profiling)
-   - **Engines the studio doesn't use get compressed to platform terms, not named** — Te's
-     wording: *"prototyping games across mobile, HTML"* replaces the Three.js/Phaser/Unity
-     sentence. The full engine list still lives in the skills table for ATS coverage
-   - Composition stays within master components (track openings, the Unreal paragraph,
-     skills-row facts) — this licenses **assembly**, never new claims
+   **⛔ The summary is COPIED from the master, never composed (Te, 2026-09-19).** Te, on the
+   rigging cluster resume: *"the summary needs to match the master resume more closely. This
+   is not the way we should be writing things."* The summary in a variant is **the master's
+   Summary paragraph, or one of its track openings, verbatim**. The only permitted edit is the
+   leading self-description, changed to match the posting's level and title per the rule
+   above. **No sentence is written for the posting, no JD nouns are surfaced, nothing is
+   assembled from skills rows or bullets.** The composed summaries written between 2026-08-24
+   and 2026-09-18 (Side, ArenaNet, Mundfish, NetEase Lead Animation TA, 2K, Tencent Technical
+   Animation Expert) are the failure mode: six-line keyword paragraphs in fragment sentences
+   that repeat the bullets below them.
+   *(Retired by the rule above: the 2026-08-24 "surface the JD's system nouns" and "compress
+   engines to platform terms" guidance. It licensed assembly, and assembly became
+   composition. If the master's summary reads wrong for a whole class of postings, the fix is
+   a new track opening in the master, made with Te, and then copied.)*
 4. **Select the bullets** — verbatim from the master. Reorder so the most relevant sits
    first under each role.
 5. **Cut anything irrelevant** to this posting. Yes, even good material — **except the
@@ -235,10 +245,15 @@ step in the whole process.
    good points from Series Entertainment in the resume."*). The current role is what a
    recruiter reads first and hardest; thinning it for "relevance" reads as a thin recent
    role, not a focused resume. Cuts come from the older roles and the optional sections.
-6. **Reorder skills** so their stack appears first; keep the master's row wording.
-7. **Mirror their language** in the summary and section framing only — never by rewording a
-   master bullet's claim.
-8. **Check length.** Trim to fit cleanly; no orphan lines or half-empty page two.
+6. **Select skills** from the master. Keep Languages / Tooling, DCC, and AI / Generative
+   as the first three rows, per Te's stated order. Shorten by omission; preserve proficiency
+   order within lists and use the established C++ tooling description.
+7. **Check the structure.** Use a short introduction, chronological Experience, compact
+   Technical Skills, and Education. Each achievement appears once. Preserve meaningful
+   promotions and dates. Do not add a highlights section that repeats Experience.
+8. **Check length and layout.** Cut repetition before distinct evidence. At export, keep
+   headings with their entries and make roles and section headings visually distinct.
+   Fix pagination through layout settings, never by adding a bullet as a spacer.
 9. **Log it** in the tracker below and in [03-jobs-guide.md](03-jobs-guide.md).
 
 ---
@@ -296,9 +311,9 @@ Most applications are parsed by software before a human sees them.
 ## Pre-Send Checklist
 
 - [ ] Tailored to this specific posting (not the master)
-- [ ] Their keywords appear naturally throughout
-- [ ] Every bullet leads with a verb and lands on a result
-- [ ] Numbers in at least 60% of bullets
+- [ ] Relevant skills and evidence are selected without adding keyword filler
+- [ ] Bullets describe a clear contribution, with a result or scope where supported
+- [ ] Metrics are retained where useful; no quota forces extra claims or clutter
 - [ ] No typos — read it backwards, bottom to top
 - [ ] Consistent tense (past for old roles, present for current)
 - [ ] Consistent date and punctuation formatting
@@ -313,6 +328,8 @@ Most applications are parsed by software before a human sees them.
 
 | Version | Target Role / Company | Date | Location | Status | Notes |
 |---|---|---|---|---|---|
+| Technical Animation Expert — animation systems, rigging & DCC-to-runtime | Tencent IEG — 技术动画专家, Shenzhen (post `2071866597051641856`) | 2026-09-18 | [applications/2026-09-18-tencent-technical-animation-expert-shenzhen/](applications/2026-09-18-tencent-technical-animation-expert-shenzhen/resume.md) | Drafted + **exported 2026-09-18** (2 pp at 9.8 / 0.5) | ★ **Animation-systems IC variant**, split from the 2026-08-17 lead cluster. Summary opens "Technical animation expert" per the level-match rule. Riot Principal opens on the pre-Control-Rig runtime rig, then the Valorant systems, then the Maya ↔ Unreal environment tool for their engine-integration line. Tencent keeps all four bullets (internal-return signal). Engines row leads the animation subset; Performance row kept for their optimization lines; Leadership row cut. **21/21 bullets master-verbatim** (video editing tool bullet left with the master 2026-09-18; ⚠️ export predates that and is stale); first export ran 3 pages at 1085 words, so Bonfire, the Star Atlas direction line, the Blizzard daily toolset, and EA's six-title line were cut. State-machine architecture, Motion Matching, and procedural animation are named gaps, claimed nowhere. |
+| Senior Technical Artist — character rigging | 2K / Visual Concepts — Senior Artist, Technical (Rigger), NBA 2K, Novato CA (req `R_118611`, temporary, hourly) | 2026-09-18 | [applications/2026-09-18-2k-visual-concepts-senior-technical-artist-rigger/](applications/2026-09-18-2k-visual-concepts-senior-technical-artist-rigger/resume.md) | Drafted + **exported 2026-09-18** (2 pp at 9.8 / 0.5). Te ruled the temp hourly seat in scope the same day | ★★ **Purest rigging-craft variant on file.** Summary opens "Senior technical artist" per the level-match rule and assembles the master's rigging-systems sentence with the Technical Art row. Riot Principal opens on the **joint-based FACS tool** (their FACS line), then the Valorant rigging systems, sole-rigger support, cinematics, and the runtime rig. Microsoft kept only the RBF clothing bullet; EA keeps Dante's Inferno tools, Godfather II, and the six-title line. **UCap cut on Te's 2026-09-18 correction (he worked with it, did not build it), and the master bullet was rewritten the same day.** Technical Art is the first role row in the skills table; Engines leads with the character subset. **29/29 bullets master-verbatim**; the first export ran 3 pages at 1061 words, so vendor management and the Blizzard daily-toolset line were cut, then three one-line bullets were restored to move an orphaned heading off the foot of page 1. ngSkinTools, PyMel by name, and jiggle joints are unrecorded and claimed nowhere. |
 | Technical Artist — tools, pipelines & artist support | ArenaNet — Technical Artist (Contract), remote/Bellevue WA | 2026-09-11 | [applications/2026-09-11-arenanet-technical-artist-contract/](applications/2026-09-11-arenanet-technical-artist-contract/resume.md) | Drafted 🔴 **blocked: below-floor decision ($42.26–$61.28/hr)** ⏰ closes 2026-09-14 10am PT | ★★ Tooling-and-artist-support forward. Riot LoL cut to the Maya toolset + the **60+ artist code repository** (their "code libraries for other technical artists" line); Riot Principal opens on the **Maya ↔ Unreal environment tool**; PCG and Houdini cover both stated pluses. Management-heavy bullets cut deliberately for an IC contract seat. **28/28 bullets master-verbatim.** UMG, Sequencer, and retargeting are named gaps and are claimed nowhere. |
 | Technical Artist — Unreal performance & pipelines | Mundfish — Technical Artist, remote | 2026-09-11 | [applications/2026-09-11-mundfish-technical-artist/](applications/2026-09-11-mundfish-technical-artist/resume.md) | Drafted 🟡 comp unpublished, req tagged `#middle` | ★ **First performance-first variant.** Star Atlas leads with pipeline-wide benchmarks, then PCG and Nanite exporters; Tencent leads with the Unreal performance standards; Engines row leads World Partition/Nanite/Chaos/PCG with Performance directly under it. **26/26 bullets master-verbatim.** Lighting and hero-material authoring are named gaps; HLSL/GLSL listed plainly as a language, no shader credit claimed. |
 | Senior 3D Visualization & Animation TA | Sony Corporation of America — Culver City (JR-118922) | 2026-08-24 | [applications/2026-08-24-sony-senior-3d-visualization-animation-technical-artist/](applications/2026-08-24-sony-senior-3d-visualization-animation-technical-artist/resume.md) | Drafted 🟡 **ranked low: $140–155k, one-year fixed term** | ★ Facial-and-capture forward. **First variant to carry the joint-based FACS facial tool**, promoted into the master during this intake to answer their blendshape requirement. UCap kept as a full EA bullet and echoed in the summary, since the job is 3D/4D capture of people. **Additional Experience retained on a 2-page build**, unusually, to carry the *One Night With the King* film credit against their photo-real-CG-in-film line. 27/27 bullets master-verbatim. Hair sim, volumetric capture, and 3D human modeling are gaps and are not claimed. |

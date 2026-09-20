@@ -19,8 +19,9 @@ work, facial capture systems, and pipeline development.
 • Rigging and animation tools for in-game and cinematics
 
 **Tiger Woods PGA Tour**
-• Built a **UCap character system with 80 facial joints** and a data-transfer pipeline
-  to in-game characters
+• **Worked with** the UCap (Universal Capture) performance-capture facial system
+  *(corrected 2026-09-18, see below; the earlier "built a UCap character system with 80
+  facial joints and a data-transfer pipeline" wording is retired)*
 
 **Godfather II**
 • Character and prop rigging
@@ -30,12 +31,37 @@ work, facial capture systems, and pipeline development.
 
 ## Key Achievements
 
-• 80-joint UCap facial system with production data transfer to in-game characters —
-  performance capture pipeline work that was genuinely advanced for 2005–2010
+• Hands-on with UCap performance-capture facial work on a shipped sports title, which was
+  genuinely advanced for 2005–2010 *(claim scoped down 2026-09-18, see the correction below)*
 • Shipped across six titles in five years spanning wildly different art styles
   (photoreal sports, stylized cartoon, dark fantasy, crime drama)
 
-## UCap — the details that matter (Te, 2026-08-01)
+## ⚠️ UCap correction (Te, 2026-09-18) — READ THIS FIRST
+
+Te, reviewing the 2K / Visual Concepts cover letter: *"I didn't build the UCAP system. I
+just worked with it. It's an invention from another person. I think we should remove that
+and just say that I have experience with FACS-based and feature-animation-style facial
+rigs."*
+
+**What this changes:**
+- ⛔ **"Built a UCap facial system" is retired everywhere.** The master bullet, the Selected
+  Systems entry, the executive summary, the core-capabilities line, the cover-letter Track B
+  talking point, the LinkedIn template, and the general resume were all corrected the same
+  day. The honest verb is **worked with**.
+- **The 80-joint, data-transfer-pipeline, and 10-character details below are now
+  unattributed.** They were recorded 2026-08-01 as his work "built alongside engineering";
+  his 2026-09-18 statement is narrower. **[NEED: Te]** which, if any, of those three were his
+  own contribution. Until answered, none of them appears on a document.
+- **The lineage story (ESC Entertainment, *The Matrix* team) still stands** as conversation
+  material: he worked with the system and the people who brought it in. It was never a
+  resume claim.
+- **The generic capture claim stands** (2026-08-14 guidance below): "facial-capture experience
+  going back to EA" without a named story is still fine.
+- **Frozen packets in `applications/applied/` still carry the old bullet** (Escape Velocity,
+  Skydance, Chakrawiu, and others exported before this date). They are records and are not
+  rewritten. Any regeneration pulls the corrected master.
+
+## UCap — the details as recorded 2026-08-01 (attribution now open, see above)
 
 • **10 characters/golfers** ran through the UCap facial pipeline
 • **Built alongside engineering** — Te was not the sole owner. Say "built with
@@ -97,5 +123,6 @@ requires 5 years).
 The stylistic range here is a real selling point — most character TDs specialize in one
 aesthetic. Six titles across four genres demonstrates adaptability.
 
-For a two-page resume this block compresses to 3–4 bullets; keep the UCap system and the
-franchise list, cut the rest.
+For a two-page resume this block compresses to 2–3 bullets: Dante's Inferno tools,
+Godfather II rigging, and the six-title range line. UCap is no longer a resume bullet
+(2026-09-18).

@@ -98,8 +98,8 @@ Comfortable owning ambiguous problems that don't cleanly belong to anyone.
 ### Senior Character TD / Animator | Electronic Arts
 **2005 – 2010**
 
-- Built a UCap facial system with a data-transfer pipeline to in-game
-  characters for *Tiger Woods PGA Tour*; shipped six titles including *Dante's Inferno*
+- Worked with the UCap (Universal Capture) performance-capture facial system on
+  *Tiger Woods PGA Tour*; shipped six titles including *Dante's Inferno*
 
 ### Additional Experience
 **1996 – 2009**

@@ -6,7 +6,9 @@
       "Read(//mnt/c/Users/BooTe/**)",
       "Read(//Users/blackbeauty/Documents/Obsidian Vault/**)",
       "Bash(echo \"exit=$?\")",
-      "WebFetch(domain:www.linkedin.com)"
+      "WebFetch(domain:www.linkedin.com)",
+      "Bash(find /Users/blackbeauty -maxdepth 6 -type d \\\\\\( -iname \"Obsidian*Vault\" -o -iname \"Career\" \\\\\\) -not -path \"*/Library/*\" 2>/dev/null | head -20)",
+      "Read(//Users/blackbeauty/**)"
     ]
   }
 }

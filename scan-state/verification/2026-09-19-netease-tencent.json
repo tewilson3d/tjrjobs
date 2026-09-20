@@ -1,0 +1,3030 @@
+{
+  "checked": "2026-09-19",
+  "tencent_search_url": "https://careers.tencent.com/tencentcareer/api/post/Query?keyword=&pageIndex=1&pageSize=10000&language=en-us",
+  "tencent_search_total": 2305,
+  "tencent_search_returned": 2305,
+  "records": {
+    "netease-52221": {
+      "url": "https://hr.163.com/job-detail.html?id=52221&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-tech-art-lead-china/roles.md",
+        "applications/2026-08-17-netease-tencent-tech-art-lead-china/job-descriptions/NetEase Games - 技术美术专家（美术向） - 52221.md"
+      ],
+      "id": "52221",
+      "company": "NetEase",
+      "label": "Technical Art Expert, Art Direction",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 52221,
+            "name": "技术美术专家（美术向）",
+            "productName": "网易游戏（雷火）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1770801515000,
+            "firstPostTypeName": "游戏程序",
+            "workPlaceNameList": [
+              "杭州市"
+            ],
+            "description": "职位描述\nl  负责生产技术流程较为复杂的美术素材，通常由程序化工具或脚本产生，可能涉及贴图、特效、建模、绑定、物理数据等一方面或多方面。\nl  对生产这类素材的流程进行系统化处理，在工作室范围内建立和维护公共素材和工具库。\nl  对于可以和传统美术流程连接的部分，根据美术的需求开发和定制可供方便使用的接口和工具。\nl  在工作室范围内，对于新的工艺、流程对美术进行培训，协助提升美术生产整体的效率和质量。",
+            "requirement": "职位要求\nl  5年以上的游戏或影视从业经验。\nl  熟练掌握至少一个领域的程序化美术制作工具，例如substance designer，houdini，world machine等\nl  具有理性的思考习惯，能够从结构、原理等方面分析对象的成因和生产流程，也能够从审美的角度审视和把握最终的结果。\nl  良好的自学和研究能力，能够始终保持个人的意识和技术在业界的前沿。\nl  优秀的口头/书面表达能力，能够通过两方面的沟通将自己的经验和技术传递到团队中更多的人。\nl  可以使用脚本语言（c#，python，mel，maxscript，vex等）编程者优先。\nl  有3A级项目的制作经验和支持大中型团队工作的经验者优先。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "b5ef908de81d609a"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=52221",
+      "location": "杭州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-tech-art-lead-china/job-descriptions/NetEase Games - 技术美术专家（美术向） - 52221.md"
+    },
+    "tencent-2046558434547101696": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2046558434547101696",
+      "files": [
+        "applications/2026-08-17-netease-tencent-tech-art-lead-china/roles.md",
+        "applications/2026-08-17-netease-tencent-tech-art-lead-china/job-descriptions/Tencent - J3-技术美术组长 - 2046558434547101696.md"
+      ],
+      "id": "2046558434547101696",
+      "company": "Tencent",
+      "label": "J3 Tech Art Lead",
+      "status": "REMOVED",
+      "evidence": {
+        "detail": {
+          "Code": 500,
+          "Data": "E1005"
+        },
+        "current_search_entry": null
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2046558434547101696&language=en-us",
+      "location": "",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-tech-art-lead-china/job-descriptions/Tencent - J3-技术美术组长 - 2046558434547101696.md"
+    },
+    "tencent-2071866597051641856": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2071866597051641856",
+      "files": [
+        "applications/2026-08-17-netease-tencent-tech-art-lead-china/roles.md",
+        "applications/2026-09-18-tencent-technical-animation-expert-shenzhen/job-description.md",
+        "applications/2026-08-17-netease-tencent-tech-art-lead-china/job-descriptions/Tencent - 技术动画专家 - 2071866597051641856.md"
+      ],
+      "id": "2071866597051641856",
+      "company": "Tencent",
+      "label": "Technical Animation Expert",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "2071866597051641856",
+            "RecruitPostId": 120828,
+            "RecruitPostName": "技术动画专家",
+            "LocationId": 1,
+            "LocationName": "Shenzhen",
+            "BGId": 956,
+            "BGName": "IEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "公共",
+            "Responsibility": "1.主导动画状态机、动画树及动画管线的架构设计，制定技术规范与最佳实践，为团队提供清晰的技术路标；\r\n2.深入解决动画系统中的复杂技术挑战，推动前沿技术（Motion Matching、程序化动画、物理动画）在 AAA 项目中的落地与量产；\r\n3.搭建高品质动画生产机制与质量评估体系，系统性地保障并提升游戏内动画表现的上限；\r\n4.作为技术动画领域的核心专家，指导并培养团队成员，推动跨部门（动画、策划、程序、引擎）的技术方案对齐与高效协作；\r\n5.主导复杂动画系统的引擎集成，解决从 DCC 工具链到 Runtime 运行时的全链路技术难题，确保最高品质动画的落地；\r\n6.持续关注行业前沿技术动态，评估新技术可行性，为团队提供具有前瞻性的技术路线建议。",
+            "Requirement": "1.8年以上游戏行业经验，其中至少 5年 AAA 项目技术动画经验，有主导过完整动画系统架构设计的成功案例；\r\n2.精通 Maya 等动画 DCC 软件，能独立制作顶级品质动画，并对动画原理有深度理解；\r\n3.精通动画状态机、动画树的架构设计与性能优化，有大规模状态机优化的实际经验；\r\n4.深入理解游戏引擎（Unreal Engine）中动画系统的底层实现原理、性能瓶颈与解决策略；\r\n5.具备优秀的技术沟通与影响力，能够推动技术决策并有效说服不同职能团队。",
+            "LastUpdateTime": "July 07,2026",
+            "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2071866597051641856",
+            "SourceID": 1,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "1.具备DCC工具开发 或 引擎侧开发能力（C++ / 蓝图）；\n2.有 Motion Matching、Control Rig、程序化动画、物理动画等前沿方向的实战经验。",
+            "Introduction": "【腾讯游戏｜这一局，由你主导】\n用画笔创造玩家热爱的世界。在腾讯游戏，你将主导角色设计、场景搭建或风格定义，用扎实的美术功底与独特创意，打造真正触动人心的视觉体验。这里有成熟的技术支持、丰富的项目机会，你的作品将随国民级游戏走进亿万玩家视野。加入我们，让艺术真正“玩”出价值。",
+            "DepartmentIntroduction": "",
+            "RequireWorkYearsName": "> 8 years of working experience"
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "2071866597051641856",
+          "RecruitPostId": 120828,
+          "RecruitPostName": "技术动画专家",
+          "CountryName": "China",
+          "LocationName": "Shenzhen",
+          "BGName": "IEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "公共",
+          "CategoryName": "Design & Art",
+          "Responsibility": "1.主导动画状态机、动画树及动画管线的架构设计，制定技术规范与最佳实践，为团队提供清晰的技术路标；\r\n2.深入解决动画系统中的复杂技术挑战，推动前沿技术（Motion Matching、程序化动画、物理动画）在 AAA 项目中的落地与量产；\r\n3.搭建高品质动画生产机制与质量评估体系，系统性地保障并提升游戏内动画表现的上限；\r\n4.作为技术动画领域的核心专家，指导并培养团队成员，推动跨部门（动画、策划、程序、引擎）的技术方案对齐与高效协作；\r\n5.主导复杂动画系统的引擎集成，解决从 DCC 工具链到 Runtime 运行时的全链路技术难题，确保最高品质动画的落地；\r\n6.持续关注行业前沿技术动态，评估新技术可行性，为团队提供具有前瞻性的技术路线建议。",
+          "LastUpdateTime": "July 07,2026",
+          "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2071866597051641856",
+          "SourceID": 1,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": "> 8 years of working experience"
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2071866597051641856&language=en-us",
+      "location": "Shenzhen",
+      "scope": "Active",
+      "primary_file": "applications/2026-09-18-tencent-technical-animation-expert-shenzhen/job-description.md"
+    },
+    "tencent-2086667291784822784": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2086667291784822784",
+      "files": [
+        "applications/2026-08-17-netease-tencent-tech-art-lead-china/roles.md",
+        "applications/2026-08-17-netease-tencent-tech-art-lead-china/job-descriptions/Tencent - 魔方在研轻动作风格化游戏预研项目技术美术专家（动画向） - 2086667291784822784.md"
+      ],
+      "id": "2086667291784822784",
+      "company": "Tencent",
+      "label": "Cube Studio TA Expert, Animation / Stylized Action",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "2086667291784822784",
+            "RecruitPostId": 121751,
+            "RecruitPostName": "魔方在研轻动作风格化游戏预研项目技术美术专家（动画向）",
+            "LocationId": 1,
+            "LocationName": "Shenzhen",
+            "BGId": 956,
+            "BGName": "IEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "BG公共（IEG）",
+            "Responsibility": "1.定义技术方向 — 主导动画状态机、动画树及动画管线的架构设计，制定技术规范与最佳实践，为团队提供清晰的技术路标；\n2.攻克技术难题 — 深入解决动画系统中的复杂技术挑战，推动前沿技术（Motion Matching、程序化动画、物理动画）在 AAA 项目中的落地与量产；\n3.建立质量标准 — 和动作负责人共同搭建动画品质审核机制与质量评估体系，系统性地保障并提升游戏内动画表现的上限；\n4.赋能团队成长 — 作为技术动画领域的核心专家，指导并培养团队成员，推动跨部门（动画、策划、程序、引擎）的技术方案对齐与高效协作；\n5.打通全链路 — 主导复杂动画系统的引擎集成，解决从 DCC 工具链到 Runtime 运行时的全链路技术难题，确保最高品质动画的落地；\n6.引领技术前沿 — 持续关注行业前沿技术动态，评估新技术可行性，为团队提供具有前瞻性的技术路线建议。",
+            "Requirement": "1.5年以上游戏行业经验，偏动作向项目技术动画经验，有主导过完整动画系统架构设计的成功案例；\r\n2.精通 Maya 等动画 DCC 软件，能独立制作顶级品质动画，并对动画原理有深度理解；\r\n3.精通动画状态机、动画树的架构设计与性能优化，有大规模状态机优化的实际经验；\r\n4.深入理解游戏引擎（Unreal Engine）中动画系统的底层实现原理、性能瓶颈与解决策略；\r\n5.具备优秀的技术沟通与影响力，能够推动技术决策并有效说服不同职能团队。",
+            "LastUpdateTime": "August 11,2026",
+            "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2086667291784822784",
+            "SourceID": 1,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "1.具备DCC工具开发 或 引擎侧开发能力（C++ / 蓝图）；\r\n2.有 Motion Matching、Control Rig、程序化动画、物理动画等前沿方向的实战经验。",
+            "Introduction": "【腾讯游戏｜这一局，由你主导】\n用画笔创造玩家热爱的世界。在腾讯游戏，你将主导角色设计、场景搭建或风格定义，用扎实的美术功底与独特创意，打造真正触动人心的视觉体验。这里有成熟的技术支持、丰富的项目机会，你的作品将随国民级游戏走进亿万玩家视野。加入我们，让艺术真正“玩”出价值。",
+            "DepartmentIntroduction": "",
+            "RequireWorkYearsName": "> 5 years of working experience"
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "2086667291784822784",
+          "RecruitPostId": 121751,
+          "RecruitPostName": "魔方在研轻动作风格化游戏预研项目技术美术专家（动画向）",
+          "CountryName": "China",
+          "LocationName": "Shenzhen",
+          "BGName": "IEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "BG公共（IEG）",
+          "CategoryName": "Design & Art",
+          "Responsibility": "1.定义技术方向 — 主导动画状态机、动画树及动画管线的架构设计，制定技术规范与最佳实践，为团队提供清晰的技术路标；\n2.攻克技术难题 — 深入解决动画系统中的复杂技术挑战，推动前沿技术（Motion Matching、程序化动画、物理动画）在 AAA 项目中的落地与量产；\n3.建立质量标准 — 和动作负责人共同搭建动画品质审核机制与质量评估体系，系统性地保障并提升游戏内动画表现的上限；\n4.赋能团队成长 — 作为技术动画领域的核心专家，指导并培养团队成员，推动跨部门（动画、策划、程序、引擎）的技术方案对齐与高效协作；\n5.打通全链路 — 主导复杂动画系统的引擎集成，解决从 DCC 工具链到 Runtime 运行时的全链路技术难题，确保最高品质动画的落地；\n6.引领技术前沿 — 持续关注行业前沿技术动态，评估新技术可行性，为团队提供具有前瞻性的技术路线建议。",
+          "LastUpdateTime": "August 11,2026",
+          "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2086667291784822784",
+          "SourceID": 1,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": "> 5 years of working experience"
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2086667291784822784&language=en-us",
+      "location": "Shenzhen",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-tech-art-lead-china/job-descriptions/Tencent - 魔方在研轻动作风格化游戏预研项目技术美术专家（动画向） - 2086667291784822784.md"
+    },
+    "greenhouse-5238470007": {
+      "url": "https://job-boards.greenhouse.io/neteasegames/jobs/5238470007",
+      "files": [
+        "applications/2026-09-18-netease-lead-animation-technical-artist/job-description.md"
+      ],
+      "id": "5238470007",
+      "company": "NetEase",
+      "label": "Lead Animation Technical Artist",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "absolute_url": "https://job-boards.greenhouse.io/neteasegames/jobs/5238470007",
+          "data_compliance": [
+            {
+              "type": "gdpr",
+              "requires_consent": false,
+              "requires_processing_consent": false,
+              "requires_retention_consent": false,
+              "retention_period": null,
+              "demographic_data_consent_applies": false
+            }
+          ],
+          "internal_job_id": 4681078007,
+          "location": {
+            "name": "Bothell - Onsite; Irvine - Onsite; Mountain View-Onsite; Vancouver-Onsite"
+          },
+          "metadata": [
+            {
+              "id": 7153405007,
+              "name": "Onsite/Remote (legacy)",
+              "value": null,
+              "value_type": "single_select"
+            },
+            {
+              "id": 7153422007,
+              "name": "Short Description (legacy)",
+              "value": null,
+              "value_type": "long_text"
+            },
+            {
+              "id": 7209379007,
+              "name": "Priority (legacy)",
+              "value": null,
+              "value_type": "single_select"
+            },
+            {
+              "id": 7153420007,
+              "name": "Studio Departments (legacy)",
+              "value": null,
+              "value_type": "single_select"
+            }
+          ],
+          "id": 5238470007,
+          "updated_at": "2026-09-15T03:41:21-04:00",
+          "requisition_id": "1022",
+          "title": "Lead Animation Technical Artist",
+          "company_name": "NetEase Games",
+          "first_published": "2026-09-15T03:23:04-04:00",
+          "language": "en",
+          "application_deadline": null,
+          "content": "&lt;p&gt;&lt;strong&gt;Job Description&lt;/strong&gt;&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Responsible for the technical R&amp;amp;D and quality breakthroughs of the runtime animation system for the dual-perspective shooting game, systematically improving character movement, aiming, weapon handling, combat states, and the overall shooting experience.&lt;/li&gt;\n&lt;li&gt;Personally design, validate, and implement core solutions for aiming and weapon handling experience, procedural animation, animation graphs, and state orchestration. Identify and resolve animation quality issues across assets, engine, gameplay, and runtime from both first-person and third-person perspectives.&lt;/li&gt;\n&lt;li&gt;Hold decision-making authority for the project’s animation technical approach. Establish animation technical specifications, review standards, problem-diagnosis methods, and effect acceptance mechanisms. Drive stable mass production and continuous iteration of solutions within the project.&lt;/li&gt;\n&lt;li&gt;Collaborate with animation, programming, and game design teams to translate animation technical solutions into executable development plans and advance cross-team implementation.&lt;/li&gt;\n&lt;li&gt;Lead and mentor the animation TA team through matrix management, with authority to set team technical standards. Responsible for technical direction, coaching on complex issues, capability building, and experience accumulation, while enhancing the team’s ability to independently tackle difficult problems with project delivery as a priority.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;p&gt;&lt;strong&gt;Job Requirements&lt;/strong&gt;&lt;/p&gt;\n&lt;ol&gt;\n&lt;li&gt;Many years of experience in game animation and animation TA R&amp;amp;D, having worked on top-tier high-quality realistic PvP shooter products. Experience in runtime animation development for Call of Duty PvP or equivalent-level shooting projects is preferred.&lt;/li&gt;\n&lt;li&gt;Deep understanding of the feel and runtime performance of dual-perspective shooting games. Ability to independently take ownership of the design, R&amp;amp;D, and closed-loop delivery of one or more core systems, such as aiming and weapon handling, procedural animation, animation graphs, and state orchestration.&lt;/li&gt;\n&lt;li&gt;Complete game development pipeline experience. Ability to independently drive targeted quality breakthroughs in runtime animation — from problem identification and technical validation to cross-team execution and live-operation effect evaluation.&lt;/li&gt;\n&lt;li&gt;Matrix-style technical leadership capability. Ability to set animation technical standards, break down R&amp;amp;D tasks, guide animation TAs’ professional growth, and lead the existing team to upgrade capabilities while prioritizing project delivery.&lt;/li&gt;\n&lt;li&gt;Not limited to a single engine. Familiar with the runtime animation architecture of at least one mainstream or proprietary engine, and able to solve animation R&amp;amp;D problems using DCC tools, scripting, and toolchains. Experience with multiple engines is preferred.&lt;/li&gt;\n&lt;li&gt;Experience in high-quality action game development, international project collaboration, or the ability to balance quality, performance, and maintainability in multi-character, multi-state, high-concurrency multiplayer scenarios is preferred.&lt;/li&gt;\n&lt;li&gt;Ability to use AI/Agents for animation data processing, R&amp;amp;D assistance, tool automation, problem analysis, or workflow efficiency improvements is preferred.&lt;/li&gt;\n&lt;/ol&gt;\n&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td width=&quot;553&quot;&gt;\n&lt;p&gt;&lt;strong&gt;Commitment to Equal Opportunity:&lt;/strong&gt;&lt;br&gt;NetEase is an Equal Opportunity Employer committed to diversity in its workforce. We consider all qualified applicants without regard to race, color, religion, creed, gender, national origin, age, disability, veteran status, sex, gender expression or identity, sexual orientation, or any other protected characteristic under applicable law. We also comply with applicable federal, state, and local laws regarding applicants with criminal histories. If you require reasonable accommodation due to a disability during any part of the application process, please email globaltalent@service.netease.com.&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;table&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td width=&quot;553&quot;&gt;\n&lt;p&gt;&lt;strong&gt;Data Privacy&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;In order to administer our recruiting process, we collect and process certain information including personal information. For further information on what personal information we collect, how we use it and process it, please see our &lt;a href=&quot;https://hr.163.com/wd-policy.html&quot;&gt;Candidate Privacy Notice.&lt;/a&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
+          "departments": [
+            {
+              "id": 4001641007,
+              "name": "Art Design Center",
+              "child_ids": [
+                4043076007,
+                4043068007,
+                4043079007,
+                4043073007,
+                4043067007,
+                4043069007,
+                4043070007,
+                4043071007,
+                4043072007,
+                4043074007,
+                4043075007,
+                4043077007,
+                4043078007,
+                4044984007
+              ],
+              "parent_id": 4043066007
+            }
+          ],
+          "offices": [
+            {
+              "id": 4060775007,
+              "name": "Bothell - Onsite",
+              "location": null,
+              "child_ids": [],
+              "parent_id": 4002032007
+            },
+            {
+              "id": 4060776007,
+              "name": "Irvine - Onsite",
+              "location": null,
+              "child_ids": [],
+              "parent_id": 4002032007
+            },
+            {
+              "id": 4060774007,
+              "name": "Mountain View-Onsite",
+              "location": null,
+              "child_ids": [],
+              "parent_id": 4002032007
+            },
+            {
+              "id": 4060773007,
+              "name": "Vancouver-Onsite",
+              "location": "Vancouver-Onsite",
+              "child_ids": [],
+              "parent_id": 4003950007
+            }
+          ],
+          "ai_disclaimer": null,
+          "include_ai_disclaimer": null,
+          "ai_opt_out_request_url": null
+        },
+        "current_search_entry": {
+          "absolute_url": "https://job-boards.greenhouse.io/neteasegames/jobs/5238470007",
+          "data_compliance": [
+            {
+              "type": "gdpr",
+              "requires_consent": false,
+              "requires_processing_consent": false,
+              "requires_retention_consent": false,
+              "retention_period": null,
+              "demographic_data_consent_applies": false
+            }
+          ],
+          "internal_job_id": 4681078007,
+          "location": {
+            "name": "Bothell - Onsite; Irvine - Onsite; Mountain View-Onsite; Vancouver-Onsite"
+          },
+          "metadata": [
+            {
+              "id": 7153405007,
+              "name": "Onsite/Remote (legacy)",
+              "value": null,
+              "value_type": "single_select"
+            },
+            {
+              "id": 7153422007,
+              "name": "Short Description (legacy)",
+              "value": null,
+              "value_type": "long_text"
+            },
+            {
+              "id": 7209379007,
+              "name": "Priority (legacy)",
+              "value": null,
+              "value_type": "single_select"
+            },
+            {
+              "id": 7153420007,
+              "name": "Studio Departments (legacy)",
+              "value": null,
+              "value_type": "single_select"
+            }
+          ],
+          "id": 5238470007,
+          "updated_at": "2026-09-15T03:41:21-04:00",
+          "requisition_id": "1022",
+          "title": "Lead Animation Technical Artist",
+          "company_name": "NetEase Games",
+          "first_published": "2026-09-15T03:23:04-04:00",
+          "language": "en",
+          "application_deadline": null
+        }
+      },
+      "evidence_url": "https://boards-api.greenhouse.io/v1/boards/neteasegames/jobs/5238470007",
+      "location": "Bothell - Onsite; Irvine - Onsite; Mountain View-Onsite; Vancouver-Onsite",
+      "scope": "Active",
+      "primary_file": "applications/2026-09-18-netease-lead-animation-technical-artist/job-description.md"
+    },
+    "netease-77947": {
+      "url": "https://hr.163.com/job-detail.html?id=77947&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 技术美术（UE引擎） - 77947.md"
+      ],
+      "id": "77947",
+      "company": "NetEase",
+      "label": "Technical Artist, UE Engine",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77947,
+            "name": "技术美术（UE引擎）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1785813070000,
+            "firstPostTypeName": "游戏程序",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "1. 负责角色方向的技术美术研发工作，参与方案制定、效果实现与技术验证，解决美术制作与运行中的各类技术问题；\n2. 根据需求参与或主导角色相关视觉效果、创新玩法、生产工具及流程的开发与优化，在保证性能与稳定性的前提下提升整体视觉表现；\n3. 深度参与各阶段（版本里程碑 / 新玩法 / 重点内容）的技术方案讨论与跨环节协作，推动角色、美术、程序之间的问题闭环\n4. 基于 Unreal Engine 工具链，持续优化角色生产流程与编辑效率，开发或维护相关工具、插件与自动化流程；\n5. 研发并推进 AIGC、Agent 等新技术在美术生产中的应用，推进其在角色资产生产、流程优化与效率提升中的可行落地方式；\n6. 编写并维护相关技术文档，参与技术规范、工具库及 AI 智脑经验沉淀建设。",
+            "requirement": "1. 具备扎实的美术与美学基础，懂审美，对形体、光影、色彩及角色表现有清晰认知，能从美术视角判断并把控角色效果质量；\n2. 熟悉游戏美术资源开发流程与规范，熟悉 3D 角色美术生产全流程（建模 / 材质 / 绑定 / 蒙皮 / 毛发 / 布料等）；\n3. 具备积极主动性及良好的沟通协作能力，能够与策划、美术、程序紧密配合，主动推进跨环节技术问题的解决；\n4. 熟练掌握 Unreal Engine，对 UE 角色系统、渲染流程（材质 / 光照 / 皮肤 / 毛发等）或编辑器有实际使用经验；\n5. 悉至少一种脚本或编程语言（如 Python / C++ / Blueprint 等），具备工具开发或流程自动化经验者优先；\n6. 对实时渲染原理、性能优化有理解，能在视觉效果与运行效率间取得平衡；\n7. 熟悉角色相关技术（绑定 / 变形 / 毛发 / 布料解算等）及配套工具开发，具备插件或工具开发经验者优先。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "b6b905431aae4852"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77947",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 技术美术（UE引擎） - 77947.md"
+    },
+    "netease-75884": {
+      "url": "https://hr.163.com/job-detail.html?id=75884&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 游戏技术美术工程师（PCG向） - 75884.md"
+      ],
+      "id": "75884",
+      "company": "NetEase",
+      "label": "Technical Artist, PCG",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 75884,
+            "name": "游戏技术美术工程师（PCG向）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "3-5年",
+            "workType": "0",
+            "updateTime": 1783945092000,
+            "firstPostTypeName": "游戏程序",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "- 精通游戏美术和程序的开发流程，搭建程序和美术之间沟通的桥梁\n - 协助美术团队制定场景PCG生成技术方案,实现高质量的场景生成\n - 制定或优化美术生产流程，例如制作规范，性能规范，工具框架等\n - 根据游戏特征制作效果标杆，制定完整的制作流程文档和验收标准\n - 敢于创新，时刻关于行业前沿技术，并能落地到实际的生产环境中\n",
+            "requirement": "- 具备良好的审美和美术功底，对游戏美术设计、画面构图，光影和色彩有一定的理解\n- 对PCG相关的地形、路网、植被、城市等生成技术有深入的理解和实践经验\n- 了解渲染管线的基础知识，对PBR渲染和材质有较深刻的理解\n- 熟悉UnrealEngine、对UE的蓝图、材质、灯光都有使用经验\n- 有计算机基础和编程知识，了解不同程序语言在DCC或引擎中的使用\n- 优秀的沟通和表达能力，逻辑思维清晰，敢于表达，善于倾听\n\n具备一下条件为加分项:\n- 了解或实践过AI在游戏生产中的应用，尤其是和PCG相关的结合\n- 有过完整开发世界游戏产品落地经验",
+            "geekPassionateTalentFlag": 1,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "8bd8ef456588dcb7"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=75884",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 游戏技术美术工程师（PCG向） - 75884.md"
+    },
+    "netease-77292": {
+      "url": "https://hr.163.com/job-detail.html?id=77292&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 游戏技术美术工程师（TA） - 77292.md"
+      ],
+      "id": "77292",
+      "company": "NetEase",
+      "label": "Game Technical Artist",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77292,
+            "name": "游戏技术美术工程师（TA）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "1",
+            "updateTime": 1787815582000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "- 将美术表现转化为技术方案并亲自测试，制定美术工作流程；\n- 作为程序和美术之间的沟通桥梁，协调和解决项目中的技术问题；\n- 在美术工具或游戏引擎中开发可以提升生产效率和表现效果的辅助工具。",
+            "requirement": "- 计算机、美术相关或者交叉专业，对实现好看的渲染效果感兴趣；\n- 具有美术基础，对形式、色彩、光影、动态有比较明确的认识和敏锐的辨识能力；\n- 熟悉 UE5 了解基础蓝图逻辑，能熟练使用材质编辑器。；\n- 了解主流 3D DCC 软件（如 3ds Max / Blender）以及贴图制作软件（Substance Painter / Designer），具备一定的编程或脚本基础，熟悉 Python / C++ / C# 中的至少一种。对 HLSL / GLSL 等着色器语言有基础认知者优先\n\n作品要求\n- 提交游戏demo、渲染作品、脚本工具或其他技术方案实现及文档；\n- 静帧作品请提交常见的图片格式，图片压缩率不要太大，以免影响画面质量，请不要提交带图层文件体积过大的psd工程文件；视频作品请提交常见的视频格式（mp4)，视频文件在保证画面质量的前提下可以适当的压缩输出，以免提交文件过大造成传输不便；\n- 可附上个人技术博客之类的链接。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "1af9351c5d43d771"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77292",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 游戏技术美术工程师（TA） - 77292.md"
+    },
+    "netease-77523": {
+      "url": "https://hr.163.com/job-detail.html?id=77523&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深PCG技术美术（AAA开放世界方向） - 77523.md"
+      ],
+      "id": "77523",
+      "company": "NetEase",
+      "label": "Senior PCG TA, AAA Open World",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77523,
+            "name": "资深PCG技术美术（AAA开放世界方向）",
+            "productName": "网易游戏（雷火）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "5-10年",
+            "workType": "0",
+            "updateTime": 1784020927000,
+            "firstPostTypeName": "游戏程序",
+            "workPlaceNameList": [
+              "杭州市"
+            ],
+            "description": "• PCG场景管线核心架构设计与实现：主导大世界程序化生成管线的关键模块开发，覆盖建筑外观、洞窟、地城等复杂空间结构的算法生成、效果打磨与性能优化；\n• 引擎级生产工具链开发：为美术与策划团队打造高易用性、高稳定性的引擎内PCG工具，将复杂生成逻辑封装为可视化、参数化的生产链路；\n• 全链路技术攻坚：深入资产制作规范、PCG资产生成与打包流程、运行时性能优化等工程环节，持续提升生成品质天花板与运行效率；\n• 技术沉淀与赋能：建立PCG相关技术文档体系，开展内部培训，并持续跟进用户侧反馈，推动团队整体PCG能力升级。",
+            "requirement": "• PCG领域的技术深度：精通大规模开放世界程序化场景生成方法学，对复杂建筑结构、地下空间等资产的效果表现与运行时性能有深入的工程化解决经验；\n• 硬核的工程与图形学功底：编程与数学基础扎实，深入理解现代图形引擎原理，具备在引擎内独立开发定制算法、原型并落地复杂图形效果的能力；\n• 跨职能的技术推动力：能够高效协调引擎、客户端、美术、策划等多团队需求，将技术方案转化为可规模化的生产流程；\n• 面向用户的产品化工具思维：具备编辑器架构与交互设计能力，习惯从使用者视角构建工具，提供低门槛、高上限的PCG生产链路；\n• 成熟的DCC工具链经验：熟练使用Maya/Max、Substance Designer/Painter、Photoshop等主流DCC及过程化建模工具，深谙资产制作全流程，能灵活整合至PCG管线；\n• 5年以上PCG或相关TA开发经验，拥有AAA级项目PCG管线开发经历，或兼具程序与美术交叉背景者，是我们的首选。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "df05711b2c870fb0"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77523",
+      "location": "杭州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深PCG技术美术（AAA开放世界方向） - 77523.md"
+    },
+    "netease-56657": {
+      "url": "https://hr.163.com/job-detail.html?id=56657&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师 - 56657.md"
+      ],
+      "id": "56657",
+      "company": "NetEase",
+      "label": "Senior TA Engineer",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 56657,
+            "name": "资深技术美术工程师",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "3-5年",
+            "workType": "0",
+            "updateTime": 1779779776000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "1、负责美术技术相关的研究，解决美术人员日常遇到的各种技术问题；\n2、根据具体职能，完成渲染开发、程序化生成或其他美术效果的实现及性能优化；\n3、熟悉并研究引擎各项功能，帮助美术人员高效的使用引擎，并根据项目的需求制作各种提升生产效率的插件；\n4、充分了解美术各环节开发中的需求和问题，与美术、程序紧密结合，提供足够的技术支持；\n5、根据项目开发中策划、美术和程序的变化，不断维护、优化美术工作流，依据性能测试制定美术资源开发的技术规范；\n6、编写文档，参与TA技术库的建设。",
+            "requirement": "1、具备较好审美和美学功底，对光影、色彩、动态具有明确的理解和辨识能力，精通于游戏美术各类资源开发的流程和规范；\n2、具有良好团队协作精神、沟通能力和较好的产品思维，对策划及程序的工作方式有足够的了解，能较好的与策划和程序进行项目协同开发，协助解决美术和程序间的技术问题；\n3、精通至少一种主流游戏开发引擎：如Unity3D、Unreal等；\n4、熟悉设计模式等计算机基础知识，熟练掌握Vex、Python，精通至少一种面向对象的编程语言，如C#、C++等；\n5、深入理解实时引擎工作原理，理解美术效果的效率瓶颈并掌握优化方法；\n6、熟悉主流软件原理，有深入优化HDA及HIP性能的能力，了解PCG原理与优化思路，有过插件开发经验。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "12f66d91ec9c041a"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=56657",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师 - 56657.md"
+    },
+    "netease-73968": {
+      "url": "https://hr.163.com/job-detail.html?id=73968&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师 - 73968.md"
+      ],
+      "id": "73968",
+      "company": "NetEase",
+      "label": "Senior TA Engineer",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 73968,
+            "name": "资深技术美术工程师",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1770867757000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "1.负责项目中技术美术研发工作，主要参与场景研发方面的方案制定、效果实现与技术验证，解决项目中美术制作与运行中的各类技术问题；\n2.根据项目需求，参与或主导场景相关视觉效果、创新玩法、生产工具及流程的开发与优化，在保证性能与稳定性的前提下提升视觉表现；\n3.深度参与项目各阶段（版本里程碑 / 新玩法 / 重点内容）的技术方案讨论与跨环节协作，推动场景、美术、程序之间的问题闭环；\n4.结合自研引擎及 UE 等工具链，持续优化场景生产流程与编辑效率，开发或维护面向项目的工具、插件与自动化流程；\n5.研发并推进AIGC、Agent 等新技术在美术生产中的应用，负责推进其在场景资产生产、流程优化与效率提升中的可行落地方式；\n6.编写并维护相关技术文档，参与项目技术规范、工具库及项目AI智脑经验沉淀建设。",
+            "requirement": "1.具备良好的美术与美学基础，对光影、色彩、空间表现及游戏场景效果有清晰认知，熟悉游戏美术资源开发流程与规范；\n2.具备积极主动性，以及良好的沟通与协作能力，能够与策划、美术、程序紧密配合，理解项目需求，并主动推进跨环节技术问题的解决；\n3.熟练掌握至少一种主流游戏引擎（如 Unreal Engine / Unity 或自研引擎），对场景系统、渲染流程或编辑器有实际使用经验；\n4.熟悉至少一种脚本或编程语言（如 Python / C# / C++ 等），具备工具开发或流程自动化相关经验者优先；\n5.对实时渲染原理、性能优化有深刻理解，能够在项目中平衡视觉效果与运行效率；\n6.熟悉 Houdini 或 PCG 相关流程，熟练掌握HDA 制作、优化思路，具备插件或工具开发经验；",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "d3241a30dc98a64b"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=73968",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师 - 73968.md"
+    },
+    "netease-77825": {
+      "url": "https://hr.163.com/job-detail.html?id=77825&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师 - 77825.md"
+      ],
+      "id": "77825",
+      "company": "NetEase",
+      "label": "Senior TA Engineer",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77825,
+            "name": "资深技术美术工程师",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "3-5年",
+            "workType": "0",
+            "updateTime": 1788420948000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "1. 负责国风MMORPG项目美术生产管线建设，推动角色、场景、动画、特效等环节生产效率持续提升；\n2. 负责AI工具、自动化工具及生产流程研发，打造AI时代的新型美术生产体系；\n3. 负责美术资源规范、工具链及技术方案设计，提升资源品质、制作效率及项目稳定性；\n4. 协同程序、美术及策划团队，解决项目开发中的技术问题，推动复杂需求落地；\n5. 推动AI辅助生产、Agent工作流及智能化管线建设，持续优化项目研发流程；\n6. 持续沉淀技术规范、工具平台及经验体系，为团队建立长期技术能力。",
+            "requirement": "1. 5年以上游戏技术美术开发经验，参与过至少一款已上线项目完整研发；\n2. 熟悉游戏美术生产流程，对角色、场景、动画、特效等环节具有较深入理解；\n3. 熟悉Unity、UE等主流引擎中的至少一种，具备较强的问题定位及解决能力；\n4. 熟悉Shader、渲染流程、美术资源规范及性能优化；\n5. 熟悉DCC工具（3ds Max、Maya、Blender等）插件开发或Pipeline开发。\n6. 具备较强的系统设计能力，能够独立规划并推动生产工具及管线建设；\n7. 具备优秀的沟通协调能力，能够推动跨部门合作及复杂项目落地；\n8. 逻辑清晰，责任心强，具备良好的技术钻研能力和创新意识；\n9. 对AI技术保持持续关注，熟悉LLM、Agent、自动化工作流等方向，并具备实际落地经验或探索意愿。\n加分项\n1. 有顶级商业化资产的开发经验；\n2. 有大型美术工具链或生产管线建设经验；\n3. 有AI Agent、自动化工作流等项目实践经验；\n4. 有技术团队管理、技术分享或规范建设经验。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "ffba7e390176247b"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77825",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师 - 77825.md"
+    },
+    "netease-72564": {
+      "url": "https://hr.163.com/job-detail.html?id=72564&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师（在研新项目） - 72564.md"
+      ],
+      "id": "72564",
+      "company": "NetEase",
+      "label": "Senior TA Engineer, New Project",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 72564,
+            "name": "资深技术美术工程师（在研新项目）",
+            "productName": "网易游戏（雷火）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1770801515000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "杭州市"
+            ],
+            "description": "为游戏美术的设计、制作提供技术支持，提升产出的质量和效率。\n协同设计美术制作、生产流程，并开发相应的功能和工具，制作样例资产等。\n参与制定美术制作的规范和标准，通过技术手段保证规章的执行。\n对相关的美术、TA 进行培训和沟通。",
+            "requirement": "熟悉游戏美术制作和生产流程，能够完成生产管线的整理和设计。\n具有较好的代码能力，能在3dsmax、maya等DCC环境中，使用python，mel或maxscript等脚本语言完成工具开发，并在游戏引擎中开发与管线相关的工具和功能。\n具备产品思维，理解目标与成本之间的关系，能够协调项目中的各职能以保证产出的质量和效率都能够达到期望。\n能够在团队中与各职能进行良好的协作，沟通积极主动。\n2年以上相关行业（游戏、影视等）从业经验，有大型项目的技术管线和工具开发经验者优先。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "49cb613001a86dc2"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=72564",
+      "location": "杭州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师（在研新项目） - 72564.md"
+    },
+    "netease-68825": {
+      "url": "https://hr.163.com/job-detail.html?id=68825&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师（大话手游） - 68825.md"
+      ],
+      "id": "68825",
+      "company": "NetEase",
+      "label": "Senior TA Engineer, Westward Journey Mobile",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 68825,
+            "name": "资深技术美术工程师（大话手游）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1753068744000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "1.负责为手游项目定制和优化美术生产管线，确保高效、稳定、可扩展；\n2.根据项目美术、策划、程序等多方要求，设计并开发定制化工具，提升资产生产效率与质量；\n3.深入分析美术生产流程，识别瓶颈并提出创新与专业化的解决方案，持续改进工作流和性能；\n4.参与引擎相关的定制开发，扩展美术相关功能模块，保障美术资源在引擎内的最佳表现；\n5.编写并维护相关技术文档，能够将复杂技术方案以清晰易懂的方式呈现，并对美术团队进行培训和支持。",
+            "requirement": "工具与管线能力\n1.精通至少一种脚本或编程语言（Python、C#、C++ 等），具备独立开发工具和插件的能力；\n2.熟悉美术生产各环节（建模、动画、特效等）流程，能针对项目需求设计自动化工具和定制化管线。\n引擎与技术基础\n1.精通至少一种主流游戏引擎（Unity3D 或 Unreal），熟悉引擎的资源导入、渲染管线与性能优化；\n2.了解实时渲染原理，具备 Shader 编写能力（HLSL/GLSL），能针对项目实现定制效果与优化方案。\n综合能力\n1.具备良好的产品意识，能在成本、性能和视觉质量之间做出合理取舍；\n2.具备优秀的沟通与跨部门协作能力，能够将技术方案以可视化或 Demo 形式呈现，推动方案落地；\n3.有较强的学习和问题分析能力，能快速适应项目迭代并提出建设性改进。\n加分项\n1.具备图形学、光照模型及线性代数相关知识，能实现复杂渲染效果；\n2.有中大型手游项目的管线开发经验，或性能优化项目经验。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "5a65199a15e7b5b1"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=68825",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师（大话手游） - 68825.md"
+    },
+    "netease-76915": {
+      "url": "https://hr.163.com/job-detail.html?id=76915&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师（特效） - 76915.md"
+      ],
+      "id": "76915",
+      "company": "NetEase",
+      "label": "Senior TA Engineer, VFX",
+      "status": "EXPIRED",
+      "evidence": {
+        "detail": {
+          "code": 402,
+          "msg": "职位失效或者不存在",
+          "data": null,
+          "subCode": null,
+          "traceId": "a67a243f41462dad"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=76915",
+      "location": "",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师（特效） - 76915.md"
+    },
+    "netease-73296": {
+      "url": "https://hr.163.com/job-detail.html?id=73296&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师（综合美术向） - 73296.md"
+      ],
+      "id": "73296",
+      "company": "NetEase",
+      "label": "Senior TA Engineer, General Art",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 73296,
+            "name": "资深技术美术工程师（综合美术向）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1782470400000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "1. 研究游戏项目中美术内容制作的各项工具使用；\n2. 熟悉并研究游戏引擎的各项功能使用；\n3. 充分了解美术各环节开发中的需求和问题，提供足够的技术支持；\n4. 根据项目开发中策划、美术和程序的变化，不断性维护游戏美术内容开发流程、规范，以及引擎工具的使用；\n5. 推动跟进程序编写和维护游戏引擎功能（美术相关）使用、游戏美术资源开发的技术文档。",
+            "requirement": "1、3年以上游戏行业技术美术或相关岗位经验，有完整项目开发经历者优先。\n2、具备扎实的美术基础，熟悉角色、场景、动画、特效等至少一个领域的制作流程。\n3、熟练掌握至少一种主流游戏引擎（如Unreal Engine）的材质编辑、渲染管线及相关工具。\n4、具备良好的编程能力，熟悉Python、C#、HLSL/GLSL等语言，能独立开发美术工具或脚本。\n5、了解图形学基础知识，能灵活运用Shader实现各类视觉风格。\n6、具备较强的逻辑思维、沟通能力与团队协作意识，能够承担技术方案的设计与推广。\n7、热爱游戏，对技术美术领域有持续学习的热情，有技术攻关精神。\n加分项\n熟练使用PCGGraph、了解AIGC，熟练AI编程。",
+            "geekPassionateTalentFlag": 1,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "7d3d27c73b810ce7"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=73296",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师（综合美术向） - 73296.md"
+    },
+    "netease-77407": {
+      "url": "https://hr.163.com/job-detail.html?id=77407&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师（资产优化）-极限战场 - 77407.md"
+      ],
+      "id": "77407",
+      "company": "NetEase",
+      "label": "Senior TA Engineer, Asset Optimization",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77407,
+            "name": "资深技术美术工程师（资产优化）-极限战场",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1783584304000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "上海市"
+            ],
+            "description": "1. 负责项目资产生产流程的优化与规范建设，包括模型、材质、贴图、LOD、碰撞、命名、目录结构、提交规范等。\n2. 建立并维护资产性能标准，推动资产在内存、面数、贴图尺寸、DrawCall、Shader 复杂度等方面的优化。\n3. 参与制定资产生产工艺，沉淀可复用的制作规范、检查标准和问题处理方案。\n4. 开发或协助开发美术生产工具，提高资产制作、检查、导入、批处理和验收效率。\n5. 配合美术与程序团队定位资产相关问题，包括渲染异常、性能瓶颈、资源冗余、流程阻塞等。\n6. 建立资产质量检查流程，推动自动化检查、批量修复和数据统计。\n7. 跟进项目资产从制作到引擎落地的完整链路，持续优化工具、流程和协作方式。",
+            "requirement": "1. 熟悉游戏资产生产流程，了解模型、材质、贴图、LOD、光照、碰撞、资源管理等常见技术要求。\n2. 熟悉 Unreal Engine 的资源管理、导入设置、性能分析和优化流程。\n3. 熟悉至少一种 DCC 工具，如 Maya、Blender、3ds Max、Substance 系列等。\n4. 具备资产性能优化经验，能够根据项目需求制定合理的资源标准。\n5. 具备一定工具开发能力，熟悉 Python、C#、MEL、MaxScript、Editor Tool 等任一方向。\n6. 具备良好的文档能力，能够将流程、规范和问题处理方案清晰沉淀。\n7. 沟通推动能力强，能够跨美术、程序、策划等团队协作落地流程改进。\n加分项\n1. 有大型项目资产规范、自动化检查工具或资源管理系统建设经验。\n2. 熟悉引擎性能分析工具，如 RenderDoc、Unreal Insights、Profile 工具等。\n3. 有批量资产处理、自动化导入、资源审计、构建检查相关经验。\n4. 对美术生产效率提升、流程标准化和性能优化有系统性理解。\n5. 利用AI工具对美术流程监测，生产过程进行改造提效。",
+            "geekPassionateTalentFlag": 1,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "afd4d04c6f153f33"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77407",
+      "location": "上海市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 资深技术美术工程师（资产优化）-极限战场 - 77407.md"
+    },
+    "netease-29002": {
+      "url": "https://hr.163.com/job-detail.html?id=29002&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 高级 - 资深技术美术工程师 - 29002.md"
+      ],
+      "id": "29002",
+      "company": "NetEase",
+      "label": "Advanced / Senior TA Engineer",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 29002,
+            "name": "高级/资深技术美术工程师",
+            "productName": "网易游戏（雷火）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "3-5年",
+            "workType": "0",
+            "updateTime": 1789829552000,
+            "firstPostTypeName": "游戏程序",
+            "workPlaceNameList": [
+              "杭州市"
+            ],
+            "description": "1, 协助美术团队制定针对各类视觉表现效果需求的技术方案，并通过开发工具、制作实例、提供建议等方式在游戏中实现\n\n2, 结合效果和硬件平台限制，与程序、美术团队配合制定渲染效率优化方案，制定资源规范\n\n3, 对美术团队执行美术生产规范的情况进行监督和反馈\n\n4, 通过编写脚本工具，探索优化工作流程等方式，协助美术团队提升生产效率和质量\n\n5, 生产一部分技术性较强的美术资源\n\n6, 关注并思考业界新的工具、趋势在工作室内项目应用的可行性\n\n7, 对美术等相关岗位进行新技术相关的培训",
+            "requirement": "1, 三年以上游戏行业工作经验。\n\n2, 熟悉自己常用的工具内脚本语言的编写，插件和自定义UI的开发。例如：python，mel，maxscript，vex，等。\n\n3, 优秀的口头和书面表达能力，阅读英语资料无障碍。\n\n4, 良好的团队协作能力，有开发大中型项目经验者优先。\n\n5, 熟悉商业游戏引擎（Unreal/Unity/CE等）优先，或有自研引擎经验。",
+            "geekPassionateTalentFlag": 1,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "1c58d21ab8694b38"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=29002",
+      "location": "杭州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 高级 - 资深技术美术工程师 - 29002.md"
+    },
+    "netease-18566": {
+      "url": "https://hr.163.com/job-detail.html?id=18566&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 高级 - 资深技术美术工程师 -特效向（无限大） - 18566.md"
+      ],
+      "id": "18566",
+      "company": "NetEase",
+      "label": "Advanced / Senior VFX TA, Infinity",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 18566,
+            "name": "高级/资深技术美术工程师 -特效向（无限大）",
+            "productName": "网易游戏（雷火）",
+            "recruitNum": 2,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "3-5年",
+            "workType": "0",
+            "updateTime": 1789829561000,
+            "firstPostTypeName": "游戏程序",
+            "workPlaceNameList": [
+              "杭州市"
+            ],
+            "description": "1、在现有的工作流程内引入新的技术和技巧，以完成更为复杂和精美的效果制作需求。\n2、与程序、美术、策划紧密合作，开发使得特效视觉表现和游戏逻辑同步更为紧密的机制 和流程。\n3、设计资源管理方面的原则和规定，优化特效代码和美术资源在不同项目之间的共享程度。\n4、为特效美术和相关的TA/TD 提供培训，使得他们能够更好的适应新的工具和工作流程。\n\n",
+            "requirement": "1、3 年以上的游戏行业特效美术或 TA/TD 的从业经验。参与过主要平台的 3A 级作品者优先。\n2、能够熟练使用引擎内的工具制作特效，例如Unity 和 Unreal 中的相关工具。\n3、熟练使用 Maya等工具中的模拟和程序化制作技术，并曾经将这些技术在游戏特效中进行应用。\n4、能够使用美术工具中的脚本语言进行工具开发。例如 Python，HScript，VEX 或 MEL。\n5、能够使用 HLSL，GLSL 或Cg 等高级 Shader 语言进行Shader 编写。\n6、能够在引擎中进行编程来实现一些特殊的效果工作机制者优先。\n\n",
+            "geekPassionateTalentFlag": 1,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "308e8553719148a6"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=18566",
+      "location": "杭州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 高级 - 资深技术美术工程师 -特效向（无限大） - 18566.md"
+    },
+    "netease-29003": {
+      "url": "https://hr.163.com/job-detail.html?id=29003&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 高级 - 资深技术美术工程师-PCG方向（无限大） - 29003.md"
+      ],
+      "id": "29003",
+      "company": "NetEase",
+      "label": "Advanced / Senior PCG TA, Infinity",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 29003,
+            "name": "高级/资深技术美术工程师-PCG方向（无限大）",
+            "productName": "网易游戏（雷火）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1788531349000,
+            "firstPostTypeName": "游戏程序",
+            "workPlaceNameList": [
+              "杭州市"
+            ],
+            "description": "-协助美术团队制定场景PCG生成技术方案,实现高质量的场景生成\n-负责场景生成工具的设计、开发与维护，提升美术团队的工作效率\n-结合效果和硬件平台限制，与程序、美术团队配合制定资源规范\n-持续探索优化工作流程等方式，协助美术团队提升生产效率和质量\n-有良好的审美能力，能够理解美术团队的需求，能够协助美术团队进行场景搭建和优化\n-负责PCG相关技术文档的编写，协助美术团队进行技术培训\n-跟踪行业前沿技术，提出合理化建议，提升团队技术水平和生产效率",
+            "requirement": "-本科及以上学历， 3年以上工作经验\n-优秀的口头和书面表达能力，阅读英语资料无障碍\n-对PCG路网、地形、植被等生成技术有深入的理解和实践经验\n-具备程序化建模能力，熟悉Python、Vex等脚本语言\n-有落地的PCG工具开发经验的优先，从事过PCG路网相关工作经验者优先\n-有Unreal、Unity编辑器开发经验者优先(UE蓝图、C++、Python、C#)\n-熟练使用至少一款商业引擎(Unreal/Unity)，或有自研引擎经验者优先\n-良好的团队协作能力，有开发大中型项目经验者优先\n-热爱游戏，有丰富游戏经验者优先",
+            "geekPassionateTalentFlag": 1,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "0b8c257ec1469775"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=29003",
+      "location": "杭州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 高级 - 资深技术美术工程师-PCG方向（无限大） - 29003.md"
+    },
+    "netease-15318": {
+      "url": "https://hr.163.com/job-detail.html?id=15318&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 高级 - 资深技术美术（无限大） - 15318.md"
+      ],
+      "id": "15318",
+      "company": "NetEase",
+      "label": "Advanced / Senior TA, Infinity",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 15318,
+            "name": "高级/资深技术美术（无限大）",
+            "productName": "网易游戏（雷火）",
+            "recruitNum": 2,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "3-5年",
+            "workType": "0",
+            "updateTime": 1789829557000,
+            "firstPostTypeName": "游戏程序",
+            "workPlaceNameList": [
+              "杭州市"
+            ],
+            "description": "为游戏美术的设计、制作提供技术支持，提升产出的质量和效率。\n协同设计美术制作、生产流程，并开发相应的功能和工具，制作样例资产等。\n参与制定美术制作的规范和标准，通过技术手段保证规章的执行。\n对相关的美术、TA 进行培训和沟通。\n",
+            "requirement": "熟悉游戏美术制作和生产流程，能够完成生产管线的整理和设计。\n具有较好的代码能力，能在3dsmax、maya等DCC环境中，使用python，mel或maxscript等脚本语言完成工具开发，并在游戏引擎中开发与管线相关的工具和功能。\n具备产品思维，理解目标与成本之间的关系，能够协调项目中的各职能以保证产出的质量和效率都能够达到期望。\n能够在团队中与各职能进行良好的协作，沟通积极主动。\n2年以上相关行业（游戏、影视等）从业经验，有大型项目的技术管线和工具开发经验者优先。",
+            "geekPassionateTalentFlag": 1,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "9c9adc2d39d02533"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=15318",
+      "location": "杭州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/NetEase Games - 高级 - 资深技术美术（无限大） - 15318.md"
+    },
+    "tencent-2061742856267284480": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2061742856267284480",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 《洛克王国：世界》-技术美术-特效向 - 2061742856267284480.md"
+      ],
+      "id": "2061742856267284480",
+      "company": "Tencent",
+      "label": "Roco Kingdom World TA, VFX",
+      "status": "REMOVED",
+      "evidence": {
+        "detail": {
+          "Code": 500,
+          "Data": "E1005"
+        },
+        "current_search_entry": null
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2061742856267284480&language=en-us",
+      "location": "",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 《洛克王国：世界》-技术美术-特效向 - 2061742856267284480.md"
+    },
+    "tencent-2066470268934733824": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2066470268934733824",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 《王者荣耀》UGC-技术美术（TA） - 2066470268934733824.md"
+      ],
+      "id": "2066470268934733824",
+      "company": "Tencent",
+      "label": "Honor of Kings UGC Technical Artist",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "2066470268934733824",
+            "RecruitPostId": 120577,
+            "RecruitPostName": "《王者荣耀》UGC-技术美术（TA）",
+            "LocationId": 1,
+            "LocationName": "Shenzhen",
+            "BGId": 956,
+            "BGName": "IEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "王者荣耀",
+            "Responsibility": "1.开发面向非专业开发者的UGC游戏编辑器；\r\n2.主导非专业用户创作工具链搭建、美术资产模块化与玩法生态构建、内容性能与规范保障三大方向。",
+            "Requirement": "1.精通Unity引擎（必备），熟悉编辑器扩展开发（Editor Scripting）、AssetDatabase资源管理、Shader开发（HLSL/CG）；\r\n2.掌握模块化架构设计：有玩法模块拆分、控制器抽象化、驱动单元封装经验，能独立设计“模块-资产-表现”映射关系；\r\n3.熟悉自动化优化管线：能开发资源质检脚本（Python/C#），有跨平台（移动端优先）性能优化经验；\r\n4.美术资产管理能力：精通资产生产流程、优化方案，熟悉引擎资源管线，开发自动化脚本/工具，对资源进行强制标准化。",
+            "LastUpdateTime": "September 16,2026",
+            "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2066470268934733824",
+            "SourceID": 1,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "1.有“Ugc游戏”项目经验者；\r\n2.有“模块化玩法编辑工具”开发案例（如独立设计控制器映射系统、驱动单元库）；\r\n3.熟悉AI辅助模块化设计（如AI生成玩法模块草稿、自动匹配资产组合）。",
+            "Introduction": "",
+            "DepartmentIntroduction": "",
+            "RequireWorkYearsName": "> 3 years of working experience"
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "2066470268934733824",
+          "RecruitPostId": 120577,
+          "RecruitPostName": "《王者荣耀》UGC-技术美术（TA）",
+          "CountryName": "China",
+          "LocationName": "Shenzhen",
+          "BGName": "IEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "王者荣耀",
+          "CategoryName": "Design & Art",
+          "Responsibility": "1.开发面向非专业开发者的UGC游戏编辑器；\r\n2.主导非专业用户创作工具链搭建、美术资产模块化与玩法生态构建、内容性能与规范保障三大方向。",
+          "LastUpdateTime": "September 16,2026",
+          "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2066470268934733824",
+          "SourceID": 1,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": "> 3 years of working experience"
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2066470268934733824&language=en-us",
+      "location": "Shenzhen",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 《王者荣耀》UGC-技术美术（TA） - 2066470268934733824.md"
+    },
+    "tencent-2065266234173337600": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2065266234173337600",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 光子艺术部-高级技术美术-(Rigging方向) - 2065266234173337600.md"
+      ],
+      "id": "2065266234173337600",
+      "company": "Tencent",
+      "label": "Lightspeed Art Senior TA, Rigging",
+      "status": "REMOVED",
+      "evidence": {
+        "detail": {
+          "Code": 500,
+          "Data": "E1005"
+        },
+        "current_search_entry": null
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2065266234173337600&language=en-us",
+      "location": "",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 光子艺术部-高级技术美术-(Rigging方向) - 2065266234173337600.md"
+    },
+    "tencent-2057763896625901568": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2057763896625901568",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 游戏研发PM（引擎TA方向） - 2057763896625901568.md"
+      ],
+      "id": "2057763896625901568",
+      "company": "Tencent",
+      "label": "Game R&D Project Manager, Engine TA",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "2057763896625901568",
+            "RecruitPostId": 120193,
+            "RecruitPostName": "游戏研发PM（引擎TA方向）",
+            "LocationId": 1,
+            "LocationName": "Shenzhen",
+            "BGId": 956,
+            "BGName": "IEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40003003",
+            "CategoryName": "Product",
+            "ProductName": "ProjectD-手游APP",
+            "Responsibility": "1.全周期项目管控：游戏版本全流程规划，制定合理研发里程碑与迭代计划，全链路跟踪进度、监控风险，提前识别并解决卡点，确保项目按质量、按节点交付；\r\n2.研发流程与会议管理：落地并优化游戏研发全流程规范，统筹需求评审、技术评审、测试评审等关键会议，组织高效的项目例会与复盘会，推动研发流程标准化、高效化；\r\n3.跨团队协同与资源调度：统筹多角色团队，协调内外部资源，打通跨部门协作链路，高效解决研发过程中的各类问题，保障团队协作顺畅；\r\n4.风险与问题闭环管理：建立项目风险预警机制，主动识别研发过程中的技术风险、资源风险、进度风险，制定应对方案并推动落地，实现问题闭环，保障项目稳定推进；\r\n5.数据化项目治理：通过项目数据复盘，优化研发效率与流程，沉淀项目管理方法论，赋能团队研发能力提升。",
+            "Requirement": "1.本科及以上学历，计算机、软件工程、通信等相关专业，具备扎实的技术背景，能深度理解游戏研发技术链路；\n2.有游戏项目管理经验，深度理解游戏研发全流程，熟悉游戏研发团队架构与各岗位协作逻辑，有完整游戏项目从0到1上线经验者优先；\n3.具备极强的跨团队沟通协调能力与团队影响力，能快速建立信任、凝聚团队，打造高效协作的研发氛围；\n4.拥有极强的目标感与执行力，能在复杂多变的研发环境中，精准拆解目标、推动落地，保障项目目标达成；\n5.热爱游戏行业，深度体验多款主流游戏，对游戏产品有自己的理解，愿意在游戏项目管理领域长期深耕。",
+            "LastUpdateTime": "August 20,2026",
+            "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2057763896625901568",
+            "SourceID": 1,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "1.有中大型游戏公司项目PM经验，熟悉手游/端游研发流程；\r\n2.有技术研发背景（如客户端/服务器开发经验），能深度理解技术方案，精准把控研发风险。",
+            "Introduction": "",
+            "DepartmentIntroduction": "",
+            "RequireWorkYearsName": "> 2 years of working experience"
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "2057763896625901568",
+          "RecruitPostId": 120193,
+          "RecruitPostName": "游戏研发PM（引擎TA方向）",
+          "CountryName": "China",
+          "LocationName": "Shenzhen",
+          "BGName": "IEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "ProjectD-手游APP",
+          "CategoryName": "Product",
+          "Responsibility": "1.全周期项目管控：游戏版本全流程规划，制定合理研发里程碑与迭代计划，全链路跟踪进度、监控风险，提前识别并解决卡点，确保项目按质量、按节点交付；\r\n2.研发流程与会议管理：落地并优化游戏研发全流程规范，统筹需求评审、技术评审、测试评审等关键会议，组织高效的项目例会与复盘会，推动研发流程标准化、高效化；\r\n3.跨团队协同与资源调度：统筹多角色团队，协调内外部资源，打通跨部门协作链路，高效解决研发过程中的各类问题，保障团队协作顺畅；\r\n4.风险与问题闭环管理：建立项目风险预警机制，主动识别研发过程中的技术风险、资源风险、进度风险，制定应对方案并推动落地，实现问题闭环，保障项目稳定推进；\r\n5.数据化项目治理：通过项目数据复盘，优化研发效率与流程，沉淀项目管理方法论，赋能团队研发能力提升。",
+          "LastUpdateTime": "August 20,2026",
+          "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2057763896625901568",
+          "SourceID": 1,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": "> 2 years of working experience"
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2057763896625901568&language=en-us",
+      "location": "Shenzhen",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 游戏研发PM（引擎TA方向） - 2057763896625901568.md"
+    },
+    "tencent-2046475999717257216": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2046475999717257216",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 魔方工作室-UE流程工具开发TA - 2046475999717257216.md"
+      ],
+      "id": "2046475999717257216",
+      "company": "Tencent",
+      "label": "Cube Studio UE Pipeline Tools TA",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "2046475999717257216",
+            "RecruitPostId": 119523,
+            "RecruitPostName": "魔方工作室-UE流程工具开发TA",
+            "LocationId": 1,
+            "LocationName": "Shenzhen",
+            "BGId": 956,
+            "BGName": "IEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "SO-手游APP",
+            "Responsibility": "1.负责在Unreal引擎中进行美术工具插件/效果功能开发；\r\n2.负责在Unreal引擎中定位并解决美术功能bug；\r\n3.与其他TA模块配合, 共同提出项目效果方案与解决技术问题；\r\n4.与美术团队合作推动效果品质提升, 效率提升。",
+            "Requirement": "1.三年以上的Unreal Engine使用与开发经验, 熟渲染模块和性能Profile工具；\r\n2.精通UE编辑器工具开发, 插件编写，根据美术需求开发对应提效工具；\r\n3.有良好的图形学基础, 包括向量、几何、动画、渲染等方面的知识；\r\n4.根据项目开发中程策美的需求，维护与优化美术引擎资源工作流, 制定美术资源开发的技术规范，并与客户端开发/图形程序一起推动标准规范的落地和性能优化工作的展开；\r\n5.精通C++与Python编码；\r\n6.审美在线。",
+            "LastUpdateTime": "September 18,2026",
+            "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2046475999717257216",
+            "SourceID": 1,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "1.熟练使用多种DCC软件；\r\n2.熟练多种DCC软件的二次开发；\r\n3.了解Unreal动作模块；\r\n4.了解Unreal物理模拟模块；\r\n5.Unity美术工具/效果功能开发经验。",
+            "Introduction": "【腾讯游戏｜这一局，由你主导】\n用画笔创造玩家热爱的世界。在腾讯游戏，你将主导角色设计、场景搭建或风格定义，用扎实的美术功底与独特创意，打造真正触动人心的视觉体验。这里有成熟的技术支持、丰富的项目机会，你的作品将随国民级游戏走进亿万玩家视野。加入我们，让艺术真正“玩”出价值。",
+            "DepartmentIntroduction": "",
+            "RequireWorkYearsName": "> 3 years of working experience"
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "2046475999717257216",
+          "RecruitPostId": 119523,
+          "RecruitPostName": "魔方工作室-UE流程工具开发TA",
+          "CountryName": "China",
+          "LocationName": "Shenzhen",
+          "BGName": "IEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "SO-手游APP",
+          "CategoryName": "Design & Art",
+          "Responsibility": "1.负责在Unreal引擎中进行美术工具插件/效果功能开发；\r\n2.负责在Unreal引擎中定位并解决美术功能bug；\r\n3.与其他TA模块配合, 共同提出项目效果方案与解决技术问题；\r\n4.与美术团队合作推动效果品质提升, 效率提升。",
+          "LastUpdateTime": "September 18,2026",
+          "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2046475999717257216",
+          "SourceID": 1,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": "> 3 years of working experience"
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2046475999717257216&language=en-us",
+      "location": "Shenzhen",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 魔方工作室-UE流程工具开发TA - 2046475999717257216.md"
+    },
+    "tencent-2071792109601599488": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2071792109601599488",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 魔方技术中心-高级技术美术-Pipeline TA方向 - 2071792109601599488.md"
+      ],
+      "id": "2071792109601599488",
+      "company": "Tencent",
+      "label": "Cube Technical Center Senior Pipeline TA",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "2071792109601599488",
+            "RecruitPostId": 120808,
+            "RecruitPostName": "魔方技术中心-高级技术美术-Pipeline TA方向",
+            "LocationId": 2,
+            "LocationName": "Beijing",
+            "BGId": 956,
+            "BGName": "IEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "BG公共（IEG）",
+            "Responsibility": "1.负责游戏美术 Pipeline 相关工具、流程系统及配套服务的设计、开发和维护，覆盖资产生产、流转、校验、发布等核心环节，通过工具和流程优化提升项目美术生产效率与品质；\r\n2.对接项目需求，结合项目管理、程序、美术、TA 等团队协同推进问题解决与方案落地；\r\n3.负责 Pipeline 工具及流程系统的前后端一体化开发，包括工具界面、服务接口、数据流转、权限配置及相关功能迭代；\r\n4.负责技术 Demo、方案文档、培训资料和使用手册的整理与沉淀，推动工具管线在项目中的接入、推广、验收与持续优化；\r\n5.持续关注 AI 及自动化技术在游戏美术生产中的应用，结合实际业务场景快速完成工具或方案原型的开发与验证。",
+            "Requirement": "1.本科及以上学历，3 年及以上游戏行业 TA / TD / Pipeline 相关工作经验，有完整项目落地经验者优先；\r\n2.熟悉游戏美术生产全流程，理解角色、场景、动画、特效等至少一个或多个环节的制作协作方式及核心痛点；\r\n3.具备较强的前后端开发能力，能够独立完成工具界面开发、后台服务开发、数据接口设计及相关系统联调；\r\n4.有美术流程系统开发经验，熟悉资产管理、任务流转、版本管理、质检校验、发布流程等常见 Pipeline 场景；\r\n5.熟练掌握 Python，并至少熟悉一种前端或后端开发技术栈；有 DCC 工具脚本开发、引擎工具开发或流程系统集成经验；\r\n6.具备良好的沟通协调能力和需求拆解能力，能够独立承接项目需求并推动落地；\r\n7.具备快速学习能力、问题分析能力和较强的执行力。",
+            "LastUpdateTime": "September 10,2026",
+            "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2071792109601599488",
+            "SourceID": 1,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "1.有产品思维或用户导向相关工作经验；\r\n2.有游戏美术中后台系统、平台型工具或跨项目通用能力建设经验；\r\n3.熟悉 UE4/5、Houdini、Maya、Blender 等引擎或 DCC 工具，并有实际 Pipeline 集成经验；\r\n4.能熟练使用 AI 辅助编程工具提升开发效率，或有基于 AI Agent 的工作流搭建、自动化流程落地经验；\r\n5.有运维相关经验，了解 docker、K8S、公有云 等部署方案。",
+            "Introduction": "【腾讯游戏｜这一局，由你主导】\n用画笔创造玩家热爱的世界。在腾讯游戏，你将主导角色设计、场景搭建或风格定义，用扎实的美术功底与独特创意，打造真正触动人心的视觉体验。这里有成熟的技术支持、丰富的项目机会，你的作品将随国民级游戏走进亿万玩家视野。加入我们，让艺术真正“玩”出价值。",
+            "DepartmentIntroduction": "",
+            "RequireWorkYearsName": "> 1 year of working experience"
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "2071792109601599488",
+          "RecruitPostId": 120808,
+          "RecruitPostName": "魔方技术中心-高级技术美术-Pipeline TA方向",
+          "CountryName": "China",
+          "LocationName": "Beijing",
+          "BGName": "IEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "BG公共（IEG）",
+          "CategoryName": "Design & Art",
+          "Responsibility": "1.负责游戏美术 Pipeline 相关工具、流程系统及配套服务的设计、开发和维护，覆盖资产生产、流转、校验、发布等核心环节，通过工具和流程优化提升项目美术生产效率与品质；\r\n2.对接项目需求，结合项目管理、程序、美术、TA 等团队协同推进问题解决与方案落地；\r\n3.负责 Pipeline 工具及流程系统的前后端一体化开发，包括工具界面、服务接口、数据流转、权限配置及相关功能迭代；\r\n4.负责技术 Demo、方案文档、培训资料和使用手册的整理与沉淀，推动工具管线在项目中的接入、推广、验收与持续优化；\r\n5.持续关注 AI 及自动化技术在游戏美术生产中的应用，结合实际业务场景快速完成工具或方案原型的开发与验证。",
+          "LastUpdateTime": "September 10,2026",
+          "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2071792109601599488",
+          "SourceID": 1,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": "> 1 year of working experience"
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2071792109601599488&language=en-us",
+      "location": "Beijing",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 魔方技术中心-高级技术美术-Pipeline TA方向 - 2071792109601599488.md"
+    },
+    "tencent-2084563314133872640": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2084563314133872640",
+      "files": [
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 魔方技术中心-高级技术美术-Pipeline TA方向 - 2084563314133872640.md"
+      ],
+      "id": "2084563314133872640",
+      "company": "Tencent",
+      "label": "Cube Technical Center Senior Pipeline TA",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "2084563314133872640",
+            "RecruitPostId": 121649,
+            "RecruitPostName": "魔方技术中心-高级技术美术-Pipeline TA方向",
+            "LocationId": 1,
+            "LocationName": "Shenzhen",
+            "BGId": 956,
+            "BGName": "IEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "BG公共（IEG）",
+            "Responsibility": "1.负责游戏美术 Pipeline 相关工具、流程系统及配套服务的设计、开发和维护，覆盖资产生产、流转、校验、发布等核心环节，通过工具和流程优化提升项目美术生产效率与品质；\r\n2.对接项目需求，结合项目管理、程序、美术、TA 等团队协同推进问题解决与方案落地；\r\n3.负责 Pipeline 工具及流程系统的前后端一体化开发，包括工具界面、服务接口、数据流转、权限配置及相关功能迭代；\r\n4.负责技术 Demo、方案文档、培训资料和使用手册的整理与沉淀，推动工具管线在项目中的接入、推广、验收与持续优化；\r\n5.持续关注 AI 及自动化技术在游戏美术生产中的应用，结合实际业务场景快速完成工具或方案原型的开发与验证。",
+            "Requirement": "1.本科及以上学历，3 年及以上游戏行业 TA / TD / Pipeline 相关工作经验，有完整项目落地经验者优先；\r\n2.熟悉游戏美术生产全流程，理解角色、场景、动画、特效等至少一个或多个环节的制作协作方式及核心痛点；\r\n3.具备较强的前后端开发能力，能够独立完成工具界面开发、后台服务开发、数据接口设计及相关系统联调；\r\n4.有美术流程系统开发经验，熟悉资产管理、任务流转、版本管理、质检校验、发布流程等常见 Pipeline 场景；\r\n5.熟练掌握 Python，并至少熟悉一种前端或后端开发技术栈；有 DCC 工具脚本开发、引擎工具开发或流程系统集成经验；\r\n6.具备良好的沟通协调能力和需求拆解能力，能够独立承接项目需求并推动落地；\r\n7.具备快速学习能力、问题分析能力和较强的执行力。",
+            "LastUpdateTime": "September 10,2026",
+            "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2084563314133872640",
+            "SourceID": 1,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "1.有产品思维或用户导向相关工作经验；\r\n2.有游戏美术中后台系统、平台型工具或跨项目通用能力建设经验；\r\n3.熟悉 UE4/5、Houdini、Maya、Blender 等引擎或 DCC 工具，并有实际 Pipeline 集成经验；\r\n4.能熟练使用 AI 辅助编程工具提升开发效率，或有基于 AI Agent 的工作流搭建、自动化流程落地经验；\r\n5.有运维相关经验，了解 docker、K8S、公有云 等部署方案。",
+            "Introduction": "【腾讯游戏｜这一局，由你主导】\n用画笔创造玩家热爱的世界。在腾讯游戏，你将主导角色设计、场景搭建或风格定义，用扎实的美术功底与独特创意，打造真正触动人心的视觉体验。这里有成熟的技术支持、丰富的项目机会，你的作品将随国民级游戏走进亿万玩家视野。加入我们，让艺术真正“玩”出价值。",
+            "DepartmentIntroduction": "",
+            "RequireWorkYearsName": "> 1 year of working experience"
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "2084563314133872640",
+          "RecruitPostId": 121649,
+          "RecruitPostName": "魔方技术中心-高级技术美术-Pipeline TA方向",
+          "CountryName": "China",
+          "LocationName": "Shenzhen",
+          "BGName": "IEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "BG公共（IEG）",
+          "CategoryName": "Design & Art",
+          "Responsibility": "1.负责游戏美术 Pipeline 相关工具、流程系统及配套服务的设计、开发和维护，覆盖资产生产、流转、校验、发布等核心环节，通过工具和流程优化提升项目美术生产效率与品质；\r\n2.对接项目需求，结合项目管理、程序、美术、TA 等团队协同推进问题解决与方案落地；\r\n3.负责 Pipeline 工具及流程系统的前后端一体化开发，包括工具界面、服务接口、数据流转、权限配置及相关功能迭代；\r\n4.负责技术 Demo、方案文档、培训资料和使用手册的整理与沉淀，推动工具管线在项目中的接入、推广、验收与持续优化；\r\n5.持续关注 AI 及自动化技术在游戏美术生产中的应用，结合实际业务场景快速完成工具或方案原型的开发与验证。",
+          "LastUpdateTime": "September 10,2026",
+          "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2084563314133872640",
+          "SourceID": 1,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": "> 1 year of working experience"
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2084563314133872640&language=en-us",
+      "location": "Shenzhen",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-pipeline-ta-china/job-descriptions/Tencent - 魔方技术中心-高级技术美术-Pipeline TA方向 - 2084563314133872640.md"
+    },
+    "netease-77559": {
+      "url": "https://hr.163.com/job-detail.html?id=77559&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/1 - NetEase - Senior TA Engineer - Rigging Direction - Hangzhou - 77559.md"
+      ],
+      "id": "77559",
+      "company": "NetEase",
+      "label": "Senior TA Engineer, Rigging Direction",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77559,
+            "name": "资深技术美术工程师（绑定方向）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1787212678000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "杭州市"
+            ],
+            "description": "1. 绑定制作：负责游戏内角色（人形/四足/怪物）、机械、道具的骨骼搭建、控制器设计、蒙皮权重绘制与面部表情系统（Blendshape/FACS）制作，保障动作流畅、无穿模及拉伸失真\n2. 规范制定：对接模型师验收模型拓扑、布线、比例并给出优化建议；制定及维护绑定规范、模板与文档，沉淀可复用资产\n3. 引擎适配：在Unity/Unreal内配置骨骼网格体、调试物理效果（毛发/布料/刚体），解决引擎内动画异常、权重漂移等问题\n4. 工具开发：使用Python/MEL/MaxScript开发绑定工具与脚本，配合动画师调试动作、快速修复绑定问题，提升团队效率\n5. 技术预研：跟进行业新技术（如ML Deformer、AI绑定、动捕数据驱动），落地技术方案并优化管线",
+            "requirement": "1. 学历背景：大专及以上学历，动画、游戏设计、数字媒体等相关专业\n2. 工作经验：2年以上游戏绑定经验，有完整上线项目经验，具备3A/开放世界/写实数字人项目经验者优先\n3. 专业技能：\n• 精通Maya/3ds Max绑定模块，熟练掌握骨骼搭建、IK/FK控制器、约束、表达式、权重绘制（含复杂区域：肩/胯/腋下/手部/面部）\n• 熟练Blendshape/FACS面部表情绑定，掌握非线性权重、镜像/归一化/锁权等高级技巧\n4. 引擎能力：熟悉Unity/Unreal引擎资产流程，了解毛发（XGen）、布料、刚体物理绑定与调试\n5. 脚本能力：掌握Python/MEL/MaxScript至少一门脚本语言，能独立开发工具或优化流程者优先",
+            "geekPassionateTalentFlag": 1,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "ba698f7087d86c8c"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77559",
+      "location": "杭州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/1 - NetEase - Senior TA Engineer - Rigging Direction - Hangzhou - 77559.md"
+    },
+    "netease-77585": {
+      "url": "https://hr.163.com/job-detail.html?id=77585&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/2 - NetEase - Senior TA Engineer - Rigging - Shanghai - 77585.md"
+      ],
+      "id": "77585",
+      "company": "NetEase",
+      "label": "Senior TA Engineer, Rigging",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77585,
+            "name": "资深技术美术工程师（绑定）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "3-5年",
+            "workType": "0",
+            "updateTime": 1784192200000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "上海市"
+            ],
+            "description": "1. 超高品质角色演绎的技术和流程研发提升；研发 UE5 高质量角色表情绑定系统和捏脸/捏体型系统，覆盖面部/身体绑定、体型调节、肌肉/软组织、Pose/Deformer、表情驱动等方向。\n2. 与动画团队打通表情演绎全流程，推动绑定研发、动画制作规范、引擎验证和运行时效果闭环。\n3. 推动 MetaHuman 项目化改造、捏脸/捏体型适配、效果提升、性能优化和量产落地。\n4. 建立 DCC 到 UE5 的角色资产规范、检查流程、导入导出标准、引擎验证流程和自动化工具。\n5. 协同角色、动画、程序解决神态、口型、表情层次、肌肉结构、动态变形、蒙皮品质和双端性能问题。",
+            "requirement": "1. 有成熟游戏项目中的角色绑定、技术动画或角色表现研发经验，能主导表情绑定系统、角色表演管线或复杂变形方案落地。\n2. 有捏脸/捏体型或可编辑角色系统研发经验，理解面部结构、五官比例、肌肉解剖、体型轮廓、Morph/骨骼/Deformer 等方案取舍。\n3. 深入理解角色表情、面部/身体绑定、肌肉/软组织、蒙皮变形、Pose/Deformer、BlendShape/骨骼驱动等技术方向。有面部捕捉、动作捕捉的经验，了解从演员选型、数据捕捉到DCC、引擎整套流程，对市面的捕捉方案有个人见解。\n4. 熟悉 UE5 角色相关技术者优先，包括 Control Rig、Animation Blueprint、MetaHuman、ML Deformer、Skeletal Mesh、运行时性能与引擎调试；其他引擎同类经验强者也可考虑。\n5. 具备美型写实角色审美判断，能识别表情神态、脸部结构、体型轮廓、口型、眼神、肌肉动态和表演节奏中的品质问题。\n6. 熟悉 Maya 等主流 DCC，具备 Python/MEL/C++/Blueprint 等工具或引擎开发能力，能建设绑定、检查、导出、验证或流程自动化工具。\n7. 理解 PC/手游双端性能预算、资源规格、LOD 和量产维护成本，具备跨动画、角色、程序推进落地的能力；Agent/AI 用于技术调研、原型验证或流程自动化者优先。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "688be6872b926c43"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77585",
+      "location": "上海市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/2 - NetEase - Senior TA Engineer - Rigging - Shanghai - 77585.md"
+    },
+    "netease-77486": {
+      "url": "https://hr.163.com/job-detail.html?id=77486&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/3 - NetEase - Senior TA Engineer - Animation Direction - Shanghai - 77486.md"
+      ],
+      "id": "77486",
+      "company": "NetEase",
+      "label": "Senior TA Engineer, Animation Direction",
+      "status": "EXPIRED",
+      "evidence": {
+        "detail": {
+          "code": 402,
+          "msg": "职位失效或者不存在",
+          "data": null,
+          "subCode": null,
+          "traceId": "c1896dd45d07676b"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77486",
+      "location": "",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/3 - NetEase - Senior TA Engineer - Animation Direction - Shanghai - 77486.md"
+    },
+    "netease-18565": {
+      "url": "https://hr.163.com/job-detail.html?id=18565&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/4 - NetEase - Game TA - Animation - Hangzhou - 18565.md"
+      ],
+      "id": "18565",
+      "company": "NetEase",
+      "label": "Game TA, Animation",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 18565,
+            "name": "游戏技术美术（动画向）",
+            "productName": "网易游戏（雷火）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "5-10年",
+            "workType": "0",
+            "updateTime": 1789829552000,
+            "firstPostTypeName": "游戏程序",
+            "workPlaceNameList": [
+              "杭州市"
+            ],
+            "description": "1、引入和整合业界最新的技术，提升从动画生产到引擎中最终呈现，整个过程中的效率和质量。\n2、负责引擎中动画相关的技术支持、指导与研发。帮助改进自研引擎动画系统和编辑器。\n3、 规划和定义未来游戏动画研发工作流和技术规范。建立相关标准与规则。\n4、对镜头表现、相机动画、角色操作体验有一定的审美与想法。\n5、良好的学习与钻研能力，关注行业前沿，快速跟进新技术。\n6、为动画美术开发各类工具，协助美术提高动画的制作质量和效率，解决遇到的各类技术问题。",
+            "requirement": "1、5年以上的游戏业界技术动画从业经验\n2、熟练使用一个或多个动画生产工具，例如 Maya，MotionBuilder，3dsmax 等。 \n3、能够使用美术工具中的脚本语言开发工具。例如 MEL，MaxScript 或 Python。\n4、能够在游戏引擎中进行动画功能，和程序化动画开发者优先。\n5、对动画原理理解深入，有能力制定游戏的动画技术方案和优化动画效果\n\n",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "dfe54d8bac052de6"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=18565",
+      "location": "杭州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/4 - NetEase - Game TA - Animation - Hangzhou - 18565.md"
+    },
+    "tencent-2000410051898138624": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2000410051898138624",
+      "files": [
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/5 - Tencent - Cube Studio Action TA - Under One Person - Shenzhen - 2000410051898138624.md"
+      ],
+      "id": "2000410051898138624",
+      "company": "Tencent",
+      "label": "Cube Studio Technical Artist, Animation TA (renamed)",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "2000410051898138624",
+            "RecruitPostId": 116609,
+            "RecruitPostName": "魔方工作室-技术美术（动画TA方向）",
+            "LocationId": 1,
+            "LocationName": "Shenzhen",
+            "BGId": 956,
+            "BGName": "IEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "CA-端游",
+            "Responsibility": "1.负责与引擎技术组对接动作相关的需求，并完成相应功能验证；\r\n2.负责Unity中的资产设置、动画设置、物理设置、剧情编辑器和ik动作设置等工作；\r\n3.在Maya和Unity中实现动作相关流程的设计与开发。",
+            "Requirement": "1.熟悉游戏开发与制作的全流程；\r\n2.精通Maya绑定和动画模块，并具备Maya脚本开发能力；\r\n3.熟练掌握Unity引擎及其开发工具；\r\n4.熟悉C#语言和Python语言编程。",
+            "LastUpdateTime": "September 03,2026",
+            "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2000410051898138624",
+            "SourceID": 1,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "1.对图形原理有深入理解；\r\n2.熟悉Maya SDK的使用；\r\n3.拥有成熟游戏项目的开发经验。",
+            "Introduction": "",
+            "DepartmentIntroduction": "魔方工作室群（Morefun Studios）成立于2010年 ，腾讯IEG（互动娱乐事业群）四大工作室群之一。\n知名产品包括《火影忍者》《暗区突围》《洛克王国》《一人之下》《王牌战士》等。魔方以“创造一个时代的游戏记忆”为愿景，将“风骚、狂热、极致、专精”融入每一位魔方人心中，在动作、射击、开放世界RPG等多个游戏品类赛道持续探索开拓，致力于完成“创作令人惊叹的游戏”的使命！\n欢迎有脑洞、奇思妙想的你，欢迎敢于挑战权威和专业的你，欢迎拥有技术黑科技不断尝试突破的你，新生代的你们构成了魔方的每一个立体切面。满怀热枕！爱与梦想兼顾！在魔方，你可以成为任何你想成为的人。\n加入魔方，JUST MOREFUN！JUST YOU!",
+            "RequireWorkYearsName": "> 5 years of working experience"
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "2000410051898138624",
+          "RecruitPostId": 116609,
+          "RecruitPostName": "魔方工作室-技术美术（动画TA方向）",
+          "CountryName": "China",
+          "LocationName": "Shenzhen",
+          "BGName": "IEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "CA-端游",
+          "CategoryName": "Design & Art",
+          "Responsibility": "1.负责与引擎技术组对接动作相关的需求，并完成相应功能验证；\r\n2.负责Unity中的资产设置、动画设置、物理设置、剧情编辑器和ik动作设置等工作；\r\n3.在Maya和Unity中实现动作相关流程的设计与开发。",
+          "LastUpdateTime": "September 03,2026",
+          "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2000410051898138624",
+          "SourceID": 1,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": "> 5 years of working experience"
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2000410051898138624&language=en-us",
+      "location": "Shenzhen",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/5 - Tencent - Cube Studio Action TA - Under One Person - Shenzhen - 2000410051898138624.md"
+    },
+    "netease-77745": {
+      "url": "https://hr.163.com/job-detail.html?id=77745&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/6 - NetEase - Senior Action TA - UE5 anim systems - Guangzhou - 77745.md"
+      ],
+      "id": "77745",
+      "company": "NetEase",
+      "label": "Senior Action TA",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77745,
+            "name": "资深动作技术美术（TA）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1788420948000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "1.负责项目角色动画系统的架构设计与搭建，主导 3C 系统（Character/Camera/Control）的技术实现与调优；\n2.负责战斗动作表现的技术落地（打击感、受击反馈、动作衔接与取消、连招、物理模拟等）；\n3.结合二次元美术风格，探索并落地风格化动画技术方案（限帧、夸张形变、表情系统等）；\n4.设计动画资产生产管线，开发面向动画师的辅助工具，提升团队生产效率；\n5.与动画师、程序、战斗策划等紧密协作，推动技术方案落地。",
+            "requirement": "1.5 年以上游戏行业 TA / 动画技术开发经验，有战斗/动作品类游戏开发经验；\n2.精通 UE5 动画系统（Animation Blueprint、Montage、BlendSpace、Control Rig、IK Rig 等）；\n3.有 3C 系统实际开发经验，具备 UE5 C++ 或蓝图开发能力；\n4.熟悉 AI 工具并能辅助日常开发工作；\n5.责任心强，具备从 0 到 1 搭建体系的主动性，沟通协作能力优秀。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "4b951c49c706ef9f"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77745",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/6 - NetEase - Senior Action TA - UE5 anim systems - Guangzhou - 77745.md"
+    },
+    "netease-77939": {
+      "url": "https://hr.163.com/job-detail.html?id=77939&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/7 - NetEase - Senior Animation TA 3C - Infinity - Hangzhou - 77939.md"
+      ],
+      "id": "77939",
+      "company": "NetEase",
+      "label": "Senior Animation TA, 3C / Infinity",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77939,
+            "name": "资深动画技术美术-3C 方向（无限大）",
+            "productName": "网易游戏（雷火）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "3-5年",
+            "workType": "0",
+            "updateTime": 1785757442000,
+            "firstPostTypeName": "游戏程序",
+            "workPlaceNameList": [
+              "杭州市"
+            ],
+            "description": "•负责参与维护《无限大》项目 3C 动画系统，支持项目中各个管线的 3C 功能需求实现与落地。\n•负责搭建 3C 模块动画图、Layer 及相关逻辑，保障动画状态切换的准确与流畅。\n•负责角色表现相关的效果提升与操作手感打磨，持续优化动画质量。\n•负责规划动画资产，定义动画资源规格与资源量，把控资源标准。\n•主动发现动画生产管线中存在的问题，提出改进方案并推进相关环节落地。\n•整理动画相关文档，制定并维护工具使用规范与流程规范。\n•使用 Agent / AI 编程工具辅助 3C 方案探索、TA 工具开发、UE 技术调研、脚本开发与流程自动化，提高技术验证与生产效率。\n",
+            "requirement": "•具备资深动画 TA、技术动画或相关技术美术经验，能独立负责项目中 3C 模块的开发方向与问题推进。\n•熟悉 Unity / UE 动画系统，重点包括 Animator、Animation Blueprint、StateTree、Layer、BlendTree、Override / Additive 等相关功能。\n•理解程序侧实现逻辑，能够与程序共同定位动画系统中的相关问题。\n•主动性强，能从玩家体验、生产效率等方面思考并提出改进方案，并推动落地。\n•具备良好的跨职能沟通能力，能在动画、策划、程序之间定义和拆解问题，判断并指导开发方向。\n\n加分项\n•有开放世界或大型动作/RPG 项目的 3C 动画经验。\n•熟悉动画逻辑轨道（脚步落地感知、朝向扭曲/RotationWarping 等）、Motion Matching、程序化动画等技术。\n•有动画管线工具链、资源自动化入库或规范体系搭建经验。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "528211482cc9fb83"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77939",
+      "location": "杭州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/7 - NetEase - Senior Animation TA 3C - Infinity - Hangzhou - 77939.md"
+    },
+    "netease-77510": {
+      "url": "https://hr.163.com/job-detail.html?id=77510&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/roles.md",
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/8 - NetEase - TA Animation - state machines + perf - Guangzhou - 77510.md"
+      ],
+      "id": "77510",
+      "company": "NetEase",
+      "label": "TA, 3C Animation",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77510,
+            "name": "技术美术（3C动画TA）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1788420922000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "1. 负责游戏角色、道具等动画技术方案的落地实现，确保动画效果从设计到引擎呈现的品质一致性；\n2. 基于UE5引擎搭建并持续迭代动画系统，熟练运用动画状态机、蒙太奇、Control Rig、混合空间等模块，实现流畅位移、技能释放与交互动作，优化操作手感；\n3. 攻坚Motion Matching、IK、程序化动画等前沿技术，开展动画资源、蓝图及蒙皮性能优化，解决穿模、抖动、卡顿等问题，保障PC/移动端帧率稳定；\n4. 联动美术、策划、程序团队，制定动画技术规范与制作标准，攻克生产中的技术难点，沉淀工具模板与技术文档，推动流程标准化与提效。",
+            "requirement": "一、核心能力（引擎动作状态机方向）\n1. 熟练掌握至少一种主流游戏引擎的动作系统，优先UE4/UE5（精通Animation Blueprint、State Machine、Animation Montage、融合树等核心功能）；\n2. 具备独立搭建游戏动作状态机的能力，能够根据项目玩法需求设计合理的状态逻辑、过渡规则，解决状态机调试中的各类问题（卡顿、穿模、动作异常等）；\n3. 熟悉动作状态机的性能优化方法，能够针对DrawCall、内存、CPU占用等进行优化，确保动作系统在不同设备上的流畅运行；\n4. 了解动画底层原理，熟悉根运动、动画通知、动画分层、IK等相关技术，能够结合状态机实现复杂的动作表现（如连击、闪避衔接、受击反馈等）。\n二、绑定相关能力\n5. 了解角色/怪物骨骼绑定、权重绘制的基础流程与规范，能够使用3ds Max、Maya等软件完成简单的绑定调整、权重修正工作；\n6. 熟悉引擎中绑定资源的配置方法（如UE的Skeleton、Animation Rig，Unity的Avatar），能够排查绑定与动作不兼容的问题，提出合理的优化建议；\n7. 了解蒙皮绑定的核心原理，能够配合绑定设计师完成绑定资源的适配与调试，保障动作资源的正常使用。\n三、其他辅助能力\n8. 具备良好的逻辑思维能力，能够清晰梳理动作系统需求，将需求转化为可落地的技术方案，具备较强的问题排查与解决能力；\n9. 熟悉至少一种脚本语言（如C#、Python），能够通过脚本辅助完成状态机搭建、动作批量处理等工作者优先；\n10. 具备良好的跨岗位沟通能力，能够高效配合动作、策划、程序等岗位完成工作，具备团队协作意识；\n11. 热爱游戏行业，关注游戏动作表现，有较强的学习能力和责任心，能够主动跟进引擎新技术，持续提升自身技术水平；\n12. 有动作类游戏（如格斗、动作竞技、MMORPG 赛车）TA工作经验者优先，有移动端游戏动作优化经验者优先；\n13. 会调动作优先。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "3c31b821bc3070b5"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77510",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/8 - NetEase - TA Animation - state machines + perf - Guangzhou - 77510.md"
+    },
+    "netease-77343": {
+      "url": "https://hr.163.com/job-detail.html?id=77343&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - AITA（AI 技术美术） - 77343.md"
+      ],
+      "id": "77343",
+      "company": "NetEase",
+      "label": "AI Technical Artist",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77343,
+            "name": "AITA（AI 技术美术）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 2,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1783411996000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "作为核心对接人，统筹各项目组与 AI 工具团队的协作，明确角色/场景/道具等设计需求，制定 AI 生成资源的执行计划与质量标准\n1、AI 美术需求全链路对接：利用内部AI平台、Midjourney、Stable Diffusion、Comfy ui等工具生成概念设计初稿，结合项目风格（如国风、Q版、二次元写实科幻等等）进行人工优化，确保美术风格统一、审美达标、符合项目要求；分析 AI 生成资源的可行性，与技术团队协作解决生成效率，推动 AI 技术在项目中的落地应用\n2、流程优化：定期评估 AI 工具使用效果，提出流程优化建议（如新技术接入、新效果测试），推动进入生产流程，提升美术团队工作效率等针对产品风格与提效要求训练模型LORA",
+            "requirement": "1、美术基本功合格，有基本的手绘能力。能按项目反馈要求将AI图进行手绘修改和拔高\n2、熟练使用 Midjourney、Stable Diffusion 等 AI 绘画工具，具备提示词优化、生成结果筛选与二次创作能力\n3、有好的审美，对设计与画面表现有敏锐感知，能配合项目进行整体视觉规划，输出高识别度设计\n4、能用AI做比较多综合类的创作，例如AI脑暴，AI文案，AI生成视频，AI生成视觉小说，AI场景, AI生成故事版，AI细化草图 等等",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "112673f654f7bac1"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77343",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - AITA（AI 技术美术） - 77343.md"
+    },
+    "netease-76691": {
+      "url": "https://hr.163.com/job-detail.html?id=76691&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - AI技术美术工程师 - 76691.md"
+      ],
+      "id": "76691",
+      "company": "NetEase",
+      "label": "AI Technical Art Engineer",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 76691,
+            "name": "AI技术美术工程师",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "0-3年",
+            "workType": "0",
+            "updateTime": 1784000050000,
+            "firstPostTypeName": "游戏程序",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "1. 搭建并优化AIGC美术生产管线，并配合算法和工程共同实现AIGC美术工具的设计、研发、落地和迭代；\n2. 跟踪AI在美术领域前沿技术与工具，及时开展评估和测试，并推动新技术预研；\n3. 探索AI在美术内容生产方面的创新应用，并搭建相关demo。",
+            "requirement": "1. 数字媒体技术、计算机图形学、游戏设计等相关专业，本科及以上学历，1-3年及以上技术美术或AIGC相关工作经验（优秀应届生可放宽）；\n2. 具备扎实的美术基础，精通3D建模、纹理绘制、材质调节、渲染等美术技能，并熟练掌握DCC软件和游戏引擎；\n3. 具备较强的问题分析与解决能力，逻辑思维清晰，善于跨团队（算法、美术、工程）沟通协作，并对AIGC+美术领域有强烈的探索热情。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "4f46d7ddeec10a99"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=76691",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - AI技术美术工程师 - 76691.md"
+    },
+    "netease-76337": {
+      "url": "https://hr.163.com/job-detail.html?id=76337&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 动作TA(AI工具向) - 76337.md"
+      ],
+      "id": "76337",
+      "company": "NetEase",
+      "label": "Animation TA, AI Tools",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 76337,
+            "name": "动作TA(AI工具向)",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1782470400000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "1. 负责角色绑定开发与优化，熟练完成人形角色绑定及权重精细分配  \n2. 具备动画设计能力，能独立完成手K动画、动作修复及运动逻辑调试  \n3. 跟踪绑定与动画领域前沿技术，主导AI驱动绑定与动画方案的预研、验证与工具化开发  \n4. 至少精通Maya、3ds Max或Blender中任意一款DCC软件，熟悉Python或C++进行自动化脚本及插件开发  \n5. 参与AI绑定管线建设，支持从绑定生成、动画迁移、实时驱动到反馈优化的全流程技术落地  \n6. 具备MetaHuman绑定经验者优先",
+            "requirement": "1. 本科及以上学历，计算机、数字媒体、动画或相关专业优先  \n2. 3年以上绑定或动画技术相关工作经验，具备完整人形绑定项目经验，熟练掌握权重分配与优化  \n3. 精通Maya、3ds Max、Blender中至少一款主流DCC软件，熟练使用Python进行工具开发，具备C++基础者优先  \n4. 具备动画设计能力，能独立完成手K动画、动作修复及运动规律调试  \n5. 关注绑定与动画领域前沿技术，有AI驱动绑定/动画方案预研或落地经验者优先  \n6. 具备跨团队协作意识与技术沟通能力，逻辑清晰，能将技术方案转化为美术可理解的流程与工具",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "20158433b58acf84"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=76337",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 动作TA(AI工具向) - 76337.md"
+    },
+    "netease-76404": {
+      "url": "https://hr.163.com/job-detail.html?id=76404&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 资深技术美术工程师（AI全流程方向） - 76404.md"
+      ],
+      "id": "76404",
+      "company": "NetEase",
+      "label": "Senior TA Engineer, AI Workflow",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 76404,
+            "name": "资深技术美术工程师（AI全流程方向）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "5-10年",
+            "workType": "0",
+            "updateTime": 1788420945000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "负责推动AI全流程内容生产在项目中的落地与整合，重点推进三渲二方向AI生产流程建设。工作内容包括：\n1、AI全流程生产推进：负责推进三渲二NPC、召唤兽、特效等AI全流程案例落地，参与AI从原画、动作、特效到最终资源输出的流程建设，推动AI生产内容进入项目实际开发流程；\n2、跨环节整合与推进：协调原画、模型、动作、特效、TA等环节协同，推进AI专项阶段目标与案例落地，解决流程推进中的实际问题；\n3、AI技术研究与验证：负责研究AI视频、动作生成、表情驱动等方向，探索AI在三渲二方向的应用边界，推动AI流程稳定化与项目适配；\n4、流程标准化建设：负责输出AI专项流程规范与案例沉淀，建立项目级AI流程方法论，推动AI能力组织化沉淀。",
+            "requirement": "1、5年以上游戏行业相关经验，TA、技术流程、项目整合推进经验优先\n2、对游戏美术全流程有较强理解，有较强沟通协同与推动能力\n3、熟悉游戏美术制作全流程，熟悉AI工具与AI工作流，对动作、特效、视频生成等方向有理解优先，熟悉Python、自动化、节点式流程优先\n4、加分项：AI全流程项目经验、三渲二项目经验、跨团队流程搭建经验、有较强流程抽象与组织能力",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "238c68c9448f4437"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=76404",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 资深技术美术工程师（AI全流程方向） - 76404.md"
+    },
+    "netease-77487": {
+      "url": "https://hr.163.com/job-detail.html?id=77487&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 资深技术美术工程师（AI场景） - 77487.md"
+      ],
+      "id": "77487",
+      "company": "NetEase",
+      "label": "Senior TA Engineer, AI Environments",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77487,
+            "name": "资深技术美术工程师（AI场景）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "3-5年",
+            "workType": "0",
+            "updateTime": 1783941775000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "杭州市"
+            ],
+            "description": "1. 负责 写实和风格化项目的场景设计与全流程落地，包括场景概念、空间规划、视觉氛围、关键视觉点和关卡体验原型。\n2. 基于策划需求拆解场景目标，在 UE 中快速搭建可体验的场景或关卡原型，验证玩法节奏、空间关系、视觉表现与体验方向。\n3. 深度结合 TA 中台 AI 工具与主流 2D/3D AI 工具链，完成设计探索、效果原型、资产草案、材质和氛围验证等工作。\n4. 跟进并测评主流 2D/3D 大模型能力变化，结合项目需求完成模型选型、流程验证和方法沉淀。\n5. 在体验方向确认后，整理资产拆分、制作规格、参考标准与验收依据，交付下游美术、TA、关卡和外包团队规范化生产。\n6. 负责 UE 内灯光、材质、后处理、环境氛围、资源摆放和画面效果调整，推动 AI 场景流程在项目中稳定落地。",
+            "requirement": "1. 具备资深游戏场景美术能力，熟悉从设计、制作、编辑到 UE 落地的完整场景生产流程。\n2. 熟悉写实风格化场景美术方法，能把控真实感、设计感、空间层次、视觉引导和游戏可读性。\n3. 对主流 2D、3D AI 大模型及相关工具有丰富生产经验，能够根据模型能力差异完成工具选型、流程组合与效果验证。\n4. 具备 AI 大模型测评意识，能评估模型质量、可控性、一致性、资产可用性、迭代效率及项目落地价值，并转化为生产方案。\n5. 能结合 TA 中台 AI 工具、UE 引擎和项目需求，完成从设计探索、效果原型到下游资产规范化交接的完整闭环。\n6. 能独立理解策划意图并快速转化为可体验场景方案，具备较强的综合判断与问题拆解能力。\n7. 具备规范化交接意识，能输出下游和外包可执行的资产拆分、规格标准、参考图和验收要求。\n8. 具备跨团队协作能力，能与 TA 中台、项目美术、策划、关卡、程序和外包团队稳定协作。\n9. 加分项：有 AI 美术工作流、场景原型验证流程、外包生产规范或项目级场景管线建设经验。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "8211d39f9e04301b"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77487",
+      "location": "杭州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 资深技术美术工程师（AI场景） - 77487.md"
+    },
+    "netease-74393": {
+      "url": "https://hr.163.com/job-detail.html?id=74393&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 资深技术美术（AI 方向） - 74393.md"
+      ],
+      "id": "74393",
+      "company": "NetEase",
+      "label": "Senior Technical Artist, AI",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 74393,
+            "name": "资深技术美术（AI 方向）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1788420959000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "1. 主导游戏美术全流程 AI 技术落地与流程建设，设计适配多项目的 AI 工业化生产管线，将 AI 能力深度融入原画、3D 建模、场景搭建、特效制作等核心环节，实现资产生产效率与质量双提升。\n2. 负责 AI 自动化工具的设计、开发与迭代，包括但不限于 AI 提示词工程优化、工具插件开发、自定义模型训练与调优，解决美术生产中的重复性、低效性问题。\n3. 联动 AI 算法团队、美术团队与项目组，梳理业务痛点，制定 AI 技术美术落地 roadmap，推动跨部门协作，确保 AI 工具与生产管线无缝衔接。\n4. 持续调研行业前沿 AI 美术技术与垂直工具（如 Tripo AI、模力星球等），引入适配公司业务的技术方案，搭建并完善 AI 美术资产库与技术规范。\n5. 承担团队 AI 技术赋能工作，编写技术文档、开展培训分享，提升团队成员 AI 工具使用能力，将 AI 技术转化为团队底层生产力。",
+            "requirement": "1. 3 年以上游戏技术美术工作经验，2 年以上 AI 美术相关实践经历，有大型游戏项目 AI 工业化管线搭建或自动化工具开发成功案例。\n2. 精通至少 1-2 类主流 AI 美术工具（如 Stable Diffusion、Tripo AI、Draft AI 等），具备提示词工程、LoRA 模型训练、AI 工具二次开发能力，熟悉 Unity/Unreal 引擎 AI 插件生态。\n3. 掌握 Python 等开发语言，具备工具插件开发、脚本编写能力，能够独立完成 AI 自动化工具的设计与落地，熟悉游戏美术生产全流程。\n4. 具备较强的跨部门沟通与项目推动能力，能精准洞察业务需求，将 AI 技术与美术生产场景深度结合，解决实际问题。\n5. 关注行业 AI 技术发展趋势，具备持续学习能力与创新意识，对游戏美术工业化、AI 赋能创作有深刻理解与热情。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "a6093476dd07048b"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=74393",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 资深技术美术（AI 方向） - 74393.md"
+    },
+    "netease-75177": {
+      "url": "https://hr.163.com/job-detail.html?id=75177&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 资深技术美术（AI方向） - 75177.md"
+      ],
+      "id": "75177",
+      "company": "NetEase",
+      "label": "Senior Technical Artist, AI",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 75177,
+            "name": "资深技术美术（AI方向）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1788420948000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "1、基于主入3D生成模型API，构建从原画→3D生成→模型清理→规范化输出的角色资产自动化管线\n2、开发ComfyUI自定义节点，封装角色生成、风格一致性控制（ControlNet/IPAdapter）等能力，串联成可复用的角色制作流\n3、编写角色侧工具脚本：拓扑清理、UV展开自动化、面数控制、LOD生成、命名规范检查等批处理工具\n4、编写MCP Tools / Agent Skills，将角色制作常用操作接入AI Agent管线\n5、持续调研AI角色生成、材质生成等新技术，快速原型验证，产出可复用工具\n6、管理角色外包团队，制定验收规范，识别质量问题并高效反馈",
+            "requirement": "1、扎实的角色美术基础：三视图规范、拓扑布线、UV展开、LOD标准、PBR材质流程、引擎资产规范\n2、理解角色绑定基础需求，能输出绑定友好的模型，但无需自行实现绑定\n3、能 vibe coding：用AI辅助编程快速实现工具原型，不依赖程序部门\n4、有Python实际脚本开发经验：Blender Python / Maya Python 至少熟悉一种，能调REST、API、处理JSON\n5、有ComfyUI自定义节点开发经验，理解节点图的执行机制和数据流\n6、能独立编写Claude Code Skills / MCP Tools\n7、有角色外包管理经验",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "8c6c3cdca969bf2a"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=75177",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 资深技术美术（AI方向） - 75177.md"
+    },
+    "netease-75929": {
+      "url": "https://hr.163.com/job-detail.html?id=75929&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 资深技术美术（AI方向） - 75929.md"
+      ],
+      "id": "75929",
+      "company": "NetEase",
+      "label": "Senior Technical Artist, AI",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 75929,
+            "name": "资深技术美术（AI方向）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 2,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1788420939000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "1. 主导游戏美术全流程AI技术落地与流程建设，设计适配多项目的 AI 工业化生产管线，将 AI 能力深度融入原画、3D 建模、场景搭建、特效制作等核心环节，实现资产生产效率与质量双提升。\n2. 负责 AI 自动化工具的设计、开发与迭代，包括但不限于 AI 提示词工程优化、工具插件开发、自定义模型训练与调优，解决美术生产中的重复性、低效性问题。\n3. 联动 AI 算法团队、美术团队与项目组，梳理业务痛点，制定 AI 技术美术落地 roadmap，推动跨部门协作，确保 AI 工具与生产管线无缝衔接。\n4. 持续调研行业前沿 AI 美术技术与垂直工具（如 Tripo AI、模力星球等），引入适配公司业务的技术方案，搭建并完善 AI 美术资产库与技术规范。\n5. 承担团队 AI 技术赋能工作，编写技术文档、开展培训分享，提升团队成员 AI 工具使用能力，将 AI 技术转化为团队底层生产力。",
+            "requirement": "1. 3年以上游戏技术美术工作经验，具备大型项目AI管线搭建与落地经验，熟悉游戏或内容生产领域的AI应用全流程。\n2. 精通至少 1-2 类主流 AI 美术工具（如 Stable Diffusion、Tripo AI、Draft AI 等），具备提示词工程、LoRA 模型训练、AI工具二次开发能力，熟悉 Unity/Unreal 引擎 AI 插件生态。\n3. 掌握 Python 等开发语言，具备工具插件开发、脚本编写能力，能够独立完成 AI 自动化工具的设计与落地，熟悉游戏美术生产全流程。 \n4. 具备极强的跨部门协作与项目推动能力，有深刻的游戏美术工业化认知与持续学习创新意识，具备一定的商业思维、管理经验优先。 \n5. 关注行业 AI 技术发展趋势，具备持续学习能力与创新意识，对游戏美术工业化、AI 赋能创作有深刻理解与热情。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "b7b1660e1c6f9ae6"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=75929",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 资深技术美术（AI方向） - 75929.md"
+    },
+    "netease-76502": {
+      "url": "https://hr.163.com/job-detail.html?id=76502&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 高级技术美术工程师（AI Agent开发） - 76502.md"
+      ],
+      "id": "76502",
+      "company": "NetEase",
+      "label": "AI Technical Artist",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 76502,
+            "name": "AITA（AI技术美术）",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1788420922000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "广州市"
+            ],
+            "description": "负责面向美术创作者的 AIGC 工具平台和资产生产流程建设，覆盖 Agent、画布、桌面客户端、云端服务、本地创作工具和游戏引擎，帮助美术完成从概念设计、建模、材质、绑定、动画到资产交付的完整流程。\n岗位职责\n• 负责 AIGC 美术工具平台和资产生产管线的设计、开发与维护。\n• 负责 Agent 和智能工作流建设，包括任务拆解、工具调用、流程编排、状态跟踪和结果反馈。\n• 负责画布功能建设，包括节点与连线、资产预览、任务状态、工作流编辑和智能助手交互。\n• 负责桌面客户端与本地创作环境的集成，包括文件管理、DCC 工具连接、任务提交和结果回传。\n• 打通 Agent、云端生成服务、本地工具和游戏引擎之间的协作流程。\n• 开发和维护 Maya、Blender、3ds Max、Substance Painter、Photoshop 等 DCC 工具的插件、脚本和自动化工具。\n• 开发Unreal Engine 等引擎相关的编辑器工具、资源导入导出工具和资产检查工具。\n• 建设资产管理、版本管理、任务调度、自动化测试和质量检查体系。\n• 负责相关工具和服务的部署、监控、故障排查和日常维护。\n• 与美术、TA、客户端、服务端、算法和产品团队协作，将生产规则沉淀为可复用的工具、接口和数据标准。",
+            "requirement": "• 本科及以上学历，计算机、软件工程、人工智能、数字媒体或游戏开发等相关专业优先。\n• 熟练掌握 Python；熟悉 TypeScript、React，有 C++ 或 C# 经验者优先。\n• 有 Agent、智能工作流、工具调用或任务编排系统开发经验。\n• 有画布、可视化编辑器、工作流编辑器或复杂前端应用开发经验。\n• 熟悉 Unity 或 Unreal Engine，具备编辑器扩展、资源处理、自动化构建或发布经验。\n• 熟悉 Maya、Blender、3ds Max、Substance Painter 或 Photoshop 中至少一种，并有插件、脚本或自动化开发经验。\n• 了解客户端与服务端协作、异步任务、文件传输和任务状态管理。\n• 熟悉 Git 或 SVN，具备自动化测试、日志分析和基础故障排查能力。\n• 具备较强的问题分析、工程抽象和跨团队协作能力，能够将创作需求转化为可落地的技术方案。\n\n优先经验：\n• 有 AIGC 美术工具、内容生产平台、Agent 工作流或 AI 概念设计、建模、材质、绑定、动画等项目经验。\n• 有画布、可视化编辑器、桌面客户端、DCC 工具连接或云端与本地协同工具链开发经验。\n• 熟悉 USD、FBX、Alembic、glTF 等资产格式，以及 CI/CD、任务调度、对象存储、日志监控或  DCC API 等相关技术。",
+            "geekPassionateTalentFlag": 0,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "b952c755c05953e9"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=76502",
+      "location": "广州市",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/NetEase Games - 高级技术美术工程师（AI Agent开发） - 76502.md"
+    },
+    "tencent-2043950307498688512": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2043950307498688512",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/Tencent - 光子艺术部-AIGC 技术美术-(Agent向) - 2043950307498688512.md"
+      ],
+      "id": "2043950307498688512",
+      "company": "Tencent",
+      "label": "Lightspeed Art AIGC TA, Agent",
+      "status": "REMOVED",
+      "evidence": {
+        "detail": {
+          "Code": 500,
+          "Data": "E1005"
+        },
+        "current_search_entry": null
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2043950307498688512&language=en-us",
+      "location": "",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/Tencent - 光子艺术部-AIGC 技术美术-(Agent向) - 2043950307498688512.md"
+    },
+    "tencent-2033478641152847872": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2033478641152847872",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/Tencent - 混元多模态大模型技术美术（引擎 - 工具方向）（北京） - 2033478641152847872.md"
+      ],
+      "id": "2033478641152847872",
+      "company": "Tencent",
+      "label": "Hunyuan Multimodal TA, Engine / Tools",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "2033478641152847872",
+            "RecruitPostId": 118553,
+            "RecruitPostName": "混元多模态大模型技术美术（引擎/工具方向）（北京）",
+            "LocationId": 1,
+            "LocationName": "Shenzhen",
+            "BGId": 958,
+            "BGName": "TEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "AI",
+            "Responsibility": "1.使用Unreal引擎，进行的生产流程搭建与工具开发；\r\n2.与美术、技术，算法团队保持良好沟通，制定具体的美术技术标准，保障需求效果的实现；\r\n3.维护和更新美术制作流水线，研发美术所需的各类工具，对编辑器等内容的再开发以及调整优化；\r\n4.针对各个软硬件平台进行游戏性能和表现的优化落地；\r\n5.独立使用引擎和dcc工具结合、搭建完整的美术效果demo。",
+            "Requirement": "1.本科以上学历，3-6年以上工作经验；\r\n2.熟练使用Unity/Unreal等商业引擎的使用, 熟悉各个美术工具开发；\r\n3.有良好的审美，有良好的逻辑思维能力，具备独立解决美术向技术问题的能力；\r\n4.有良好的沟通能力，具备团队合作精神；\r\n5.积极主动，能承受一定的工作压力，对游戏开发充满热情；有二次元游戏完整开发经验者优先。",
+            "LastUpdateTime": "September 14,2026",
+            "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2033478641152847872",
+            "SourceID": 1,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "",
+            "Introduction": "",
+            "DepartmentIntroduction": "",
+            "RequireWorkYearsName": "> 2 years of working experience"
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "2033478641152847872",
+          "RecruitPostId": 118553,
+          "RecruitPostName": "混元多模态大模型技术美术（引擎/工具方向）（北京）",
+          "CountryName": "China",
+          "LocationName": "Shenzhen",
+          "BGName": "TEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "AI",
+          "CategoryName": "Design & Art",
+          "Responsibility": "1.使用Unreal引擎，进行的生产流程搭建与工具开发；\r\n2.与美术、技术，算法团队保持良好沟通，制定具体的美术技术标准，保障需求效果的实现；\r\n3.维护和更新美术制作流水线，研发美术所需的各类工具，对编辑器等内容的再开发以及调整优化；\r\n4.针对各个软硬件平台进行游戏性能和表现的优化落地；\r\n5.独立使用引擎和dcc工具结合、搭建完整的美术效果demo。",
+          "LastUpdateTime": "September 14,2026",
+          "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2033478641152847872",
+          "SourceID": 1,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": "> 2 years of working experience"
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2033478641152847872&language=en-us",
+      "location": "Shenzhen",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/Tencent - 混元多模态大模型技术美术（引擎 - 工具方向）（北京） - 2033478641152847872.md"
+    },
+    "tencent-2033478638812430336": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2033478638812430336",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/Tencent - 混元多模态技术美术（AI - 动画 - 场景渲染方向）（北京） - 2033478638812430336.md"
+      ],
+      "id": "2033478638812430336",
+      "company": "Tencent",
+      "label": "Hunyuan Multimodal TA, AI / Animation / Rendering",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "2033478638812430336",
+            "RecruitPostId": 118552,
+            "RecruitPostName": "混元多模态技术美术（AI/动画/场景渲染方向）（北京）",
+            "LocationId": 1,
+            "LocationName": "Shenzhen",
+            "BGId": 958,
+            "BGName": "TEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "AI",
+            "Responsibility": "1.协助美术团队和AI团队制定针对各类视觉表现效果、数据生产流程需求的技术方案，并通过开发工具、制作实例、提供建议等方式在引擎中实现；\r\n2.结合效果和硬件平台限制，与程序开发、美术团队配合制定渲染效率与质量优化方案，制定资源规范；\r\n3.通过编写脚本工具，探索优化工作流程等方式，协助美术团队提升生产效率和质量；\r\n4.生产一部分技术性较强的美术资源；\r\n5.项目组工作对接和技术支持；\r\n6.关注并思考业界新的工具、趋势在工作室内项目应用的可行性，对美术等相关岗位进行新技术相关的培训。",
+            "Requirement": "1.本科及以上学历，5-8年以上工作经验；\r\n2.优秀的口头和书面表达能力，阅读英语资料无障碍；\r\n3.良好的团队协作能力，有开发大中型项目经验者优先；\r\n4.熟悉AI相关软件，对AI有一定了解者优先；\r\n5.熟练掌握商业游戏引擎（Unreal/Unity/CE等），或自研引擎经验者优先。",
+            "LastUpdateTime": "September 14,2026",
+            "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2033478638812430336",
+            "SourceID": 1,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "",
+            "Introduction": "",
+            "DepartmentIntroduction": "",
+            "RequireWorkYearsName": "> 2 years of working experience"
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "2033478638812430336",
+          "RecruitPostId": 118552,
+          "RecruitPostName": "混元多模态技术美术（AI/动画/场景渲染方向）（北京）",
+          "CountryName": "China",
+          "LocationName": "Shenzhen",
+          "BGName": "TEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "AI",
+          "CategoryName": "Design & Art",
+          "Responsibility": "1.协助美术团队和AI团队制定针对各类视觉表现效果、数据生产流程需求的技术方案，并通过开发工具、制作实例、提供建议等方式在引擎中实现；\r\n2.结合效果和硬件平台限制，与程序开发、美术团队配合制定渲染效率与质量优化方案，制定资源规范；\r\n3.通过编写脚本工具，探索优化工作流程等方式，协助美术团队提升生产效率和质量；\r\n4.生产一部分技术性较强的美术资源；\r\n5.项目组工作对接和技术支持；\r\n6.关注并思考业界新的工具、趋势在工作室内项目应用的可行性，对美术等相关岗位进行新技术相关的培训。",
+          "LastUpdateTime": "September 14,2026",
+          "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2033478638812430336",
+          "SourceID": 1,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": "> 2 years of working experience"
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2033478638812430336&language=en-us",
+      "location": "Shenzhen",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/Tencent - 混元多模态技术美术（AI - 动画 - 场景渲染方向）（北京） - 2033478638812430336.md"
+    },
+    "tencent-1924803808161038336": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=1924803808161038336",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/Tencent - 魔方工作室-AI技术美术（流程工具向） - 1924803808161038336.md"
+      ],
+      "id": "1924803808161038336",
+      "company": "Tencent",
+      "label": "Cube Studio AI TA, Workflow Tools",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "1924803808161038336",
+            "RecruitPostId": 112197,
+            "RecruitPostName": "魔方工作室-AI技术美术（流程工具向）",
+            "LocationId": 1,
+            "LocationName": "Shenzhen",
+            "BGId": 956,
+            "BGName": "IEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "UC-手游APP",
+            "Responsibility": "1.协助项目规划和改善美术流程，为任务管理、美术制作等管线提供流程工具或服务，以提高美术环节的管理和生产效率；\r\n2.配合PM、策划、美术等角色调研和挖掘项目需求，解决各环节间的流程问题，以促进项目更稳定、可控；\r\n3.与团队共同建设、优化和维护现有的流程基建和服务，辅助其他团队学习、接入和使用团队各项成熟业务；\r\n4.对整个项目流程工具负责，有较强风险意识，可提前暴露问题，规避问题。",
+            "Requirement": "1.本科及以上学历，有5年以上的TA或TD工作经验；\r\n2.有影视或者游戏行业的相关工作经验；\r\n3.熟悉游戏生产流程，参与过美术制作、项目管理或资产管理等管线的维护和开发；\r\n4.熟练使用Unreal或Unity，可以完成引擎内美术工具开发；\r\n5.熟悉常用DCC相关软件，比如3DsMax、Mava、Houdini、SP/SD等，有丰富的制作工具和流程工具的开发经验；\r\n6.较好的编程功底，至少精通C#、C++、Python其中一门编程语言，可以独立完成美术工具的开发和维护。",
+            "LastUpdateTime": "September 09,2026",
+            "PostURL": "http://careers.tencent.com/jobdesc.html?postId=1924803808161038336",
+            "SourceID": 1,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "1.有Shotgrid、Ftrack、CGTeamwork等流程管理系统的使用和开发经验；\r\n2.有Rez的使用开发经验；\r\n3.有良好的沟通和表达能力，能够积极处理问题，乐于钻研、学习、总结和分享；\r\n4.部门负责人，有全流程开发能力。",
+            "Introduction": "【腾讯游戏｜这一局，由你主导】\n用画笔创造玩家热爱的世界。在腾讯游戏，你将主导角色设计、场景搭建或风格定义，用扎实的美术功底与独特创意，打造真正触动人心的视觉体验。这里有成熟的技术支持、丰富的项目机会，你的作品将随国民级游戏走进亿万玩家视野。加入我们，让艺术真正“玩”出价值。",
+            "DepartmentIntroduction": "",
+            "RequireWorkYearsName": "> 5 years of working experience"
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "1924803808161038336",
+          "RecruitPostId": 112197,
+          "RecruitPostName": "魔方工作室-AI技术美术（流程工具向）",
+          "CountryName": "China",
+          "LocationName": "Shenzhen",
+          "BGName": "IEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "UC-手游APP",
+          "CategoryName": "Design & Art",
+          "Responsibility": "1.协助项目规划和改善美术流程，为任务管理、美术制作等管线提供流程工具或服务，以提高美术环节的管理和生产效率；\r\n2.配合PM、策划、美术等角色调研和挖掘项目需求，解决各环节间的流程问题，以促进项目更稳定、可控；\r\n3.与团队共同建设、优化和维护现有的流程基建和服务，辅助其他团队学习、接入和使用团队各项成熟业务；\r\n4.对整个项目流程工具负责，有较强风险意识，可提前暴露问题，规避问题。",
+          "LastUpdateTime": "September 09,2026",
+          "PostURL": "http://careers.tencent.com/jobdesc.html?postId=1924803808161038336",
+          "SourceID": 1,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": "> 5 years of working experience"
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=1924803808161038336&language=en-us",
+      "location": "Shenzhen",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/Tencent - 魔方工作室-AI技术美术（流程工具向） - 1924803808161038336.md"
+    },
+    "tencent-2028422699864457216": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2028422699864457216",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/Tencent - 魔方工作室-AI技术美术（美术向） - 2028422699864457216.md"
+      ],
+      "id": "2028422699864457216",
+      "company": "Tencent",
+      "label": "Cube Studio AI TA, Art",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "2028422699864457216",
+            "RecruitPostId": 118065,
+            "RecruitPostName": "魔方工作室-AI技术美术（美术向）",
+            "LocationId": 1,
+            "LocationName": "Shenzhen",
+            "BGId": 956,
+            "BGName": "IEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "UC-手游APP",
+            "Responsibility": "1.负责搭建和探索前沿的AIGC工作流，推动相关技术落地美术生产；\r\n2.与美术和技术团队协作，训练模型，创作不同风格类型；\r\n3.对美术团队进行AIGC工具的指导、培训。",
+            "Requirement": "1.对游戏美术各模块有深刻的理解，了解游戏美术全流程，具备敏锐的美术洞察力；\r\n2.熟悉掌握机器学习的基本原理，了解主流、前沿AIGC算法；\r\n3.了解3D美术资产、3D动画AIGC的算法前沿方向；\r\n4.熟练使用工具, 包括ComfyUI，StableDiffusion WebUI等；\r\n5.在训练和创作中对Prompt调教，Model Finetune有一定经验；\r\n6.具备Python等编程语言的编码能力，能在工作流中对工具进行二次开发，提升生产效率。",
+            "LastUpdateTime": "September 04,2026",
+            "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2028422699864457216",
+            "SourceID": 1,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "",
+            "Introduction": "【腾讯游戏｜这一局，由你主导】\n用画笔创造玩家热爱的世界。在腾讯游戏，你将主导角色设计、场景搭建或风格定义，用扎实的美术功底与独特创意，打造真正触动人心的视觉体验。这里有成熟的技术支持、丰富的项目机会，你的作品将随国民级游戏走进亿万玩家视野。加入我们，让艺术真正“玩”出价值。",
+            "DepartmentIntroduction": "魔方工作室群（Morefun Studios）成立于2010年 ，腾讯IEG（互动娱乐事业群）四大工作室群之一。\n知名产品包括《火影忍者》《暗区突围》《洛克王国》《一人之下》《王牌战士》等。魔方以“创造一个时代的游戏记忆”为愿景，将“风骚、狂热、极致、专精”融入每一位魔方人心中，在动作、射击、开放世界RPG等多个游戏品类赛道持续探索开拓，致力于完成“创作令人惊叹的游戏”的使命！\n欢迎有脑洞、奇思妙想的你，欢迎敢于挑战权威和专业的你，欢迎拥有技术黑科技不断尝试突破的你，新生代的你们构成了魔方的每一个立体切面。满怀热枕！爱与梦想兼顾！在魔方，你可以成为任何你想成为的人。\n加入魔方，JUST MOREFUN！JUST YOU!",
+            "RequireWorkYearsName": "> 3 years of working experience"
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "2028422699864457216",
+          "RecruitPostId": 118065,
+          "RecruitPostName": "魔方工作室-AI技术美术（美术向）",
+          "CountryName": "China",
+          "LocationName": "Shenzhen",
+          "BGName": "IEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "UC-手游APP",
+          "CategoryName": "Design & Art",
+          "Responsibility": "1.负责搭建和探索前沿的AIGC工作流，推动相关技术落地美术生产；\r\n2.与美术和技术团队协作，训练模型，创作不同风格类型；\r\n3.对美术团队进行AIGC工具的指导、培训。",
+          "LastUpdateTime": "September 04,2026",
+          "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2028422699864457216",
+          "SourceID": 1,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": "> 3 years of working experience"
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2028422699864457216&language=en-us",
+      "location": "Shenzhen",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/Tencent - 魔方工作室-AI技术美术（美术向） - 2028422699864457216.md"
+    },
+    "tencent-2072534319322279936": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2072534319322279936",
+      "files": [
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/roles.md",
+        "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/Tencent - 魔方工作室-动作生成算法工程师-角色动画方向 - 2072534319322279936.md"
+      ],
+      "id": "2072534319322279936",
+      "company": "Tencent",
+      "label": "Cube Studio Motion Generation Algorithm Engineer",
+      "status": "REMOVED",
+      "evidence": {
+        "detail": {
+          "Code": 500,
+          "Data": "E1005"
+        },
+        "current_search_entry": null
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2072534319322279936&language=en-us",
+      "location": "",
+      "scope": "Active",
+      "primary_file": "applications/2026-08-17-netease-tencent-ai-technical-artist-china/job-descriptions/Tencent - 魔方工作室-动作生成算法工程师-角色动画方向 - 2072534319322279936.md"
+    },
+    "tencent-1939932013322674176": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=1939932013322674176",
+      "files": [
+        "applications/applied/2026-08-14-tencent-lightspeed-japan-motion-technical-artist-osaka/job-description.md"
+      ],
+      "id": "1939932013322674176",
+      "company": "Tencent",
+      "label": "Lightspeed Japan Motion Technical Artist",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "1939932013322674176",
+            "RecruitPostId": 10002163,
+            "RecruitPostName": "モーションテクニカルアーティスト｜Motion Technical Artist",
+            "LocationId": 263,
+            "LocationName": "Osaka",
+            "BGId": 956,
+            "BGName": "IEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "",
+            "Responsibility": "チーム紹介/About the Hiring Team\nライトスピード・ジャパンは、世界中のオーディエンス向けにオリジナルのAAA級アクションゲームタイトルの制作に特化しているゲーム開発スタジオです。著名なゲームディレクターとして知られる伊津野英昭（いつの ひであき）が率いる当スタジオは、東京と大阪の2つの拠点で活動しています。\n柔軟で包括的な職場環境を提供し、ゲーム制作の限界を押し広げる才能と情熱にあふれるゲームクリエイターの参加を非常に歓迎しています。\nLightSpeed Japan Studio is a game development studio dedicated to crafting original AAA action game titles for global audiences. Led by industry veteran Hideaki Itsuno, the studio operates across two locations in Tokyo and Osaka.\nThe studio offers a flexible and inclusive work environment and actively welcomes game creators who are full of talent and passion for pushing the boundaries of game development.\n\n仕事内容/What the Role Entails\n仕事内容\nモーションTAとして、アニメーターをサポートし、アニメーション品質の向上を目指します。\n具体的な業務内容は以下の通りです：\n①Control Rig、Animation Blueprint、Motion Matching、Ragdollなどの技術を活用し、ゲーム内のキャラクターアニメーションの品質を向上させます。\nプレイヤーが操作時に感じる即時的なレスポンスを実現しつつ、動作が自然かつリアルに見えるようにします。\n②さまざまなフェイシャル技術を検証し、最適なソリューションを選定することで、カットシーンにおける表情表現の品質を次世代AAAレベルまで引き上げます。\n③モーションキャプチャに関連する技術的な課題に対してサポートを提供します。\n\nJob Description\nAs a Motion Technical Artist (Motion TA), you will support animators and aim to improve the quality of animations. Your specific responsibilities will include:\n1. Enhancing in-game character animation quality by utilizing technologies such as Control Rig, Animation Blueprint, Motion Matching, and Ragdoll.\nYou will ensure that player-controlled animations respond instantly while maintaining natural and realistic movement.\n2. Evaluating various facial animation technologies and selecting the optimal solution to elevate facial expression quality in cutscenes to next-generation AAA standards.\n3. Providing technical support for motion capture-related challenges.\n\n応募資格/Who We Look For\n応募条件\n必須スキル\n・Retargetに関する理解と実務経験\n・Unreal Engineにおけるモーションアセットの実装経験\n・Control Rigの使用経験\n・Animation Blueprintの使用経験\n・State Machine、Blend Space、Transitionの使用経験\n・Perforce等のバージョン管理ツールの使用経験\n・モーションキャプチャシステムの使用経験\n歓迎スキル\n・Motion Matchingに関する経験\n・Mayaでのリギング・スキニングの経験\n・RBF（Radial Basis Function）技術の知識\n・ML Deformerに関する経験\n\nJob Requirements\nRequired Skills\nUnderstanding and hands-on experience with retargeting\nExperience implementing motion assets in Unreal Engine\nExperience using Control Rig\nExperience using Animation Blueprint\nExperience with State Machines, Blend Spaces, and Transitions\nExperience with version control tools such as Perforce\nExperience using motion capture systems\n\nPreferred Skills\nExperience with Motion Matching\nRigging and skinning experience in Maya\nKnowledge of RBF (Radial Basis Function) technology\nExperience with ML Deformer\n\n\n一緒に働く魅力/Why Join Us?\n勤務地\n大阪（JR大阪駅JP TOWER OSAKA）、東京（虎ノ門ヒルズビジネスタワー）※希望に添います\n賃金\n年収額：応相談（昇給/賞与あり）\n※経験・スキル等を考慮し、当社規定により優遇します。\n※一般社員の場合、固定残業代月35時間分が含まれます。\n管理職の場合、固定残業代10時間分が含まれます。\n労働時間・休日\n就業時間 09:30 ~ 18:30　 休憩時間 60分\nフレックスタイムあり\n完全週休２日制（土日・祝日）\n有給休暇：入社初年度は、入社月により期間按分付与。在籍年数踏まえて最大22日\n年末年始休暇（12/30～1/3）\n病気休暇（有給）：12日/年（有給休暇とは別途付与）\n福利厚生\n＜各種保険＞\n健康保険 、雇用保険、 労災保険、 厚生年金保険、 総合福祉団体定期保険（GTL）\n業務災害安心総合保険（GPA）、団体長期障害所得補償保険（GLTD）\n海外旅行保険\n＜各種手当＞\n通勤手当(上限5万円/月) 、通信手当（上限1万円/月）、 自己啓発手当（上限2万円/月）、 平日に出社した場合食事補助1800円/日、定期健診手当（上限7万5千円/年1回）\n＜支援制度・その他待遇＞\nフリードリンクコーナー 、ギフトカード（お盆、正月の2回支給、2万円/1回）\n従業員支援プログラム(EAP) 、慶弔見舞金 、永年勤続賞/休暇\nこの求人広告に記載されているポリシー（給与、福利厚生、労働条件などを含むがこれに限らない）は、会社のリアルタイムポリシーに応じて調整される可能性があります。\n\n平等な雇用機会を重視するテンセント/Equal Employment Opportunity at Tencent\nテンセントは、雇用機会の均等を最重要視しています。私たちは、多様性がイノベーションを促進し、ユーザーやコミュニティに対してより良いサービスを提供する原動力になると確信しています。\n社員一人ひとりが十分なサポートを受け、自身の目標と会社の目標を共に達成できるよう、モチベーションを高められる環境づくりを大切にしています。\nAs an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.\r\nWork Location: Japan-Osaka | Japan-Tokyo-Business Tower",
+            "Requirement": "岗位要求详情请见上方岗位职责内说明",
+            "LastUpdateTime": "September 15,2025",
+            "PostURL": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Japan-Osaka/-Motion-Technical-Artist_R105686-4",
+            "SourceID": 4,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "",
+            "Introduction": "",
+            "DepartmentIntroduction": "",
+            "RequireWorkYearsName": ""
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "1939932013322674176",
+          "RecruitPostId": 10002163,
+          "RecruitPostName": "モーションテクニカルアーティスト｜Motion Technical Artist",
+          "CountryName": "Japan",
+          "LocationName": "Osaka",
+          "BGName": "IEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "",
+          "CategoryName": "Design & Art",
+          "Responsibility": "チーム紹介/About the Hiring Team\nライトスピード・ジャパンは、世界中のオーディエンス向けにオリジナルのAAA級アクションゲームタイトルの制作に特化しているゲーム開発スタジオです。著名なゲームディレクターとして知られる伊津野英昭（いつの ひであき）が率いる当スタジオは、東京と大阪の2つの拠点で活動しています。\n柔軟で包括的な職場環境を提供し、ゲーム制作の限界を押し広げる才能と情熱にあふれるゲームクリエイターの参加を非常に歓迎しています。\nLightSpeed Japan Studio is a game development studio dedicated to crafting original AAA action game titles for global audiences. Led by industry veteran Hideaki Itsuno, the studio operates across two locations in Tokyo and Osaka.\nThe studio offers a flexible and inclusive work environment and actively welcomes game creators who are full of talent and passion for pushing the boundaries of game development.\n\n仕事内容/What the Role Entails\n仕事内容\nモーションTAとして、アニメーターをサポートし、アニメーション品質の向上を目指します。\n具体的な業務内容は以下の通りです：\n①Control Rig、Animation Blueprint、Motion Matching、Ragdollなどの技術を活用し、ゲーム内のキャラクターアニメーションの品質を向上させます。\nプレイヤーが操作時に感じる即時的なレスポンスを実現しつつ、動作が自然かつリアルに見えるようにします。\n②さまざまなフェイシャル技術を検証し、最適なソリューションを選定することで、カットシーンにおける表情表現の品質を次世代AAAレベルまで引き上げます。\n③モーションキャプチャに関連する技術的な課題に対してサポートを提供します。\n\nJob Description\nAs a Motion Technical Artist (Motion TA), you will support animators and aim to improve the quality of animations. Your specific responsibilities will include:\n1. Enhancing in-game character animation quality by utilizing technologies such as Control Rig, Animation Blueprint, Motion Matching, and Ragdoll.\nYou will ensure that player-controlled animations respond instantly while maintaining natural and realistic movement.\n2. Evaluating various facial animation technologies and selecting the optimal solution to elevate facial expression quality in cutscenes to next-generation AAA standards.\n3. Providing technical support for motion capture-related challenges.\n\n応募資格/Who We Look For\n応募条件\n必須スキル\n・Retargetに関する理解と実務経験\n・Unreal Engineにおけるモーションアセットの実装経験\n・Control Rigの使用経験\n・Animation Blueprintの使用経験\n・State Machine、Blend Space、Transitionの使用経験\n・Perforce等のバージョン管理ツールの使用経験\n・モーションキャプチャシステムの使用経験\n歓迎スキル\n・Motion Matchingに関する経験\n・Mayaでのリギング・スキニングの経験\n・RBF（Radial Basis Function）技術の知識\n・ML Deformerに関する経験\n\nJob Requirements\nRequired Skills\nUnderstanding and hands-on experience with retargeting\nExperience implementing motion assets in Unreal Engine\nExperience using Control Rig\nExperience using Animation Blueprint\nExperience with State Machines, Blend Spaces, and Transitions\nExperience with version control tools such as Perforce\nExperience using motion capture systems\n\nPreferred Skills\nExperience with Motion Matching\nRigging and skinning experience in Maya\nKnowledge of RBF (Radial Basis Function) technology\nExperience with ML Deformer\n\n\n一緒に働く魅力/Why Join Us?\n勤務地\n大阪（JR大阪駅JP TOWER OSAKA）、東京（虎ノ門ヒルズビジネスタワー）※希望に添います\n賃金\n年収額：応相談（昇給/賞与あり）\n※経験・スキル等を考慮し、当社規定により優遇します。\n※一般社員の場合、固定残業代月35時間分が含まれます。\n管理職の場合、固定残業代10時間分が含まれます。\n労働時間・休日\n就業時間 09:30 ~ 18:30　 休憩時間 60分\nフレックスタイムあり\n完全週休２日制（土日・祝日）\n有給休暇：入社初年度は、入社月により期間按分付与。在籍年数踏まえて最大22日\n年末年始休暇（12/30～1/3）\n病気休暇（有給）：12日/年（有給休暇とは別途付与）\n福利厚生\n＜各種保険＞\n健康保険 、雇用保険、 労災保険、 厚生年金保険、 総合福祉団体定期保険（GTL）\n業務災害安心総合保険（GPA）、団体長期障害所得補償保険（GLTD）\n海外旅行保険\n＜各種手当＞\n通勤手当(上限5万円/月) 、通信手当（上限1万円/月）、 自己啓発手当（上限2万円/月）、 平日に出社した場合食事補助1800円/日、定期健診手当（上限7万5千円/年1回）\n＜支援制度・その他待遇＞\nフリードリンクコーナー 、ギフトカード（お盆、正月の2回支給、2万円/1回）\n従業員支援プログラム(EAP) 、慶弔見舞金 、永年勤続賞/休暇\nこの求人広告に記載されているポリシー（給与、福利厚生、労働条件などを含むがこれに限らない）は、会社のリアルタイムポリシーに応じて調整される可能性があります。\n\n平等な雇用機会を重視するテンセント/Equal Employment Opportunity at Tencent\nテンセントは、雇用機会の均等を最重要視しています。私たちは、多様性がイノベーションを促進し、ユーザーやコミュニティに対してより良いサービスを提供する原動力になると確信しています。\n社員一人ひとりが十分なサポートを受け、自身の目標と会社の目標を共に達成できるよう、モチベーションを高められる環境づくりを大切にしています。\nAs an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.\r\nWork Location: Japan-Osaka | Japan-Tokyo-Business Tower",
+          "LastUpdateTime": "September 15,2025",
+          "PostURL": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Japan-Osaka/-Motion-Technical-Artist_R105686-4",
+          "SourceID": 4,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": ""
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=1939932013322674176&language=en-us",
+      "location": "Osaka",
+      "scope": "Previously applied",
+      "primary_file": "applications/applied/2026-08-14-tencent-lightspeed-japan-motion-technical-artist-osaka/job-description.md"
+    },
+    "tencent-2039588687397941248": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2039588687397941248",
+      "files": [
+        "applications/applied/2026-08-14-tencent-lightspeed-japan-technical-artist-tokyo/job-description.md"
+      ],
+      "id": "2039588687397941248",
+      "company": "Tencent",
+      "label": "Lightspeed Japan Technical Artist",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "2039588687397941248",
+            "RecruitPostId": 10002690,
+            "RecruitPostName": "テクニカルアーティスト｜Technical Artist",
+            "LocationId": 801,
+            "LocationName": "Tokyo",
+            "BGId": 956,
+            "BGName": "IEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "",
+            "Responsibility": "チーム紹介/About the Hiring Team\nライトスピード・ジャパンは、世界中のオーディエンス向けにオリジナルのAAA級アクションゲームタイトルの制作に特化しているゲーム開発スタジオです。著名なゲームディレクターとして知られる伊津野英昭（いつの ひであき）が率いる当スタジオは、東京と大阪の2つの拠点で活動しています。\n柔軟で包括的な職場環境を提供し、ゲーム制作の限界を押し広げる才能と情熱にあふれるゲームクリエイターの参加を非常に歓迎しています。\nLightSpeed Japan Studio is a game development studio dedicated to crafting original AAA action game titles for global audiences. Led by industry veteran Hideaki Itsuno, the studio operates across two locations in Tokyo and Osaka.\nThe studio offers a flexible and inclusive work environment and actively welcomes game creators who are full of talent and passion for pushing the boundaries of game development.\n\n仕事内容/What the Role Entails\n仕事内容\nテクニカルアーティストとして様々な技術やプログラムスキルを用いて、アート制作及び開発効率の向上を目指します。\n①レンダリング、アニメーション、パフォーマンス等の技術的課題に対し、原因を分析し問題解決に当たります。\n②Maya、Houdini、Substance等のDCCツールや、Unreal Engine 5向けのプラグイン・スクリプトを開発し、プロジェクトの生産性を向上させます。\n③アーティストとエンジニアの橋渡し役として、技術情報の共有と周知を通してチーム全体の技術力を底上げします。\n\n応募資格/Who We Look For\n応募条件 \n必須スキル\nC++​、Python​を用いたゲーム/ソフトウェア/ツール開発経験\n【上記のほか、以下のような専門領域の経験があるとなお良い】\n- Maya、Houdini、Substance等のDCCツールにおけるプラグイン・スクリプトの開発経験\n- Unreal Engine​ における、ツール、アニメーション、レンダリングに関する実務経験\n- Houdini、Substanceなどを活用してのプロシージャル生成、物理シミュレーションの経験\n歓迎スキル\nゲーム開発におけるテクニカルアーティストとしての実務経験\nコンピューターサイエンス、情報工学、応用数学の知見をベースに、技術領域を自ら切り拓く意欲のある方\n\n一緒に働く魅力/Why Join Us?\n勤務地\n大阪（JR大阪駅JP TOWER OSAKA）、東京（虎ノ門ヒルズビジネスタワー）※希望に添います\n賃金\n年収額：応相談（昇給/賞与あり）\n※経験・スキル等を考慮し、当社規定により優遇します。\n※一般社員の場合、固定残業代月35時間分が含まれます。\n管理職の場合、固定残業代10時間分が含まれます。\n労働時間・休日\n就業時間 09:30 ~ 18:30　 休憩時間 60分\nフレックスタイムあり\n完全週休２日制（土日・祝日）\n有給休暇：入社初年度は、入社月により期間按分付与。在籍年数踏まえて最大22日\n年末年始休暇（12/30～1/3）\n病気休暇（有給）：12日/年（有給休暇とは別途付与）\n福利厚生\n＜各種保険＞\n健康保険 、雇用保険、 労災保険、 厚生年金保険、 総合福祉団体定期保険（GTL）\n業務災害安心総合保険（GPA）、団体長期障害所得補償保険（GLTD）\n海外旅行保険\n＜各種手当＞\n通勤手当(上限5万円/月) 、通信手当（上限1万円/月）、 自己啓発手当（上限2万円/月）、 平日に出社した場合食事補助1800円/日、定期健診手当（上限7万5千円/年1回）\n＜支援制度・その他待遇＞\nフリードリンクコーナー 、ギフトカード（お盆、正月の2回支給、2万円/1回）\n従業員支援プログラム(EAP) 、慶弔見舞金 、永年勤続賞/休暇\nこの求人広告に記載されているポリシー（給与、福利厚生、労働条件などを含むがこれに限らない）は、会社のリアルタイムポリシーに応じて調整される可能性があります。\n\n平等な雇用機会を重視するテンセント/Equal Employment Opportunity at Tencent\nテンセントは、雇用機会の均等を最重要視しています。私たちは、多様性がイノベーションを促進し、ユーザーやコミュニティに対してより良いサービスを提供する原動力になると確信しています。\n社員一人ひとりが十分なサポートを受け、自身の目標と会社の目標を共に達成できるよう、モチベーションを高められる環境づくりを大切にしています。\nAs an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.\r\nWork Location: Japan-Osaka | Japan-Tokyo-Business Tower",
+            "Requirement": "岗位要求详情请见上方岗位职责内说明",
+            "LastUpdateTime": "April 01,2026",
+            "PostURL": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Japan-Tokyo-Business-Tower/-Technical-Artist_R107229-3",
+            "SourceID": 4,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "",
+            "Introduction": "",
+            "DepartmentIntroduction": "",
+            "RequireWorkYearsName": ""
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "2039588687397941248",
+          "RecruitPostId": 10002690,
+          "RecruitPostName": "テクニカルアーティスト｜Technical Artist",
+          "CountryName": "Japan",
+          "LocationName": "Tokyo",
+          "BGName": "IEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "",
+          "CategoryName": "Design & Art",
+          "Responsibility": "チーム紹介/About the Hiring Team\nライトスピード・ジャパンは、世界中のオーディエンス向けにオリジナルのAAA級アクションゲームタイトルの制作に特化しているゲーム開発スタジオです。著名なゲームディレクターとして知られる伊津野英昭（いつの ひであき）が率いる当スタジオは、東京と大阪の2つの拠点で活動しています。\n柔軟で包括的な職場環境を提供し、ゲーム制作の限界を押し広げる才能と情熱にあふれるゲームクリエイターの参加を非常に歓迎しています。\nLightSpeed Japan Studio is a game development studio dedicated to crafting original AAA action game titles for global audiences. Led by industry veteran Hideaki Itsuno, the studio operates across two locations in Tokyo and Osaka.\nThe studio offers a flexible and inclusive work environment and actively welcomes game creators who are full of talent and passion for pushing the boundaries of game development.\n\n仕事内容/What the Role Entails\n仕事内容\nテクニカルアーティストとして様々な技術やプログラムスキルを用いて、アート制作及び開発効率の向上を目指します。\n①レンダリング、アニメーション、パフォーマンス等の技術的課題に対し、原因を分析し問題解決に当たります。\n②Maya、Houdini、Substance等のDCCツールや、Unreal Engine 5向けのプラグイン・スクリプトを開発し、プロジェクトの生産性を向上させます。\n③アーティストとエンジニアの橋渡し役として、技術情報の共有と周知を通してチーム全体の技術力を底上げします。\n\n応募資格/Who We Look For\n応募条件 \n必須スキル\nC++​、Python​を用いたゲーム/ソフトウェア/ツール開発経験\n【上記のほか、以下のような専門領域の経験があるとなお良い】\n- Maya、Houdini、Substance等のDCCツールにおけるプラグイン・スクリプトの開発経験\n- Unreal Engine​ における、ツール、アニメーション、レンダリングに関する実務経験\n- Houdini、Substanceなどを活用してのプロシージャル生成、物理シミュレーションの経験\n歓迎スキル\nゲーム開発におけるテクニカルアーティストとしての実務経験\nコンピューターサイエンス、情報工学、応用数学の知見をベースに、技術領域を自ら切り拓く意欲のある方\n\n一緒に働く魅力/Why Join Us?\n勤務地\n大阪（JR大阪駅JP TOWER OSAKA）、東京（虎ノ門ヒルズビジネスタワー）※希望に添います\n賃金\n年収額：応相談（昇給/賞与あり）\n※経験・スキル等を考慮し、当社規定により優遇します。\n※一般社員の場合、固定残業代月35時間分が含まれます。\n管理職の場合、固定残業代10時間分が含まれます。\n労働時間・休日\n就業時間 09:30 ~ 18:30　 休憩時間 60分\nフレックスタイムあり\n完全週休２日制（土日・祝日）\n有給休暇：入社初年度は、入社月により期間按分付与。在籍年数踏まえて最大22日\n年末年始休暇（12/30～1/3）\n病気休暇（有給）：12日/年（有給休暇とは別途付与）\n福利厚生\n＜各種保険＞\n健康保険 、雇用保険、 労災保険、 厚生年金保険、 総合福祉団体定期保険（GTL）\n業務災害安心総合保険（GPA）、団体長期障害所得補償保険（GLTD）\n海外旅行保険\n＜各種手当＞\n通勤手当(上限5万円/月) 、通信手当（上限1万円/月）、 自己啓発手当（上限2万円/月）、 平日に出社した場合食事補助1800円/日、定期健診手当（上限7万5千円/年1回）\n＜支援制度・その他待遇＞\nフリードリンクコーナー 、ギフトカード（お盆、正月の2回支給、2万円/1回）\n従業員支援プログラム(EAP) 、慶弔見舞金 、永年勤続賞/休暇\nこの求人広告に記載されているポリシー（給与、福利厚生、労働条件などを含むがこれに限らない）は、会社のリアルタイムポリシーに応じて調整される可能性があります。\n\n平等な雇用機会を重視するテンセント/Equal Employment Opportunity at Tencent\nテンセントは、雇用機会の均等を最重要視しています。私たちは、多様性がイノベーションを促進し、ユーザーやコミュニティに対してより良いサービスを提供する原動力になると確信しています。\n社員一人ひとりが十分なサポートを受け、自身の目標と会社の目標を共に達成できるよう、モチベーションを高められる環境づくりを大切にしています。\nAs an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.\r\nWork Location: Japan-Osaka | Japan-Tokyo-Business Tower",
+          "LastUpdateTime": "April 01,2026",
+          "PostURL": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Japan-Tokyo-Business-Tower/-Technical-Artist_R107229-3",
+          "SourceID": 4,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": ""
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2039588687397941248&language=en-us",
+      "location": "Tokyo",
+      "scope": "Previously applied",
+      "primary_file": "applications/applied/2026-08-14-tencent-lightspeed-japan-technical-artist-tokyo/job-description.md"
+    },
+    "tencent-1939932008138539008": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=1939932008138539008",
+      "files": [
+        "applications/applied/2026-08-14-tencent-lightspeed-japan-rigging-technical-artist-osaka/job-description.md"
+      ],
+      "id": "1939932008138539008",
+      "company": "Tencent",
+      "label": "Lightspeed Japan Rigging Technical Artist",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "Code": 200,
+          "Data": {
+            "PostId": "1939932008138539008",
+            "RecruitPostId": 10002162,
+            "RecruitPostName": "リギングテクニカルアーティスト｜Rigging Technical Artist",
+            "LocationId": 263,
+            "LocationName": "Osaka",
+            "BGId": 956,
+            "BGName": "IEG",
+            "ComCode": "",
+            "ComName": "",
+            "OuterPostTypeID": "40002002",
+            "CategoryName": "Design & Art",
+            "ProductName": "",
+            "Responsibility": "チーム紹介/About the Hiring Team\nライトスピード・ジャパンは、世界中のオーディエンス向けにオリジナルのAAA級アクションゲームタイトルの制作に特化しているゲーム開発スタジオです。著名なゲームディレクターとして知られる伊津野英昭（いつの ひであき）が率いる当スタジオは、東京と大阪の2つの拠点で活動しています。\n柔軟で包括的な職場環境を提供し、ゲーム制作の限界を押し広げる才能と情熱にあふれるゲームクリエイターの参加を非常に歓迎しています。\nLightSpeed Japan Studio is a game development studio dedicated to crafting original AAA action game titles for global audiences. Led by industry veteran Hideaki Itsuno, the studio operates across two locations in Tokyo and Osaka.\nThe studio offers a flexible and inclusive work environment and actively welcomes game creators who are full of talent and passion for pushing the boundaries of game development.\n\n仕事内容/What the Role Entails\n仕事内容\nチームのリギング関連の責任者として、アニメーターをサポートし、外部ベンダーと連携しながら高品質なリギングの制作を担当します。\n具体的な業務内容は以下の通りです：\n①既存のリグ案を検証し、プロジェクトにおける最終的なリグ仕様・方針を策定する\n②外部ベンダーによるリグ作業の品質を管理し、プロジェクトの要件を満たすようにする\n③リグ関連のツールを開発・保守する\n④MocapからMaya、最終的にUnreal Engineへの実装フローにおける課題をツール開発によって解決する（※オプション）\n⑤既存のツールをベースに、LiveLinkのツールフローを構築・保守する（※オプション）\n\nJob Description\nAs the Rigging Lead, you will support animators and collaborate with external vendors to produce high-quality rigs. Your main responsibilities include:\n1. Reviewing existing rig proposals and establishing the final rig specifications and direction for the project.\n2. Managing the quality of rigging work provided by external vendors to ensure it meets project requirements.\n3. Developing and maintaining rigging-related tools.\n4. (Optional) Solving issues in the pipeline from motion capture to Maya to Unreal Engine through tool development.\n5. (Optional) Building and maintaining the LiveLink tool workflow based on existing tools.\n\n応募資格/Who We Look For\n応募条件\n必須スキル：\n・Mayaにおけるリギング関連ツールの開発経験\n・Mayaを用いたリギングの実務経験（3年）\n・Perforce等のバージョン管理ツールの使用経験\n歓迎スキル（オプション）：\n・Unreal Engine用プラグインの開発経験\n・モーションキャプチャシステムの使用経験\n・補助骨、Blendshape、Pose Driver等のMayaおよびUEへの実装経験\n\nApplication Requirements\nRequired Skills:\nExperience developing rigging-related tools in Maya\nAt least 3 years of hands-on rigging experience using Maya\nExperience using version control tools such as Perforce\n\nPreferred Skills (Optional):\nExperience developing plugins for Unreal Engine\nExperience using motion capture systems\nExperience implementing helper bones, blendshapes, and pose drivers in both Maya and Unreal Engine\n\n一緒に働く魅力/Why Join Us?\n勤務地\n大阪（JR大阪駅JP TOWER OSAKA）、東京（虎ノ門ヒルズビジネスタワー）※希望に添います\n賃金\n年収額：応相談（昇給/賞与あり）\n※経験・スキル等を考慮し、当社規定により優遇します。\n※一般社員の場合、固定残業代月35時間分が含まれます。\n管理職の場合、固定残業代10時間分が含まれます。\n労働時間・休日\n就業時間 09:30 ~ 18:30　 休憩時間 60分\nフレックスタイムあり\n完全週休２日制（土日・祝日）\n有給休暇：入社初年度は、入社月により期間按分付与。在籍年数踏まえて最大22日\n年末年始休暇（12/30～1/3）\n病気休暇（有給）：12日/年（有給休暇とは別途付与）\n福利厚生\n＜各種保険＞\n健康保険 、雇用保険、 労災保険、 厚生年金保険、 総合福祉団体定期保険（GTL）\n業務災害安心総合保険（GPA）、団体長期障害所得補償保険（GLTD）\n海外旅行保険\n＜各種手当＞\n通勤手当(上限5万円/月) 、通信手当（上限1万円/月）、 自己啓発手当（上限2万円/月）、 平日に出社した場合食事補助1800円/日、定期健診手当（上限7万5千円/年1回）\n＜支援制度・その他待遇＞\nフリードリンクコーナー 、ギフトカード（お盆、正月の2回支給、2万円/1回）\n従業員支援プログラム(EAP) 、慶弔見舞金 、永年勤続賞/休暇\nこの求人広告に記載されているポリシー（給与、福利厚生、労働条件などを含むがこれに限らない）は、会社のリアルタイムポリシーに応じて調整される可能性があります。\n\n平等な雇用機会を重視するテンセント/Equal Employment Opportunity at Tencent\nテンセントは、雇用機会の均等を最重要視しています。私たちは、多様性がイノベーションを促進し、ユーザーやコミュニティに対してより良いサービスを提供する原動力になると確信しています。\n社員一人ひとりが十分なサポートを受け、自身の目標と会社の目標を共に達成できるよう、モチベーションを高められる環境づくりを大切にしています。\nAs an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.\r\nWork Location: Japan-Osaka | Japan-Tokyo-Business Tower",
+            "Requirement": "岗位要求详情请见上方岗位职责内说明",
+            "LastUpdateTime": "September 15,2025",
+            "PostURL": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Japan-Osaka/-Rigging-Technical-Artist_R105688-6",
+            "SourceID": 4,
+            "IsCollect": false,
+            "PostLightItem": "",
+            "ImportantItem": "",
+            "Introduction": "",
+            "DepartmentIntroduction": "",
+            "RequireWorkYearsName": ""
+          }
+        },
+        "current_search_entry": {
+          "Id": 0,
+          "PostId": "1939932008138539008",
+          "RecruitPostId": 10002162,
+          "RecruitPostName": "リギングテクニカルアーティスト｜Rigging Technical Artist",
+          "CountryName": "Japan",
+          "LocationName": "Osaka",
+          "BGName": "IEG",
+          "ComCode": "",
+          "ComName": "",
+          "ProductName": "",
+          "CategoryName": "Design & Art",
+          "Responsibility": "チーム紹介/About the Hiring Team\nライトスピード・ジャパンは、世界中のオーディエンス向けにオリジナルのAAA級アクションゲームタイトルの制作に特化しているゲーム開発スタジオです。著名なゲームディレクターとして知られる伊津野英昭（いつの ひであき）が率いる当スタジオは、東京と大阪の2つの拠点で活動しています。\n柔軟で包括的な職場環境を提供し、ゲーム制作の限界を押し広げる才能と情熱にあふれるゲームクリエイターの参加を非常に歓迎しています。\nLightSpeed Japan Studio is a game development studio dedicated to crafting original AAA action game titles for global audiences. Led by industry veteran Hideaki Itsuno, the studio operates across two locations in Tokyo and Osaka.\nThe studio offers a flexible and inclusive work environment and actively welcomes game creators who are full of talent and passion for pushing the boundaries of game development.\n\n仕事内容/What the Role Entails\n仕事内容\nチームのリギング関連の責任者として、アニメーターをサポートし、外部ベンダーと連携しながら高品質なリギングの制作を担当します。\n具体的な業務内容は以下の通りです：\n①既存のリグ案を検証し、プロジェクトにおける最終的なリグ仕様・方針を策定する\n②外部ベンダーによるリグ作業の品質を管理し、プロジェクトの要件を満たすようにする\n③リグ関連のツールを開発・保守する\n④MocapからMaya、最終的にUnreal Engineへの実装フローにおける課題をツール開発によって解決する（※オプション）\n⑤既存のツールをベースに、LiveLinkのツールフローを構築・保守する（※オプション）\n\nJob Description\nAs the Rigging Lead, you will support animators and collaborate with external vendors to produce high-quality rigs. Your main responsibilities include:\n1. Reviewing existing rig proposals and establishing the final rig specifications and direction for the project.\n2. Managing the quality of rigging work provided by external vendors to ensure it meets project requirements.\n3. Developing and maintaining rigging-related tools.\n4. (Optional) Solving issues in the pipeline from motion capture to Maya to Unreal Engine through tool development.\n5. (Optional) Building and maintaining the LiveLink tool workflow based on existing tools.\n\n応募資格/Who We Look For\n応募条件\n必須スキル：\n・Mayaにおけるリギング関連ツールの開発経験\n・Mayaを用いたリギングの実務経験（3年）\n・Perforce等のバージョン管理ツールの使用経験\n歓迎スキル（オプション）：\n・Unreal Engine用プラグインの開発経験\n・モーションキャプチャシステムの使用経験\n・補助骨、Blendshape、Pose Driver等のMayaおよびUEへの実装経験\n\nApplication Requirements\nRequired Skills:\nExperience developing rigging-related tools in Maya\nAt least 3 years of hands-on rigging experience using Maya\nExperience using version control tools such as Perforce\n\nPreferred Skills (Optional):\nExperience developing plugins for Unreal Engine\nExperience using motion capture systems\nExperience implementing helper bones, blendshapes, and pose drivers in both Maya and Unreal Engine\n\n一緒に働く魅力/Why Join Us?\n勤務地\n大阪（JR大阪駅JP TOWER OSAKA）、東京（虎ノ門ヒルズビジネスタワー）※希望に添います\n賃金\n年収額：応相談（昇給/賞与あり）\n※経験・スキル等を考慮し、当社規定により優遇します。\n※一般社員の場合、固定残業代月35時間分が含まれます。\n管理職の場合、固定残業代10時間分が含まれます。\n労働時間・休日\n就業時間 09:30 ~ 18:30　 休憩時間 60分\nフレックスタイムあり\n完全週休２日制（土日・祝日）\n有給休暇：入社初年度は、入社月により期間按分付与。在籍年数踏まえて最大22日\n年末年始休暇（12/30～1/3）\n病気休暇（有給）：12日/年（有給休暇とは別途付与）\n福利厚生\n＜各種保険＞\n健康保険 、雇用保険、 労災保険、 厚生年金保険、 総合福祉団体定期保険（GTL）\n業務災害安心総合保険（GPA）、団体長期障害所得補償保険（GLTD）\n海外旅行保険\n＜各種手当＞\n通勤手当(上限5万円/月) 、通信手当（上限1万円/月）、 自己啓発手当（上限2万円/月）、 平日に出社した場合食事補助1800円/日、定期健診手当（上限7万5千円/年1回）\n＜支援制度・その他待遇＞\nフリードリンクコーナー 、ギフトカード（お盆、正月の2回支給、2万円/1回）\n従業員支援プログラム(EAP) 、慶弔見舞金 、永年勤続賞/休暇\nこの求人広告に記載されているポリシー（給与、福利厚生、労働条件などを含むがこれに限らない）は、会社のリアルタイムポリシーに応じて調整される可能性があります。\n\n平等な雇用機会を重視するテンセント/Equal Employment Opportunity at Tencent\nテンセントは、雇用機会の均等を最重要視しています。私たちは、多様性がイノベーションを促進し、ユーザーやコミュニティに対してより良いサービスを提供する原動力になると確信しています。\n社員一人ひとりが十分なサポートを受け、自身の目標と会社の目標を共に達成できるよう、モチベーションを高められる環境づくりを大切にしています。\nAs an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.\r\nWork Location: Japan-Osaka | Japan-Tokyo-Business Tower",
+          "LastUpdateTime": "September 15,2025",
+          "PostURL": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Japan-Osaka/-Rigging-Technical-Artist_R105688-6",
+          "SourceID": 4,
+          "IsCollect": false,
+          "IsValid": true,
+          "RequireWorkYearsName": ""
+        }
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=1939932008138539008&language=en-us",
+      "location": "Osaka",
+      "scope": "Previously applied",
+      "primary_file": "applications/applied/2026-08-14-tencent-lightspeed-japan-rigging-technical-artist-osaka/job-description.md"
+    },
+    "tencent-2020691350118363136": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2020691350118363136",
+      "files": [
+        "applications/archive/2026-08-19-tencent-roco-kingdom-physics-animation-ta/job-description.md",
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/archive/Tencent - Roco Kingdom Physics TA - DROPPED - Shenzhen - 2020691350118363136.md"
+      ],
+      "id": "2020691350118363136",
+      "company": "Tencent",
+      "label": "Roco Kingdom Physics Animation TA",
+      "status": "REMOVED",
+      "evidence": {
+        "detail": {
+          "Code": 500,
+          "Data": "E1005"
+        },
+        "current_search_entry": null
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2020691350118363136&language=en-us",
+      "location": "",
+      "scope": "Parked / archived",
+      "primary_file": "applications/archive/2026-08-19-tencent-roco-kingdom-physics-animation-ta/job-description.md"
+    },
+    "netease-77485": {
+      "url": "https://hr.163.com/job-detail.html?id=77485&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/archive/NetEase - Advanced TA Engineer - Animation - Shanghai - 77485.md"
+      ],
+      "id": "77485",
+      "company": "NetEase",
+      "label": "Advanced TA Engineer, Animation",
+      "status": "EXPIRED",
+      "evidence": {
+        "detail": {
+          "code": 402,
+          "msg": "职位失效或者不存在",
+          "data": null,
+          "subCode": null,
+          "traceId": "2a7f1400cb73011a"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77485",
+      "location": "",
+      "scope": "Parked / archived",
+      "primary_file": "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/archive/NetEase - Advanced TA Engineer - Animation - Shanghai - 77485.md"
+    },
+    "netease-77387": {
+      "url": "https://hr.163.com/job-detail.html?id=77387&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/archive/NetEase - Physics Animation TA - DROPPED - Hangzhou - 77387.md"
+      ],
+      "id": "77387",
+      "company": "NetEase",
+      "label": "Physics Animation TA",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77387,
+            "name": "技术美术（物理动画）",
+            "productName": "网易游戏（雷火）",
+            "recruitNum": 1,
+            "reqEducationName": "本科",
+            "reqWorkYearsName": "3-5年",
+            "workType": "0",
+            "updateTime": 1785745517000,
+            "firstPostTypeName": "游戏程序",
+            "workPlaceNameList": [
+              "杭州市"
+            ],
+            "description": "负责游戏中布料、毛发、刚体破碎等物理动画效果的开发与调优\n基于 UE 引擎的 Chaos Physics / Niagara 等模块，搭建和维护物理动画管线\n与角色、特效、TA 协作，确保物理动画效果符合美术品质要求且性能可控\n制定物理动画相关的技术规范与制作标准，提升团队效率\n",
+            "requirement": "3 年以上技术美术或物理动画相关经验\n精通 UE 引擎，熟悉 Chaos 物理系统、Niagara、Animation Blueprint\n熟悉 C++ 或 Blueprint，能独立完成物理动画工具链搭建\n对角色布料模拟、刚体破碎、流体等有实际项目经验\n良好的沟通协作能力，能跨美术与程序团队推进落地",
+            "geekPassionateTalentFlag": 1,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "77a22c9e6df402f5"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77387",
+      "location": "杭州市",
+      "scope": "Parked / archived",
+      "primary_file": "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/archive/NetEase - Physics Animation TA - DROPPED - Hangzhou - 77387.md"
+    },
+    "tencent-1960573284227637248": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=1960573284227637248",
+      "files": [
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/archive/Tencent - Honor of Kings World Animation TA - DROPPED junior - Shanghai - 1960573284227637248.md"
+      ],
+      "id": "1960573284227637248",
+      "company": "Tencent",
+      "label": "Honor of Kings World Animation TA",
+      "status": "REMOVED",
+      "evidence": {
+        "detail": {
+          "Code": 500,
+          "Data": "E1005"
+        },
+        "current_search_entry": null
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=1960573284227637248&language=en-us",
+      "location": "",
+      "scope": "Parked / archived",
+      "primary_file": "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/archive/Tencent - Honor of Kings World Animation TA - DROPPED junior - Shanghai - 1960573284227637248.md"
+    },
+    "tencent-2065271542291542016": {
+      "url": "https://careers.tencent.com/jobdesc.html?postId=2065271542291542016",
+      "files": [
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/archive/Tencent - Photon Mocap Direction TA - DROPPED - Shenzhen - 2065271542291542016.md"
+      ],
+      "id": "2065271542291542016",
+      "company": "Tencent",
+      "label": "Lightspeed Art TA, Mocap Direction",
+      "status": "REMOVED",
+      "evidence": {
+        "detail": {
+          "Code": 500,
+          "Data": "E1005"
+        },
+        "current_search_entry": null
+      },
+      "evidence_url": "https://careers.tencent.com/tencentcareer/api/post/ByPostId?postId=2065271542291542016&language=en-us",
+      "location": "",
+      "scope": "Parked / archived",
+      "primary_file": "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/archive/Tencent - Photon Mocap Direction TA - DROPPED - Shenzhen - 2065271542291542016.md"
+    },
+    "netease-77408": {
+      "url": "https://hr.163.com/job-detail.html?id=77408&lang=zh",
+      "files": [
+        "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/archive/NetEase - Senior TA Engineer - Character Art - Extreme Battlefield - Shanghai - 77408.md"
+      ],
+      "id": "77408",
+      "company": "NetEase",
+      "label": "Character Art TA, Extreme Battlefield",
+      "status": "LIVE",
+      "evidence": {
+        "detail": {
+          "code": 200,
+          "msg": null,
+          "data": {
+            "id": 77408,
+            "name": "资深技术美术工程师（角色）-极限战场",
+            "productName": "网易游戏（互娱）",
+            "recruitNum": 1,
+            "reqEducationName": "不限",
+            "reqWorkYearsName": "不限",
+            "workType": "0",
+            "updateTime": 1785576797000,
+            "firstPostTypeName": "游戏艺术",
+            "workPlaceNameList": [
+              "上海市"
+            ],
+            "description": "1. 协助角色美术团队建立和优化角色资产生产工艺，包括建模、材质、绑定、动画、渲染表现等环节的技术支持。\n2. 参与制作角色标杆工艺资产，沉淀角色资产制作规范、质量标准和验收流程。\n3. 负责角色相关渲染效果的方案验证与落地，包括皮肤、头发、布料、饰品、装备等表现效果。\n4. 配合美术、动画、程序团队解决角色资产在引擎中的表现、性能和兼容性问题。\n5. 支持角色表演相关场景制作，包括演出场景搭建、灯光渲染效果、镜头表现、动作效果对齐等。\n6. 跟进角色资产从 DCC 到引擎内的完整流程，推动工具、流程和规范的持续优化。\n7. 与项目内外部团队对齐角色效果方案，确保最终表现符合项目美术风格和技术标准。",
+            "requirement": "1. 熟悉角色美术生产流程，了解高模、低模、拓扑、UV、贴图、材质、绑定、动画等基础环节。\n2. 熟悉主流 DCC 软件，如 Maya、Blender、3ds Max、ZBrush、Substance Painter/Designer 等。\n3. 熟悉 Unreal Engine 的角色资产导入、材质、灯光、动画、渲染相关流程。\n4. 具备良好的审美能力和效果判断能力，能够理解并协助还原美术设计目标。\n5. 具备较强的问题分析和沟通能力，能够在美术、动画、程序之间推动问题解决。\n6. 对角色表现、实时渲染、表演效果有持续研究兴趣。\n\n加分项\n1. 有完整项目角色 TA 经验，参与过角色资产规范制定或标杆资产制作。\n2. 熟悉角色 Shader、头发/皮肤/布料渲染方案。\n3. 熟悉绑定、动画蓝图、Control Rig、面部表情或演出管线。\n4. 具备 AI 生产经验，利用AI工具加速美术生产效率。",
+            "geekPassionateTalentFlag": 1,
+            "beeUrl": null
+          },
+          "subCode": null,
+          "traceId": "10aefab815e28428"
+        }
+      },
+      "evidence_url": "https://hr.163.com/api/hr163/position/query?id=77408",
+      "location": "上海市",
+      "scope": "Parked / archived",
+      "primary_file": "applications/2026-08-17-netease-tencent-rigging-animation-ta-china/job-descriptions/archive/NetEase - Senior TA Engineer - Character Art - Extreme Battlefield - Shanghai - 77408.md"
+    }
+  },
+  "workday": {
+    "workday-R107229": {
+      "jobPostingInfo": {
+        "id": "a422d02357f5100185fab94ea4410002",
+        "title": "テクニカルアーティスト｜Technical Artist",
+        "jobDescription": "<h1><b><u>チーム紹介/About the Hiring Team</u></b></h1>ライトスピード・ジャパンは、世界中のオーディエンス向けにオリジナルのAAA級アクションゲームタイトルの制作に特化しているゲーム開発スタジオです。著名なゲームディレクターとして知られる伊津野英昭（いつの ひであき）が率いる当スタジオは、東京と大阪の2つの拠点で活動しています。<br><br>柔軟で包括的な職場環境を提供し、ゲーム制作の限界を押し広げる才能と情熱にあふれるゲームクリエイターの参加を非常に歓迎しています。<br><br>LightSpeed Japan Studio is a game development studio dedicated to crafting original AAA action game titles for global audiences. Led by industry veteran Hideaki Itsuno, the studio operates across two locations in Tokyo and Osaka.<br><br>The studio offers a flexible and inclusive work environment and actively welcomes game creators who are full of talent and passion for pushing the boundaries of game development.<p></p><h1><b><u>仕事内容/What the Role Entails</u></b></h1><p><u><b>仕事内容</b></u></p><p>テクニカルアーティストとして様々な技術やプログラムスキルを用いて、アート制作及び開発効率の向上を目指します。</p><p></p><p>①レンダリング、アニメーション、パフォーマンス等の技術的課題に対し、原因を分析し問題解決に当たります。</p><p>②Maya、Houdini、Substance等のDCCツールや、Unreal Engine 5向けのプラグイン・スクリプトを開発し、プロジェクトの生産性を向上させます。</p><p>③アーティストとエンジニアの橋渡し役として、技術情報の共有と周知を通してチーム全体の技術力を底上げします。</p><p></p><h1><b><u>応募資格/Who We Look For</u></b></h1><p><u><b>応募条件 </b></u></p><p></p><p>必須スキル</p><p>C&#43;&#43;​、Python​を用いたゲーム/ソフトウェア/ツール開発経験</p><p></p><p>【上記のほか、以下のような専門領域の経験があるとなお良い】</p><p>- Maya、Houdini、Substance等のDCCツールにおけるプラグイン・スクリプトの開発経験</p><p>- Unreal Engine​ における、ツール、アニメーション、レンダリングに関する実務経験</p><p>- Houdini、Substanceなどを活用してのプロシージャル生成、物理シミュレーションの経験</p><p></p><p>歓迎スキル</p><p>ゲーム開発におけるテクニカルアーティストとしての実務経験</p><p>コンピューターサイエンス、情報工学、応用数学の知見をベースに、技術領域を自ら切り拓く意欲のある方</p><p></p><h1><b><u>一緒に働く魅力/Why Join Us?</u></b></h1>勤務地<br>大阪（JR大阪駅JP TOWER OSAKA）、東京（虎ノ門ヒルズビジネスタワー）※希望に添います<br><br>賃金<br>年収額：応相談（昇給/賞与あり）<br>※経験・スキル等を考慮し、当社規定により優遇します。<br>※一般社員の場合、固定残業代月35時間分が含まれます。<br>管理職の場合、固定残業代10時間分が含まれます。<br><br>労働時間・休日<br>就業時間 09:30 ~ 18:30　 休憩時間 60分<br>フレックスタイムあり<br>完全週休２日制（土日・祝日）<br>有給休暇：入社初年度は、入社月により期間按分付与。在籍年数踏まえて最大22日<br>年末年始休暇（12/30～1/3）<br>病気休暇（有給）：12日/年（有給休暇とは別途付与）<br><br>福利厚生<br>＜各種保険＞<br>健康保険 、雇用保険、 労災保険、 厚生年金保険、 総合福祉団体定期保険（GTL）<br>業務災害安心総合保険（GPA）、団体長期障害所得補償保険（GLTD）<br>海外旅行保険<br><br>＜各種手当＞<br>通勤手当(上限5万円/月) 、通信手当（上限1万円/月）、 自己啓発手当（上限2万円/月）、 平日に出社した場合食事補助1800円/日、定期健診手当（上限7万5千円/年1回）<br><br>＜支援制度・その他待遇＞<br>フリードリンクコーナー 、ギフトカード（お盆、正月の2回支給、2万円/1回）<br>従業員支援プログラム(EAP) 、慶弔見舞金 、永年勤続賞/休暇<br><br>この求人広告に記載されているポリシー（給与、福利厚生、労働条件などを含むがこれに限らない）は、会社のリアルタイムポリシーに応じて調整される可能性があります。<p></p><h1><u><b><span>平等な雇用機会を重視するテンセント/Equal</span> Employment Opportunity at Tencent</b></u></h1><p><span><span><span><span><span><span><span><span><span>テンセントは、雇用機会の均等を最重要視しています。私たちは、多様性がイノベーションを促進し、ユーザーやコミュニティに対してより良いサービスを提供する原動力になると確信しています。</span></span></span></span></span></span></span></span></span><br /><span><span><span><span><span><span><span><span><span>社員一人ひとりが十分なサポートを受け、自身の目標と会社の目標を共に達成できるよう、モチベーションを高められる環境づくりを大切にしています。</span></span></span></span></span></span></span></span></span></p><p></p><p><span><span><span><span><span><span><span><span>As an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.</span></span></span></span></span></span></span></span></p>",
+        "location": "Japan-Tokyo-Business Tower",
+        "additionalLocations": [
+          "Japan-Osaka"
+        ],
+        "postedOn": "Posted 30+ Days Ago",
+        "startDate": "2026-04-02",
+        "timeType": "Full time",
+        "jobReqId": "R107229",
+        "jobPostingId": "-Technical-Artist_R107229-3",
+        "jobPostingSiteId": "Tencent_Careers",
+        "country": {
+          "descriptor": "Japan",
+          "id": "8b705da2becf43cfaccc091da0988ab2"
+        },
+        "logoImage": {
+          "src": "/wday/cxs/tencent/Tencent_Careers/sidebarimage/fc26da14236f1001cf892f5a3a450008",
+          "alt": "011001: Biz Intro =N - Dept Into = Y - Join us = Y - Lang=JPN - General"
+        },
+        "canApply": true,
+        "posted": true,
+        "includeResumeParsing": true,
+        "jobRequisitionLocation": {
+          "descriptor": "Japan-Tokyo-Business Tower",
+          "country": {
+            "descriptor": "Japan",
+            "id": "8b705da2becf43cfaccc091da0988ab2",
+            "alpha2Code": "JP"
+          }
+        },
+        "remoteType": "Onsite",
+        "externalUrl": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Japan-Tokyo-Business-Tower/-Technical-Artist_R107229-3",
+        "questionnaireId": "6d61f21836e11001c7d3bfd230710000",
+        "secondaryQuestionnaireId": "87c21034dbaf1000c58d109e103a0000"
+      },
+      "hiringOrganization": {
+        "name": "Tencent Japan GK",
+        "url": ""
+      },
+      "similarJobs": [
+        {
+          "title": "コンセプトアーティスト｜Concept Artist",
+          "externalPath": "/job/Japan-Osaka/-Concept-Artist_R107982-1",
+          "timeType": "Full time",
+          "locationsText": "2 Locations",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2026-08-18",
+          "remoteType": "Onsite"
+        },
+        {
+          "title": "モーションテクニカルアーティスト｜Motion Technical Artist",
+          "externalPath": "/job/Japan-Osaka/-Motion-Technical-Artist_R105686-4",
+          "timeType": "Full time",
+          "locationsText": "2 Locations",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2025-09-15",
+          "remoteType": "Onsite"
+        },
+        {
+          "title": "背景アーティスト｜Environment Artist",
+          "externalPath": "/job/Japan-Tokyo-Business-Tower/-Environment-Artist_R107842-4",
+          "timeType": "Full time",
+          "locationsText": "2 Locations",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2026-07-29",
+          "remoteType": "Onsite"
+        },
+        {
+          "title": "リギングテクニカルアーティスト｜Rigging Technical Artist",
+          "externalPath": "/job/Japan-Osaka/-Rigging-Technical-Artist_R105688-6",
+          "timeType": "Full time",
+          "locationsText": "2 Locations",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2025-09-15",
+          "remoteType": "Onsite"
+        },
+        {
+          "title": "背景アーティストインターン｜Environment Artist Intern",
+          "externalPath": "/job/Japan-Osaka/-Environment-Artist-Intern_R107266-1",
+          "timeType": "Part time",
+          "locationsText": "Japan-Osaka",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2026-04-09",
+          "remoteType": "Onsite"
+        }
+      ],
+      "userAuthenticated": false
+    },
+    "workday-R105686": {
+      "jobPostingInfo": {
+        "id": "de20752f813c1000e8e77104fc7e0002",
+        "title": "モーションテクニカルアーティスト｜Motion Technical Artist",
+        "jobDescription": "<h1><b><u>チーム紹介/About the Hiring Team</u></b></h1>ライトスピード・ジャパンは、世界中のオーディエンス向けにオリジナルのAAA級アクションゲームタイトルの制作に特化しているゲーム開発スタジオです。著名なゲームディレクターとして知られる伊津野英昭（いつの ひであき）が率いる当スタジオは、東京と大阪の2つの拠点で活動しています。<br><br>柔軟で包括的な職場環境を提供し、ゲーム制作の限界を押し広げる才能と情熱にあふれるゲームクリエイターの参加を非常に歓迎しています。<br><br>LightSpeed Japan Studio is a game development studio dedicated to crafting original AAA action game titles for global audiences. Led by industry veteran Hideaki Itsuno, the studio operates across two locations in Tokyo and Osaka.<br><br>The studio offers a flexible and inclusive work environment and actively welcomes game creators who are full of talent and passion for pushing the boundaries of game development.<p></p><h1><b><u>仕事内容/What the Role Entails</u></b></h1><p><b><u>仕事内容</u></b></p><p><span>モーション</span><span>TA</span><span>として、アニメーターをサポートし、アニメーション品質の向上を目指します。</span></p><p><span>具体的な業務内容は以下の通りです&#xff1a;</span></p><p><span>①</span><span>Control Rig</span><span>、</span><span>Animation Blueprint</span><span>、</span><span>Motion Matching</span><span>、</span><span>Ragdoll</span><span>などの技術を活用し、ゲーム内のキャラクターアニメーションの品質を向上させます。</span></p><p><span>プレイヤーが操作時に感じる即時的なレスポンスを実現しつつ、動作が自然かつリアルに見えるようにします。</span></p><p><span>②さまざまなフェイシャル技術を検証し、最適なソリューションを選定することで、カットシーンにおける表情表現の品質を次世代</span><span>AAA</span><span>レベルまで引き上げます。</span></p><p><span>③モーションキャプチャに関連する技術的な課題に対してサポートを提供します。</span></p><p></p><p></p><p><u><b>Job Description</b></u><br />As a Motion Technical Artist (Motion TA), you will support animators and aim to improve the quality of animations. Your specific responsibilities will include:</p><p>1. Enhancing in-game character animation quality by utilizing technologies such as Control Rig, Animation Blueprint, Motion Matching, and Ragdoll.<br />You will ensure that player-controlled animations respond instantly while maintaining natural and realistic movement.</p><p>2. Evaluating various facial animation technologies and selecting the optimal solution to elevate facial expression quality in cutscenes to next-generation AAA standards.</p><p>3. Providing technical support for motion capture-related challenges.</p><p></p><h1><b><u>応募資格/Who We Look For</u></b></h1><p><u><b>応募条件</b></u></p><p>必須スキル</p><p><span>・</span><span>Retarget</span><span>に関する理解と実務経験</span></p><p><span>・</span><span>Unreal Engine</span><span>におけるモーションアセットの実装経験</span></p><p><span>・</span><span>Control Rig</span><span>の使用経験</span></p><p><span>・</span><span>Animation Blueprint</span><span>の使用経験</span></p><p><span>・</span><span>State Machine</span><span>、</span><span>Blend Space</span><span>、</span><span>Transition</span><span>の使用経験</span></p><p><span>・</span><span>Perforce</span><span>等のバージョン管理ツールの使用経験</span></p><p><span>・モーションキャプチャシステムの使用経験</span></p><p></p><p>歓迎スキル</p><p><span>・</span><span>Motion Matching</span><span>に関する経験</span></p><p><span>・</span><span>Maya</span><span>でのリギング・スキニングの経験</span></p><p><span>・</span><span>RBF</span><span>&#xff08;</span><span>Radial Basis Function</span><span>&#xff09;技術の知識</span></p><p><span>・</span><span>ML Deformer</span><span>に関する経験</span></p><p></p><p></p><p><u><b>Job Requirements</b></u></p><p>Required Skills</p><ul><li><p>Understanding and hands-on experience with retargeting</p></li><li><p>Experience implementing motion assets in Unreal Engine</p></li><li><p>Experience using Control Rig</p></li><li><p>Experience using Animation Blueprint</p></li><li><p>Experience with State Machines, Blend Spaces, and Transitions</p></li><li><p>Experience with version control tools such as Perforce</p></li><li><p>Experience using motion capture systems</p></li></ul><p></p><p>Preferred Skills</p><ul><li><p>Experience with Motion Matching</p></li><li><p>Rigging and skinning experience in Maya</p></li><li><p>Knowledge of RBF (Radial Basis Function) technology</p></li><li><p>Experience with ML Deformer</p></li></ul><p></p><div><div><div><div><p></p></div></div></div></div><p></p><h1><b><u>一緒に働く魅力/Why Join Us?</u></b></h1>勤務地<br>大阪（JR大阪駅JP TOWER OSAKA）、東京（虎ノ門ヒルズビジネスタワー）※希望に添います<br><br>賃金<br>年収額：応相談（昇給/賞与あり）<br>※経験・スキル等を考慮し、当社規定により優遇します。<br>※一般社員の場合、固定残業代月35時間分が含まれます。<br>管理職の場合、固定残業代10時間分が含まれます。<br><br>労働時間・休日<br>就業時間 09:30 ~ 18:30　 休憩時間 60分<br>フレックスタイムあり<br>完全週休２日制（土日・祝日）<br>有給休暇：入社初年度は、入社月により期間按分付与。在籍年数踏まえて最大22日<br>年末年始休暇（12/30～1/3）<br>病気休暇（有給）：12日/年（有給休暇とは別途付与）<br><br>福利厚生<br>＜各種保険＞<br>健康保険 、雇用保険、 労災保険、 厚生年金保険、 総合福祉団体定期保険（GTL）<br>業務災害安心総合保険（GPA）、団体長期障害所得補償保険（GLTD）<br>海外旅行保険<br><br>＜各種手当＞<br>通勤手当(上限5万円/月) 、通信手当（上限1万円/月）、 自己啓発手当（上限2万円/月）、 平日に出社した場合食事補助1800円/日、定期健診手当（上限7万5千円/年1回）<br><br>＜支援制度・その他待遇＞<br>フリードリンクコーナー 、ギフトカード（お盆、正月の2回支給、2万円/1回）<br>従業員支援プログラム(EAP) 、慶弔見舞金 、永年勤続賞/休暇<br><br>この求人広告に記載されているポリシー（給与、福利厚生、労働条件などを含むがこれに限らない）は、会社のリアルタイムポリシーに応じて調整される可能性があります。<p></p><h1><u><b><span>平等な雇用機会を重視するテンセント/Equal</span> Employment Opportunity at Tencent</b></u></h1><p><span><span><span><span><span><span><span><span><span>テンセントは、雇用機会の均等を最重要視しています。私たちは、多様性がイノベーションを促進し、ユーザーやコミュニティに対してより良いサービスを提供する原動力になると確信しています。</span></span></span></span></span></span></span></span></span><br /><span><span><span><span><span><span><span><span><span>社員一人ひとりが十分なサポートを受け、自身の目標と会社の目標を共に達成できるよう、モチベーションを高められる環境づくりを大切にしています。</span></span></span></span></span></span></span></span></span></p><p></p><p><span><span><span><span><span><span><span><span>As an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.</span></span></span></span></span></span></span></span></p>",
+        "location": "Japan-Osaka",
+        "additionalLocations": [
+          "Japan-Tokyo-Business Tower"
+        ],
+        "postedOn": "Posted 30+ Days Ago",
+        "startDate": "2025-09-15",
+        "timeType": "Full time",
+        "jobReqId": "R105686",
+        "jobPostingId": "-Motion-Technical-Artist_R105686-4",
+        "jobPostingSiteId": "Tencent_Careers",
+        "country": {
+          "descriptor": "Japan",
+          "id": "8b705da2becf43cfaccc091da0988ab2"
+        },
+        "logoImage": {
+          "src": "/wday/cxs/tencent/Tencent_Careers/sidebarimage/fc26da14236f1001cf892f5a3a450008",
+          "alt": "011001: Biz Intro =N - Dept Into = Y - Join us = Y - Lang=JPN - General"
+        },
+        "canApply": true,
+        "posted": true,
+        "includeResumeParsing": true,
+        "jobRequisitionLocation": {
+          "descriptor": "Japan-Osaka",
+          "country": {
+            "descriptor": "Japan",
+            "id": "8b705da2becf43cfaccc091da0988ab2",
+            "alpha2Code": "JP"
+          }
+        },
+        "remoteType": "Onsite",
+        "externalUrl": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Japan-Osaka/-Motion-Technical-Artist_R105686-4",
+        "questionnaireId": "6d61f21836e11001c7d3bfd230710000",
+        "secondaryQuestionnaireId": "87c21034dbaf1000c58d109e103a0000"
+      },
+      "hiringOrganization": {
+        "name": "Tencent Japan GK",
+        "url": ""
+      },
+      "similarJobs": [
+        {
+          "title": "テクニカルアーティスト｜Technical Artist",
+          "externalPath": "/job/Japan-Tokyo-Business-Tower/-Technical-Artist_R107229-3",
+          "timeType": "Full time",
+          "locationsText": "2 Locations",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2026-04-02",
+          "remoteType": "Onsite"
+        },
+        {
+          "title": "リギングテクニカルアーティスト｜Rigging Technical Artist",
+          "externalPath": "/job/Japan-Osaka/-Rigging-Technical-Artist_R105688-6",
+          "timeType": "Full time",
+          "locationsText": "2 Locations",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2025-09-15",
+          "remoteType": "Onsite"
+        },
+        {
+          "title": "コンセプトアーティスト｜Concept Artist",
+          "externalPath": "/job/Japan-Osaka/-Concept-Artist_R107982-1",
+          "timeType": "Full time",
+          "locationsText": "2 Locations",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2026-08-18",
+          "remoteType": "Onsite"
+        },
+        {
+          "title": "背景アーティスト｜Environment Artist",
+          "externalPath": "/job/Japan-Tokyo-Business-Tower/-Environment-Artist_R107842-4",
+          "timeType": "Full time",
+          "locationsText": "2 Locations",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2026-07-29",
+          "remoteType": "Onsite"
+        },
+        {
+          "title": "背景アーティストインターン｜Environment Artist Intern",
+          "externalPath": "/job/Japan-Osaka/-Environment-Artist-Intern_R107266-1",
+          "timeType": "Part time",
+          "locationsText": "Japan-Osaka",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2026-04-09",
+          "remoteType": "Onsite"
+        }
+      ],
+      "userAuthenticated": false
+    },
+    "workday-R105688": {
+      "jobPostingInfo": {
+        "id": "1181b9435d751000e8a25101954b0000",
+        "title": "リギングテクニカルアーティスト｜Rigging Technical Artist",
+        "jobDescription": "<h1><b><u>チーム紹介/About the Hiring Team</u></b></h1>ライトスピード・ジャパンは、世界中のオーディエンス向けにオリジナルのAAA級アクションゲームタイトルの制作に特化しているゲーム開発スタジオです。著名なゲームディレクターとして知られる伊津野英昭（いつの ひであき）が率いる当スタジオは、東京と大阪の2つの拠点で活動しています。<br><br>柔軟で包括的な職場環境を提供し、ゲーム制作の限界を押し広げる才能と情熱にあふれるゲームクリエイターの参加を非常に歓迎しています。<br><br>LightSpeed Japan Studio is a game development studio dedicated to crafting original AAA action game titles for global audiences. Led by industry veteran Hideaki Itsuno, the studio operates across two locations in Tokyo and Osaka.<br><br>The studio offers a flexible and inclusive work environment and actively welcomes game creators who are full of talent and passion for pushing the boundaries of game development.<p></p><h1><b><u>仕事内容/What the Role Entails</u></b></h1><p><u><b>仕事内容</b></u></p><p><span>チームのリギング関連の責任者として、アニメーターをサポートし、外部ベンダーと連携しながら高品質なリギングの制作を担当します。</span></p><p><span>具体的な業務内容は以下の通りです&#xff1a;</span></p><p><span>①既存のリグ案を検証し、プロジェクトにおける最終的なリグ仕様・方針を策定する</span></p><p><span>②外部ベンダーによるリグ作業の品質を管理し、プロジェクトの要件を満たすようにする</span></p><p><span>③リグ関連のツールを開発・保守する</span></p><p><span>④</span><span>Mocap</span><span>から</span><span>Maya</span><span>、最終的に</span><span>Unreal Engine</span><span>への実装フローにおける課題をツール開発によって解決する&#xff08;</span><span>※</span><span>オプション&#xff09;</span></p><p><span>⑤既存のツールをベースに、</span><span>LiveLink</span><span>のツールフローを構築・保守する&#xff08;</span><span>※</span><span>オプション&#xff09;</span></p><p></p><p></p><p><u><b>Job Description</b></u><br />As the Rigging Lead, you will support animators and collaborate with external vendors to produce high-quality rigs. Your main responsibilities include:</p><p>1. Reviewing existing rig proposals and establishing the final rig specifications and direction for the project.</p><p>2. Managing the quality of rigging work provided by external vendors to ensure it meets project requirements.</p><p>3. Developing and maintaining rigging-related tools.</p><p>4. (Optional) Solving issues in the pipeline from motion capture to Maya to Unreal Engine through tool development.</p><p>5. (Optional) Building and maintaining the LiveLink tool workflow based on existing tools.</p><p></p><h1><b><u>応募資格/Who We Look For</u></b></h1><p><u><b>応募条件</b></u></p><p>必須スキル&#xff1a;</p><p><span>・</span><span>Maya</span><span>におけるリギング関連ツールの開発経験</span></p><p><span>・</span><span>Maya</span><span>を用いたリギングの実務経験&#xff08;</span><span>3</span><span>年&#xff09;</span></p><p><span>・</span><span>Perforce</span><span>等のバージョン管理ツールの使用経験</span></p><p></p><p>歓迎スキル&#xff08;オプション&#xff09;&#xff1a;</p><p><span>・</span><span>Unreal Engine</span><span>用プラグインの開発経験</span></p><p><span>・モーションキャプチャシステムの使用経験</span></p><p><span>・補助骨、</span><span>Blendshape</span><span>、</span><span>Pose Driver</span><span>等の</span><span>Maya</span><span>および</span><span>UE</span><span>への実装経験</span></p><p></p><p></p><p><u><b>Application Requirements</b></u></p><p>Required Skills:</p><ul><li><p>Experience developing rigging-related tools in Maya</p></li><li><p>At least 3 years of hands-on rigging experience using Maya</p></li><li><p>Experience using version control tools such as Perforce</p></li></ul><p></p><p>Preferred Skills (Optional):</p><ul><li><p>Experience developing plugins for Unreal Engine</p></li><li><p>Experience using motion capture systems</p></li><li><p>Experience implementing helper bones, blendshapes, and pose drivers in both Maya and Unreal Engine</p></li></ul><p></p><p></p><h1><b><u>一緒に働く魅力/Why Join Us?</u></b></h1>勤務地<br>大阪（JR大阪駅JP TOWER OSAKA）、東京（虎ノ門ヒルズビジネスタワー）※希望に添います<br><br>賃金<br>年収額：応相談（昇給/賞与あり）<br>※経験・スキル等を考慮し、当社規定により優遇します。<br>※一般社員の場合、固定残業代月35時間分が含まれます。<br>管理職の場合、固定残業代10時間分が含まれます。<br><br>労働時間・休日<br>就業時間 09:30 ~ 18:30　 休憩時間 60分<br>フレックスタイムあり<br>完全週休２日制（土日・祝日）<br>有給休暇：入社初年度は、入社月により期間按分付与。在籍年数踏まえて最大22日<br>年末年始休暇（12/30～1/3）<br>病気休暇（有給）：12日/年（有給休暇とは別途付与）<br><br>福利厚生<br>＜各種保険＞<br>健康保険 、雇用保険、 労災保険、 厚生年金保険、 総合福祉団体定期保険（GTL）<br>業務災害安心総合保険（GPA）、団体長期障害所得補償保険（GLTD）<br>海外旅行保険<br><br>＜各種手当＞<br>通勤手当(上限5万円/月) 、通信手当（上限1万円/月）、 自己啓発手当（上限2万円/月）、 平日に出社した場合食事補助1800円/日、定期健診手当（上限7万5千円/年1回）<br><br>＜支援制度・その他待遇＞<br>フリードリンクコーナー 、ギフトカード（お盆、正月の2回支給、2万円/1回）<br>従業員支援プログラム(EAP) 、慶弔見舞金 、永年勤続賞/休暇<br><br>この求人広告に記載されているポリシー（給与、福利厚生、労働条件などを含むがこれに限らない）は、会社のリアルタイムポリシーに応じて調整される可能性があります。<p></p><h1><u><b><span>平等な雇用機会を重視するテンセント/Equal</span> Employment Opportunity at Tencent</b></u></h1><p><span><span><span><span><span><span><span><span><span>テンセントは、雇用機会の均等を最重要視しています。私たちは、多様性がイノベーションを促進し、ユーザーやコミュニティに対してより良いサービスを提供する原動力になると確信しています。</span></span></span></span></span></span></span></span></span><br /><span><span><span><span><span><span><span><span><span>社員一人ひとりが十分なサポートを受け、自身の目標と会社の目標を共に達成できるよう、モチベーションを高められる環境づくりを大切にしています。</span></span></span></span></span></span></span></span></span></p><p></p><p><span><span><span><span><span><span><span><span>As an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.</span></span></span></span></span></span></span></span></p>",
+        "location": "Japan-Osaka",
+        "additionalLocations": [
+          "Japan-Tokyo-Business Tower"
+        ],
+        "postedOn": "Posted 30+ Days Ago",
+        "startDate": "2025-09-15",
+        "timeType": "Full time",
+        "jobReqId": "R105688",
+        "jobPostingId": "-Rigging-Technical-Artist_R105688-6",
+        "jobPostingSiteId": "Tencent_Careers",
+        "country": {
+          "descriptor": "Japan",
+          "id": "8b705da2becf43cfaccc091da0988ab2"
+        },
+        "logoImage": {
+          "src": "/wday/cxs/tencent/Tencent_Careers/sidebarimage/fc26da14236f1001cf892f5a3a450008",
+          "alt": "011001: Biz Intro =N - Dept Into = Y - Join us = Y - Lang=JPN - General"
+        },
+        "canApply": true,
+        "posted": true,
+        "includeResumeParsing": true,
+        "jobRequisitionLocation": {
+          "descriptor": "Japan-Osaka",
+          "country": {
+            "descriptor": "Japan",
+            "id": "8b705da2becf43cfaccc091da0988ab2",
+            "alpha2Code": "JP"
+          }
+        },
+        "remoteType": "Onsite",
+        "externalUrl": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Japan-Osaka/-Rigging-Technical-Artist_R105688-6",
+        "questionnaireId": "6d61f21836e11001c7d3bfd230710000",
+        "secondaryQuestionnaireId": "87c21034dbaf1000c58d109e103a0000"
+      },
+      "hiringOrganization": {
+        "name": "Tencent Japan GK",
+        "url": ""
+      },
+      "similarJobs": [
+        {
+          "title": "モーションテクニカルアーティスト｜Motion Technical Artist",
+          "externalPath": "/job/Japan-Osaka/-Motion-Technical-Artist_R105686-4",
+          "timeType": "Full time",
+          "locationsText": "2 Locations",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2025-09-15",
+          "remoteType": "Onsite"
+        },
+        {
+          "title": "テクニカルアーティスト｜Technical Artist",
+          "externalPath": "/job/Japan-Tokyo-Business-Tower/-Technical-Artist_R107229-3",
+          "timeType": "Full time",
+          "locationsText": "2 Locations",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2026-04-02",
+          "remoteType": "Onsite"
+        },
+        {
+          "title": "コンセプトアーティスト｜Concept Artist",
+          "externalPath": "/job/Japan-Osaka/-Concept-Artist_R107982-1",
+          "timeType": "Full time",
+          "locationsText": "2 Locations",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2026-08-18",
+          "remoteType": "Onsite"
+        },
+        {
+          "title": "背景アーティスト｜Environment Artist",
+          "externalPath": "/job/Japan-Tokyo-Business-Tower/-Environment-Artist_R107842-4",
+          "timeType": "Full time",
+          "locationsText": "2 Locations",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2026-07-29",
+          "remoteType": "Onsite"
+        },
+        {
+          "title": "背景アーティストインターン｜Environment Artist Intern",
+          "externalPath": "/job/Japan-Osaka/-Environment-Artist-Intern_R107266-1",
+          "timeType": "Part time",
+          "locationsText": "Japan-Osaka",
+          "postedOn": "Posted 30+ Days Ago",
+          "startDate": "2026-04-09",
+          "remoteType": "Onsite"
+        }
+      ],
+      "userAuthenticated": false
+    }
+  }
+}

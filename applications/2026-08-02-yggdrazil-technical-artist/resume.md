@@ -15,12 +15,11 @@ Technical artist and technical art director with 20+ years across games, VFX, an
 ## Experience
 
 ### Technical AI R&D Pipeline Lead / Game Developer | Series Entertainment
-**2024 – Present** | Remote
+**2024 – 2026** | Remote
 
 - Built a prompt-driven Avatar Creator running in Maya, Blender, and HTML, cutting avatar creation from over a week to about 5 minutes
-- Prototyped games for mobile and HTML5 in Three.js, Phaser, and Unity, taking three to public release
-- Built a prompt-driven video editing tool and custom pixel-art tools in ComfyUI and Python
-- Maintained all Maya and Blender tools for the character, environment, and VFX teams as sole owner
+- Prototyped games for mobile and HTML5 in Three.js, Phaser, and Unity, taking three to public release, plus custom pixel-art tooling
+- Developed and managed the Maya and Blender tools for the character and environment teams
 
 ### Technical Art Director | Star Atlas
 **2022 – 2024** | Remote
@@ -70,7 +69,7 @@ Technical artist and technical art director with 20+ years across games, VFX, an
 ### Senior Character TD / Animator | Electronic Arts
 **2005 – 2010** | Redwood Shores, CA
 
-- Built a UCap facial system with a data-transfer pipeline to in-game characters for Tiger Woods PGA Tour
+- Worked with the UCap (Universal Capture) performance-capture facial system on Tiger Woods PGA Tour
 - Shipped six titles including Dante's Inferno, Godfather II, and The Simpsons Game
 
 ### Earlier Experience
