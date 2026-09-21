@@ -240,3 +240,54 @@ One line per scan run, so you can see cadence and yield over time.
 | CI Games | 8413283 / 8413283 | [Senior Technical Animator - Freelance](https://cigames.teamtailor.com/jobs/8413283-senior-technical-animator-freelance) | drafted; applications/2026-09-21-ci-games-senior-technical-animator-freelance |
 
 Rechecked existing leads without creating duplicates: COLENGO 94417826 (unexpired, October 4 expiry); Speedway Vehicle TA; Seismic Squirrel. Genesis unverified; no closed-state inference from missing endpoints.
+
+
+## User-requested follow-up: Scopely Bingo Bash, 2026-09-21
+
+JR106541 / 5372414008: drafted applications/2026-09-21-scopely-ai-artist-bingo-bash/ at explicit user request, superseding scan no-packet decision. Scopely careers page says filled; Greenhouse board and detail/form still available. Availability conflicted; not exported or submitted. https://job-boards.greenhouse.io/scopely/jobs/5372414008
+
+
+## User-requested Riot management packets, 2026-09-21
+
+- REQ-0010142 / 8070760, Singapore: https://www.riotgames.com/en/work-with-us/job/8070760. Drafted applications/2026-09-21-riot-senior-manager-art-management-singapore/. Official ATS verified; no salary published; not exported or submitted.
+- REQ-0010077 / 8001082, Sydney, Australia: https://www.riotgames.com/en/work-with-us/job/8001082. Drafted applications/2026-09-21-riot-technical-art-manager-sydney/. Official ATS verified; no salary published; not exported or submitted.
+
+Sydney 8001082 was already seen; now expanded to a packet. Earlier location-only negative flag is not a screening decision under the standing relocation policy.
+
+
+## Applied-folder audit, 2026-09-21
+
+32 packets: 18 live openings, 5 closed/expired and archived intact, 3 general applications/talent pools, 6 unresolved retained. [Full results](2026-09-21-applied-audit.md). No new send or rejection status inferred.
+
+- Escape Velocity | Lead Rigger: unresolved; https://apply.workable.com/escape-velocity-entertainment-inc/
+- Unknown employer | AI Technical Designer: unresolved; 
+- Black Shamrock | AI Technical Animator: closed; https://www.linkedin.com/jobs/view/4433702305/
+- Skydance Animation | Senior Rigging Artist: live; https://jobs.lever.co/skydance/855b4875-4a82-479d-bce1-0fd7a81734bf
+- Zeromatter | Technical Artist: Environment Generation: live; https://zeromatter.com/jobs
+- Zeromatter | Technical Artist: Pipeline Engineer: live; https://zeromatter.com/jobs
+- Unknown Worlds | Senior Technical Animator: closed; https://boards-api.greenhouse.io/v1/boards/unknownworlds/jobs/8621850002
+- Bit Egg | Open application: open application; https://bitegginc.com/careers
+- The Monk Studios | Pipeline Engineer: live; https://themonkstudios.com/career/pipeline-engineer/
+- RiFF Studio | Rigging / Technical Animator: unresolved; https://riff-studio.com/jobs
+- Chakrawiu / 1 OAK Thailand | Rigger: closed; https://th.jobsdb.com/job/93437182
+- Unity | Senior Tech Artist, Montreal: unresolved; https://unitytech.wd1.myworkdayjobs.com/en-US/Unity/job/Senior-Tech-Artist_JOBREQ-2616167
+- Section 9 Interactive | Open application: open application; https://www.section9interactive.com/
+- AGBO | Expression of Interest: Rigging Artist: open application; https://agbo.breezy.hr/p/4f6087db7f59-expression-of-interest-rigging-artist
+- Alderon Games | Technical Artist: live; https://alderongames.com/work-with-us/technical-artist
+- Eyeline Studios | Lead Rigger, Seoul: unresolved; https://explore.jobs.netflix.net/api/apply/v2/jobs/790316170423?domain=netflix.com
+- Netskope | AI Agent Developer: live; https://www.netskope.com/company/careers/open-positions/?gh_jid=8078752
+- Pixofix | Senior AI Technical Artist: closed; https://www.linkedin.com/jobs/view/4433835251/
+- Riot Games | Senior Technical Artist, Animation, Shanghai: live; https://www.riotgames.com/en/work-with-us/job/8082804
+- SpinPlay Games | Senior Technical Animator: unresolved; https://www.linkedin.com/jobs/view/4449029174/
+- Streamline Studios | 3D Rigger, Freelance: live; https://streamlinestudios.bamboohr.com/careers/168
+- Tencent LIGHTSPEED Japan | Motion Technical Artist: live; https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/Japan-Osaka/-Motion-Technical-Artist_R105686-4
+- Tencent LIGHTSPEED Japan | Rigging Technical Artist: live; https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/Japan-Osaka/-Rigging-Technical-Artist_R105688-6
+- Tencent LIGHTSPEED Japan | Technical Artist: live; https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/Japan-Tokyo-Business-Tower/-Technical-Artist_R107229-3
+- Keywords Studios | Technical Artist, Malaysia: live; https://apply.workable.com/keywords-intl1/j/AFB333BD61/
+- Side | Senior Technical Artist: live; https://apply.workable.com/sideinc/j/1E1E93F4AE
+- EA / Respawn | Principal Technical Artist, Tools, Apex: closed; https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Artist-Tools-Apex-Legends/213480
+- EA / Respawn | Senior Technical Artist, Apex: live; https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-Apex-Legends/215737
+- Hyperverse Studios | 3D Character & Rigging Artist: live; https://tally.so/r/BzJXQ7
+- Keywords Studios | Technical Artist, Animation: live; https://www.keywordsstudios.com/en/careers/browse-careers/AQT-technical-artist-animation/
+- 2K / Visual Concepts | Senior Artist, Technical (Rigger), NBA 2K: live; https://job-boards.greenhouse.io/2k/jobs/7978391003
+- Amazon FAR | Member of Technical Staff, Simulation: live; https://www.amazon.jobs/en/jobs/10450289/member-of-technical-staff-simulation-synthetic-data-generation-frontier-ai-robotics-far

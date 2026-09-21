@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "unresolved": 6,
+    "closed": 5,
+    "live": 18,
+    "open application": 3
+  },
+  "archived": 5,
+  "remaining_applied_packets": 27,
+  "all_original_packet_file_hashes_match": true,
+  "original_active_rows_preserved": 6,
+  "deleted_files": 0,
+  "submitted": 0
+}

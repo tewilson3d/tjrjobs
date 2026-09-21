@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<!--[if IE 8]><html lang="en-GB" class="lt-ie9"><![endif]-->
+<!--[if gt IE 8]><!--><html lang="en-GB"><!--<![endif]-->
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="csrf-token" content="SjdxZIzywgXL7LX2MRfZhAFNLZIbvg6zjxpgtzvL">
+    <meta name="guid" content="ae0f8fcb-0da6-4e3b-b73c-5d8029ad30da">
+
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="posthog-key" content="phc_iP308ATeUMUtcVPj3AZsop6Pu995dmT1h29OCL0T7X6">
+
+
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="msapplication-TileColor" content="#0e1013">
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+    <meta name="theme-color" content="#0e1013">
+
+    <meta name="facebook-domain-verification" content="hoi76tzv1a6varj6ba63qqr0w8jd30" />
+
+            <meta name="description" content="Optimize, Tools, Scripts, Art">
+            <meta property="og:type" content="website">
+            <meta property="og:url" content="https://alderongames.com/work-with-us/technical-artist">
+            <meta property="og:description" content="Optimize, Tools, Scripts, Art">
+            <meta property="og:image" content="https://alderongames.com/images/og/og-default-pot.png">
+            <meta name="twitter:card" content="summary_large_image">
+            <meta name="twitter:site" content="@alderongames">
+            <meta name="twitter:creator" content="@alderongames">
+            <meta name="twitter:image" content="https://alderongames.com/images/og/og-default-pot.png">
+            <meta name="twitter:description" content="Optimize, Tools, Scripts, Art">
+            <meta name="stripe-key" content="pk_live_9xSMUtm1k3Z6z97fyn1LpA3i00Zj8zH3cf">
+    
+    <meta name="title" content="Technical Artist - Alderon Games">
+    <meta property="og:title" content="Technical Artist - Alderon Games">
+    <meta name="twitter:title" content="Technical Artist - Alderon Games">
+
+    <title>Technical Artist - Alderon Games</title>
+
+    <!-- Website developed by Connor S. Parks <https://connor-parks.online> -->
+    <meta name="web_author" content="Connor S. Parks, https://connor-parks.online">
+
+    <link rel="preload" as="style" href="https://alderongames.com/build/assets/app.573e0cd8.css" /><link rel="stylesheet" href="https://alderongames.com/build/assets/app.573e0cd8.css" />    <!-- <link rel="stylesheet" href="/styles/app.css?id=04062aec004f5134b6fc"> -->
+    <link rel="stylesheet" href="https://use.typekit.net/mbk0hee.css">
+
+    <script defer src="/scripts/fontawesome.js"></script>
+</head>
+<body class="font-body text-grey-lighter bg-black min-h-screen">
+    <div class="flex flex-col bg-custom-black min-h-screen pt-16" id="app">
+                <div class="z-50 fixed pin-t pin-l w-full flex items-center justify-between h-16 border-b-2 bg-magic-black border-black px-4 text-black">
+            <div class="hidden sm:flex h-full items-center">
+                <a href="https://alderongames.com" class="flex items-center justify-start h-full w-16 py-3 opacity-75 hover:opacity-100">
+                    <img class="h-full w-16" src="/images/alderon-games-icon-white.svg" alt="Alderon Games Logo">
+                </a>
+            </div>
+
+                    <div class="px-4 flex items-stretch">
+                <div v-cloak is="language-select" class="z-50 mr-3" :current='{&quot;language&quot;:&quot;en&quot;,&quot;name&quot;:&quot;English&quot;,&quot;flag&quot;:&quot;gb&quot;}' :available='{&quot;da&quot;:{&quot;language&quot;:&quot;da&quot;,&quot;name&quot;:&quot;Dansk&quot;,&quot;flag&quot;:&quot;dk&quot;},&quot;de&quot;:{&quot;language&quot;:&quot;de&quot;,&quot;name&quot;:&quot;Deutsch&quot;,&quot;flag&quot;:&quot;de&quot;},&quot;en&quot;:{&quot;language&quot;:&quot;en&quot;,&quot;name&quot;:&quot;English&quot;,&quot;flag&quot;:&quot;gb&quot;},&quot;es&quot;:{&quot;language&quot;:&quot;es&quot;,&quot;name&quot;:&quot;Espa\u00f1ol&quot;,&quot;flag&quot;:&quot;es&quot;},&quot;fr&quot;:{&quot;language&quot;:&quot;fr&quot;,&quot;name&quot;:&quot;Fran\u00e7ais&quot;,&quot;flag&quot;:&quot;fr&quot;},&quot;it&quot;:{&quot;language&quot;:&quot;it&quot;,&quot;name&quot;:&quot;Italiano&quot;,&quot;flag&quot;:&quot;it&quot;},&quot;pl&quot;:{&quot;language&quot;:&quot;pl&quot;,&quot;name&quot;:&quot;J\u0119zyk polski&quot;,&quot;flag&quot;:&quot;pl&quot;},&quot;hu&quot;:{&quot;language&quot;:&quot;hu&quot;,&quot;name&quot;:&quot;Magyar&quot;,&quot;flag&quot;:&quot;hu&quot;},&quot;nl&quot;:{&quot;language&quot;:&quot;nl&quot;,&quot;name&quot;:&quot;Nederlands&quot;,&quot;flag&quot;:&quot;nl&quot;},&quot;no&quot;:{&quot;language&quot;:&quot;no&quot;,&quot;name&quot;:&quot;Norsk&quot;,&quot;flag&quot;:&quot;no&quot;},&quot;pt-br&quot;:{&quot;language&quot;:&quot;pt-br&quot;,&quot;name&quot;:&quot;Portugu\u00eas - BR&quot;,&quot;flag&quot;:&quot;br&quot;},&quot;pt&quot;:{&quot;language&quot;:&quot;pt&quot;,&quot;name&quot;:&quot;Portugues - PT&quot;,&quot;flag&quot;:&quot;pt&quot;},&quot;ro&quot;:{&quot;language&quot;:&quot;ro&quot;,&quot;name&quot;:&quot;Rom\u00e2n\u0103&quot;,&quot;flag&quot;:&quot;ro&quot;},&quot;fi&quot;:{&quot;language&quot;:&quot;fi&quot;,&quot;name&quot;:&quot;Suomi&quot;,&quot;flag&quot;:&quot;fi&quot;},&quot;sv&quot;:{&quot;language&quot;:&quot;sv&quot;,&quot;name&quot;:&quot;Svenska&quot;,&quot;flag&quot;:&quot;se&quot;},&quot;vi&quot;:{&quot;language&quot;:&quot;vi&quot;,&quot;name&quot;:&quot;Ti\u1ebfng Vi\u1ec7t&quot;,&quot;flag&quot;:&quot;vn&quot;},&quot;tr&quot;:{&quot;language&quot;:&quot;tr&quot;,&quot;name&quot;:&quot;T\u00fcrk\u00e7e&quot;,&quot;flag&quot;:&quot;tr&quot;},&quot;el&quot;:{&quot;language&quot;:&quot;el&quot;,&quot;name&quot;:&quot;\u0395\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac&quot;,&quot;flag&quot;:&quot;gr&quot;},&quot;bg&quot;:{&quot;language&quot;:&quot;bg&quot;,&quot;name&quot;:&quot;\u0411\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438 \u0435\u0437\u0438\u043a&quot;,&quot;flag&quot;:&quot;bg&quot;},&quot;ru&quot;:{&quot;language&quot;:&quot;ru&quot;,&quot;name&quot;:&quot;\u0420\u0443\u0441\u0441\u043a\u0438\u0439&quot;,&quot;flag&quot;:&quot;ru&quot;},&quot;uk&quot;:{&quot;language&quot;:&quot;uk&quot;,&quot;name&quot;:&quot;\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430&quot;,&quot;flag&quot;:&quot;ua&quot;},&quot;ar&quot;:{&quot;language&quot;:&quot;ar&quot;,&quot;name&quot;:&quot;\u0627\u0644\u0639\u0631\u0628\u064a\u0629&quot;,&quot;flag&quot;:&quot;ae&quot;},&quot;th&quot;:{&quot;language&quot;:&quot;th&quot;,&quot;name&quot;:&quot;\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22&quot;,&quot;flag&quot;:&quot;th&quot;},&quot;zh&quot;:{&quot;language&quot;:&quot;zh&quot;,&quot;name&quot;:&quot;\u4e2d\u6587&quot;,&quot;flag&quot;:&quot;cn&quot;},&quot;ja&quot;:{&quot;language&quot;:&quot;ja&quot;,&quot;name&quot;:&quot;\u65e5\u672c\u8a9e&quot;,&quot;flag&quot;:&quot;jp&quot;},&quot;ko&quot;:{&quot;language&quot;:&quot;ko&quot;,&quot;name&quot;:&quot;\ud55c\uad6d\uc5b4&quot;,&quot;flag&quot;:&quot;kr&quot;}}' action="https://alderongames.com/locale/%locale%"></div>
+
+                <div class="flex items-center">
+                    <a href="https://alderongames.com/register" class="flex items-center h-8 w-full border-2 border-r-0 border-blue-darker px-1 py-1 bg-custom-blue text-blue z-0 hover:text-blue-light hover:bg-blue-darker hover:border-blue no-underline">
+                        <span class="far fa-user-plus fa-fw mx-2"></span>
+                        <span class="mr-2 hidden sm:inline">Register</span>
+                    </a>
+
+                    <a href="https://alderongames.com/login" class="flex items-center h-8 w-full border-2 border-l-0 border-green-darker px-1 py-1 bg-custom-green text-green z-0 hover:text-green-light hover:bg-green-darker hover:border-green no-underline">
+                        <span class="far fa-sign-in-alt fa-fw mx-2"></span>
+                        <span class="mr-2 hidden sm:inline">Sign In</span>
+                    </a>
+                </div>
+            </div>
+                </div>
+    
+    
+    
+    
+    
+            <a href="https://alderongames.com/work-with-us" class="z-40 flex items-center justify-center px-4 py-2 bg-green-dark hover:bg-green text-white cursor-pointer no-underline">
+            <span class="mr-4">Alderon Games is now hiring! Click here for more information</span>
+            <div class="far fa-angle-right text-white text-xl"></div>
+        </a>
+    
+    
+
+    
+            <div class="flex items-center pt-6 pb-3 px-4 -mt-3 md:pt-32 md:pb-16 md:-mt-16 max-w-3xl mx-auto">
+    <div class="text-center w-full h-full flex flex-col items-center justify-center">
+        <img class="max-w-xs md:max-w-sm h-32" src="/images/alderon-games-font-white.svg" alt="Alderon Games Logo">
+
+        <h1 class="text-4xl font-bold mb-4">Join Our Adventure in Creating Games</h1>
+        <p class="text-xl leading-tight mb-8">At Alderon Games, we believe in the power of play and the magic of immersive worlds. We're looking for passionate individuals who dream in polygons, think in code, and live for great storytelling.</p>
+
+                <a href="https://alderongames.com/work-with-us#openings" class="no-underline rounded-md bg-indigo-dark px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-indigo focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-dark">
+            Explore other openings <span aria-hidden="true">&rarr;</span>
+        </a>
+            </div>
+</div>
+
+<div class="border-t-2 border-black">&nbsp;</div>
+
+<div id="openings" class="mx-auto w-full max-w-4xl px-4 py-16">
+    <div class="flex flex-col items-center mb-12">
+        <h2 class="font-title font-normal text-grey-light text-center text-4xl mb-1">Technical Artist</h2>
+        <h2 class="font-title-alt font-thin text-grey-light text-center opacity-75 text-base">Optimize, Tools, Scripts, Art</h2>
+        <span class="block w-32 border-b-2 border-black">&nbsp;</span>
+    </div>
+
+    <div class="text-white my-8">
+        <div class="container mx-auto px-4 md:px-0">
+            <div class="w-full flex flex-col md:flex-row items-center">
+                <div class="w-full flex flex-col">
+                    <div class="w-full font-thin leading-tight tracking-normal text-grey text-lg markdown markdown-dramatic mb-8">
+                        <p><strong>Location:</strong> Remote</p>
+                        <p><strong>Job Type:</strong> Contract Based Full-Time Hours</p>
+                        <p><strong>About Alderon Games:</strong></p>
+                        <p>Alderon Games is a leading video game development company known for creating engaging and immersive gaming experiences. We foster a culture of innovation, inclusion, and collaboration, and we are dedicated to producing high-quality games.</p>
+                        <p><strong>Job Description:</strong></p>
+                        <p>We are seeking a versatile Technical Artist to act as the bridge between art and engineering. In this role, you will develop tools, optimize workflows, and ensure that artistic vision is achieved within technical constraints. You will work closely with artists, designers, and engineers to improve pipelines, troubleshoot issues, and elevate the visual quality and performance of the game.</p>
+
+                        <p><strong>Key Responsibilities:</strong></p>
+                        <p>• Serve as a bridge between art and engineering teams to ensure smooth content integration.</p>
+<p>• Develop and maintain tools, scripts, and workflows to support art production.</p>
+<p>• Optimize assets, shaders, and rendering performance across platforms.</p>
+<p>• Troubleshoot technical issues related to art pipelines and in-engine implementation.</p>
+<p>• Create and maintain documentation for tools, pipelines, and best practices.</p>
+<p>• Support artists with technical challenges and improve production efficiency.</p>
+<p>• Collaborate on lighting, shaders, VFX, and procedural systems as needed.</p>
+<p>• Ensure assets meet performance budgets and technical requirements.</p>
+
+                        <p><strong>Minimum Qualifications:</strong></p>
+                        <p>• Proven experience as a Technical Artist or similar role in game development.</p>
+<p>• Strong understanding of real-time rendering and game engine pipelines.</p>
+<p>• Experience with Unreal Engine (materials, blueprints, rendering pipeline).</p>
+<p>• Proficiency in scripting (Python, Blueprint, or similar).</p>
+<p>• Knowledge of DCC tools (Maya, Blender, Houdini, etc.).</p>
+
+                        <p><strong>Preferred Qualifications:</strong></p>
+                        <p>• Experience developing custom tools or pipeline automation.</p>
+<p>• Strong understanding of shaders (HLSL/GLSL) and VFX workflows.</p>
+<p>• Experience optimizing performance for multiple platforms (PC, console, mobile).</p>
+<p>• Familiarity with version control systems (Git, Perforce).</p>
+<p>• Experience working on shipped titles.</p>
+
+                        <p><strong>What We Offer:</strong></p>
+                        <ul>
+                            <li>Competitive salary.</li>
+                            <li>A creative, inclusive, and collaborative work environment.</li>
+                            <li>The opportunity to work on innovative and exciting projects.</li>
+                            <li>Remote work options and flexible work hours.</li>
+                            <li>Opportunities for career development and growth.</li>
+                        </ul>
+
+                        <p class="italic text-base"><strong>Note</strong>: all applications must be accompanied by a resume and cover letter.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col items-center">
+                <a href="https://forms.gle/jvathbL3EHC5SkxTA" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center no-underline rounded-md bg-indigo-dark px-4 py-2 sm:px-8 sm:py-4 sm:text-lg font-semibold text-white shadow-sm hover:bg-indigo focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-dark">
+                    Apply For Position <span aria-hidden="true">&rarr;</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+            <div class="footer mt-auto">
+    <div class="container">
+                                    <ul class="legal-links">
+                    <li class="legal-link"><a target="_blank" rel="noopener noreferrer" href="https://presskit.alderongames.com">Press Kit</a></li>
+
+                                            <li class="legal-link"><a href="https://alderongames.com/legal/privacy-policy">Privacy Policy</a></li>
+                                            <li class="legal-link"><a href="https://alderongames.com/legal/refunds">Refund Policy</a></li>
+                                            <li class="legal-link"><a href="https://alderongames.com/legal/terms-of-use">Terms of Use</a></li>
+                                            <li class="legal-link"><a href="https://alderongames.com/legal/use-policy">Use Policy</a></li>
+                                            <li class="legal-link"><a href="https://alderongames.com/legal/terms-of-service">Terms of Service</a></li>
+                                            <li class="legal-link"><a href="https://alderongames.com/legal/modding-agreement">Modding Agreement</a></li>
+                                            <li class="legal-link"><a href="https://alderongames.com/legal/server-hosting-agreement">Server Hosting Agreement</a></li>
+                                            <li class="legal-link"><a href="https://alderongames.com/refer-a-friend">Refer a Friend</a></li>
+                                    </ul>
+            
+            <ul class="social-icons">
+                <li class="social-icon social-icon--twitter">
+                    <a href="//twitter.com/alderongames" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <i class="fab fa-twitter fa-fw"></i>
+                    </a>
+                </li>
+
+                <li class="social-icon social-icon--twitch">
+                    <a href="//twitch.tv/alderongames" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <i class="fab fa-twitch fa-fw"></i>
+                    </a>
+                </li>
+            </ul>
+        
+        <p class="legal">
+                            Microsoft, Xbox Series X|S, Xbox One, and the Xbox logo are trademarks of the Microsoft group of companies.<br>
+                “PlayStation Family Mark”, “PlayStation”, “PS5 logo”, “PS5”, “PS4 logo” and “PS4” are registered trademarks or trademarks of Sony Interactive Entertainment Inc.<br>
+                        Nintendo Switch is a trademark of Nintendo. &copy;<span v-text="new Date().getFullYear()">2026</span> Nintendo.
+        </p>
+
+        <p class="legal">Copyright &copy; <span v-text="new Date().getFullYear()">2026</span> Alderon Games Pty Ltd. All rights reserved.</p>
+    </div>
+</div>
+    </div>
+
+    <!-- <script src="/scripts/manifest.js?id=3c768977c2574a34506e"></script> -->
+    <!-- <script src="/scripts/vendor.js?id=6e4879dc616770107486"></script>
+    <script src="/scripts/app.js?id=96587c1564ce387334c1"></script> -->
+
+    <link rel="preload" as="style" href="https://alderongames.com/build/assets/app.06fc25de.css" /><link rel="modulepreload" as="script" href="https://alderongames.com/build/assets/app.3a706d7a.js" /><link rel="stylesheet" href="https://alderongames.com/build/assets/app.06fc25de.css" /><script type="module" src="https://alderongames.com/build/assets/app.3a706d7a.js"></script>
+    <script async defer src="https://www.google.com/recaptcha/api.js"></script>
+
+    <script async defer src="https://www.googletagmanager.com/gtag/js?id=UA-126585879-2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-RTV23YTCJM');
+
+            </script>
+
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1290538194478041' );
+        fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=1290538194478041&ev=PageView&noscript=1"
+    /></noscript>
+
+
+    <script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=35d75139-0f50-4a54-b87c-d5a12b05a3b4"></script>
+
+    <script>
+        zE(function() {
+            zE.logout();
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a3ea5c38aa6145a8',t:'MTc5MDAwNzIzOA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
