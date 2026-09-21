@@ -1,6 +1,6 @@
 # Mob Entertainment: Senior Technical Animator
 
-**Status:** `drafted`, added at Te's request 2026-09-20. Exported 2026-09-20 as PDF and DOCX; not submitted.
+**Status:** `drafted`, added at Te's request 2026-09-20. Resume and cover letter revised 2026-09-21 for character-rigging depth and concision; not submitted. **September 20 PDF/DOCX exports are now stale.**
 **Official posting:** https://job-boards.greenhouse.io/mobentertainment/jobs/5233450007
 **Verified live:** 2026-09-20, official Greenhouse page and public job-detail API.
 **Track:** B, senior technical animation IC.
@@ -37,10 +37,19 @@ The page asks for LinkedIn and website, 5+ years of professional technical anima
 
 ## Packet decisions
 
-Short master summary with only the title changed; chronological experience; compact skills. Runtime rig leads the Riot Principal block. Full Series master set retained. Distinct facial, deformation, mentoring, and capture evidence selected without repeating it in a highlights section. Draft cover letter uses source-backed examples and does not invent a personal connection to the franchise.
+Short introduction selected from the first two sentences of the master summary, with the role title matched to the posting. Chronological experience and unchanged master bullets. Series reduced to character-team tools and the Avatar Creator; retained modular rigs, creature work, facial systems, runtime rigging, deformation, mentoring and capture experience. Character/weapon rigging leads the Riot Principal block. Compact skills follow the guide's tooling, DCC and AI order, then role-specific engines and rigging.
+
+The letter now focuses on Riot's character/weapon toolset, runtime and facial rigs, Tencent creatures, Microsoft's RBF system, and mentoring. Removed the long environment-tool explanation. Riot's toolset extension is supported explicitly in source-profile/experience_06.md; no new resume bullets or achievements were written.
 
 This is distinct from the older unresolved Mob Senior Technical Character Artist lead in the tracker. No NetEase/Tencent folders were archived; that scope decision is still pending.
 
 ## Export check, 2026-09-20
 
-Resume: two pages; revised cover letter: one page. PDF and DOCX text matches the current Markdown; zero sendable em dashes. PDFs visually reviewed. Letter now describes the full Maya/engine character and weapon pipeline plus the JSON/Scene Assembly round-trip environment tool, per Te.
+Resume: two pages; revised cover letter: one page. At that export, PDF and DOCX text matched the September 20 Markdown; zero sendable em dashes. PDFs visually reviewed. Letter now describes the full Maya/engine character and weapon pipeline plus the JSON/Scene Assembly round-trip environment tool, per Te.
+
+
+## Editorial review, 2026-09-21
+
+Reviewed against the current resume master, resume and cover-letter guides, saved Mob JD, and supporting Riot/Tencent/Microsoft source records. Exact posting title is Senior Technical Animator, distinct from the old Senior Technical Character Artist lead. Listing liveness was not rechecked during this editorial revision; last verification remains September 20.
+
+Validated all 18 selected experience bullets against the master; nine chronological employer/role blocks; no sendable em dashes or unverified new experience claims. Removed promotional padding and unrelated detail. No export performed: September 20 PDFs and Word files remain unchanged and no longer represent these drafts. Page layout must be checked on the next explicit export.

@@ -236,7 +236,7 @@ All original duplicate notes are preserved in `inbox/processed/2026-09-20-obsidi
 
 | Company | Role | Location | Published base | Status | Notes |
 |---|---|---|---|---|---|
-| Mob Entertainment | [Senior Technical Animator](https://job-boards.greenhouse.io/mobentertainment/jobs/5233450007) | United States; official `#LI-remote` tag | $125k–149k / $100k–130k / $92k–118k by location | `drafted`, verified live and exported PDF/DOCX 2026-09-20; not sent | [Packet](applications/2026-09-20-mob-entertainment-senior-technical-animator/notes.md). Added on Te's request. Strong rigging, runtime and tooling match. Highest ceiling is $1k below recorded base floor; work-from-Thailand eligibility unconfirmed. Distinct from old Senior Technical Character Artist lead. |
+| Mob Entertainment | [Senior Technical Animator](https://job-boards.greenhouse.io/mobentertainment/jobs/5233450007) | United States; official `#LI-remote` tag | $125k–149k / $100k–130k / $92k–118k by location | `drafted`; resume/letter revised 2026-09-21 for character rigging; September 20 PDF/DOCX exports stale; not sent | [Packet](applications/2026-09-20-mob-entertainment-senior-technical-animator/notes.md). Added on Te's request. Strong rigging, runtime and tooling match. Highest ceiling is $1k below recorded base floor; work-from-Thailand eligibility unconfirmed. Distinct from old Senior Technical Character Artist lead. |
 
 ### Priority order (drafted, awaiting review)
 
