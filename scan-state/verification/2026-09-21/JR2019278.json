@@ -1,0 +1,79 @@
+{
+  "jobPostingInfo": {
+    "id": "58563f2c793c10101f4a7f77c77f0000",
+    "title": "Senior Product Manager - Enterprise AI for Game Development",
+    "jobDescription": "<p>We are looking for a product leader to define and take to market NVIDIA’s enterprise solutions for game development. <span> </span>NVIDIA hardware and technology powers the world’s most ambitious games — both in runtime technologies such as RTX rendering and AI game characters, but also in AI and accelerated computing technologies used to build and operate games.<span>  </span>These span from workstations and servers used to power artist, game developer, and AI developer workflows, to generative AI technology for content creation, coding agents, and QA, to accelerated data science libraries for anti-cheat, anti-toxicity, and matchmaking.</p><p></p><p>Working alongside our business development and content management teams, this role will define and package enterprise solutions, position them, and help land them inside the world’s top game developers and publishers. <span> </span>Success in this role will enable game studios to build better games, get them to market faster, and operate them more efficiently for hundreds of millions of gamers!</p><p></p><p><b>What you’ll be doing:</b></p><ul><li><p>Drive product strategy, feature requirements, roadmap, and go-to-market for the enterprise game developer product and technology portfolio.</p></li><li><p>Understand how studios build, ship, and operate games, and where NVIDIA should invest in products and technology to address market needs.</p></li><li><p>Lead a cross-functional team of engineering, developer relations, developer marketing, business development, and sales account managers to ship features, launch products, and grow adoption.</p></li><li><p>Partner with ISVs and engine developers to integrate NVIDIA enterprise technology natively into production workflows.</p></li><li><p>Work closely with OEM partners shipping enterprise solutions to drive go to market into the game development industry.</p></li><li><p>Own positioning, messaging, tradeshow strategy, and sales enablement.</p></li><li><p>Build personas, user journeys, and industry-specific narratives.</p></li><li><p>Build technical demos, trade-show narratives, and case studies working with lighthouse studios.</p></li></ul><p></p><p><b>What we need to see:</b></p><ul><li><p>8&#43; years of combined product management and product marketing experience, with meaningful time on game developer tools, game technology, graphics, or AI products.</p></li><li><p>Deep familiarity with modern game development workflows: real-time rendering, asset pipelines, build and test infrastructure, and live ops.</p></li><li><p>First-hand experience as a game developer, engine programmer, technical producer, or related role— you have shipped real content or code and can hold your own in a technical conversation with a studio’s principal engineer.</p></li><li><p>Knowledge of at least one major game engine (Unreal, Unity, or a proprietary AAA engine).</p></li><li><p>Strong written and verbal communication; able to translate deep technical material into crisp positioning for studios, executives, press, and partners.</p></li><li><p>Bachelor’s degree in Computer Science, Electrical Engineering, Game Development, or equivalent experience.</p></li><li><p>Ability to work in the Santa Clara, CA office.</p></li></ul><p></p><p><b>Ways to stand out from the crowd:</b></p><ul><li><p>Background in enterprise developer platforms, on-prem AI deployments, or workstation/server product lines used by studios.</p></li><li><p>Established relationships across the game development community — studios, publishers, and engine teams.</p></li></ul><p></p><p>NVIDIA is widely considered to be one of the technology world&#39;s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you&#39;re creative and autonomous, we want to hear from you!</p><p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p>Your base salary will be determined based on your location, experience, and the pay of employees in similar positions. The base salary range is 168,000 USD - 258,750 USD for Level 4, and 208,000 USD - 327,750 USD for Level 5.<div><div><div><div><div><div><div><p></p><p><span>You will also be eligible for equity and <a href=\"https://www.nvidia.com/en-us/benefits/\" target=\"_blank\">benefits</a>.</span></p><p></p></div></div></div></div></div></div></div>Applications for this job will be accepted at least until June 13, 2026.<p></p><p>This posting is for an existing vacancy. </p><p>NVIDIA uses AI tools in its recruiting processes.</p><p></p>NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.<p style=\"text-align:inherit\"></p><p style=\"text-align:inherit\"></p>",
+    "location": "US, CA, Santa Clara",
+    "postedOn": "Posted 30+ Days Ago",
+    "startDate": "2026-06-09",
+    "timeType": "Full time",
+    "jobReqId": "JR2019278",
+    "jobPostingId": "Senior-Product-Manager---Enterprise-AI-for-Game-Development_JR2019278",
+    "jobPostingSiteId": "NVIDIAExternalCareerSite",
+    "country": {
+      "descriptor": "United States of America",
+      "id": "bc33aa3152ec42d4995f4791a106ed09"
+    },
+    "canApply": true,
+    "posted": true,
+    "includeResumeParsing": true,
+    "jobRequisitionLocation": {
+      "descriptor": "US, CA, Santa Clara",
+      "country": {
+        "descriptor": "United States of America",
+        "id": "bc33aa3152ec42d4995f4791a106ed09",
+        "alpha2Code": "US"
+      }
+    },
+    "externalUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Manager---Enterprise-AI-for-Game-Development_JR2019278",
+    "questionnaireId": "2f2764b3a82910064296831695150000",
+    "endDate": "2026-10-19"
+  },
+  "hiringOrganization": {
+    "name": "2100 NVIDIA USA",
+    "url": ""
+  },
+  "similarJobs": [
+    {
+      "title": "Senior Product Marketing Manager, Real-to-Sim and Simulation Frameworks",
+      "externalPath": "/job/US-CA-Santa-Clara/Senior-Product-Marketing-Manager--Real-to-Sim-and-Simulation-Frameworks_JR2025795",
+      "timeType": "Full time",
+      "locationsText": "US, CA, Santa Clara",
+      "postedOn": "Posted 5 Days Ago",
+      "startDate": "2026-09-16"
+    },
+    {
+      "title": "Senior Product Manager - AI Platform Inference",
+      "externalPath": "/job/US-CA-Santa-Clara/Senior-Product-Manager---AI-Platform-Inference_JR2022724",
+      "timeType": "Full time",
+      "locationsText": "US, CA, Santa Clara",
+      "postedOn": "Posted 30+ Days Ago",
+      "startDate": "2026-08-05"
+    },
+    {
+      "title": "Senior Technical Product Marketing Manager - AI Infrastructure",
+      "externalPath": "/job/US-CA-Santa-Clara/Senior-Technical-Product-Marketing-Manager---AI-Infrastructure_JR2021774",
+      "timeType": "Full time",
+      "locationsText": "US, CA, Santa Clara",
+      "postedOn": "Posted 30+ Days Ago",
+      "startDate": "2026-07-24"
+    },
+    {
+      "title": "Senior Product Manager – AI Inference Performance",
+      "externalPath": "/job/US-CA-Santa-Clara/Senior-Product-Manager---AI-Inference-Performance_JR2022876",
+      "timeType": "Full time",
+      "locationsText": "US, CA, Santa Clara",
+      "postedOn": "Posted 30+ Days Ago",
+      "startDate": "2026-08-13"
+    },
+    {
+      "title": "Senior Technical Product Manager, Accelerated Computing",
+      "externalPath": "/job/US-CA-Santa-Clara/Senior-Technical-Product-Manager--Accelerated-Computing_JR2018760",
+      "timeType": "Full time",
+      "locationsText": "US, CA, Santa Clara",
+      "postedOn": "Posted 30+ Days Ago",
+      "startDate": "2026-05-28"
+    }
+  ],
+  "userAuthenticated": false
+}

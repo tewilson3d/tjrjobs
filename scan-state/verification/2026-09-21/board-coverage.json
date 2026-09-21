@@ -1,0 +1,2825 @@
+[
+  {
+    "kind": "gh",
+    "board": "2k",
+    "url": "https://boards-api.greenhouse.io/v1/boards/2k/jobs?content=true",
+    "status": 200,
+    "total": 125,
+    "matches": [
+      {
+        "id": "7533143003",
+        "req": "R_116575",
+        "title": "Lead Technical Artist  - Shaders",
+        "location": "Brno, South Moravian, Czechia",
+        "url": "https://job-boards.greenhouse.io/2k/jobs/7533143003",
+        "known": true
+      },
+      {
+        "id": "7533148003",
+        "req": "R_116575",
+        "title": "Lead Technical Artist  - Shaders",
+        "location": "Brighton, England, United Kingdom",
+        "url": "https://job-boards.greenhouse.io/2k/jobs/7533148003",
+        "known": true
+      },
+      {
+        "id": "7764371003",
+        "req": "R_118062",
+        "title": "Principal Technical Animator",
+        "location": "Brighton, England, United Kingdom",
+        "url": "https://job-boards.greenhouse.io/2k/jobs/7764371003",
+        "known": true
+      },
+      {
+        "id": "7763604003",
+        "req": "R_118064",
+        "title": "Senior Animation Engineer",
+        "location": "Brighton, England, United Kingdom",
+        "url": "https://job-boards.greenhouse.io/2k/jobs/7763604003",
+        "known": false
+      },
+      {
+        "id": "7978391003",
+        "req": "R_118611",
+        "title": "Senior Artist, Technical (Rigger) - NBA 2K",
+        "location": "California, United States",
+        "url": "https://job-boards.greenhouse.io/2k/jobs/7978391003",
+        "known": true
+      },
+      {
+        "id": "7533066003",
+        "req": "R_116609",
+        "title": "Senior Gameplay and Animation Engineer",
+        "location": "Brighton, England, United Kingdom",
+        "url": "https://job-boards.greenhouse.io/2k/jobs/7533066003",
+        "known": false
+      },
+      {
+        "id": "7803231003",
+        "req": "R_118356",
+        "title": "Senior Gameplay Animation Software Engineer",
+        "location": "Burnaby, British Columbia, Canada",
+        "url": "https://job-boards.greenhouse.io/2k/jobs/7803231003",
+        "known": false
+      },
+      {
+        "id": "7964937003",
+        "req": "R_118610",
+        "title": "Senior Technical Animator",
+        "location": "Burnaby, British Columbia, Canada",
+        "url": "https://job-boards.greenhouse.io/2k/jobs/7964937003",
+        "known": true
+      }
+    ]
+  },
+  {
+    "kind": "gh-eu",
+    "board": "2k",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/2k/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/2k/jobs?content=true (Caused by"
+  },
+  {
+    "kind": "ashby",
+    "board": "2k",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/2k?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "2k",
+    "url": "https://api.lever.co/v0/postings/2k?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "2k",
+    "url": "https://api.eu.lever.co/v0/postings/2k?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "bhvr",
+    "url": "https://boards-api.greenhouse.io/v1/boards/bhvr/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "bhvr",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/bhvr/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/bhvr/jobs?content=true (Caused "
+  },
+  {
+    "kind": "ashby",
+    "board": "bhvr",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/bhvr?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "bhvr",
+    "url": "https://api.lever.co/v0/postings/bhvr?mode=json",
+    "status": 200,
+    "total": 32,
+    "matches": [
+      {
+        "id": "e7cd98ec-d9af-406a-b23e-6fba91f0178b",
+        "req": "",
+        "title": "Sales & Partnerships Manager | Gestionnaire des ventes et partenariats",
+        "location": "Montreal, QC",
+        "url": "https://jobs.lever.co/bhvr/e7cd98ec-d9af-406a-b23e-6fba91f0178b",
+        "known": false
+      },
+      {
+        "id": "8a155408-95ae-44b2-81d9-e2a0670126fb",
+        "req": "",
+        "title": "Senior Technical Animator - Dead by Daylight | Animateur·rice Technique Sénior·e - Dead by Daylight",
+        "location": "Montreal, QC",
+        "url": "https://jobs.lever.co/bhvr/8a155408-95ae-44b2-81d9-e2a0670126fb",
+        "known": true
+      },
+      {
+        "id": "27959b6d-7071-4005-99aa-f035b74f0e65",
+        "req": "",
+        "title": "Senior Technical Animator - Dead by Daylight | Animateur·rice Technique Sénior·e - Dead by Daylight.",
+        "location": "Montreal, QC",
+        "url": "https://jobs.lever.co/bhvr/27959b6d-7071-4005-99aa-f035b74f0e65",
+        "known": false
+      }
+    ]
+  },
+  {
+    "kind": "lever-eu",
+    "board": "bhvr",
+    "url": "https://api.eu.lever.co/v0/postings/bhvr?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "hasbro",
+    "url": "https://boards-api.greenhouse.io/v1/boards/hasbro/jobs?content=true",
+    "status": 200,
+    "total": 129,
+    "matches": [
+      {
+        "id": "4331771009",
+        "req": "50439",
+        "title": "AI Creative Solution Partner ",
+        "location": "Hong Kong",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4331771009",
+        "known": false
+      },
+      {
+        "id": "4250647009",
+        "req": "50064",
+        "title": "Full Stack Engineer – AI Character Platform",
+        "location": "Montréal, Quebec, Canada",
+        "url": "https://job-boards.greenhouse.io/hasbro/jobs/4250647009",
+        "known": false
+      }
+    ]
+  },
+  {
+    "kind": "gh-eu",
+    "board": "hasbro",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/hasbro/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/hasbro/jobs?content=true (Cause"
+  },
+  {
+    "kind": "ashby",
+    "board": "hasbro",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/hasbro?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "hasbro",
+    "url": "https://api.lever.co/v0/postings/hasbro?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "hasbro",
+    "url": "https://api.eu.lever.co/v0/postings/hasbro?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "neteasegames",
+    "url": "https://boards-api.greenhouse.io/v1/boards/neteasegames/jobs?content=true",
+    "status": 200,
+    "total": 30,
+    "matches": [
+      {
+        "id": "5226056007",
+        "req": "1014",
+        "title": "Lead Animation Technical Artist",
+        "location": "Singapore",
+        "url": "https://job-boards.greenhouse.io/neteasegames/jobs/5226056007",
+        "known": true
+      },
+      {
+        "id": "5238470007",
+        "req": "1022",
+        "title": "Lead Animation Technical Artist",
+        "location": "Bothell - Onsite; Irvine - Onsite; Mountain View-Onsite; Vancouver-Onsite",
+        "url": "https://job-boards.greenhouse.io/neteasegames/jobs/5238470007",
+        "known": true
+      }
+    ]
+  },
+  {
+    "kind": "gh-eu",
+    "board": "neteasegames",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/neteasegames/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/neteasegames/jobs?content=true "
+  },
+  {
+    "kind": "ashby",
+    "board": "neteasegames",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/neteasegames?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "neteasegames",
+    "url": "https://api.lever.co/v0/postings/neteasegames?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "neteasegames",
+    "url": "https://api.eu.lever.co/v0/postings/neteasegames?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "tripledotstudios",
+    "url": "https://boards-api.greenhouse.io/v1/boards/tripledotstudios/jobs?content=true",
+    "status": 200,
+    "total": 70,
+    "matches": [
+      {
+        "id": "4950796101",
+        "req": "188",
+        "title": "Lead Technical Artist",
+        "location": "Toronto",
+        "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4950796101",
+        "known": true
+      },
+      {
+        "id": "4821131101",
+        "req": "86",
+        "title": "Technical Artist",
+        "location": "Jakarta",
+        "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4821131101",
+        "known": true
+      }
+    ]
+  },
+  {
+    "kind": "gh-eu",
+    "board": "tripledotstudios",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/tripledotstudios/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/tripledotstudios/jobs?content=t"
+  },
+  {
+    "kind": "ashby",
+    "board": "tripledotstudios",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/tripledotstudios?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "tripledotstudios",
+    "url": "https://api.lever.co/v0/postings/tripledotstudios?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "tripledotstudios",
+    "url": "https://api.eu.lever.co/v0/postings/tripledotstudios?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "larian",
+    "url": "https://boards-api.greenhouse.io/v1/boards/larian/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "larian",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/larian/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/larian/jobs?content=true (Cause"
+  },
+  {
+    "kind": "ashby",
+    "board": "larian",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/larian?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "larian",
+    "url": "https://api.lever.co/v0/postings/larian?mode=json",
+    "status": 200,
+    "total": 69,
+    "matches": [
+      {
+        "id": "f499a22b-9ea6-418b-be66-c0d7b5efaee3",
+        "req": "",
+        "title": "Technical Animator or Rigger – Open Application | Animateur technique ou de squelettage - candidature ouverte",
+        "location": "Any",
+        "url": "https://jobs.lever.co/larian/f499a22b-9ea6-418b-be66-c0d7b5efaee3",
+        "known": false
+      },
+      {
+        "id": "1dc05a1f-50ad-419b-8772-d2c4bd5cad57",
+        "req": "",
+        "title": "Technical Artist - Pipeline & Tools",
+        "location": "Barcelona",
+        "url": "https://jobs.lever.co/larian/1dc05a1f-50ad-419b-8772-d2c4bd5cad57",
+        "known": true
+      },
+      {
+        "id": "4ef19671-90b0-4cc7-9365-64aa3c671563",
+        "req": "",
+        "title": "Technical Artist – Open Application | Artiste technique - candidature libre",
+        "location": "Any",
+        "url": "https://jobs.lever.co/larian/4ef19671-90b0-4cc7-9365-64aa3c671563",
+        "known": false
+      }
+    ]
+  },
+  {
+    "kind": "lever-eu",
+    "board": "larian",
+    "url": "https://api.eu.lever.co/v0/postings/larian?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "rockstargames",
+    "url": "https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs?content=true",
+    "status": 200,
+    "total": 56,
+    "matches": [
+      {
+        "id": "7694184003",
+        "req": "R_117713",
+        "title": "Senior Technical Artist: Procedural Art",
+        "location": "Leeds, England, United Kingdom",
+        "url": "https://job-boards.greenhouse.io/rockstargames/jobs/7694184003",
+        "known": true
+      },
+      {
+        "id": "7700435003",
+        "req": "R_117713",
+        "title": "Senior Technical Artist: Procedural Art",
+        "location": "Carlsbad, California, United States",
+        "url": "https://job-boards.greenhouse.io/rockstargames/jobs/7700435003",
+        "known": true
+      },
+      {
+        "id": "7693094003",
+        "req": "R_117713",
+        "title": "Senior Technical Artist: Procedural Art",
+        "location": "Oakville, Ontario, Canada",
+        "url": "https://job-boards.greenhouse.io/rockstargames/jobs/7693094003",
+        "known": true
+      }
+    ]
+  },
+  {
+    "kind": "gh-eu",
+    "board": "rockstargames",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/rockstargames/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/rockstargames/jobs?content=true"
+  },
+  {
+    "kind": "ashby",
+    "board": "rockstargames",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/rockstargames?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "rockstargames",
+    "url": "https://api.lever.co/v0/postings/rockstargames?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "rockstargames",
+    "url": "https://api.eu.lever.co/v0/postings/rockstargames?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "roblox",
+    "url": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs?content=true",
+    "status": 200,
+    "total": 244,
+    "matches": [
+      {
+        "id": "7992558",
+        "req": "6340",
+        "title": "Developer Engagement Representative - Thailand (Part-Time Contract)",
+        "location": "Remote",
+        "url": "https://careers.roblox.com/jobs/7992558?gh_jid=7992558",
+        "known": false
+      },
+      {
+        "id": "7834163",
+        "req": "30075",
+        "title": "Principal Engineer, Studio Builder Tools ",
+        "location": "San Mateo, CA, United States",
+        "url": "https://careers.roblox.com/jobs/7834163?gh_jid=7834163",
+        "known": true
+      },
+      {
+        "id": "7629843",
+        "req": "23076",
+        "title": "Principal Machine Learning Engineer, Embodied AI and Smart NPCs",
+        "location": "San Mateo, CA, United States",
+        "url": "https://careers.roblox.com/jobs/7629843?gh_jid=7629843",
+        "known": false
+      },
+      {
+        "id": "8035873",
+        "req": "32809",
+        "title": "Senior Product Manager, AI Content Safety",
+        "location": "San Mateo, CA, United States",
+        "url": "https://careers.roblox.com/jobs/8035873?gh_jid=8035873",
+        "known": false
+      },
+      {
+        "id": "8024947",
+        "req": "6395",
+        "title": "Senior Software Engineer, Avatar Animation ",
+        "location": "Vancouver, British Columbia, Canada",
+        "url": "https://careers.roblox.com/jobs/8024947?gh_jid=8024947",
+        "known": false
+      },
+      {
+        "id": "7540219",
+        "req": "1578",
+        "title": "Senior Software Engineer, Avatar Animation ",
+        "location": "San Mateo, CA, United States",
+        "url": "https://careers.roblox.com/jobs/7540219?gh_jid=7540219",
+        "known": false
+      },
+      {
+        "id": "8079795",
+        "req": "38087",
+        "title": "Senior Software Engineer - Studio Tools ",
+        "location": "San Mateo, CA, United States",
+        "url": "https://careers.roblox.com/jobs/8079795?gh_jid=8079795",
+        "known": false
+      }
+    ]
+  },
+  {
+    "kind": "gh-eu",
+    "board": "roblox",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/roblox/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/roblox/jobs?content=true (Cause"
+  },
+  {
+    "kind": "ashby",
+    "board": "roblox",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/roblox?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "roblox",
+    "url": "https://api.lever.co/v0/postings/roblox?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "roblox",
+    "url": "https://api.eu.lever.co/v0/postings/roblox?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "krafton",
+    "url": "https://boards-api.greenhouse.io/v1/boards/krafton/jobs?content=true",
+    "status": 200,
+    "total": 63,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "krafton",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/krafton/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/krafton/jobs?content=true (Caus"
+  },
+  {
+    "kind": "ashby",
+    "board": "krafton",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/krafton?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "krafton",
+    "url": "https://api.lever.co/v0/postings/krafton?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "krafton",
+    "url": "https://api.eu.lever.co/v0/postings/krafton?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "naughtydog",
+    "url": "https://boards-api.greenhouse.io/v1/boards/naughtydog/jobs?content=true",
+    "status": 200,
+    "total": 12,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "naughtydog",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/naughtydog/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/naughtydog/jobs?content=true (C"
+  },
+  {
+    "kind": "ashby",
+    "board": "naughtydog",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/naughtydog?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "naughtydog",
+    "url": "https://api.lever.co/v0/postings/naughtydog?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "naughtydog",
+    "url": "https://api.eu.lever.co/v0/postings/naughtydog?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "nintendo",
+    "url": "https://boards-api.greenhouse.io/v1/boards/nintendo/jobs?content=true",
+    "status": 200,
+    "total": 53,
+    "matches": [
+      {
+        "id": "4299949009",
+        "req": "315",
+        "title": "Tools Engineer - Systems (Retro Studios)",
+        "location": "Austin, TX",
+        "url": "https://careers.nintendo.com/?gh_jid=4299949009",
+        "known": true
+      }
+    ]
+  },
+  {
+    "kind": "gh-eu",
+    "board": "nintendo",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/nintendo/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/nintendo/jobs?content=true (Cau"
+  },
+  {
+    "kind": "ashby",
+    "board": "nintendo",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/nintendo?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "nintendo",
+    "url": "https://api.lever.co/v0/postings/nintendo?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "nintendo",
+    "url": "https://api.eu.lever.co/v0/postings/nintendo?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "supercell",
+    "url": "https://boards-api.greenhouse.io/v1/boards/supercell/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "supercell",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/supercell/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/supercell/jobs?content=true (Ca"
+  },
+  {
+    "kind": "ashby",
+    "board": "supercell",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/supercell?includeCompensation=true",
+    "status": 200,
+    "total": 42,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "supercell",
+    "url": "https://api.lever.co/v0/postings/supercell?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "supercell",
+    "url": "https://api.eu.lever.co/v0/postings/supercell?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "worldlabs",
+    "url": "https://boards-api.greenhouse.io/v1/boards/worldlabs/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "worldlabs",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/worldlabs/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/worldlabs/jobs?content=true (Ca"
+  },
+  {
+    "kind": "ashby",
+    "board": "worldlabs",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/worldlabs?includeCompensation=true",
+    "status": 200,
+    "total": 9,
+    "matches": [
+      {
+        "id": "36cfefe5-8d34-4782-866e-7f5114c637b8",
+        "req": "",
+        "title": "Pipeline Engineer (Graphics/3D)",
+        "location": "San Francisco",
+        "url": "https://jobs.ashbyhq.com/worldlabs/36cfefe5-8d34-4782-866e-7f5114c637b8",
+        "known": true
+      }
+    ]
+  },
+  {
+    "kind": "lever",
+    "board": "worldlabs",
+    "url": "https://api.lever.co/v0/postings/worldlabs?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "worldlabs",
+    "url": "https://api.eu.lever.co/v0/postings/worldlabs?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "bethesda",
+    "url": "https://boards-api.greenhouse.io/v1/boards/bethesda/jobs?content=true",
+    "status": 200,
+    "total": 2,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "bethesda",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/bethesda/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/bethesda/jobs?content=true (Cau"
+  },
+  {
+    "kind": "ashby",
+    "board": "bethesda",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/bethesda?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "bethesda",
+    "url": "https://api.lever.co/v0/postings/bethesda?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "bethesda",
+    "url": "https://api.eu.lever.co/v0/postings/bethesda?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "tangogameworks",
+    "url": "https://boards-api.greenhouse.io/v1/boards/tangogameworks/jobs?content=true",
+    "status": 200,
+    "total": 14,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "tangogameworks",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/tangogameworks/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/tangogameworks/jobs?content=tru"
+  },
+  {
+    "kind": "ashby",
+    "board": "tangogameworks",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/tangogameworks?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "tangogameworks",
+    "url": "https://api.lever.co/v0/postings/tangogameworks?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "tangogameworks",
+    "url": "https://api.eu.lever.co/v0/postings/tangogameworks?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "arkane",
+    "url": "https://boards-api.greenhouse.io/v1/boards/arkane/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "arkane",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/arkane/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/arkane/jobs?content=true (Cause"
+  },
+  {
+    "kind": "ashby",
+    "board": "arkane",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/arkane?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "arkane",
+    "url": "https://api.lever.co/v0/postings/arkane?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "arkane",
+    "url": "https://api.eu.lever.co/v0/postings/arkane?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "paradox",
+    "url": "https://boards-api.greenhouse.io/v1/boards/paradox/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "paradox",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/paradox/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/paradox/jobs?content=true (Caus"
+  },
+  {
+    "kind": "ashby",
+    "board": "paradox",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/paradox?includeCompensation=true",
+    "status": 200,
+    "total": 6,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "paradox",
+    "url": "https://api.lever.co/v0/postings/paradox?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "paradox",
+    "url": "https://api.eu.lever.co/v0/postings/paradox?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "frontier",
+    "url": "https://boards-api.greenhouse.io/v1/boards/frontier/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "frontier",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/frontier/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/frontier/jobs?content=true (Cau"
+  },
+  {
+    "kind": "ashby",
+    "board": "frontier",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/frontier?includeCompensation=true",
+    "status": 200,
+    "total": 0,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "frontier",
+    "url": "https://api.lever.co/v0/postings/frontier?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "frontier",
+    "url": "https://api.eu.lever.co/v0/postings/frontier?mode=json",
+    "status": 200,
+    "total": 12,
+    "matches": [
+      {
+        "id": "4194453b-5448-4132-b074-eed50376c7f4",
+        "req": "",
+        "title": "Lead Technical Artist",
+        "location": "Cambridge / Hybrid",
+        "url": "https://jobs.eu.lever.co/frontier/4194453b-5448-4132-b074-eed50376c7f4",
+        "known": true
+      }
+    ]
+  },
+  {
+    "kind": "gh",
+    "board": "jamcity",
+    "url": "https://boards-api.greenhouse.io/v1/boards/jamcity/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "jamcity",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/jamcity/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/jamcity/jobs?content=true (Caus"
+  },
+  {
+    "kind": "ashby",
+    "board": "jamcity",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/jamcity?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "jamcity",
+    "url": "https://api.lever.co/v0/postings/jamcity?mode=json",
+    "status": 200,
+    "total": 20,
+    "matches": [
+      {
+        "id": "b2dc2180-109a-4486-804e-77fb5e8e51ed",
+        "req": "",
+        "title": "Technical Animator",
+        "location": "San Francisco, CA",
+        "url": "https://jobs.lever.co/jamcity/b2dc2180-109a-4486-804e-77fb5e8e51ed",
+        "known": true
+      }
+    ]
+  },
+  {
+    "kind": "lever-eu",
+    "board": "jamcity",
+    "url": "https://api.eu.lever.co/v0/postings/jamcity?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "blackbirdinteractive",
+    "url": "https://boards-api.greenhouse.io/v1/boards/blackbirdinteractive/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "blackbirdinteractive",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/blackbirdinteractive/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/blackbirdinteractive/jobs?conte"
+  },
+  {
+    "kind": "ashby",
+    "board": "blackbirdinteractive",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/blackbirdinteractive?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "blackbirdinteractive",
+    "url": "https://api.lever.co/v0/postings/blackbirdinteractive?mode=json",
+    "status": 200,
+    "total": 4,
+    "matches": []
+  },
+  {
+    "kind": "lever-eu",
+    "board": "blackbirdinteractive",
+    "url": "https://api.eu.lever.co/v0/postings/blackbirdinteractive?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "kabam",
+    "url": "https://boards-api.greenhouse.io/v1/boards/kabam/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "kabam",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/kabam/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/kabam/jobs?content=true (Caused"
+  },
+  {
+    "kind": "ashby",
+    "board": "kabam",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/kabam?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "kabam",
+    "url": "https://api.lever.co/v0/postings/kabam?mode=json",
+    "status": 200,
+    "total": 20,
+    "matches": []
+  },
+  {
+    "kind": "lever-eu",
+    "board": "kabam",
+    "url": "https://api.eu.lever.co/v0/postings/kabam?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "avalanchestudios",
+    "url": "https://boards-api.greenhouse.io/v1/boards/avalanchestudios/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "avalanchestudios",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/avalanchestudios/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/avalanchestudios/jobs?content=t"
+  },
+  {
+    "kind": "ashby",
+    "board": "avalanchestudios",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/avalanchestudios?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "avalanchestudios",
+    "url": "https://api.lever.co/v0/postings/avalanchestudios?mode=json",
+    "status": 200,
+    "total": 9,
+    "matches": []
+  },
+  {
+    "kind": "lever-eu",
+    "board": "avalanchestudios",
+    "url": "https://api.eu.lever.co/v0/postings/avalanchestudios?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "skydance",
+    "url": "https://boards-api.greenhouse.io/v1/boards/skydance/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "skydance",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/skydance/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/skydance/jobs?content=true (Cau"
+  },
+  {
+    "kind": "ashby",
+    "board": "skydance",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/skydance?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "skydance",
+    "url": "https://api.lever.co/v0/postings/skydance?mode=json",
+    "status": 200,
+    "total": 24,
+    "matches": [
+      {
+        "id": "855b4875-4a82-479d-bce1-0fd7a81734bf",
+        "req": "",
+        "title": "Senior Rigging Artist",
+        "location": "Madrid",
+        "url": "https://jobs.lever.co/skydance/855b4875-4a82-479d-bce1-0fd7a81734bf",
+        "known": false
+      }
+    ]
+  },
+  {
+    "kind": "lever-eu",
+    "board": "skydance",
+    "url": "https://api.eu.lever.co/v0/postings/skydance?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "voodoo",
+    "url": "https://boards-api.greenhouse.io/v1/boards/voodoo/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "voodoo",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/voodoo/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/voodoo/jobs?content=true (Cause"
+  },
+  {
+    "kind": "ashby",
+    "board": "voodoo",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/voodoo?includeCompensation=true",
+    "status": 200,
+    "total": 105,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "voodoo",
+    "url": "https://api.lever.co/v0/postings/voodoo?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "voodoo",
+    "url": "https://api.eu.lever.co/v0/postings/voodoo?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "moonactive",
+    "url": "https://boards-api.greenhouse.io/v1/boards/moonactive/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "moonactive",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/moonactive/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/moonactive/jobs?content=true (C"
+  },
+  {
+    "kind": "ashby",
+    "board": "moonactive",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/moonactive?includeCompensation=true",
+    "status": 200,
+    "total": 36,
+    "matches": [
+      {
+        "id": "33a48de5-40cd-4a03-beac-5c2833401a2e",
+        "req": "",
+        "title": "Technical Artist",
+        "location": "Tel Aviv",
+        "url": "https://jobs.ashbyhq.com/moonactive/33a48de5-40cd-4a03-beac-5c2833401a2e",
+        "known": false
+      },
+      {
+        "id": "e08085a5-f3cf-4c0b-820a-053186774857",
+        "req": "",
+        "title": "Technical Artist (Playable Ads)",
+        "location": "Tel Aviv",
+        "url": "https://jobs.ashbyhq.com/moonactive/e08085a5-f3cf-4c0b-820a-053186774857",
+        "known": false
+      }
+    ]
+  },
+  {
+    "kind": "lever",
+    "board": "moonactive",
+    "url": "https://api.lever.co/v0/postings/moonactive?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "moonactive",
+    "url": "https://api.eu.lever.co/v0/postings/moonactive?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "thatgamecompany",
+    "url": "https://boards-api.greenhouse.io/v1/boards/thatgamecompany/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "thatgamecompany",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/thatgamecompany/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/thatgamecompany/jobs?content=tr"
+  },
+  {
+    "kind": "ashby",
+    "board": "thatgamecompany",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/thatgamecompany?includeCompensation=true",
+    "status": 200,
+    "total": 41,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "thatgamecompany",
+    "url": "https://api.lever.co/v0/postings/thatgamecompany?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "thatgamecompany",
+    "url": "https://api.eu.lever.co/v0/postings/thatgamecompany?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "bulletfarm",
+    "url": "https://boards-api.greenhouse.io/v1/boards/bulletfarm/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "bulletfarm",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/bulletfarm/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/bulletfarm/jobs?content=true (C"
+  },
+  {
+    "kind": "ashby",
+    "board": "bulletfarm",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/bulletfarm?includeCompensation=true",
+    "status": 200,
+    "total": 3,
+    "matches": [
+      {
+        "id": "471a8f4c-66f8-4b6f-899b-5d6238ac1d68",
+        "req": "",
+        "title": "Expert Technical Artist",
+        "location": "United States - Remote",
+        "url": "https://jobs.ashbyhq.com/bulletfarm/471a8f4c-66f8-4b6f-899b-5d6238ac1d68",
+        "known": true
+      }
+    ]
+  },
+  {
+    "kind": "lever",
+    "board": "bulletfarm",
+    "url": "https://api.lever.co/v0/postings/bulletfarm?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "bulletfarm",
+    "url": "https://api.eu.lever.co/v0/postings/bulletfarm?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "SecondDinner",
+    "url": "https://boards-api.greenhouse.io/v1/boards/SecondDinner/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "SecondDinner",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/SecondDinner/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/SecondDinner/jobs?content=true "
+  },
+  {
+    "kind": "ashby",
+    "board": "SecondDinner",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/SecondDinner?includeCompensation=true",
+    "status": 200,
+    "total": 2,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "SecondDinner",
+    "url": "https://api.lever.co/v0/postings/SecondDinner?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "SecondDinner",
+    "url": "https://api.eu.lever.co/v0/postings/SecondDinner?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "gardens",
+    "url": "https://boards-api.greenhouse.io/v1/boards/gardens/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "gardens",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/gardens/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/gardens/jobs?content=true (Caus"
+  },
+  {
+    "kind": "ashby",
+    "board": "gardens",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/gardens?includeCompensation=true",
+    "status": 200,
+    "total": 0,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "gardens",
+    "url": "https://api.lever.co/v0/postings/gardens?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "gardens",
+    "url": "https://api.eu.lever.co/v0/postings/gardens?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "bungie",
+    "url": "https://boards-api.greenhouse.io/v1/boards/bungie/jobs?content=true",
+    "status": 200,
+    "total": 5,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "bungie",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/bungie/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/bungie/jobs?content=true (Cause"
+  },
+  {
+    "kind": "ashby",
+    "board": "bungie",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/bungie?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "bungie",
+    "url": "https://api.lever.co/v0/postings/bungie?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "bungie",
+    "url": "https://api.eu.lever.co/v0/postings/bungie?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "firaxis",
+    "url": "https://boards-api.greenhouse.io/v1/boards/firaxis/jobs?content=true",
+    "status": 200,
+    "total": 1,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "firaxis",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/firaxis/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/firaxis/jobs?content=true (Caus"
+  },
+  {
+    "kind": "ashby",
+    "board": "firaxis",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/firaxis?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "firaxis",
+    "url": "https://api.lever.co/v0/postings/firaxis?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "firaxis",
+    "url": "https://api.eu.lever.co/v0/postings/firaxis?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "firesprite",
+    "url": "https://boards-api.greenhouse.io/v1/boards/firesprite/jobs?content=true",
+    "status": 200,
+    "total": 1,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "firesprite",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/firesprite/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/firesprite/jobs?content=true (C"
+  },
+  {
+    "kind": "ashby",
+    "board": "firesprite",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/firesprite?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "firesprite",
+    "url": "https://api.lever.co/v0/postings/firesprite?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "firesprite",
+    "url": "https://api.eu.lever.co/v0/postings/firesprite?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "housemarque",
+    "url": "https://boards-api.greenhouse.io/v1/boards/housemarque/jobs?content=true",
+    "status": 200,
+    "total": 5,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "housemarque",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/housemarque/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/housemarque/jobs?content=true ("
+  },
+  {
+    "kind": "ashby",
+    "board": "housemarque",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/housemarque?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "housemarque",
+    "url": "https://api.lever.co/v0/postings/housemarque?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "housemarque",
+    "url": "https://api.eu.lever.co/v0/postings/housemarque?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "haven",
+    "url": "https://boards-api.greenhouse.io/v1/boards/haven/jobs?content=true",
+    "status": 200,
+    "total": 3,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "haven",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/haven/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/haven/jobs?content=true (Caused"
+  },
+  {
+    "kind": "ashby",
+    "board": "haven",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/haven?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "haven",
+    "url": "https://api.lever.co/v0/postings/haven?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "haven",
+    "url": "https://api.eu.lever.co/v0/postings/haven?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "laika",
+    "url": "https://boards-api.greenhouse.io/v1/boards/laika/jobs?content=true",
+    "status": 200,
+    "total": 5,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "laika",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/laika/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/laika/jobs?content=true (Caused"
+  },
+  {
+    "kind": "ashby",
+    "board": "laika",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/laika?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "laika",
+    "url": "https://api.lever.co/v0/postings/laika?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "laika",
+    "url": "https://api.eu.lever.co/v0/postings/laika?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "digitalextremes",
+    "url": "https://boards-api.greenhouse.io/v1/boards/digitalextremes/jobs?content=true",
+    "status": 200,
+    "total": 7,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "digitalextremes",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/digitalextremes/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/digitalextremes/jobs?content=tr"
+  },
+  {
+    "kind": "ashby",
+    "board": "digitalextremes",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/digitalextremes?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "digitalextremes",
+    "url": "https://api.lever.co/v0/postings/digitalextremes?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "digitalextremes",
+    "url": "https://api.eu.lever.co/v0/postings/digitalextremes?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "remedy",
+    "url": "https://boards-api.greenhouse.io/v1/boards/remedy/jobs?content=true",
+    "status": 200,
+    "total": 4,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "remedy",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/remedy/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/remedy/jobs?content=true (Cause"
+  },
+  {
+    "kind": "ashby",
+    "board": "remedy",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/remedy?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "remedy",
+    "url": "https://api.lever.co/v0/postings/remedy?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "remedy",
+    "url": "https://api.eu.lever.co/v0/postings/remedy?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "gearbox",
+    "url": "https://boards-api.greenhouse.io/v1/boards/gearbox/jobs?content=true",
+    "status": 200,
+    "total": 1,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "gearbox",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/gearbox/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/gearbox/jobs?content=true (Caus"
+  },
+  {
+    "kind": "ashby",
+    "board": "gearbox",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/gearbox?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "gearbox",
+    "url": "https://api.lever.co/v0/postings/gearbox?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "gearbox",
+    "url": "https://api.eu.lever.co/v0/postings/gearbox?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "unknownworlds",
+    "url": "https://boards-api.greenhouse.io/v1/boards/unknownworlds/jobs?content=true",
+    "status": 200,
+    "total": 3,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "unknownworlds",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/unknownworlds/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/unknownworlds/jobs?content=true"
+  },
+  {
+    "kind": "ashby",
+    "board": "unknownworlds",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/unknownworlds?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "unknownworlds",
+    "url": "https://api.lever.co/v0/postings/unknownworlds?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "unknownworlds",
+    "url": "https://api.eu.lever.co/v0/postings/unknownworlds?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "discord",
+    "url": "https://boards-api.greenhouse.io/v1/boards/discord/jobs?content=true",
+    "status": 200,
+    "total": 47,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "discord",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/discord/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/discord/jobs?content=true (Caus"
+  },
+  {
+    "kind": "ashby",
+    "board": "discord",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/discord?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "discord",
+    "url": "https://api.lever.co/v0/postings/discord?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "discord",
+    "url": "https://api.eu.lever.co/v0/postings/discord?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "bandainamco",
+    "url": "https://boards-api.greenhouse.io/v1/boards/bandainamco/jobs?content=true",
+    "status": 200,
+    "total": 4,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "bandainamco",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/bandainamco/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/bandainamco/jobs?content=true ("
+  },
+  {
+    "kind": "ashby",
+    "board": "bandainamco",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/bandainamco?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "bandainamco",
+    "url": "https://api.lever.co/v0/postings/bandainamco?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "bandainamco",
+    "url": "https://api.eu.lever.co/v0/postings/bandainamco?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "gravity",
+    "url": "https://boards-api.greenhouse.io/v1/boards/gravity/jobs?content=true",
+    "status": 200,
+    "total": 3,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "gravity",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/gravity/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/gravity/jobs?content=true (Caus"
+  },
+  {
+    "kind": "ashby",
+    "board": "gravity",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/gravity?includeCompensation=true",
+    "status": 200,
+    "total": 1,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "gravity",
+    "url": "https://api.lever.co/v0/postings/gravity?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "gravity",
+    "url": "https://api.eu.lever.co/v0/postings/gravity?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "raven",
+    "url": "https://boards-api.greenhouse.io/v1/boards/raven/jobs?content=true",
+    "status": 200,
+    "total": 3,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "raven",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/raven/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/raven/jobs?content=true (Caused"
+  },
+  {
+    "kind": "ashby",
+    "board": "raven",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/raven?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "raven",
+    "url": "https://api.lever.co/v0/postings/raven?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "raven",
+    "url": "https://api.eu.lever.co/v0/postings/raven?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "undeadlabsllc",
+    "url": "https://boards-api.greenhouse.io/v1/boards/undeadlabsllc/jobs?content=true",
+    "status": 200,
+    "total": 1,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "undeadlabsllc",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/undeadlabsllc/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/undeadlabsllc/jobs?content=true"
+  },
+  {
+    "kind": "ashby",
+    "board": "undeadlabsllc",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/undeadlabsllc?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "undeadlabsllc",
+    "url": "https://api.lever.co/v0/postings/undeadlabsllc?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "undeadlabsllc",
+    "url": "https://api.eu.lever.co/v0/postings/undeadlabsllc?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "arenanet",
+    "url": "https://boards-api.greenhouse.io/v1/boards/arenanet/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "arenanet",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/arenanet/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/arenanet/jobs?content=true (Cau"
+  },
+  {
+    "kind": "ashby",
+    "board": "arenanet",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/arenanet?includeCompensation=true",
+    "status": 200,
+    "total": 2,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "arenanet",
+    "url": "https://api.lever.co/v0/postings/arenanet?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "arenanet",
+    "url": "https://api.eu.lever.co/v0/postings/arenanet?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "insomniac",
+    "url": "https://boards-api.greenhouse.io/v1/boards/insomniac/jobs?content=true",
+    "status": 200,
+    "total": 7,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "insomniac",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/insomniac/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/insomniac/jobs?content=true (Ca"
+  },
+  {
+    "kind": "ashby",
+    "board": "insomniac",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/insomniac?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "insomniac",
+    "url": "https://api.lever.co/v0/postings/insomniac?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "insomniac",
+    "url": "https://api.eu.lever.co/v0/postings/insomniac?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "teamlfg",
+    "url": "https://boards-api.greenhouse.io/v1/boards/teamlfg/jobs?content=true",
+    "status": 200,
+    "total": 10,
+    "matches": [
+      {
+        "id": "5659232004",
+        "req": "R-118993",
+        "title": "Tech Art Lead",
+        "location": "United States, Remote",
+        "url": "https://job-boards.greenhouse.io/teamlfg/jobs/5659232004",
+        "known": true
+      }
+    ]
+  },
+  {
+    "kind": "gh-eu",
+    "board": "teamlfg",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/teamlfg/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/teamlfg/jobs?content=true (Caus"
+  },
+  {
+    "kind": "ashby",
+    "board": "teamlfg",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/teamlfg?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "teamlfg",
+    "url": "https://api.lever.co/v0/postings/teamlfg?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "teamlfg",
+    "url": "https://api.eu.lever.co/v0/postings/teamlfg?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "epicgames",
+    "url": "https://boards-api.greenhouse.io/v1/boards/epicgames/jobs?content=true",
+    "status": 200,
+    "total": 149,
+    "matches": [
+      {
+        "id": "6099879004",
+        "req": "R27355",
+        "title": "Senior Technical Artist",
+        "location": "Porto Alegre,Rio Grande do Sul,Brazil",
+        "url": "https://epicgames.com/careers/jobs/6099879004?gh_jid=6099879004",
+        "known": true
+      },
+      {
+        "id": "6099870004",
+        "req": "R27355",
+        "title": "Senior Technical Artist",
+        "location": "Montreal,Quebec,Canada",
+        "url": "https://epicgames.com/careers/jobs/6099870004?gh_jid=6099870004",
+        "known": true
+      },
+      {
+        "id": "6139762004",
+        "req": "R27396",
+        "title": "Senior Technical Artist",
+        "location": "Cary,North Carolina,United States",
+        "url": "https://epicgames.com/careers/jobs/6139762004?gh_jid=6139762004",
+        "known": true
+      },
+      {
+        "id": "6143677004",
+        "req": "R27396",
+        "title": "Senior Technical Artist",
+        "location": "BLANK,BLANK,Multiple Locations",
+        "url": "https://epicgames.com/careers/jobs/6143677004?gh_jid=6143677004",
+        "known": true
+      },
+      {
+        "id": "6098902004",
+        "req": "R27355",
+        "title": "Senior Technical Artist",
+        "location": "Cary,North Carolina,United States",
+        "url": "https://epicgames.com/careers/jobs/6098902004?gh_jid=6098902004",
+        "known": true
+      },
+      {
+        "id": "6032230004",
+        "req": "R27350",
+        "title": "\tSenior Tools Programmer, UI & AI Workflows",
+        "location": "BLANK,BLANK,Multiple Locations",
+        "url": "https://epicgames.com/careers/jobs/6032230004?gh_jid=6032230004",
+        "known": true
+      },
+      {
+        "id": "6092597004",
+        "req": "R27350",
+        "title": "Senior Tools Programmer, UI & AI Workflows",
+        "location": "Montreal,Quebec,Canada",
+        "url": "https://epicgames.com/careers/jobs/6092597004?gh_jid=6092597004",
+        "known": false
+      },
+      {
+        "id": "6092595004",
+        "req": "R27350",
+        "title": "Senior Tools Programmer, UI & AI Workflows",
+        "location": "Vancouver,British Columbia,Canada",
+        "url": "https://epicgames.com/careers/jobs/6092595004?gh_jid=6092595004",
+        "known": false
+      },
+      {
+        "id": "6032228004",
+        "req": "R27350",
+        "title": "Senior Tools Programmer, UI & AI Workflows",
+        "location": "Cary,North Carolina,United States",
+        "url": "https://epicgames.com/careers/jobs/6032228004?gh_jid=6032228004",
+        "known": true
+      },
+      {
+        "id": "6147154004",
+        "req": "R27408",
+        "title": "Tech Art Intern",
+        "location": "Cary,North Carolina,United States",
+        "url": "https://epicgames.com/careers/jobs/6147154004?gh_jid=6147154004",
+        "known": false
+      }
+    ]
+  },
+  {
+    "kind": "gh-eu",
+    "board": "epicgames",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/epicgames/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/epicgames/jobs?content=true (Ca"
+  },
+  {
+    "kind": "ashby",
+    "board": "epicgames",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/epicgames?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "epicgames",
+    "url": "https://api.lever.co/v0/postings/epicgames?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "epicgames",
+    "url": "https://api.eu.lever.co/v0/postings/epicgames?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "scopely",
+    "url": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs?content=true",
+    "status": 200,
+    "total": 159,
+    "matches": [
+      {
+        "id": "5372414008",
+        "req": "JR106541",
+        "title": "  AI  Artist (2D Generalist ) - Bingo Bash",
+        "location": "IN - Bangalore, India",
+        "url": "https://job-boards.greenhouse.io/scopely/jobs/5372414008?gh_jid=5372414008",
+        "known": false
+      },
+      {
+        "id": "5406471008",
+        "req": "JR106628",
+        "title": "Technical Artist - Yahtzee! With Buddies",
+        "location": "ES - Barcelona, Spain",
+        "url": "https://job-boards.greenhouse.io/scopely/jobs/5406471008?gh_jid=5406471008",
+        "known": false
+      }
+    ]
+  },
+  {
+    "kind": "gh-eu",
+    "board": "scopely",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/scopely/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/scopely/jobs?content=true (Caus"
+  },
+  {
+    "kind": "ashby",
+    "board": "scopely",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/scopely?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "scopely",
+    "url": "https://api.lever.co/v0/postings/scopely?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "scopely",
+    "url": "https://api.eu.lever.co/v0/postings/scopely?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "figure",
+    "url": "https://boards-api.greenhouse.io/v1/boards/figure/jobs?content=true",
+    "status": 200,
+    "total": 12,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "figure",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/figure/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/figure/jobs?content=true (Cause"
+  },
+  {
+    "kind": "ashby",
+    "board": "figure",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/figure?includeCompensation=true",
+    "status": 200,
+    "total": 0,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "figure",
+    "url": "https://api.lever.co/v0/postings/figure?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "figure",
+    "url": "https://api.eu.lever.co/v0/postings/figure?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "stabilityai",
+    "url": "https://boards-api.greenhouse.io/v1/boards/stabilityai/jobs?content=true",
+    "status": 200,
+    "total": 7,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "stabilityai",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/stabilityai/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/stabilityai/jobs?content=true ("
+  },
+  {
+    "kind": "ashby",
+    "board": "stabilityai",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/stabilityai?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "stabilityai",
+    "url": "https://api.lever.co/v0/postings/stabilityai?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "stabilityai",
+    "url": "https://api.eu.lever.co/v0/postings/stabilityai?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "hedra",
+    "url": "https://boards-api.greenhouse.io/v1/boards/hedra/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "hedra",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/hedra/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/hedra/jobs?content=true (Caused"
+  },
+  {
+    "kind": "ashby",
+    "board": "hedra",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/hedra?includeCompensation=true",
+    "status": 200,
+    "total": 9,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "hedra",
+    "url": "https://api.lever.co/v0/postings/hedra?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "hedra",
+    "url": "https://api.eu.lever.co/v0/postings/hedra?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "pika",
+    "url": "https://boards-api.greenhouse.io/v1/boards/pika/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "pika",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/pika/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/pika/jobs?content=true (Caused "
+  },
+  {
+    "kind": "ashby",
+    "board": "pika",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/pika?includeCompensation=true",
+    "status": 200,
+    "total": 12,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "pika",
+    "url": "https://api.lever.co/v0/postings/pika?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "pika",
+    "url": "https://api.eu.lever.co/v0/postings/pika?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "runway",
+    "url": "https://boards-api.greenhouse.io/v1/boards/runway/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "runway",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/runway/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/runway/jobs?content=true (Cause"
+  },
+  {
+    "kind": "ashby",
+    "board": "runway",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/runway?includeCompensation=true",
+    "status": 200,
+    "total": 4,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "runway",
+    "url": "https://api.lever.co/v0/postings/runway?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "runway",
+    "url": "https://api.eu.lever.co/v0/postings/runway?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "synthesia",
+    "url": "https://boards-api.greenhouse.io/v1/boards/synthesia/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "synthesia",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/synthesia/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/synthesia/jobs?content=true (Ca"
+  },
+  {
+    "kind": "ashby",
+    "board": "synthesia",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/synthesia?includeCompensation=true",
+    "status": 200,
+    "total": 52,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "synthesia",
+    "url": "https://api.lever.co/v0/postings/synthesia?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "synthesia",
+    "url": "https://api.eu.lever.co/v0/postings/synthesia?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "physicalintelligence",
+    "url": "https://boards-api.greenhouse.io/v1/boards/physicalintelligence/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "physicalintelligence",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/physicalintelligence/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/physicalintelligence/jobs?conte"
+  },
+  {
+    "kind": "ashby",
+    "board": "physicalintelligence",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/physicalintelligence?includeCompensation=true",
+    "status": 200,
+    "total": 35,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "physicalintelligence",
+    "url": "https://api.lever.co/v0/postings/physicalintelligence?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "physicalintelligence",
+    "url": "https://api.eu.lever.co/v0/postings/physicalintelligence?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "icon",
+    "url": "https://boards-api.greenhouse.io/v1/boards/icon/jobs?content=true",
+    "status": 200,
+    "total": 0,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "icon",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/icon/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/icon/jobs?content=true (Caused "
+  },
+  {
+    "kind": "ashby",
+    "board": "icon",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/icon?includeCompensation=true",
+    "status": 200,
+    "total": 6,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "icon",
+    "url": "https://api.lever.co/v0/postings/icon?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "icon",
+    "url": "https://api.eu.lever.co/v0/postings/icon?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "midjourney",
+    "url": "https://boards-api.greenhouse.io/v1/boards/midjourney/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "midjourney",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/midjourney/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/midjourney/jobs?content=true (C"
+  },
+  {
+    "kind": "ashby",
+    "board": "midjourney",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/midjourney?includeCompensation=true",
+    "status": 200,
+    "total": 18,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "midjourney",
+    "url": "https://api.lever.co/v0/postings/midjourney?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "midjourney",
+    "url": "https://api.eu.lever.co/v0/postings/midjourney?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "lightspeed",
+    "url": "https://boards-api.greenhouse.io/v1/boards/lightspeed/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "lightspeed",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/lightspeed/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/lightspeed/jobs?content=true (C"
+  },
+  {
+    "kind": "ashby",
+    "board": "lightspeed",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/lightspeed?includeCompensation=true",
+    "status": 200,
+    "total": 4,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "lightspeed",
+    "url": "https://api.lever.co/v0/postings/lightspeed?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "lightspeed",
+    "url": "https://api.eu.lever.co/v0/postings/lightspeed?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "sonyinteractiveentertainmentglobal",
+    "url": "https://boards-api.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs?content=true",
+    "status": 200,
+    "total": 192,
+    "matches": [
+      {
+        "id": "6166111004",
+        "req": "R-125128",
+        "title": "Lead Character Tools Engineer",
+        "location": "United States, Remote",
+        "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6166111004",
+        "known": true
+      }
+    ]
+  },
+  {
+    "kind": "gh-eu",
+    "board": "sonyinteractiveentertainmentglobal",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/sonyinteractiveentertainmentglo"
+  },
+  {
+    "kind": "ashby",
+    "board": "sonyinteractiveentertainmentglobal",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/sonyinteractiveentertainmentglobal?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "sonyinteractiveentertainmentglobal",
+    "url": "https://api.lever.co/v0/postings/sonyinteractiveentertainmentglobal?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "sonyinteractiveentertainmentglobal",
+    "url": "https://api.eu.lever.co/v0/postings/sonyinteractiveentertainmentglobal?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "siei",
+    "url": "https://boards-api.greenhouse.io/v1/boards/siei/jobs?content=true",
+    "status": 200,
+    "total": 61,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "siei",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/siei/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/siei/jobs?content=true (Caused "
+  },
+  {
+    "kind": "ashby",
+    "board": "siei",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/siei?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "siei",
+    "url": "https://api.lever.co/v0/postings/siei?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "siei",
+    "url": "https://api.eu.lever.co/v0/postings/siei?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "pdi",
+    "url": "https://boards-api.greenhouse.io/v1/boards/pdi/jobs?content=true",
+    "status": 200,
+    "total": 18,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "pdi",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/pdi/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/pdi/jobs?content=true (Caused b"
+  },
+  {
+    "kind": "ashby",
+    "board": "pdi",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/pdi?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "pdi",
+    "url": "https://api.lever.co/v0/postings/pdi?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "pdi",
+    "url": "https://api.eu.lever.co/v0/postings/pdi?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "havenenglish",
+    "url": "https://boards-api.greenhouse.io/v1/boards/havenenglish/jobs?content=true",
+    "status": 200,
+    "total": 3,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "havenenglish",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/havenenglish/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/havenenglish/jobs?content=true "
+  },
+  {
+    "kind": "ashby",
+    "board": "havenenglish",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/havenenglish?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "havenenglish",
+    "url": "https://api.lever.co/v0/postings/havenenglish?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "havenenglish",
+    "url": "https://api.eu.lever.co/v0/postings/havenenglish?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "riotgames",
+    "url": "https://boards-api.greenhouse.io/v1/boards/riotgames/jobs?content=true",
+    "status": 200,
+    "total": 155,
+    "matches": [
+      {
+        "id": "8142698",
+        "req": "6145",
+        "title": "Rendering Technical Artist II - League of Legends (Contract)",
+        "location": "Singapore",
+        "url": "https://www.riotgames.com/en/work-with-us/job/8142698?gh_jid=8142698",
+        "known": true
+      },
+      {
+        "id": "8082804",
+        "req": "REQ-0010170",
+        "title": "Senior Technical Artist, Animation - Unpublished R&D Product",
+        "location": "Shanghai, China",
+        "url": "https://www.riotgames.com/en/work-with-us/job/8082804?gh_jid=8082804",
+        "known": true
+      },
+      {
+        "id": "8078074",
+        "req": "REQ-0010156",
+        "title": "Staff Machine Learning Engineer, Animation - Singapore Efficiency Team",
+        "location": "Singapore",
+        "url": "https://www.riotgames.com/en/work-with-us/job/8078074?gh_jid=8078074",
+        "known": true
+      },
+      {
+        "id": "8080761",
+        "req": "REQ-0010166",
+        "title": "Staff Software Engineer, Engine & Tools - Unpublished R&D Product",
+        "location": "Sydney, Australia",
+        "url": "https://www.riotgames.com/en/work-with-us/job/8080761?gh_jid=8080761",
+        "known": true
+      }
+    ]
+  },
+  {
+    "kind": "gh-eu",
+    "board": "riotgames",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/riotgames/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/riotgames/jobs?content=true (Ca"
+  },
+  {
+    "kind": "ashby",
+    "board": "riotgames",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/riotgames?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "riotgames",
+    "url": "https://api.lever.co/v0/postings/riotgames?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "riotgames",
+    "url": "https://api.eu.lever.co/v0/postings/riotgames?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "paralleldomain",
+    "url": "https://boards-api.greenhouse.io/v1/boards/paralleldomain/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "paralleldomain",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/paralleldomain/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/paralleldomain/jobs?content=tru"
+  },
+  {
+    "kind": "ashby",
+    "board": "paralleldomain",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/paralleldomain?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "paralleldomain",
+    "url": "https://api.lever.co/v0/postings/paralleldomain?mode=json",
+    "status": 200,
+    "total": 8,
+    "matches": [
+      {
+        "id": "d427e0c6-30f4-40f6-8dc8-9b0d68fbb53c",
+        "req": "",
+        "title": "Principal Technical Artist",
+        "location": "Vancouver, British Columbia, Canada",
+        "url": "https://jobs.lever.co/paralleldomain/d427e0c6-30f4-40f6-8dc8-9b0d68fbb53c",
+        "known": true
+      },
+      {
+        "id": "75b8d8ab-afa3-410e-87c5-db6e37e5eef6",
+        "req": "",
+        "title": "Senior Sensor Simulation Engineer, Radar",
+        "location": "Remote",
+        "url": "https://jobs.lever.co/paralleldomain/75b8d8ab-afa3-410e-87c5-db6e37e5eef6",
+        "known": false
+      }
+    ]
+  },
+  {
+    "kind": "lever-eu",
+    "board": "paralleldomain",
+    "url": "https://api.eu.lever.co/v0/postings/paralleldomain?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "genies",
+    "url": "https://boards-api.greenhouse.io/v1/boards/genies/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "genies",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/genies/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/genies/jobs?content=true (Cause"
+  },
+  {
+    "kind": "ashby",
+    "board": "genies",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/genies?includeCompensation=true",
+    "status": 200,
+    "total": 1,
+    "matches": []
+  },
+  {
+    "kind": "lever",
+    "board": "genies",
+    "url": "https://api.lever.co/v0/postings/genies?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "genies",
+    "url": "https://api.eu.lever.co/v0/postings/genies?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "spaitial",
+    "url": "https://boards-api.greenhouse.io/v1/boards/spaitial/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "spaitial",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/spaitial/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/spaitial/jobs?content=true (Cau"
+  },
+  {
+    "kind": "ashby",
+    "board": "spaitial",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/spaitial?includeCompensation=true",
+    "status": 200,
+    "total": 10,
+    "matches": [
+      {
+        "id": "0ad57fb1-3181-4428-afa1-ef64fb5581fc",
+        "req": "",
+        "title": "Technical Artist",
+        "location": "London",
+        "url": "https://jobs.ashbyhq.com/spaitial/0ad57fb1-3181-4428-afa1-ef64fb5581fc",
+        "known": false
+      }
+    ]
+  },
+  {
+    "kind": "lever",
+    "board": "spaitial",
+    "url": "https://api.lever.co/v0/postings/spaitial?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "spaitial",
+    "url": "https://api.eu.lever.co/v0/postings/spaitial?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "wonderstudios",
+    "url": "https://boards-api.greenhouse.io/v1/boards/wonderstudios/jobs?content=true",
+    "status": 200,
+    "total": 2,
+    "matches": []
+  },
+  {
+    "kind": "gh-eu",
+    "board": "wonderstudios",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/wonderstudios/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/wonderstudios/jobs?content=true"
+  },
+  {
+    "kind": "ashby",
+    "board": "wonderstudios",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/wonderstudios?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "wonderstudios",
+    "url": "https://api.lever.co/v0/postings/wonderstudios?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "wonderstudios",
+    "url": "https://api.eu.lever.co/v0/postings/wonderstudios?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "kaedim",
+    "url": "https://boards-api.greenhouse.io/v1/boards/kaedim/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "kaedim",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/kaedim/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/kaedim/jobs?content=true (Cause"
+  },
+  {
+    "kind": "ashby",
+    "board": "kaedim",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/kaedim?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "kaedim",
+    "url": "https://api.lever.co/v0/postings/kaedim?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "kaedim",
+    "url": "https://api.eu.lever.co/v0/postings/kaedim?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "magnopus",
+    "url": "https://boards-api.greenhouse.io/v1/boards/magnopus/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "magnopus",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/magnopus/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/magnopus/jobs?content=true (Cau"
+  },
+  {
+    "kind": "ashby",
+    "board": "magnopus",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/magnopus?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "magnopus",
+    "url": "https://api.lever.co/v0/postings/magnopus?mode=json",
+    "status": 200,
+    "total": 5,
+    "matches": [
+      {
+        "id": "6721b1c1-23e1-47b4-9289-183c5c0f918c",
+        "req": "",
+        "title": "AI Artist",
+        "location": "Los Angeles, United States",
+        "url": "https://jobs.lever.co/magnopus/6721b1c1-23e1-47b4-9289-183c5c0f918c",
+        "known": true
+      },
+      {
+        "id": "b3a286d3-67c8-4111-9770-22b530563d65",
+        "req": "",
+        "title": "AI Tech Artist",
+        "location": "Los Angeles, United States",
+        "url": "https://jobs.lever.co/magnopus/b3a286d3-67c8-4111-9770-22b530563d65",
+        "known": true
+      },
+      {
+        "id": "d39c93e1-db4a-4bdf-8381-6ea6fc4358d9",
+        "req": "",
+        "title": "Senior Technical Artist - Freelance",
+        "location": "St Albans, United Kingdom",
+        "url": "https://jobs.lever.co/magnopus/d39c93e1-db4a-4bdf-8381-6ea6fc4358d9",
+        "known": false
+      }
+    ]
+  },
+  {
+    "kind": "lever-eu",
+    "board": "magnopus",
+    "url": "https://api.eu.lever.co/v0/postings/magnopus?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "inworldai",
+    "url": "https://boards-api.greenhouse.io/v1/boards/inworldai/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "inworldai",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/inworldai/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/inworldai/jobs?content=true (Ca"
+  },
+  {
+    "kind": "ashby",
+    "board": "inworldai",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/inworldai?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "inworldai",
+    "url": "https://api.lever.co/v0/postings/inworldai?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "inworldai",
+    "url": "https://api.eu.lever.co/v0/postings/inworldai?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "gh",
+    "board": "eyeline",
+    "url": "https://boards-api.greenhouse.io/v1/boards/eyeline/jobs?content=true",
+    "status": 404
+  },
+  {
+    "kind": "gh-eu",
+    "board": "eyeline",
+    "url": "https://boards-api.eu.greenhouse.io/v1/boards/eyeline/jobs?content=true",
+    "error": "HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/eyeline/jobs?content=true (Caus"
+  },
+  {
+    "kind": "ashby",
+    "board": "eyeline",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/eyeline?includeCompensation=true",
+    "status": 404
+  },
+  {
+    "kind": "lever",
+    "board": "eyeline",
+    "url": "https://api.lever.co/v0/postings/eyeline?mode=json",
+    "status": 404
+  },
+  {
+    "kind": "lever-eu",
+    "board": "eyeline",
+    "url": "https://api.eu.lever.co/v0/postings/eyeline?mode=json",
+    "status": 404
+  }
+]

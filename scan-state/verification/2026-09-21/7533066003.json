@@ -1,0 +1,55 @@
+{
+  "absolute_url": "https://job-boards.greenhouse.io/2k/jobs/7533066003",
+  "data_compliance": [
+    {
+      "type": "gdpr",
+      "requires_consent": false,
+      "requires_processing_consent": false,
+      "requires_retention_consent": false,
+      "retention_period": null,
+      "demographic_data_consent_applies": true
+    }
+  ],
+  "education": "education_optional",
+  "internal_job_id": 5678741003,
+  "location": {
+    "name": "Brighton, England, United Kingdom"
+  },
+  "metadata": [
+    {
+      "id": 48028786003,
+      "name": "Early Careers Job?",
+      "value": null,
+      "value_type": "yes_no"
+    }
+  ],
+  "id": 7533066003,
+  "updated_at": "2026-09-10T13:07:00-04:00",
+  "requisition_id": "R_116609",
+  "title": "Senior Gameplay and Animation Engineer",
+  "company_name": "2K",
+  "first_published": "2025-11-19T03:54:44-05:00",
+  "language": "en",
+  "application_deadline": null,
+  "content": "&lt;table&gt;\n&lt;thead&gt;\n&lt;tr&gt;\n&lt;th&gt;\n&lt;p&gt;&lt;strong&gt;Job Title&lt;/strong&gt;&lt;/p&gt;\n&lt;/th&gt;\n&lt;th&gt;\n&lt;p&gt;&lt;strong&gt;Senior Gameplay &amp;amp; Animation Engineer&lt;/strong&gt;&lt;/p&gt;\n&lt;/th&gt;\n&lt;/tr&gt;\n&lt;/thead&gt;\n&lt;tbody&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Department&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Engineering&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Location(s)&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Brighton (preferred), Brno, Prague&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Reports To&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Lead engineer&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Job Type (Permanent, fixed term, internship)&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;td&gt;\n&lt;p&gt;&lt;strong&gt;Permanent&lt;/strong&gt;&lt;/p&gt;\n&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;\n&lt;p&gt;&lt;strong&gt;&lt;br&gt;Who We Are&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Home to the award winning Mafia franchise, our team are united by passion for rich narrative storytelling, cinematic presentation and AAA craft. We&#39;re looking for creative minds and driven professionals who share our love of story, style, and adventure. If you&#39;re ready to help shape the next generation of narrative driven games, we&#39;d love to hear from you.&lt;/p&gt;\n&lt;p&gt;&lt;br&gt;&lt;strong&gt;Job Summary&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;As a Senior Gameplay &amp;amp; Animation Engineer you will set a&amp;nbsp; high bar for code quality and a passion for gameplay and animation. In this role, you will own and continue the development of our key gameplay and animation systems, you will extend and maintain the code of our technology, tools, and pipelines, working closely with the animators, character artists, designers, and programmers to help develop spectacular gameplay features for our games.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Duties and Responsibilities&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Work within Unreal Engine 5 adapting existing systems and building new technology to fulfil the project’s technical needs and creativity.&lt;/li&gt;\n&lt;li&gt;Prototyping and coding gameplay and animation features&lt;/li&gt;\n&lt;li&gt;Work closely and constructively with design, animation, and engineering teams to realise creative ambitions&lt;/li&gt;\n&lt;li&gt;&amp;nbsp;Support planning efforts by estimating and dependency checking gameplay feature development&lt;/li&gt;\n&lt;li&gt;&amp;nbsp;Identify technical and developmental risks/obstacles and generate solutions to overcome identified risks&lt;/li&gt;\n&lt;li&gt;Research coding techniques and algorithms in order to keep current on technological developments and advancements in the game industry.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Essential Skills, Attributes and Experience&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Demonstrable programming experience in a creative environment&lt;/li&gt;\n&lt;li&gt;Shipped one or more AAA game titles, ideally using Unreal Engine&lt;/li&gt;\n&lt;li&gt;Advanced proficiency in C++, linear algebra, 3D Maths and strong familiarity with Object-Oriented (OO) design principles&lt;/li&gt;\n&lt;li&gt;Experience with GAS - the Unreal Gameplay Ability System&lt;/li&gt;\n&lt;li&gt;Unreal Engine, Blueprints and Unreal Animation Principles&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Dedication to code quality and documentation, and ability to learn and master new technologies and code&lt;/li&gt;\n&lt;li&gt;Ability to work independently and efficiently under deadlines&lt;/li&gt;\n&lt;li&gt;Effective communicator and collaborator with multi-disciplinary team members&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Highly Desirable&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Hands-on experience developing for Unreal Engine and Xbox Series X/S and PS5&lt;/li&gt;\n&lt;li&gt;Experience with player controlled characters, Unreal enhanced inputs, cameras and camera systems&lt;/li&gt;\n&lt;li&gt;Implementation experience in one or more of the following areas, Inverse Kinematics techniques, Ragdoll and physics-based character animation, Procedural animation techniques, Keyframe animation and forward kinematics, Machine learning driven animation techniques&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;hr&gt;\n&lt;p&gt;Hangar 13&amp;nbsp; prides itself on the diversity of its team members, partners, and communities.&amp;nbsp; For this reason, we remain committed to providing equal employment opportunity in all aspects of the employment relationship, from recruitment and hiring through compensation, benefits, discipline and termination.&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;As an equal opportunity employer, we are also committed to ensuring that qualified individuals with disabilities are provided reasonable accommodation(s) to participate in the job application and/or interview process, to perform their essential job functions, and to receive other benefits and privileges of employment.&amp;nbsp; Please contact us if you need to request reasonable accommodation.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;SECURITY NOTICE -&amp;nbsp; &lt;/strong&gt;We have recently been made aware of increasing occurrences of bad actors posing as company HR personnel to gain information from &quot;potential candidates&quot;, in the form of job interviews and offers. These scams can be quite sophisticated and appear legitimate.&lt;/p&gt;\n&lt;p&gt;Please know that Hangar 13 and 2K never use instant messaging apps to contact prospective employees or to conduct interviews.&lt;/p&gt;\n&lt;p&gt;If you believe you have been a victim of such a scam, you may fill out a complaint form at &lt;a href=&quot;https://complaint.ic3.gov/&quot;&gt;https://complaint.ic3.gov/&lt;/a&gt; and &lt;a href=&quot;https://reportfraud.ftc.gov/&quot;&gt;https://reportfraud.ftc.gov/&lt;/a&gt; detailing as much as possible. We are taking these matters very seriously and apologize for any inconvenience.&lt;/p&gt;\n&lt;p&gt;#LI-Hybrid&lt;/p&gt;\n&lt;p&gt;#LI-JF1&lt;/p&gt;",
+  "departments": [
+    {
+      "id": 4013291003,
+      "name": "Game Programming - Hangar 13",
+      "child_ids": [],
+      "parent_id": 4013210003
+    }
+  ],
+  "offices": [
+    {
+      "id": 4007892003,
+      "name": "Brighton, England",
+      "location": "Brighton, England, United Kingdom",
+      "child_ids": [],
+      "parent_id": 4007868003
+    }
+  ],
+  "ai_disclaimer": null,
+  "include_ai_disclaimer": null,
+  "ai_opt_out_request_url": null
+}

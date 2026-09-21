@@ -1,0 +1,104 @@
+{
+  "absolute_url": "https://job-boards.greenhouse.io/hasbro/jobs/4250647009",
+  "data_compliance": [
+    {
+      "type": "gdpr",
+      "requires_consent": false,
+      "requires_processing_consent": false,
+      "requires_retention_consent": false,
+      "retention_period": null,
+      "demographic_data_consent_applies": false
+    }
+  ],
+  "internal_job_id": 4146533009,
+  "location": {
+    "name": "Montréal, Quebec, Canada"
+  },
+  "metadata": [
+    {
+      "id": 6029429009,
+      "name": "Position Number",
+      "value": "50012861",
+      "value_type": "short_text"
+    },
+    {
+      "id": 6152853009,
+      "name": "Recruiter",
+      "value": {
+        "name": "Christian Porter",
+        "email": "christian.porter@wizards.com",
+        "user_id": 4196941009,
+        "employee_id": "16012154"
+      },
+      "value_type": "user"
+    },
+    {
+      "id": 6152854009,
+      "name": "HR Coordinator",
+      "value": null,
+      "value_type": "user"
+    },
+    {
+      "id": 6152855009,
+      "name": "HR Business Partner",
+      "value": {
+        "name": "Sijaliny Sivapatham",
+        "email": "sijaliny.sivapatham@hasbro.com",
+        "user_id": 4254367009,
+        "employee_id": "16008834"
+      },
+      "value_type": "user"
+    },
+    {
+      "id": 6152856009,
+      "name": "Local HR Business Partner",
+      "value": {
+        "name": "Sijaliny Sivapatham",
+        "email": "sijaliny.sivapatham@hasbro.com",
+        "user_id": 4254367009,
+        "employee_id": "16008834"
+      },
+      "value_type": "user"
+    },
+    {
+      "id": 6152857009,
+      "name": "Recruiting Coordinator",
+      "value": {
+        "name": "Christian Porter",
+        "email": "christian.porter@wizards.com",
+        "user_id": 4196941009,
+        "employee_id": "16012154"
+      },
+      "value_type": "user"
+    }
+  ],
+  "id": 4250647009,
+  "updated_at": "2026-09-09T20:07:43-04:00",
+  "requisition_id": "50064",
+  "title": "Full Stack Engineer – AI Character Platform",
+  "company_name": "Hasbro",
+  "first_published": "2026-08-19T10:22:48-04:00",
+  "language": "en",
+  "application_deadline": null,
+  "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;We&amp;nbsp;take play seriously. We’re looking for curious adventurers ready to find their party, fueled by imagination&amp;nbsp;and drive&amp;nbsp;to build what’s never been built before. At Hasbro and Wizards of the Coast, you’ll collaborate with passionate teams to reimagine our iconic brands and create experiences that spark joy, connection, and community through the magic of play. This is your chance to shape legendary play that lasts a lifetime.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;We’re&amp;nbsp;building something new inside our AI Studio, and&amp;nbsp;we’re&amp;nbsp;looking for a Full Stack Engineer to help build it with us. This role sits at the center of a new platform that&amp;nbsp;is being&amp;nbsp;actively designed and shipped. The architecture is still taking shape, and the integration surface is constantly expanding. What excites us is the opportunity to build the infrastructure that makes never-before-imagined character experiences possible.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We work where storytelling, imagination, and technology converge. Our focus is on building the core platform: the APIs, the admin tooling, the service integrations, and the delivery infrastructure that makes AI-powered character interactions real. This work connects what&amp;nbsp;brand&amp;nbsp;and creative teams envision with what audiences&amp;nbsp;ultimately experience.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;This role is foundational to everything the platform does. Working closely with the Engineering Manager and Principal AI Engineer, this Full Stack Engineer will own significant portions of the system end to end — from the tooling that configures and versions character behavior to the API layer that external partners and products consume. Success here means shipping features that hold up under real-world conditions and&amp;nbsp;integrating&amp;nbsp;reliably with the AI services that bring characters to life.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What&amp;nbsp;You’ll&amp;nbsp;Do&lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Design and build features for our AI character platform. This includes: the admin tooling, as well as the API layer consumed by external integrations and partners.&lt;/li&gt;\n&lt;li&gt;Develop,&amp;nbsp;maintain, and evolve the REST APIs that power character experiences across interaction modalities, with attention to versioning, access control, and reliability.&lt;/li&gt;\n&lt;li&gt;Integrate with third-party AI and media services, including LLM providers, voice services (STT/TTS), and real-time delivery infrastructure.&lt;/li&gt;\n&lt;li&gt;Contribute to AWS infrastructure, deployment pipelines, and environment management as the platform&amp;nbsp;grows&amp;nbsp;and new capabilities are introduced.&lt;/li&gt;\n&lt;li&gt;Partner closely with the Engineering Manager and Principal AI Engineer on architectural decisions, code review, and technical planning.&lt;/li&gt;\n&lt;li&gt;Participate in observability, on-call practices, and operational improvements to ensure the platform&amp;nbsp;remains&amp;nbsp;reliable as usage scales.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What You Will Bring&lt;/strong&gt;&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;3+ years of full stack engineering experience with a strong backend emphasis.&lt;/li&gt;\n&lt;li&gt;Proficiency&amp;nbsp;with modern frontend frameworks (React or equivalent) and backend technologies (Node.js and/or Python).&lt;/li&gt;\n&lt;li&gt;Experience building, versioning, and&amp;nbsp;maintaining&amp;nbsp;production&amp;nbsp;REST APIs consumed by external teams or partners.&lt;/li&gt;\n&lt;li&gt;Solid AWS fundamentals — Lambda, API Gateway, RDS, S3, and related services.&lt;/li&gt;\n&lt;li&gt;A track record&amp;nbsp;of integrating with third-party APIs in production environments, including managing reliability, error handling, and graceful degradation.&lt;/li&gt;\n&lt;li&gt;Strong communication&amp;nbsp;skills and comfort working in a small, fast-moving team across multiple concurrent workstreams.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Extra&lt;/strong&gt; &lt;strong&gt;Credit&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience integrating with LLM APIs (OpenAI, Gemini, Anthropic, or equivalent).&lt;/li&gt;\n&lt;li&gt;Familiarity with real-time communication systems (WebRTC,&amp;nbsp;WebSockets, or&amp;nbsp;LiveKit).&lt;/li&gt;\n&lt;li&gt;Experience with voice and audio API integrations (TTS/STT).&lt;/li&gt;\n&lt;li&gt;Background in platform, developer-tooling, or API-first product development.&lt;/li&gt;\n&lt;li&gt;Observability experience with Datadog or equivalent tooling.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;We are an Equal Opportunity / Affirmative Action Employer&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Hasbro is committed to equality of opportunity in all aspects of employment. We are committed to making all employment decisions without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, marital status, or any other legally protected status.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment. If you have a disability and require assistance in this application process and need to request an accommodation, please contact your recruiter or coordinator.&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Employees may be eligible for annual and long-term incentives as part of their overall compensation package, depending on role, location, and eligibility. Benefits and programs may include:&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Health &amp;amp; Wellness&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Time Off to Recharge&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Financial Well-being&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Life &amp;amp; Family Support&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Volunteer and Community Initiatives&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Learning &amp;amp; Development&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-size: 12pt;&quot;&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;Exclusive Perks&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;span data-olk-copy-source=&quot;MailCompose&quot;&gt;Please review our &lt;/span&gt;&lt;a id=&quot;OWAf3b48604-66ff-cab5-fa36-85c2d05d437e&quot; class=&quot;OWAAutoLink&quot; href=&quot;https://nam11.safelinks.protection.outlook.com/?url=http%3A%2F%2Fdocs.hasbro.com%2Fprivacy%2Fjob-applicant&amp;amp;data=05%7C02%7CMaria.Hughes%40wizards.com%7C73f450b2476e4441be3308dec7006d14%7C701edd3ec7a84789b1ce8a243620d68f%7C0%7C0%7C639167001791388387%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;amp;sdata=QzsYnPcynaB0OC2yYMSHab2TyW8jOlZQWyr87FBwDt8%3D&amp;amp;reserved=0&quot; data-auth=&quot;NotApplicable&quot;&gt;Applicant Privacy Notice&lt;/a&gt; to learn how we collect, use, and protect your personal information in connection with the application process.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;",
+  "departments": [
+    {
+      "id": 4024847009,
+      "name": "Hasbro AI Studio",
+      "child_ids": [],
+      "parent_id": 4024846009
+    }
+  ],
+  "offices": [
+    {
+      "id": 4021760009,
+      "name": "Montréal",
+      "location": "Montréal, Quebec, Canada",
+      "child_ids": [],
+      "parent_id": 4021741009
+    }
+  ],
+  "ai_disclaimer": "<p>We use Greenhouse’s AI-powered Talent Matching tool to compare your application against our job requirements.</p>",
+  "include_ai_disclaimer": false,
+  "ai_opt_out_request_url": "http://app9.greenhouse.io/ai_opt_out_request/job_post/4250647009/ai_opt_out"
+}

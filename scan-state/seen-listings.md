@@ -174,3 +174,69 @@ One line per scan run, so you can see cadence and yield over time.
 - Lockwood Workable 0F75CE6A58: closed (not_found redirect), archived JD.
 - Scopely Greenhouse 5011503008: closed (official API 404), archived JD.
 - EA Apex 215737, Mob 5233450007, Visual Concepts NBA 2K: duplicate inbox records reconciled, no new sent or export state.
+
+
+## Job scan, 2026-09-21
+
+28 draft packets (26 vacancies, two talent pools); 14 compensation holds; 12 outside-track records; two duplicate/application reconciliations. [Report](2026-09-21-scan.md). Both inboxes clear.
+
+| Company | Requisition / posting | Role / URL | Outcome |
+|---|---|---|---|
+| 2K / Hangar 13 | R_118064 / 7763604003 | [Senior Animation Engineer](https://job-boards.greenhouse.io/2k/jobs/7763604003) | drafted; applications/2026-09-21-2k-senior-animation-engineer |
+| 2K / Hangar 13 | R_116609 / 7533066003 | [Senior Gameplay and Animation Engineer](https://job-boards.greenhouse.io/2k/jobs/7533066003) | drafted; applications/2026-09-21-2k-senior-gameplay-animation-engineer |
+| 2K / Small Axe | R_118356 / 7803231003 | [Senior Gameplay Animation Software Engineer](https://job-boards.greenhouse.io/2k/jobs/7803231003) | hold: compensation |
+| Behaviour Interactive | e7cd98ec-d9af-406a-b23e-6fba91f0178b / e7cd98ec-d9af-406a-b23e-6fba91f0178b | [Sales & Partnerships Manager / Gestionnaire des ventes et partenariats](https://jobs.lever.co/bhvr/e7cd98ec-d9af-406a-b23e-6fba91f0178b) | recorded |
+| Behaviour Interactive | 27959b6d-7071-4005-99aa-f035b74f0e65 / 27959b6d-7071-4005-99aa-f035b74f0e65 | [Senior Technical Animator - Dead by Daylight / Animateur·rice Technique Sénior·e - Dead by Daylight.](https://jobs.lever.co/bhvr/27959b6d-7071-4005-99aa-f035b74f0e65) | drafted; applications/2026-09-21-behaviour-senior-technical-animator-dbd |
+| Hasbro | 50439 / 4331771009 | [AI Creative Solution Partner ](https://job-boards.greenhouse.io/hasbro/jobs/4331771009) | drafted; applications/2026-09-21-hasbro-ai-creative-solution-partner |
+| Hasbro | 50064 / 4250647009 | [Full Stack Engineer – AI Character Platform](https://job-boards.greenhouse.io/hasbro/jobs/4250647009) | recorded |
+| Larian Studios | f499a22b-9ea6-418b-be66-c0d7b5efaee3 / f499a22b-9ea6-418b-be66-c0d7b5efaee3 | [Technical Animator or Rigger – Open Application / Animateur technique ou de squelettage - candidature ouverte](https://jobs.lever.co/larian/f499a22b-9ea6-418b-be66-c0d7b5efaee3) | drafted talent pool; applications/2026-09-21-larian-technical-animator-rigger-open-application |
+| Larian Studios | 4ef19671-90b0-4cc7-9365-64aa3c671563 / 4ef19671-90b0-4cc7-9365-64aa3c671563 | [Technical Artist – Open Application / Artiste technique - candidature libre](https://jobs.lever.co/larian/4ef19671-90b0-4cc7-9365-64aa3c671563) | drafted talent pool; applications/2026-09-21-larian-technical-artist-open-application |
+| Roblox | 6340 / 7992558 | [Developer Engagement Representative - Thailand (Part-Time Contract)](https://careers.roblox.com/jobs/7992558?gh_jid=7992558) | recorded |
+| Roblox | 23076 / 7629843 | [Principal Machine Learning Engineer, Embodied AI and Smart NPCs](https://careers.roblox.com/jobs/7629843?gh_jid=7629843) | recorded |
+| Roblox | 32809 / 8035873 | [Senior Product Manager, AI Content Safety](https://careers.roblox.com/jobs/8035873?gh_jid=8035873) | recorded |
+| Roblox | 6395 / 8024947 | [Senior Software Engineer, Avatar Animation ](https://careers.roblox.com/jobs/8024947?gh_jid=8024947) | drafted; applications/2026-09-21-roblox-avatar-animation-canada |
+| Roblox | 1578 / 7540219 | [Senior Software Engineer, Avatar Animation ](https://careers.roblox.com/jobs/7540219?gh_jid=7540219) | drafted; applications/2026-09-21-roblox-avatar-animation-us |
+| Roblox | 38087 / 8079795 | [Senior Software Engineer - Studio Tools ](https://careers.roblox.com/jobs/8079795?gh_jid=8079795) | drafted; applications/2026-09-21-roblox-studio-tools |
+| Skydance Animation | 855b4875-4a82-479d-bce1-0fd7a81734bf / 855b4875-4a82-479d-bce1-0fd7a81734bf | [Senior Rigging Artist](https://jobs.lever.co/skydance/855b4875-4a82-479d-bce1-0fd7a81734bf) | existing application |
+| Moon Active | 33a48de5-40cd-4a03-beac-5c2833401a2e / 33a48de5-40cd-4a03-beac-5c2833401a2e | [Technical Artist](https://jobs.ashbyhq.com/moonactive/33a48de5-40cd-4a03-beac-5c2833401a2e) | drafted; applications/2026-09-21-moon-active-technical-artist |
+| Moon Active | e08085a5-f3cf-4c0b-820a-053186774857 / e08085a5-f3cf-4c0b-820a-053186774857 | [Technical Artist (Playable Ads)](https://jobs.ashbyhq.com/moonactive/e08085a5-f3cf-4c0b-820a-053186774857) | drafted; applications/2026-09-21-moon-active-technical-artist-playable-ads |
+| Epic Games | R27350 / 6092597004 | [Senior Tools Programmer, UI & AI Workflows](https://epicgames.com/careers/jobs/6092597004?gh_jid=6092597004) | duplicate location |
+| Epic Games | R27350 / 6092595004 | [Senior Tools Programmer, UI & AI Workflows](https://epicgames.com/careers/jobs/6092595004?gh_jid=6092595004) | drafted; applications/2026-09-21-epic-tools-programmer-ui-ai-workflows |
+| Epic Games | R27408 / 6147154004 | [Tech Art Intern](https://epicgames.com/careers/jobs/6147154004?gh_jid=6147154004) | recorded |
+| Scopely | JR106541 / 5372414008 | [  AI  Artist (2D Generalist ) - Bingo Bash](https://job-boards.greenhouse.io/scopely/jobs/5372414008?gh_jid=5372414008) | recorded |
+| Scopely | JR106628 / 5406471008 | [Technical Artist - Yahtzee! With Buddies](https://job-boards.greenhouse.io/scopely/jobs/5406471008?gh_jid=5406471008) | drafted; applications/2026-09-21-scopely-yahtzee-technical-artist |
+| Parallel Domain | 75b8d8ab-afa3-410e-87c5-db6e37e5eef6 / 75b8d8ab-afa3-410e-87c5-db6e37e5eef6 | [Senior Sensor Simulation Engineer, Radar](https://jobs.lever.co/paralleldomain/75b8d8ab-afa3-410e-87c5-db6e37e5eef6) | recorded |
+| Spaitial | 0ad57fb1-3181-4428-afa1-ef64fb5581fc / 0ad57fb1-3181-4428-afa1-ef64fb5581fc | [Technical Artist](https://jobs.ashbyhq.com/spaitial/0ad57fb1-3181-4428-afa1-ef64fb5581fc) | drafted; applications/2026-09-21-spaitial-technical-artist |
+| Magnopus | d39c93e1-db4a-4bdf-8381-6ea6fc4358d9 / d39c93e1-db4a-4bdf-8381-6ea6fc4358d9 | [Senior Technical Artist - Freelance](https://jobs.lever.co/magnopus/d39c93e1-db4a-4bdf-8381-6ea6fc4358d9) | drafted; applications/2026-09-21-magnopus-senior-technical-artist-freelance |
+| Autodesk | 26WD100629 / 26WD100629 | [Software Developer, Pipeline Integration](https://autodesk.wd1.myworkdayjobs.com/Ext/job/Toronto-ON-CAN/Software-Developer--Pipeline-Integration_26WD100629-1) | hold: compensation |
+| NVIDIA | JR2024987 / JR2024987 | [Senior VFX Artist - Lightspeed Studios](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-VFX-Artist---Lightspeed-Studios_JR2024987-1) | recorded |
+| NVIDIA | JR2019278 / JR2019278 | [Senior Product Manager - Enterprise AI for Game Development](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Manager---Enterprise-AI-for-Game-Development_JR2019278) | recorded |
+| Unity | JOBREQ-2616181 / JOBREQ-2616181 | [Staff Software Developer](https://unitytech.wd1.myworkdayjobs.com/Unity/job/Mountain-View-CA-USA/Staff-Software-Developer_JOBREQ-2616181) | recorded |
+| Electronic Arts | 216143 / 216143 | [Technical Artist - Character](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Character/216143) | drafted; applications/2026-09-21-ea-fc-mobile-technical-artist-character |
+| Electronic Arts | 216145 / 216145 | [Technical Artist - Environment](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Environment/216145) | drafted; applications/2026-09-21-ea-fc-mobile-technical-artist-environment |
+| Electronic Arts | 215623 / 215623 | [Artiste technique principal.e / Principal Technical Artist](https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Artist/215623) | drafted; applications/2026-09-21-ea-principal-technical-artist |
+| Electronic Arts | 215872 / 215872 | [Technical Artist @ EA Sports FC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-EA-Sports-FC/215872) | drafted; applications/2026-09-21-ea-sports-fc-technical-artist-bucharest |
+| Electronic Arts | 215811 / 215811 | [Technical Artist - EA SPORTS™ NHL](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-EA-SPORTS-NHL/215811) | hold: compensation |
+| Electronic Arts | 215827 / 215827 | [Technical Artist - EA SPORTS™ UFC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-EA-SPORTS-UFC/215827) | hold: compensation |
+| Electronic Arts | 215361 / 215361 | [Technical Artist - EA SPORTS FC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-EA-SPORTS-FC/215361) | hold: compensation |
+| Electronic Arts | 215420 / 215420 | [Interactive Technical Artist - EA Sports FC](https://jobs.ea.com/en_US/careers/JobDetail/Interactive-Technical-Artist-EA-Sports-FC/215420) | drafted; applications/2026-09-21-ea-fc-interactive-technical-artist |
+| Electronic Arts | 216030 / 216030 | [Associate Technical Artist - EA SPORTS FC](https://jobs.ea.com/en_US/careers/JobDetail/Associate-Technical-Artist-EA-SPORTS-FC/216030) | hold: compensation |
+| Electronic Arts | 213861 / 213861 | [Technical Artist (Tools) - EA SPORTS Technology](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Tools-EA-SPORTS-Technology/213861) | hold: compensation |
+| Electronic Arts | 214777 / 214777 | [Senior Technical Artist - EA SPORTS FC](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-EA-SPORTS-FC/214777) | hold: compensation |
+| Electronic Arts | 213658 / 213658 | [Technical Artist, UI - EA SPORTS™ FC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-UI-EA-SPORTS-FC/213658) | drafted; applications/2026-09-21-ea-fc-technical-artist-ui |
+| Electronic Arts | 215674 / 215674 | [Technical Artist (DCC) - EA SPORTS FC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-EA-SPORTS-FC-TFT/215674) | hold: compensation |
+| Electronic Arts | 215990 / 215990 | [Senior Technical Artist (DCC/Tools) - UFC](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-DCC-Tools-UFC/215990) | hold: compensation |
+| Electronic Arts | 214967 / 214967 | [Senior Technical Artist - EA SPORTS™ Technology](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-EA-SPORTS-Tech/214967) | hold: compensation |
+| Electronic Arts | 215915 / 215915 | [Associate Technical Art Director](https://jobs.ea.com/en_US/careers/JobDetail/Associate-Technical-Art-Director/215915) | drafted; applications/2026-09-21-ea-associate-technical-art-director |
+| Electronic Arts | 215418 / 215418 | [Animateur.trice technique sénior.e / Senior Technical Animator](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Animator/215418) | hold: compensation |
+| Electronic Arts | 213629 / 213629 | [Lead Animation Engineer (Apex Legends)](https://jobs.ea.com/en_US/careers/JobDetail/Lead-Animation-Engineer-Apex-Legends/213629) | drafted; applications/2026-09-21-ea-apex-lead-animation-engineer |
+| Electronic Arts | 215748 / 215748 | [Senior Technical Artist – Tools and Pipelines – EA SPORTS F1](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-Tools-and-Pipelines-EA-SPORTS-F1/215748) | drafted; applications/2026-09-21-ea-f1-senior-technical-artist-tools-pipelines |
+| Electronic Arts | 216094 / 216094 | [Développeur.se de logiciels sénior.e - outils de moteur génératif / Senior Software Developer - Generative Engine Tools](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Software-Developer-Generative-Engine-Tools/216094) | drafted; applications/2026-09-21-ea-generative-engine-tools |
+| Electronic Arts | 216105 / 216105 | [Développeur.se d’outils / Tools Developer (Apex Legends)](https://jobs.ea.com/en_US/careers/JobDetail/Tools-Developer-Apex-Legends/216105) | drafted; applications/2026-09-21-ea-apex-tools-developer |
+| Electronic Arts | 212777 / 212777 | [Développeur.se sénior.e d’outils /Senior Tools Developer (Apex Legends)](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Tools-Developer-Apex-Legends/212777) | drafted; applications/2026-09-21-ea-apex-senior-tools-developer |
+| Electronic Arts | 215839 / 215839 | [Technical Artist (DCC Tools) - EA SPORTS Technology](https://jobs.ea.com/en_US/careers/JobDetail/RFT-Technical-Artist-DCC-Tools-EA-SPORTS-Technology/215839) | hold: compensation |
+| Electronic Arts | 215403 / 215403 | [Animation Director](https://jobs.ea.com/en_US/careers/JobDetail/Animation-Director/215403) | recorded |
+| Electronic Arts | 216111 / 216111 | [Gameplay Animator - EA Sports FC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Gameplay-Animator-EA-Sports-FC/216111) | hold: compensation |
+| CI Games | 8413283 / 8413283 | [Senior Technical Animator - Freelance](https://cigames.teamtailor.com/jobs/8413283-senior-technical-animator-freelance) | drafted; applications/2026-09-21-ci-games-senior-technical-animator-freelance |
+
+Rechecked existing leads without creating duplicates: COLENGO 94417826 (unexpired, October 4 expiry); Speedway Vehicle TA; Seismic Squirrel. Genesis unverified; no closed-state inference from missing endpoints.
