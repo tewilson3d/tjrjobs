@@ -160,3 +160,17 @@ One line per scan run, so you can see cadence and yield over time.
 ## Reference URLs noted in prior scans
 
 - https://epicgames.com/careers/jobs/6143677004 — Epic Sr TA, **CA $166,744–277,906**
+
+
+## Intake 2026-09-20: Amazon FAR
+
+- Amazon.com Services LLC, Member of Technical Staff - Simulation (Synthetic Data Generation), FAR; 10450289. Verified live September 20, 2026 at https://www.amazon.jobs/en/jobs/10450289/member-of-technical-staff-simulation-synthetic-data-generation-frontier-ai-robotics-far. Drafted packet: applications/2026-09-20-amazon-far-simulation-synthetic-data/. Not exported or sent.
+
+
+## Remaining Obsidian intake, 2026-09-20
+
+- EA SPORTS 215687: existing lead expanded to drafted packet, official page verified live.
+- Side LinkedIn 4465109770: visible talent pool, packet drafted; exact employer ATS destination unverified.
+- Lockwood Workable 0F75CE6A58: closed (not_found redirect), archived JD.
+- Scopely Greenhouse 5011503008: closed (official API 404), archived JD.
+- EA Apex 215737, Mob 5233450007, Visual Concepts NBA 2K: duplicate inbox records reconciled, no new sent or export state.

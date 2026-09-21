@@ -175,6 +175,26 @@ Status flags drive [11-automation-guide.md](11-automation-guide.md):
 referral, application) isn't recorded. [NEED: origin, interviewer names, stage/format,
 recruiter contact.]*
 
+### Obsidian intake reconciliation, 2026-09-20
+
+| Posting | Outcome | Record |
+|---|---|---|
+| EA SPORTS, Senior Technical Artist: Character Rigging & Technology, 215687 | **Drafted; verified live September 20.** Orlando/Vancouver hybrid; U.S. compensation unconfirmed, BC CAD 141,400–204,400. Strong rigging, deformation and shared-pipeline match. Expands existing 215687 lead below; one requisition. | [Packet](applications/2026-09-20-ea-sports-character-rigging-technology/notes.md) |
+| Side, Animation / Technical Animator Talent Pool (MEA), LinkedIn 4465109770 | **Drafted for future consideration.** Supplied Bucharest LinkedIn listing visible; exact ATS destination unverified. Explicitly no immediate vacancy. Strong rigging/animation match; compensation and location eligibility unknown. | [Packet](applications/2026-09-20-side-technical-animator-talent-pool-mea/notes.md) |
+| Lockwood, Technical Artist Role (AI), 0F75CE6A58 | **Closed.** Official Workable target redirects with not_found=true. Captured for future reference; no active application generated. | [Archived posting and assessment](applications/archive/2026-09-20-lockwood-technical-artist-ai/notes.md) |
+| Scopely, Technical Artist, Monopoly GO!, 5011503008 | **Closed.** Official Greenhouse API returns 404, Job not found. Distinct from Shanghai Lead TA. | [Archived posting and assessment](applications/archive/2026-09-20-scopely-technical-artist-monopoly-go/notes.md) |
+| EA / Apex, Senior Technical Artist, 215737 | **Duplicate intake**, existing packet and row 47 retained; status not changed or reverified. Full supplied JD preserved. | [Intake copy](inbox/processed/2026-09-20-obsidian-duplicates/Electronic%20Arts%20-%20Senior%20Technical%20Artist%20(Apex%20Legends).md) |
+| Mob Entertainment, Senior Technical Animator, 5233450007 | **Duplicate intake**, existing September 20 packet retained. No additional export or submission. Full supplied JD preserved. | [Existing packet](applications/2026-09-20-mob-entertainment-senior-technical-animator/notes.md) |
+| Visual Concepts, NBA 2K Senior Artist Technical (Rigger) | **Duplicate intake**, existing September 18 packet retained under applied/. Folder and notes have inconsistent transmission status; no new sent claim inferred. Full supplied JD preserved. | [Existing packet](applications/applied/2026-09-18-2k-visual-concepts-senior-technical-artist-rigger/notes.md) |
+
+All original duplicate notes are preserved in `inbox/processed/2026-09-20-obsidian-duplicates/`. No candidate facts were mined from these postings, and no source-profile changes were made.
+
+### Intake 2026-09-20: Amazon FAR
+
+| Company | Role | Location | Compensation | Status | Notes |
+|---|---|---|---|---|---|
+| **Amazon / Frontier AI & Robotics** | [Member of Technical Staff - Simulation (Synthetic Data Generation)](https://www.amazon.jobs/en/jobs/10450289/member-of-technical-staff-simulation-synthetic-data-generation-frontier-ai-robotics-far) (10450289) | San Francisco, CA; remote not stated | **$150,000–$300,000 base across U.S. markets**, potential equity/sign-on | **`drafted` 2026-09-20; verified live; exported PDF/DOCX on Te's request; not sent** | User-supplied priority. [Packet](applications/2026-09-20-amazon-far-simulation-synthetic-data/notes.md): resume PDF 2 pages, letter PDF 1 page; PDF layouts and Word content verified. Screening notes and verbatim JD saved. Strong 3D pipeline / PCG / Python / profiling match; adjacent robotics domain. C++ supported; USD/OpenVDB and direct synthetic-data experience unconfirmed. Actual B.A. Computer Animation; employer decides equivalence. Exact software-development and architecture years await Te. |
+
 ### Intake 2026-09-20: Mob Entertainment
 
 | Company | Role | Location | Published base | Status | Notes |

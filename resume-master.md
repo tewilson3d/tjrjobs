@@ -17,6 +17,8 @@ Technical art director and principal technical artist with 20+ years in games. D
 
 *Alternate openings by track, pick one per application:*
 
+**Game content pipelines:** Technical art director and principal technical artist with 20+ years building game content pipelines across characters, environments, animation, weapons, and vehicles. Develops shared tools, asset workflows, and DCC-to-engine integration for production teams, from hands-on development through technical leadership. Most recently led AI R&D pipeline development at Series Entertainment, building creative tools and releasing games for mobile and HTML5.
+
 **Track A (Director):** Technical art director with 20+ years in games and 8+ years
 leading technical art at Microsoft, Tencent, Riot, and Star Atlas. Set studio and
 cross-studio technical standards, managed external vendor studios, and ran the character
