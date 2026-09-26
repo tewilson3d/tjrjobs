@@ -31,13 +31,28 @@ source-profile/*.md   →   resume-master.md   →   applications/<job>/resume.m
 - **Tailor every version.** Same resume to 40 companies is the #1 cause of silence.
 - **Lead with outcome, not duty.** "Responsible for X" is invisible. "Cut X by 40%" isn't.
 - **Quantify relentlessly.** Revenue, team size, users, dollars, percentages, time saved.
-- **1–2 pages.** One page under ~10 years experience; two pages above. Never three.
+- **Aim for two readable pages.** Preserve distinct relevant master evidence first. Resolve layout at export; do not silently delete achievements or make type unreadable to force two pages.
 - **Front-load.** Top third of page one decides whether the rest gets read.
-- **Cut ruthlessly.** Every line that doesn't sell you for *this* role is costing you.
+- **Preserve depth.** Tailor through emphasis, ordering, and selection of relevant master evidence. Cut repetition and unrelated material before distinct achievements.
 
 ---
 
 ## Editorial structure (Te, 2026-09-19)
+
+**Depth correction (Te, 2026-09-26):** Do not default to one or two bullets per employer when the master contains distinct relevant evidence. The CI Games draft was over-trimmed. Preserve meaningful craft, pipeline, shipped-work and team-support scope; select verbatim master bullets and cut repetition before distinct achievements. Keep the two-page target, with pagination verified at export.
+
+### Master coverage is required (Te's repeated correction, September 26)
+
+The master is the baseline for depth, not just a source of two highlights per employer. This rule supersedes earlier aggressive-trimming and page-limit instructions.
+
+- Review every master experience section before tailoring. Preserve distinct relevant systems, tools, production scope, shipped work, and leadership evidence. A posting need not repeat a keyword for established craft and pipeline experience to matter.
+- Do not impose a one- or two-bullet cap or a uniform bullet count per employer. Do not pad to a numeric minimum either: the amount of distinct evidence determines the length.
+- For rigging and technical-animation roles, explicitly review Star Atlas character/vehicle pipelines, Maya/Blender/3ds Max rigging tools, modular rigging, DCC exporters, vehicle work and production-team support. Rigging, tool development and engine integration are separate evidence; one generic bullet does not replace them.
+- Preserve both Riot roles and their systems, tools and team scope; review Tencent creature rigging and pipeline work, Bonfire integration, Microsoft deformation, Blizzard tooling/shipped work and EA craft. Leadership roles retain hands-on evidence; individual-contributor roles retain relevant mentoring and team support.
+- Select achievement bullets verbatim from the master. Never invent a shorter replacement or fuse distinct accomplishments just to save space. Select only one of the Series prototype/end-to-end game alternatives.
+- Before calling a draft ready, record a master-coverage review in packet notes: what was restored or retained, and why any otherwise relevant evidence was omitted. Check coverage, not only exact text matching.
+- At export, adjust whitespace and compact skills first. Cut duplicate or unrelated content only with a recorded reason. If the supported relevant evidence still needs more than two readable pages, retain it and report the pagination; do not silently remove it.
+- These rules apply to active drafts and future resumes. Applied/archived records remain frozen; explicit user holds and live interview records are not included in a bulk rewrite. Draft revisions make earlier exports stale; export remains a separately requested step.
 
 Use a short professional introduction, chronological experience, compact skills, and
 education. The introduction describes the person's experience and working scope; detailed
@@ -328,7 +343,10 @@ Most applications are parsed by software before a human sees them.
 
 | Version | Target Role / Company | Date | Location | Status | Notes |
 |---|---|---|---|---|---|
-| Technical art / pipeline | Amazon FAR Simulation | 2026-09-20 | [Resume](applications/2026-09-20-amazon-far-simulation-synthetic-data/resume.md) | Exported PDF/DOCX 2026-09-20; not sent | 27 master-selected bullets; game content pipelines across characters, environments, animation, weapons and vehicles |
+| Senior Technical Animator | CI Games freelance (8413283); probable Jobgether repost | 2026-09-26 | [Resume](applications/2026-09-21-ci-games-senior-technical-animator-freelance/resume.md) | Resume revised; exports stale; location eligibility hold | 35 exact master bullets after the broader depth review; Star Atlas pipelines and cross-DCC rigging tools restored. |
+| Senior Technical Artist | Snail Games USA, UE5 (1055366) | 2026-09-26 | [Resume](applications/2026-09-26-snail-games-senior-technical-artist-ue5/resume.md) | Drafted; location decision pending | Broad Unreal pipelines, PCG, character/environment integration and profiling. |
+| Lead Technical Artist | Virtuos, Ho Chi Minh City (1955) | 2026-09-26 | [Resume](applications/2026-09-26-virtuos-lead-technical-artist-hcmc/resume.md) | Resume revised; exports stale; not submitted | Revised: Series pipeline/AI guidance, 3D direction and end-to-end games; Riot management/repository; Star Atlas character/vehicle pipelines, cross-DCC rigging tools, up to 30 artists and map leadership. New facts promoted to master first. Approved on-site exception. |
+| Technical art / pipeline | Amazon FAR Simulation | 2026-09-20 | [Resume](interviews/2026-09-20-amazon-far-simulation-synthetic-data/resume.md) | Active interview process (Te, 2026-09-26); exported PDF/DOCX 2026-09-20 | 27 master-selected bullets; game content pipelines across characters, environments, animation, weapons and vehicles |
 | Technical art / pipeline | EA SPORTS Character Rigging | 2026-09-20 | [Resume](applications/2026-09-20-ea-sports-character-rigging-technology/resume.md) | Drafted, not exported or sent | Rigging, deformation, shared tooling |
 | Technical art / pipeline | Side Technical Animator Talent Pool | 2026-09-20 | [Resume](applications/2026-09-20-side-technical-animator-talent-pool-mea/resume.md) | Drafted, not exported or sent | Future talent pool; animation and engine integration |
 | Technical Animation Expert — animation systems, rigging & DCC-to-runtime | Tencent IEG — 技术动画专家, Shenzhen (post `2071866597051641856`) | 2026-09-18 | [applications/2026-09-18-tencent-technical-animation-expert-shenzhen/](applications/2026-09-18-tencent-technical-animation-expert-shenzhen/resume.md) | Drafted + **exported 2026-09-18** (2 pp at 9.8 / 0.5) | ★ **Animation-systems IC variant**, split from the 2026-08-17 lead cluster. Summary opens "Technical animation expert" per the level-match rule. Riot Principal opens on the pre-Control-Rig runtime rig, then the Valorant systems, then the Maya ↔ Unreal environment tool for their engine-integration line. Tencent keeps all four bullets (internal-return signal). Engines row leads the animation subset; Performance row kept for their optimization lines; Leadership row cut. **21/21 bullets master-verbatim** (video editing tool bullet left with the master 2026-09-18; ⚠️ export predates that and is stale); first export ran 3 pages at 1085 words, so Bonfire, the Star Atlas direction line, the Blizzard daily toolset, and EA's six-title line were cut. State-machine architecture, Motion Matching, and procedural animation are named gaps, claimed nowhere. |
@@ -374,3 +392,7 @@ are preserved unchanged in each folder's `submitted/`.
 1. Complete `source-profile/` — everything downstream depends on it
 2. Build `resume-master.md` as the full superset
 3. Tailor a variant per application into `applications/`
+
+## September 26 master-depth audit
+
+[Coverage review](resumes/reviews/2026-09-26-master-depth.md): 30 active resumes reviewed; 29 expanded with exact master selections. Steamroller grew from 16 to 33 bullets, including six Star Atlas rigging/pipeline/production bullets. No prior achievements removed. Existing exports are stale after these Markdown revisions; layout must be checked at the next requested export.

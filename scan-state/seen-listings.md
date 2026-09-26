@@ -291,3 +291,134 @@ Sydney 8001082 was already seen; now expanded to a packet. Earlier location-only
 - Keywords Studios | Technical Artist, Animation: live; https://www.keywordsstudios.com/en/careers/browse-careers/AQT-technical-artist-animation/
 - 2K / Visual Concepts | Senior Artist, Technical (Rigger), NBA 2K: live; https://job-boards.greenhouse.io/2k/jobs/7978391003
 - Amazon FAR | Member of Technical Staff, Simulation: live; https://www.amazon.jobs/en/jobs/10450289/member-of-technical-staff-simulation-synthetic-data-generation-frontier-ai-robotics-far
+
+
+## Scan 2026-09-23: verified new records
+
+- Netflix Animation Studios | Associate Technical Supervisor - Netflix Animation Studios | req JR41193; posting JR41193 | drafted vacancy | https://explore.jobs.netflix.net/careers/job/790316455886 | [Full source](verification/2026-09-23/JR41193.md)
+- Netflix Animation Studios | Associate Technical Supervisor (Front End) - Netflix Animation Studios | req JR41170; posting JR41170 | hold: compensation | https://explore.jobs.netflix.net/careers/job/790316431938 | [Full source](verification/2026-09-23/JR41170.md)
+- Netflix Animation Studios | Associate Technical Supervisor (Back-End) - Netflix Animation Studios | req JR39656; posting JR39656 | hold: compensation | https://explore.jobs.netflix.net/careers/job/790315043614 | [Full source](verification/2026-09-23/JR39656.md)
+- Netflix Animation Studios | Technical Supervisor - Netflix Animation Studios | req JR41094; posting JR41094 | drafted vacancy | https://explore.jobs.netflix.net/careers/job/790316291428 | [Full source](verification/2026-09-23/JR41094.md)
+- Netflix Animation Studios | Technical Director Pre-Production - Netflix Animation Studios | req JR32404; posting JR32404 | hold: compensation | https://explore.jobs.netflix.net/careers/job/790301728220 | [Full source](verification/2026-09-23/JR32404.md)
+- Netflix Animation Studios | Technical Director PaFX (Houdini) - Netflix Animation Studios | req JR40392; posting JR40392 | drafted vacancy | https://explore.jobs.netflix.net/careers/job/790315772884 | [Full source](verification/2026-09-23/JR40392.md)
+- Netflix Animation Studios | Expression of Interest - Rigging - Netflix Animation Studios | req JR32089; posting JR32089 | drafted talent pool | https://explore.jobs.netflix.net/careers/job/790301384045 | [Full source](verification/2026-09-23/JR32089.md)
+- Netflix Animation Studios | Expression of Interest - Rigging - Netflix Animation Studios | req JR32090; posting JR32090 | drafted talent pool | https://explore.jobs.netflix.net/careers/job/790301384078 | [Full source](verification/2026-09-23/JR32090.md)
+- Netflix Animation Studios | Technical Director Core Assets - Netflix Animation Studios | req JR40391; posting JR40391 | hold: compensation | https://explore.jobs.netflix.net/careers/job/790315772882 | [Full source](verification/2026-09-23/JR40391.md)
+- Netflix Animation Studios | Head of Character Effects (CFX) - Netflix Animation Studios | req JR41810; posting JR41810 | recorded: outside focus | https://explore.jobs.netflix.net/careers/job/790317396721 | [Full source](verification/2026-09-23/JR41810.md)
+- Netflix Animation Studios | Head of Character Effects (CFX) - Netflix Animation Studios | req JR39105; posting JR39105 | recorded: outside focus | https://explore.jobs.netflix.net/careers/job/790314413902 | [Full source](verification/2026-09-23/JR39105.md)
+- Netflix Animation Studios | Associate Technical Supervisor (Performance) - Netflix Animation Studios | req JR41175; posting JR41175 | hold: compensation | https://explore.jobs.netflix.net/careers/job/790316432046 | [Full source](verification/2026-09-23/JR41175.md)
+- Netflix Animation Studios | Technical Director Lighting - Netflix Animation Studios | req JR40390; posting JR40390 | drafted vacancy | https://explore.jobs.netflix.net/careers/job/790315772885 | [Full source](verification/2026-09-23/JR40390.md)
+- Netflix Animation Studios | Expression of Interest - Technical Directors and R&D Engineers - Netflix Animation Studios | req JR32107; posting JR32107 | drafted talent pool | https://explore.jobs.netflix.net/careers/job/790301385075 | [Full source](verification/2026-09-23/JR32107.md)
+- Steamroller Animation | Rigging TD, Independent Contractor (B.C., Canada) | req c08080dc-ec1d-42d8-8e38-50e2d0882a95; posting c08080dc-ec1d-42d8-8e38-50e2d0882a95 | drafted vacancy | https://ats.rippling.com/steamroller-animation/jobs/c08080dc-ec1d-42d8-8e38-50e2d0882a95 | [Full source](verification/2026-09-23/c08080dc-ec1d-42d8-8e38-50e2d0882a95.md)
+- Steamroller Animation | Mid-Level Software Engineer (Pipeline) | req dab41fdc-d9de-4a4d-9db1-c2b57c08dd66; posting dab41fdc-d9de-4a4d-9db1-c2b57c08dd66 | drafted vacancy | https://ats.rippling.com/steamroller-animation/jobs/dab41fdc-d9de-4a4d-9db1-c2b57c08dd66 | [Full source](verification/2026-09-23/dab41fdc-d9de-4a4d-9db1-c2b57c08dd66.md)
+- Electronic Arts | Technical Artist, EA SPORTS FC | req 215917; posting 215917 | hold: compensation | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-EA-SPORTS-FC/215917 | [Full source](verification/2026-09-23/215917.md)
+- Electronic Arts | Technical Artist, Rigging, EA SPORTS Technology | req 216316; posting 216316 | hold: compensation | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Rigging-EA-SPORTS-Technology/216316 | [Full source](verification/2026-09-23/216316.md)
+- Electronic Arts | AI Engineer (Internship) | req 216236; posting 216236 | recorded: outside focus | https://jobs.ea.com/en_US/careers/JobDetail/AI-Engineer/216236 | [Full source](verification/2026-09-23/216236.md)
+- Electronic Arts | Development Director, AI | req 216197; posting 216197 | recorded: outside focus | https://jobs.ea.com/en_US/careers/JobDetail/Development-Director-AI/216197 | [Full source](verification/2026-09-23/216197.md)
+- Electronic Arts | Technical Interface Designer, EA SPORTS FC | req 216176; posting 216176 | hold: compensation | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Interface-Designer-EA-SPORTS-FC/216176 | [Full source](verification/2026-09-23/216176.md)
+- Certain Affinity | Senior Advanced Technical Artist | req SRSgETy6oX; posting SRSgETy6oX | hold: compensation | https://certainaffinityinc.applytojob.com/apply/SRSgETy6oX/Senior-Advanced-Technical-Artist | [Full source](verification/2026-09-23/SRSgETy6oX.md)
+- Roblox | Senior Software Engineer, Automation Tools | req 43252; posting 8187491 | recorded: outside focus | https://careers.roblox.com/jobs/8187491 | [Full source](verification/2026-09-23/8187491.md)
+- Roblox | Senior Software Engineer, Developer Tools | req 43983; posting 8211271 | recorded: outside focus | https://careers.roblox.com/jobs/8211271 | [Full source](verification/2026-09-23/8211271.md)
+
+### Unverified leads: recheck, do not treat as confirmed openings or closed
+
+- Tencent | Principal Technical Artist | R107762 | unverified lead: needs manual employer check | https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/US-California-Los-Angeles/Principal-Technical-Artist_R107762-1
+- Tencent | Senior Technical Artist, AI Solutions | R106497 | unverified lead: needs manual employer check | https://tencent.wd1.myworkdayjobs.com/en-US/OA_Huoshui_Platform/job/Senior-Software-Engineer_R106497
+- Netflix | Principal Technical Artist, Games R&D, Tech Lab | JR40467 | unverified lead: needs manual employer check | https://netflix.wd108.myworkdayjobs.com/Netflix/job/USA---Remote/Principal-Technical-Artist---Games-R-D---Tech-Lab_JR40467
+
+### Scan log: 2026-09-23
+
+72 responding ATS endpoints; 2,310 job records. Supplemented with direct studio/ATS and web discovery, including paginated Netflix queries. 24 verified new records: 6 vacancy drafts, 3 talent-pool drafts, 9 compensation holds, 6 outside-focus. 3 unverified leads retained for manual checking. Both inboxes clear of new items. No exports or submissions. [Report](2026-09-23-scan.md).
+
+
+## Scan 2026-09-26: new records and reconciliations
+
+- Supercell | Senior Technical Artist, Project R.I.S.E | req 5c0288ab-280c-46cb-844d-297ac2a6ffe8; posting 5c0288ab-280c-46cb-844d-297ac2a6ffe8 | drafted vacancy | https://jobs.ashbyhq.com/supercell/5c0288ab-280c-46cb-844d-297ac2a6ffe8 | [Full read](verification/2026-09-26/5c0288ab-280c-46cb-844d-297ac2a6ffe8.md)
+- Blackbird Interactive | Senior Technical Artist (7-month contract) | req fc427213-d70e-4429-9b73-7be6ae4c3e6e; posting fc427213-d70e-4429-9b73-7be6ae4c3e6e | hold: compensation | https://jobs.lever.co/blackbirdinteractive/fc427213-d70e-4429-9b73-7be6ae4c3e6e | [Full read](verification/2026-09-26/fc427213-d70e-4429-9b73-7be6ae4c3e6e.md)
+- Avalanche Studios | Technical Artist (Profiling) Fixed Term | req 4f61b95e-2bb4-4fa1-a503-b1660a5df114; posting 4f61b95e-2bb4-4fa1-a503-b1660a5df114 | drafted vacancy | https://jobs.lever.co/avalanchestudios/4f61b95e-2bb4-4fa1-a503-b1660a5df114 | [Full read](verification/2026-09-26/4f61b95e-2bb4-4fa1-a503-b1660a5df114.md)
+- Electronic Arts | Technical Artist (UI / Frontend), EA SPORTS NHL | req 215806; posting 215806 | hold: compensation | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist/215806 | [Full read](verification/2026-09-26/215806.md)
+- Electronic Arts | Technical Artist - Asset & World Data Systems | req 216095; posting 216095 | drafted vacancy | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Asset-World-Data-Systems/216095 | [Full read](verification/2026-09-26/216095.md)
+- Electronic Arts | Technical Artist - Rigging and Animation, EA SPORTS F1 | req 216017; posting 216017 | drafted vacancy | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Rigging-and-Animation-EA-SPORTS-F1/216017 | [Full read](verification/2026-09-26/216017.md)
+- Netflix / INK | CG Experimental Artist - Ink | req JR40255; posting 790315702145 | drafted vacancy | https://explore.jobs.netflix.net/careers/job/790315702145 | [Full read](verification/2026-09-26/790315702145.md)
+- Netflix / INK | CG Experimental Artist- Ink | req JR41754; posting 790317300617 | recorded: outside focus | https://explore.jobs.netflix.net/careers/job/790317300617 | [Full read](verification/2026-09-26/790317300617.md)
+- Netflix | Technical Trainer - Netflix Animation Studios | req JR41229; posting 790316474684 | recorded: outside focus | https://explore.jobs.netflix.net/careers/job/790316474684 | [Full read](verification/2026-09-26/790316474684.md)
+- Netflix / INK | Software Engineer 4- Ink | req JR42236; posting 790317940553 | drafted vacancy | https://explore.jobs.netflix.net/careers/job/790317940553 | [Full read](verification/2026-09-26/790317940553.md)
+- Netflix / INK | Software Engineer 3- Ink | req JR41639; posting 790317144081 | recorded: outside focus | https://explore.jobs.netflix.net/careers/job/790317144081 | [Full read](verification/2026-09-26/790317144081.md)
+- Netflix | Software Engineer 6 - Creative Studio | req JR40353; posting 790315757011 | recorded: outside focus | https://explore.jobs.netflix.net/careers/job/790315757011 | [Full read](verification/2026-09-26/790315757011.md)
+- Ubisoft | Expert Technical Artist - Shader  (F/H/NB) | req REF31464G; posting 744000151103220 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000151103220 | [Full read](verification/2026-09-26/744000151103220.md)
+- Ubisoft | Senior UI Technical Artist [Tom Clancy's The Division 2: Survivors] | req REF31809J; posting 744000147277289 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000147277289 | [Full read](verification/2026-09-26/744000147277289.md)
+- Ubisoft | UI Technical Artist (March of Giants) | req REF31803I; posting 744000145284701 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000145284701 | [Full read](verification/2026-09-26/744000145284701.md)
+- Ubisoft | Senior Character Rigger - [Rainbow Six Siege] | req REF31734P; posting 744000140758612 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000140758612 | [Full read](verification/2026-09-26/744000140758612.md)
+- Ubisoft | Technical Animation Director (F/H/NB) [AAA Project] | req REF31643E; posting 744000140063159 | duplicate: existing lead | https://jobs.smartrecruiters.com/Ubisoft2/744000140063159 | [Full read](verification/2026-09-26/744000140063159.md)
+- Ubisoft | Senior Character Rigger - [Assassin's Creed: Codename Invictus] | req REF31683K; posting 744000139610310 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000139610310 | [Full read](verification/2026-09-26/744000139610310.md)
+- Ubisoft | Technical Animation Director (unannounced project) | req REF31686K; posting 744000139154617 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000139154617 | [Full read](verification/2026-09-26/744000139154617.md)
+- Ubisoft | Senior Rigger [Rainbow Six] | req REF31213U; posting 744000132836590 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000132836590 | [Full read](verification/2026-09-26/744000132836590.md)
+- Ubisoft | Senior Technical Animator [Rainbow Six] | req REF31213U; posting 744000120685617 | duplicate: same requisition | https://jobs.smartrecruiters.com/Ubisoft2/744000120685617 | [Full read](verification/2026-09-26/744000120685617.md)
+- Ubisoft | Senior Technical Animator (Assassin's Creed) | req REF24909F; posting 744000111535185 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000111535185 | [Full read](verification/2026-09-26/744000111535185.md)
+- Ubisoft | Senior Technical Artist - (Tool & Art Pipelines) (W/M/NB) | req REF30716Q; posting 744000110207267 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000110207267 | [Full read](verification/2026-09-26/744000110207267.md)
+- Snail Games USA | Senior Technical Artist - Rendering & Shaders | req 1051804; posting 1051804 | hold: compensation | https://snail-games-usa-inc.hiringthing.com/job/1051804/senior-technical-artist-rendering-shaders | [Full read](verification/2026-09-26/1051804.md)
+- MOTIONX Studio | Technical Animator | req motionx-job-technical-animator; posting motionx-job-technical-animator | drafted vacancy | https://www.motionx.studio/career/#job-technical-animator | [Full read](verification/2026-09-26/motionx-job-technical-animator.md)
+- MOTIONX Studio | Technical artist / Visual effect artist | req motionx-job-tech-art; posting motionx-job-tech-art | drafted vacancy | https://www.motionx.studio/career/#job-tech-art | [Full read](verification/2026-09-26/motionx-job-tech-art.md)
+- MOTIONX Studio | AI Engineer | req motionx-job-AI-engineer; posting motionx-job-AI-engineer | recorded: outside focus | https://www.motionx.studio/career/#job-AI-engineer | [Full read](verification/2026-09-26/motionx-job-AI-engineer.md)
+- MOTIONX Studio | Game developer | req motionx-job-game-dev; posting motionx-job-game-dev | recorded: outside focus | https://www.motionx.studio/career/#job-game-dev | [Full read](verification/2026-09-26/motionx-job-game-dev.md)
+- CD PROJEKT RED | Senior Technical Artist | req REF1484E; posting 744000056496125 | closed: expired | https://jobs.smartrecruiters.com/CDPROJEKTRED/744000056496125-senior-technical-artist- | [Full read](verification/2026-09-26/744000056496125.md)
+- Endava | Senior Technical Artist | req REF1437H; posting 744000053368122 | closed: expired | https://jobs.smartrecruiters.com/Endava/744000053368122-senior-technical-artist | [Full read](verification/2026-09-26/744000053368122.md)
+
+- Amazon FAR | 10450289 | duplicate supplied posting; unchanged JD; live recheck; packet now stored in applied/, submission unconfirmed | https://www.amazon.jobs/en/jobs/10450289/member-of-technical-staff-simulation-synthetic-data-generation-frontier-ai-robotics-far
+
+### Scan log: 2026-09-26
+
+72 responding ATS endpoints / 2,303 job records; supplemented by EA, Netflix pagination, Workday, SmartRecruiters, studio and Thailand sources. 17 new vacancy packets; 3 compensation holds; 6 outside-focus; 2 expired; 2 alias reconciliations. Amazon duplicate intake preserved separately, frozen packet unchanged. Both inboxes clear. No exports or submissions. [Report](2026-09-26-scan.md).
+
+
+## User-deferred office/hybrid packets: 2026-09-26
+
+Removed from the active application list at Te's request; preserved for future review. These are not employer closures.
+
+- Supercell | Senior Technical Artist, Project R.I.S.E | 5c0288ab-280c-46cb-844d-297ac2a6ffe8 | archived: remote required | https://jobs.ashbyhq.com/supercell/5c0288ab-280c-46cb-844d-297ac2a6ffe8 | [Packet](../applications/archive/2026-09-26-supercell-senior-technical-artist-rise/notes.md)
+- Avalanche Studios | Technical Artist (Profiling) Fixed Term | 4f61b95e-2bb4-4fa1-a503-b1660a5df114 | archived: remote required | https://jobs.lever.co/avalanchestudios/4f61b95e-2bb4-4fa1-a503-b1660a5df114 | [Packet](../applications/archive/2026-09-26-avalanche-technical-artist-profiling/notes.md)
+- Electronic Arts | Technical Artist - Asset & World Data Systems | 216095 | archived: remote required | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Asset-World-Data-Systems/216095 | [Packet](../applications/archive/2026-09-26-ea-technical-artist-asset-world-data/notes.md)
+- Electronic Arts | Technical Artist - Rigging and Animation, EA SPORTS F1 | 216017 | archived: remote required | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Rigging-and-Animation-EA-SPORTS-F1/216017 | [Packet](../applications/archive/2026-09-26-ea-f1-technical-artist-rigging-animation/notes.md)
+- Ubisoft | Senior Rigger [Rainbow Six] | REF31213U | archived: remote required | https://jobs.smartrecruiters.com/Ubisoft2/744000132836590 | [Packet](../applications/archive/2026-09-26-ubisoft-senior-rigger-rainbow-six-newcastle/notes.md)
+
+
+## Ubisoft office-based correction: 2026-09-26
+
+Employer customField explicitly says Work flexibility: Office-based for every Ubisoft role reviewed in the latest scan. Prior remote-unconfirmed labels were incorrect. All remaining active Ubisoft draft entries and two older office-based leads deferred.
+
+- Ubisoft | REF31464G / 744000151103220 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000151103220
+- Ubisoft | REF31809J / 744000147277289 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000147277289
+- Ubisoft | REF31803I / 744000145284701 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000145284701
+- Ubisoft | REF31734P / 744000140758612 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000140758612
+- Ubisoft | REF31643E / 744000140063159 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000140063159
+- Ubisoft | REF31683K / 744000139610310 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000139610310
+- Ubisoft | REF31686K / 744000139154617 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000139154617
+- Ubisoft | REF31213U / 744000132836590 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000132836590
+- Ubisoft | REF31213U / 744000120685617 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000120685617
+- Ubisoft | REF24909F / 744000111535185 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000111535185
+- Ubisoft | REF30716Q / 744000110207267 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000110207267
+
+
+## Amazon FAR on-site exception: 2026-09-26
+
+- Amazon FAR | 10450289 | On-site per Te; explicit role-specific exception to remote requirement. Keep eligible to pursue. Submission unconfirmed. Other Amazon roles still require remote work.
+
+
+## Amazon FAR interview transition: 2026-09-26
+
+- Amazon FAR | 10450289 | Active interview process at Te's request; packet moved to interviews/2026-09-20-amazon-far-simulation-synthetic-data/. On-site exception retained. Interview date and round not recorded.
+
+
+## User-supplied Virtuos exception: 2026-09-26
+
+- Virtuos | Lead Technical Artist | Ho Chi Minh City | Oracle 1955 / LinkedIn 4401924388 | https://www.linkedin.com/jobs/view/4401924388/ | https://fa-exhj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1955 | public posting and employer API checked; on-site; explicit user exception; drafted in applications/2026-09-26-virtuos-lead-technical-artist-hcmc/; not exported or submitted. Distinct from rejected Sparx director role.
+
+
+## User-supplied Snail UE5 role: 2026-09-26
+
+- Snail Games USA | Senior Technical Artist - UE5 | 1055366 / LinkedIn 4461901190 | https://snail-games-usa-inc.hiringthing.com/job/1055366/senior-technical-artist-ue5 | https://www.linkedin.com/jobs/view/4461901190/ | Listed on employer board with full JD; remote 18 U.S. states, geography decision pending; $100,000-$150,000 (USD inferred), only ceiling meets floor; drafted applications/2026-09-26-snail-games-senior-technical-artist-ue5/. Distinct from held rendering/shader req 1051804. No export/submission.
+
+
+## Jobgether probable repost: 2026-09-26
+
+- Jobgether unnamed partner | Senior Technical Animator | LinkedIn 4468778833 | https://www.linkedin.com/jobs/view/4468778833/ | same URL supplied twice, processed once; probable CI Games 8413283 repost, identity unconfirmed; existing CI Games packet refreshed, no duplicate packet. Primary https://cigames.teamtailor.com/jobs/8413283-senior-technical-animator-freelance reverified with Apply now. Europe remote; Thailand/residence/work-rights eligibility held; five-month contract, numeric rate unpublished.

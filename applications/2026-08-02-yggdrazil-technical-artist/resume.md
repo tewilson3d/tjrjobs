@@ -29,6 +29,9 @@ Technical artist and technical art director with 20+ years across games, VFX, an
 - Built procedural environment pipelines using Unreal's PCG system
 - Built an Unreal look-dev review tool enforcing one quality bar across all four vendor studios
 - Set quality and performance benchmarks for the entire UE5 art pipeline
+- Built the character and vehicle production pipelines
+- Designed and managed rigging tools across Maya, Blender, and 3ds Max
+- Built the DCC exporters for skinned and **Nanite** Unreal assets
 
 ### Technical Art Director | Tencent, TiMi Seattle / Studio J3
 **2020 – 2022** | Seattle, WA

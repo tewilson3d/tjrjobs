@@ -17,19 +17,22 @@ and being between roles is never volunteered. Resume format: `2024 – 2026`, ye
 no notes. All documents use past tense for Series Entertainment.
 **Hard constraints:** $150k floor, targeting $220k+ and asking $260–280k · Thailand local
 track runs on separate market terms.
-**✅ Relocation — settled 2026-08-10.** Te: *"I'm willing to relocate."* **Remote is the
-preference, not a gate**, and relocation is **offer-dependent** rather than country-gated.
-The old "fully remote only" constraint and the per-country questions (Singapore, Australia,
-Ireland, Spain, Denmark, Canada, UK, France, Thailand) are all retired — stop treating
-on-site postings as mismatches. What still decides it is the offer, so **surface comp and
-relocation support early** in any non-remote process.
+**Remote work required (2026-09-26).** Te: "I need a remote job. Working internally or working on site is problematic."
+This supersedes the August 10 remote-preferred / relocation-open search policy.
+Exclude regular office and hybrid roles unless Te explicitly requests a specific exception.
+Unknown work arrangements stay **remote unconfirmed**, on hold. Verify geography and
+residency restrictions for remote roles; do not assume worldwide eligibility. Earlier
+relocation willingness is not current permission to accept office attendance. Geography-only
+relocation for a remote role and occasional travel/onboarding remain unconfirmed.
+**Approved exception (Te, 2026-09-26): Amazon FAR, Member of Technical Staff - Simulation (Synthetic Data Generation), requisition 10450289.** Te confirmed it is on-site and explicitly authorized this role as an exception. Keep it eligible to pursue; do not place it on a remote-confirmation hold or archive it for location. This exception applies only to this requisition.
+**Approved exception (Te, 2026-09-26): Virtuos Lead Technical Artist, Ho Chi Minh City, requisition 1955 / LinkedIn 4401924388.** Employer confirms on-site; Te explicitly approved this posting as another exception. Keep eligible to pursue. This does not reopen the rejected Sparx director application or waive compensation criteria.
+Search criteria: [03-jobs-guide.md](../03-jobs-guide.md).
 **No French** (confirmed 2026-08-10) — relevant to Quebec and France postings.
 **No Mandarin** (confirmed 2026-08-17). **This does not gate applying** — Te's call on the
 NetEase/Tencent China drop: *"no, but apply anyway."* Chinese-language postings at domestic
 studios get applications; the studio screens for language, he doesn't self-reject. Unlike the
 French case, this is not a disclosure line in the letter either — say nothing unless asked.
-**Mainland China relocation: open, offer-dependent** (2026-08-17), consistent with the
-2026-08-10 relocation decision.
+**Earlier mainland China relocation willingness (2026-08-17) is historical.** The September 26 remote requirement controls current searches; it does not authorize office-based roles in China.
 **Tracks (all four open):** Technical Art Director · Principal/Lead TA (IC) ·
 Technical Artist/Developer hybrid · AI R&D / Generative Content Lead.
 

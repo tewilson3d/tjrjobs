@@ -178,6 +178,10 @@ round-trip workflow. This is a framing clarification, not a retraction of the ru
 
 ## Notes
 
+**Rigging emphasis, Te, 2026-09-26:** For the CI Games and Steamroller Rigging cover letters, lead with "I built the rigging systems for both League of Legends and Valorant." Emphasize the full systems and animation pipeline rather than narrowing the headline to weapon rigs. This summarizes the toolset and pipeline scope documented above; it does not claim personal authorship of every individual rig or subsequent change.
+
+**Reconfirmed 2026-09-26:** Te emphasized management of Riot's company-wide shared code repository as leadership evidence for Virtuos. The supported scope is the shared **DCC/art-tools and technical-art repository**, used by 60+ artists across Riot. Preserve the existing detail that Te helped manage it and was one of three main contributors. Do not broaden this to all Riot engineering code or imply sole authorship. Surface repository stewardship alongside the five direct reports and their development into senior and lead roles.
+
 **"Left before launch" is retired.** Te confirmed the systems survived to launch. Write
 ownership of the shipped foundation — *"built the character and weapon rigging systems
 Valorant shipped on"* — not an exit. Any remaining copy in `applications/` that still

@@ -1,0 +1,887 @@
+[2.001 | 00:00:00 | te] Good morning. Was I in the? I guess I was in the wrong room.
+
+[2.002 | 00:00:04 | te] Oh no! Ah, got it. And I was just got it. I was just sitting there waiting. So yeah. Yeah.
+
+[2.003 | 00:00:12 | Speaker 2] Cool. Well, um, yeah. You, you know, we at we at least gave it our our quick, Intro yesterday. Um, you know, Javier on TechArt side, Anthony here on the animation lead side. Um.
+
+[2.004 | 00:00:28 | Speaker 2] Yeah. Um.
+
+[2.005 | 00:00:31 | Speaker 3] Uh yeah, let's let's give it a. I mean we got yeah we've we've taken some time here, But we'll give it our best go. We can can run it on fast forward a little bit, okay? Sounds good. Uh, Let me um let me kick kick us off. Share my screen. Uh, this screen.
+
+[2.006 | 00:00:51 | Speaker 4] Here we go.
+
+[2.007 | 00:00:54 | Speaker 3] Um, all right. I want to talk about smear frames. Um. I think when it comes to stylization for this game, We believe that smear frames are an important part of like kind of our stylization. So like you know, Very high level setting. In case smear frame is a new term to you, It's like basically stylized motion blur, Something that is done a lot in traditional 2D animation. And we're looking for ways to sort of implement that into Gummy.
+
+[2.008 | 00:01:21 | te] Yeah, yeah, we had yeah. I mean, we had it on Overwatch. I mean, all the the animation lead and director came from. Feature film and so like I mean we had smear on Overwatch we had smear on LOL and so yeah I'm very very familiar with it.
+
+[2.009 | 00:01:37 | Speaker 3] Cool. Well, I'm gonna show you some examples and then I want to talk through like some of like I want to hear your thoughts on how we might how we might implement it. All right. So can see this video? Yeah. Yep. Playing at okay speed. Yep.
+
+[2.010 | 00:01:57 | Speaker 3] Okay, so um,
+
+[2.011 | 00:02:01 | Speaker 3] Like here we have like pretty pretty subtle uh little little drag on on this uh on this guy as we're moving it through space. Um, Uh, that's kind of our our lightest end where it's just a a weapon trail. Yep.
+
+[2.012 | 00:02:20 | Speaker 3] On this one, We're getting to something a little bit bigger. We're seeing it in space for a longer period of time. It might take up, You know, a large chunk of our our players' view. And then the next two examples are kind of what I'd like to hone in our discussion a little bit on, And that's what I'm going to call the idea of like multiples. So, as part of the smear frame, We're actually creating like some number of copies of the character or their weapon or or something that is moving fast.
+
+[2.013 | 00:02:56 | Speaker 3] So you can see it here with like the the ladles that the character is swinging through space.
+
+[2.014 | 00:03:03 | Speaker 4] So like this guy.
+
+[2.015 | 00:03:09 | Speaker 3] So like yeah, this is just sort of the the, The initial kickoff, We'll say like, Hey, everything that you saw there, I'm not confident that we could like ship it or get it to the quality bar that we might want to. So talk me through like from um,
+
+[2.016 | 00:03:29 | Speaker 3] We want to we want to work in in Maya, We want it to end up in Unreal. Like talk me through some of the ways that you might say, Especially if we use that multiples example. Like oh, how might how might we implement that?
+
+[2.017 | 00:03:42 | te] Well, I mean, yeah, I mean, it just, I mean, depends, Right? Like, I mean, obviously, You know, I've done things like obviously where you have like multiple geos that you can kind of turn on and off. But if this is like where you, As an animate, as the animation team, Want to kind of control everything, I mean, because you could do, You could do that with like basically kind of like a motion since like kind of V effect, Or trails, and so it kind of depends on. Where where it wants to fall onto,
+
+[2.018 | 00:04:13 | te] Like I mean, you can again, You can do, Like you could take the geo like on the ladles, You can stretch those heads, On his, Like for example, like the duplicate of his head right up, Is that like, Is that what the duplicate is going to look like every time, You know, is it like, Is it sometimes are there some things is going to be more of his body. And so, but if you have that kind of like that trail, And it's very,
+
+[2.019 | 00:04:44 | te] Uh, and it and it's I and it's the same through no matter where he is, Then like yeah, I mean you could you could have duplicate. I mean these characters are pretty simple, So you could um, I mean you could just have it like multiple heads in there that you turn on and off as you're animating.
+
+[2.020 | 00:05:03 | Speaker 3] What does have multiple heads in there mean, to you?
+
+[2.021 | 00:05:07 | te] Like have multiple geos, like you know, Like another head right here, Another like head, You know. Are they joint? Yeah, driven.
+
+[2.022 | 00:05:15 | Speaker 3] Are they static meshes? Like what? Like what?
+
+[2.023 | 00:05:17 | te] Yeah, no, they'd be rigged up, And then you you like animate them. Like you decide like how you want the stretch to be, right? Like you know, it would it would be in your hands to like completely craft.
+
+[2.024 | 00:05:31 | te] Um. And then again, it's like, And then or it's like you could, Or if you want things to be more engine side, Then it'd be thinking of like, Okay, well, how can we basically mesh instance, You know, at the time that is the effects, And then that is authored in a very specific way. You know, you could give it like you could animate it, You could still animate it like, In my like, You have your multiple heads, You could trail it off, And then that information could.
+
+[2.025 | 00:06:01 | te] Be exported, And when it goes in there, then that information feeds the material or like the mesh instance. But let's see. I mean, yeah. I mean, it's. I would say it's pretty. I would think it's just pretty straightforward. It just depends on like, You know, how you want to do it. Like, if you want to like again, If you want to control all of it yourself, Right? Then like put in Maya. You know, we would make basically duplicate meshes. Then we just have to. Then we just have to validate that against, like, you know.
+
+[2.026 | 00:06:36 | te] Now every version of the character would always have to have that, You know. Like any time a new skin of that is modeled, You know that requirement needs to be happened. But like, if you think about like on Lul, like, you know, You you have a lot of champions that they would do like a recall. Like any time you see Lul, They like so they'll throw down a chair. And then they sit in the chair, And then they do the recall, Or any of this kind. All of that stuff lives in the rig. So any prop that the character interacts with lives there.
+
+[2.027 | 00:07:10 | te] They turn, they can, You know, they control the visibility. They turn it on and off. And it would be the same way that I would imagine is like these mirror frames. Like you'd have like a duplicate body that you could even like the second head. Like you have your main head that you're animating, Like the main the body and the second one. It could even like it would have controls that like you could stretch, And if you had a third one, Like if you wanted more of like a three-layer onion skin type thing, You know, each one could have the controls,
+
+[2.028 | 00:07:43 | te] Like based upon like you know how you wanted to manipulate it.
+
+[2.029 | 00:07:52 | Speaker 3] Um.
+
+[2.030 | 00:07:55 | Speaker 3] Uh, what if, We were in a world where we're early on, And an animator says, "I don't know if I'm going to need three of these ladles or ten. " Like, talk me through what you would provide them as as a rig, And like how you would sort of try to decide whether to make ten or three or something in between or something scalable.
+
+[2.031 | 00:08:23 | te] Well, so in the instance of like. If say this has only been in concept, And the animator hasn't actually touched the character yet, You know. But we like the concept is and has drawn out like, Hey, these are like, You know, in in the attack, This is the smear, right? Well, like I could easily like, You know, I might prototype it myself. Like, okay, so does three work? Does four work? Does that work? Give it to the animator.
+
+[2.032 | 00:08:54 | te] Play with it. Does it feel good? Is it enough? And then if it, and then if we need to add or subtract, It should be pretty, You know, straightforward. It's just going in, and then I mean, Because the rig rebuilds like almost instantly, And then you can just like add and you know add additional ones. So, but or if it's excuse me. So a lot of times,
+
+[2.033 | 00:09:19 | te] You know, especially with on on low with like new champions. You know, I would typically just sit with the animator at the very beginning, And we would just kind of talk through, Like, okay, so what, you know, What were you thinking for the text? What are you thinking for the movements? What were you thinking for these smear frames? Like, you know, initial thoughts, And just start there. And then, like, And if you get down the road and you're like, Yeah, we need a lot more, Then we just add more.
+
+[2.034 | 00:09:45 | te] I mean, You just yeah, got to just do the work.
+
+[2.035 | 00:09:50 | Speaker 3] Okay. Um. One of the things like we've experimented with to create some forms of these smear frames is like as blend shapes. Talk me through like, Just as a as a tech artist, What what like what are the pros and cons of blend shapes? Would you would you use them in production? Would you not? How would you modify them? Any of that?
+
+[2.036 | 00:10:19 | te] Well, like okay, so if I were to take the like. The example that I saw yesterday, Of the character with the like the big stick that hits it overhead, Like I don't know I don't know the name of the character, But you know so depend on like do you want to manipulate it right so like so say you're smearing something, And you have this trail right as the animator, Do you want to manipulate it even more like you know does it like does it arc,
+
+[2.037 | 00:10:50 | te] You know because like. Blend shapes are basically just it's it's a linear. I mean, you can even have you can have step blend shapes, right? But you want to if you're going to use blend shapes, You might kind of keep it minimal. But like, it's just a linear thing, Right? And it doesn't give animators really like animators like to rig it up, Like to like pull the to to put an extra joint in there, Stretch it out, Or even create like you know where you could get like a motion trail out of it to.
+
+[2.038 | 00:11:22 | te] Controls are going to give the animators like way more flexibility, Right? Because when you activate a blend shape, It's just going to be come on and off. Like so, as you're trailing, Right? I mean, if you can kind of see my hands, right? Like it's just going to be like like you activate this blend shape, And then it's just going to go like that. But if you wanted to blit arc it,
+
+[2.039 | 00:11:45 | te] Right? Then then you're it's not going to give you that much control. Then it's like okay, Well then modeling always has to do this for every like version. In a stylized game like this, And I mean, and as long as you're not doing a lot of them, Blend shapes are fine. Blend shapes just get scary, Like you know when you're if you're wanting to use like a ton on the body, Like you know when you're trying to do like a bunch of corrective stuff, That would be like when it gets kind of heavier for this. But these in these simple scenarios,
+
+[2.040 | 00:12:17 | te] I mean, it really just, Kind of comes down to, The the team schedule, And you know,
+
+[2.041 | 00:12:26 | te] Like owning all these extra like little steps, And it's just really control. I mean, that's what it comes down to. Is like, do you want to have more control over it?
+
+[2.042 | 00:12:36 | te] Which I imagine you would,
+
+[2.043 | 00:12:37 | Speaker 4] But yeah,
+
+[2.044 | 00:12:42 | Speaker 3] I think like high level with this. Smear frames will mostly be used to like, For the attacks, And so like we want them to have like a very tight connection to whatever the hit box is the design is providing, And so like, Control will be important for, The majority of them. Um, Talk to me like I like uh like I don't know what you mean when you said uh, That uh. We'll we'll need modeling to support every version,
+
+[2.045 | 00:13:16 | Speaker 3] Of a of a character skin for for a blend shape. Like, what what does that what does that mean? Like, tell me about that risk.
+
+[2.046 | 00:13:25 | te] Well, so like you know when you do, When you do the like another skin of this character, Is it using the exact same weapon, Or is the weapon modeled to look and match the theme of that skin? Right, so like say you do like I'll just like a, A pool party skin, You know. That's the only one I can you know do. Well, then, That like, That model that blend shape the pool party weapon will have to have that blend shape as well.
+
+[2.047 | 00:13:55 | te] The next time you do like a cyberpunk one, That one will have to have it too, Right? So modeling will have to make this permute this variation. For every you know different permutation of the weapon or head or body or all that, Versus when it's a joint, It just gets skinned and gets manipulated, And it's you know that or that like extra detail isn't you know doesn't need to be scheduled, You know at the modeling level.
+
+[2.048 | 00:14:27 | Speaker 3] So, if were if were pretty sure we wanted at least some of the time to like have the.
+
+[2.049 | 00:14:36 | Speaker 3] Fine detail control of like making one of those blend shapes, But we wanted to minimize the future costs of of like modeling time. Like, what advice would you have for us then?
+
+[2.050 | 00:14:55 | te] Well, I mean,
+
+[2.051 | 00:14:57 | te] So you could do things like, I mean, there's.
+
+[2.052 | 00:15:06 | te] So, like in the modeling world, And in the like, have you ever heard of Wrap Three?
+
+[2.053 | 00:15:12 | te] Okay, the the algorithm that does that. So basically, you could do like, Okay, so I have Sphere One, Or I have Item One, It has a Blinn shape. You know, I I can now have that volume. Yeah, I mean, there is like taking that algorithm, Making a tool around it. So then, when you put Item Two or B, Like you could like kind of. Mesh wrap it, To the other one, And it would then be like a pro. Like, and then you could kind of like process it that way,
+
+[2.054 | 00:15:43 | te] And then it's yeah. Then it's more like automated. You can like validate it. Like, hey, does this exist? If not, generate it. Then, It becomes more of like a tooling approach.
+
+[2.055 | 00:15:59 | Speaker 3] Okay.
+
+[2.056 | 00:16:01 | Speaker 3] I'm trying to think if I want to bang on this anymore. Like you've covered a lot of it.
+
+[2.057 | 00:16:16 | Speaker 3] Uh, you mentioned like very briefly that like we could do the just engine side, Like VFX trails, That we wouldn't have as much control. Like, what what would be the benefit of using that in your in your mind? Like, when when might me we want to approach it that way instead of in the, My rig.
+
+[2.058 | 00:16:34 | te] Well, like in a mesh instance, I mean, it's. Well,
+
+[2.059 | 00:16:39 | te] I mean, you. It all depends on who wants to own it, Right? Does the animation own it, or does the effects own it? And then, like there, It's just it's typically once you have the like once you have the process, It's pretty straightforward. You don't have to worry about it. I mean, you don't.
+
+[2.060 | 00:16:59 | te] Then it kind of just comes down to like, Okay, is it hitting the shape and feel that you want, You know, and then or does it have to then be touched by the like the VFX artist or coming away of like, Okay, now we have this animation data and we want to drive it. So typically you just do it because it's more of like,
+
+[2.061 | 00:17:26 | te] I mean, the rule is just kind of like nowadays is. I mean, if you can stay in engine as much as possible, I mean it's you know, It's best or it it can be more ideal because then that thing interacts with it. Like, what if you want like you then can also parameterize it where like maybe when you when the measurements is like maybe it glows actually more or like you're applying an an additional like material property to it for whatever reason.
+
+[2.062 | 00:17:57 | te] So maybe it's like when you're supercharged. So like I'm just speaking like your your energy bar or your XP is all the way up. You're in supercharged mode, And when you do, everything is like brighter or different. Like you could colorize it differently. That's when you'd want to like kind of you know. Then then the the instance VFX material can be parameterized and be and be driven by game data.
+
+[2.063 | 00:18:25 | te] So.
+
+[2.064 | 00:18:27 | te] Cool, and I think Javier, you got one cheap. I don't think it's, You know, too expensive too. So,
+
+[2.065 | 00:18:35 | Speaker 2] How how would you attempt to build a system where you can kind of, you know, Do the engine side setup that you just kind of described a little bit there, But expose animation control in Maya to to an animator, Even though the you know the the system. That's that's being driven as an engine. How how might you kind of merge those two approaches?
+
+[2.066 | 00:19:03 | te] Well, I mean, you could still like so in the like in the weapon rig, You could have additional joints that the that can be animated for position. You know, nothing would be skinned to it per se, And then that data drive you know the mesh instance or the particle. You could also basically like. If you didn't, if they didn't want that, Like you could set, Like you know, you could have like keyframes tagged,
+
+[2.067 | 00:19:34 | te] Like on frame frame five, This is where it happens. That could be exported out, And then like, and then like into some like data, Like you pull it out of the FBX, You could write it into a JSON, And then that is like read by like. So say if it was gonna be driven in the montage. Right, like then that could automatically be filled. Like the animator at frame five tags it, That that data, That metadata gets exported out,
+
+[2.068 | 00:20:05 | te] And then like fed into the system automatically. You know, because it's like a lot of like of the stuff that try to do is, You know, as the as the system gets a little bit more complex, There's usually a lot of tags, Like you know, cancelate, like you know, Hip frame cancellation, A lot of the kind of these things that start populating. The uh the montages, Or you have like curve data that's driving stuff, So like authoring it in one place,
+
+[2.069 | 00:20:35 | te] Like so, say it can all be authored in Maya, And then it and then it populating to that automatically, So then the animator or whoever isn't like doing it once and then having to set things up again, So it'd be kind of it would be kind of that paradigm where, Um, somehow it gets tagged, The metadata gets saved. And then driven,
+
+[2.070 | 00:20:57 | te] But again, if you want, If you want, like, if the if the animator is trying to control the arcs, And and anything other than like a linear kind of approach, You know, like just put like some joints in there, Animate them, And then that could be like the particle effects could be attached to those. I mean, Or the instance,
+
+[2.071 | 00:21:19 | Speaker 2] Whatever.
+
+[2.072 | 00:21:21 | Speaker 2] And that. Earlier, you you mentioned about how you might iterate from a concept prototype and work with animation, And and you mentioned, You know, the the rig would could be built, You know, pretty instantly, Pretty quickly. Tell me a little bit about how, You know, how you normally put into place a, I don't know, like a rig that allows you to maybe build quickly. Tell me a little bit about what kind of system you ideally would. Would would work with a rig system.
+
+[2.073 | 00:21:53 | te] So in my system, Like I've always like I tried to follow. Like for me, I always just try to keep what like you know, I try to maintain what's important, right? So like for the engine, The things that are important are the mesh and the joints. Like the engine itself doesn't really care about the rig. I mean, unless if it's now. I mean, nowadays it'd be like transferred into a control rig. But like so, I store my I store my information on the joints themselves, So the rig can be destroyed,
+
+[2.074 | 00:22:25 | te] Whatever. But at any time, It can just be rebuilt, And because, You know, and then yeah, That's where the data is stored. Because if you like, If you delete the the skeleton of the arm bones of a character, Well, then obviously you've done something wrong and you've broken something, Or like you know, And so it kind of like it also was a fail safe to like.
+
+[2.075 | 00:22:48 | te] To kind of, you know,
+
+[2.076 | 00:22:52 | te] Bulletproof like artists, You know, non-technical people like breaking things easy, So like you know, you could easily just be destroyed, Destroyed and recreated, And so yeah.
+
+[2.077 | 00:23:04 | Speaker 2] And what kind of data would you store in in the skeleton that that you mentioned that allows rebuilding?
+
+[2.078 | 00:23:09 | te] It's it's stored as JSON.
+
+[2.079 | 00:23:13 | Speaker 2] What kind of data would you would you store?
+
+[2.080 | 00:23:16 | te] It's a string. JSONing as a string.
+
+[2.081 | 00:23:21 | te] Oh, like so, The components, the rig components, Like the limb component, The like control, Like whatever, whatever, Like whatever is on that character. So all the can like it's a modular system, Right? So it's like a control, like the control is the base level, You know. A limb is three control, Like or multiple controls. A leg is a control or a limb plus a foot, And so I'd you know go the go the hip. Tag it like okay. Here, here's a leg component. Add that. Add the parent spaces to it.
+
+[2.082 | 00:23:53 | te] Add any kind of like, Any any kind of like functionality that the rig does is all like these modular little components, And they're stacked. So when you look at that, Um, I get. I mean, On my website in the demo reel, It kind of shows like when you like look at a joint like a like the arm, right? It just shows you all the components that build it.
+
+[2.083 | 00:24:15 | te] And so that then all of that is basically compiled and like you know decomposed or whatever into like a JSON string on the actual joint.
+
+[2.084 | 00:24:26 | Speaker 2] Okay. What's your take on kind of like commercial, Commercially available rig systems, Pro or against? Would you rather have like your own internally built, Use something like M Gear? Tell me a little bit about, You know, your your thoughts on, You know, proprietary versus off-the-shelf rigging system, And and maybe why you might go one way or another.
+
+[2.085 | 00:24:56 | te] Yeah, I mean, I've worked with the M Gear. Like, I like developed a little bit on it, Like back on version three, But like when he was trying to get into games. But it really all comes down to as long as it's not a bottleneck, Right? Like if you like like Red Nine, Right? For example, you know Red Nine. So, you know, so if you're having these, If you're having a company or a service do something for you,
+
+[2.086 | 00:25:29 | te] And then you're like, hey, we need, Hey, we need to change something, And there's any kind of like delay, Like okay, now you have to put a ticket request or this kind of thing. This is where, I would I would want to keep it in house because even if like even like we'd have to like so say we took something off the shelf we'd have to fork it because like if we need to change something right away well then that's what we need to do and we don't and I don't want to have to go like hey can you do this for like can you add this feature for us and that kind of thing because it just like in um it just slows things down and especially with a.
+
+[2.087 | 00:26:09 | te] You know if this is going to be a kind of like a one-person role for at least for the beginning, Like just need to be able to move as fast as possible and not be blocked by things. I I don't like I've never enjoyed systems working with systems that are black boxes where you're like okay I don't know what you know you give it some you give it the parameters and nothing works and you don't know why you can't get under the hood and figure out things. I mean it's the same thing like um like Anubot. You know, I don't know if you've ever looked at the code,
+
+[2.088 | 00:26:41 | te] But he basically encrypted the whole thing, Which now with AI is unencryptable or like you can decrypt it. But it's like there's a lot of things that when we were using it, Just was bogging. Like this is when it first came out, It was really bogging down everyone's machine because he has all these like pop up windows and all this kind of stuff that was just really taxing. And we wanted just to remove it. We were like, hey, can we? We this is like slowing everyone down. We we just want to get to using the functionality,
+
+[2.089 | 00:27:11 | te] And so it's like there's the challenge sometimes when using other people's ideas because if you're making sometimes people make things that are so generalized for everything, You know it can cause like hiccups or or speed bumps or whatever in your in work in your workflow, And so yeah, It just is basically making sure that the team isn't isn't blocked.
+
+[2.090 | 00:27:39 | Speaker 2] Cool, thank you.
+
+[2.091 | 00:27:45 | Speaker 2] Um, Kind of like if you if you didn't have really any immediate tools available for your use, And you had two differently, You know, maybe a character has undergone proportional changes. We want to keep some of the production animation content, So you're kind of left with. An animated old skeleton proportion in the scene, And you have your new rig up and running. Tell me a little bit about how my you might approach a systemic way of transferring data in in a scene.
+
+[2.092 | 00:28:18 | te] And I don't have my tools, Or I do have my tools.
+
+[2.093 | 00:28:21 | Speaker 2] You you don't have your tools. You're you're kind of gonna build like what is your approach here? So I'm just kind of generally looking at how you might approach motion transfer. In a primitive way, But obviously you're you're going to look to build a system around that eventually,
+
+[2.094 | 00:28:37 | te] Right? Yeah, yeah, yeah. Well, yeah, I mean, because outside of yeah, If I didn't have access to my rig, Because my rig itself kind of handles that the way the way the nodes are hooked up. But so the retarget, Like I would probably approach it how I've approached in the past is, I like I built a retargeting tool. It is, You know, it's essentially just parent constraints. And then the off the parent constraint offset values are stored.
+
+[2.095 | 00:29:07 | te] So, like what happens is, So you can kind of like you put the two characters in the A pose or T pose or whatever. You get the difference. You get the delta differences. Those are stored. So then when you import it into another scene, And there and there is a character running. When you constrain it, you apply those, And you get the same distance or like the same delta difference. And then yeah, you just bake. And then that's inside of like Maya.
+
+[2.096 | 00:29:39 | te] You know, like if everything was already had U assets for it, I mean, retarget there, Like bring in the new skeleton, Do the same process inside of Unreal, Retarget, ret you all that. But then you know, But then you'd have to export it out. An FBX, you know, Format, or and then like kind of like rebuild the, Build it from there. So yeah, okay,
+
+[2.097 | 00:30:06 | Speaker 4] Cool.
+
+[2.098 | 00:30:09 | Speaker 4] You got anything,
+
+[2.099 | 00:30:18 | Speaker 3] Anthony? I'm sure that I do. Um. All right. Right now, we like much of our like much of our import and export process is pretty manual when it comes to our animations. Like we're still using using game exporter, But it's not immediately linked to.
+
+[2.100 | 00:30:54 | Speaker 3] It's not immediately linked to Perforce. Tell me about if you're going to be building an animation and character like export pipeline. Like, what are the things that are most important to you to like set up? I mean, ease of use, long-term viability. Like, what are what are you thinking about?
+
+[2.101 | 00:31:16 | te] Well, I mean, yeah, I mean, like, if you know, I have, But if I didn't have it, I'd build like a like a little perforce module that manages that because I mean, You want to be able to check things out. If they exist, if not, Add them. But it's then it's when exporting is like storing, Like so. In my system, like I have like my asset path and I have my game path, And and and typically I like to have the folder structure mirrored.
+
+[2.102 | 00:31:49 | te] For one, it helps keeping things like you don't have to think about a different convention when you go to engine versus Maya. But then what this also allows you do is like you can export, And it automatically like the FBX would automatically just be exported into the game location, Like wherever your the folder designation, And then it can be automatically imported, Automatically built. Like there's a lot of ways now to, I mean, there's a lot of ways now just to have. I mean, now even with the MCPs,
+
+[2.103 | 00:32:21 | te] Right? You could have Maya talk directly to Unreal, And so like it's so when you export, It should already be like already be properly named. Check like now whether or not you want to store the FBXs is you know up to you know we could decide or whatever. But the US it gets generated and then like when you go to Unreal, They're already there.
+
+[2.104 | 00:32:45 | te] And then the exporter would be like, You know, so in my animation exporter, Like I manage layers because if you know people want to work with layers, And then it could stack like so, In a directional like locomotion set, Like typically all the front ones, Would all live in the same Maya file, And then you can just like so you would export like three, Three your forward direction and your you know your diagonal directions all in one file. Controlled by animation layers, Then all then all those would be you know properly named.
+
+[2.105 | 00:33:18 | te] Like when you hit create, It kind of helps you with the naming, And then yeah, and then moved into the proper location.
+
+[2.106 | 00:33:29 | te] But yeah, to basically prevent many, Like you want it. I want the art. Like I want the artist have as few clicks as possible.
+
+[2.107 | 00:33:40 | Speaker 3] Um. I mean, talk to me about about the more direct connection to Unreal and what you like. What you think the the value is there? Like, what, why, Why would why would we do that instead of the like more manual? I'm importing things, and what are there any risks to doing that?
+
+[2.108 | 00:34:01 | te] Well, I mean, it takes longer if it's manual importing, And if you have a naming convention and folder convention.
+
+[2.109 | 00:34:10 | te] When people are manually imported, They can break it, Like they theoretically import those animations to anywhere, So it doesn't really follow. Like okay, so animator A imports them into an unknown location. Animator B comes along and can't find them, Or like I can't find them, Or someone like hey, where did those animations go? So like it creates a stability and predictability, And lets things scale. And it's just ease of use, Right? Like you you hit the export button in Maya,
+
+[2.110 | 00:34:42 | te] And then that's all you have to think about. And then when you go into Unreal, It's just there, And it's yeah, And you don't have to think about like, Okay, I don't have to worry about like, oh, Are is everyone's when you know when you go to Unreal, You import animation, Are is everyone's import animation settings right, Right? Like you know, because this this happens. I mean, this is more on the modeling side where.
+
+[2.111 | 00:35:05 | te] You can you can import you can import them differently. You'll get different results. Hey, is like seven characters, right? Is the X forward not turned on? You know, then why is my character like facing the wrong way and then acting weird whenever I played in the animation graph? So it just is basically to reduce errors and and speed things up.
+
+[2.112 | 00:35:39 | Speaker 3] Think I'm I'm gonna move on unless you got you got one Javier.
+
+[2.113 | 00:35:46 | Speaker 2] I'm just gonna maybe speak a little bit about, You know, obviously right now we're we're looking for a tech art role, you know, In terms of like being able to be production ready, You know, variety of routes present themselves. Let's say for example you had some you know co-development partners in tech art. Or outsourcing. Tell me a little bit about about how maybe you would kind of like to work. If that was the case,
+
+[2.114 | 00:36:18 | Speaker 2] What would you kind of want to hold in house? What would things would be necessary to enable that to be a success?
+
+[2.115 | 00:36:26 | te] Yeah, yeah. I mean, I've worked. I mean, yeah, in the code dev kind of like. I mean, I don't know how you consider it like monster puppet or puppet monster. Like I know, I know Marcus and. All of them guys, And I've worked with them on other projects. I would like they would kind of be my first choice, Because I mean I think it's you know. It's like obviously once you know, Once I once the true scope of everything can be evaluated and all the factors are known is like okay so,
+
+[2.116 | 00:36:58 | te] Do we need this help? Okay, so say we do need some co dev or some outsourcing. Then it's really just like setting up, Defining the like, um, What what is going to be work like what's what are they going to handle, And what is going to be handled internally, Um, like the kind of like the handoff development. Obviously, then it's uh making things, Making sure that like all like documentation is. There and all the things that we do know are like clearly established,
+
+[2.117 | 00:37:33 | te] So they have a clear line, And then and then typically, Like in my experience with outsiders, I mean, I typically just work with them like they're on the team, Like other than like if they're in a time zone that makes it like you know that challenging, But I try to just you know I try to just treat everyone as if they're on the team and yeah, and then. I find that that's usually the best success.
+
+[2.118 | 00:38:03 | Speaker 3] Tell me what makes Monster Puppet your first choice.
+
+[2.119 | 00:38:06 | te] Well, I know their quality of work.
+
+[2.120 | 00:38:12 | Speaker 3] Because you worked with them before. Yeah. See, if you hadn't worked with somebody before, Thoughts on how you'd like?
+
+[2.121 | 00:38:20 | te] Just, just evaluate them. I mean, typically. It's like typically, so when like in all like you know, I've been working with outsource since back in EA days. So, you typically just give them a test. It's like okay, hey, You know, you give them a doc and give them an asset, And then they return it. And it's like okay, Did they, For one, did they hit all the bullet points that were defined of like the goals? Did they achieve all the goals that were clearly defined? You know, what's the quality of work, That kind of thing.
+
+[2.122 | 00:38:50 | te] So it's just typically evaluating that. I mean, if it's yeah, yeah.
+
+[2.123 | 00:39:01 | Speaker 3] Okay. I think I want to poke at like just the the current state of our setup. We we most ah most of our animation right now has been has been rigged and animated by one of our animators using M Gear, And like that's. Been pretty fast for them to get things stood up, But we have run into issues where we can't always don't always have the level of shape making control in there that we want.
+
+[2.124 | 00:39:33 | Speaker 3] Maybe can't do scale, Can't do some of the translation that we might might want to get some of the more stretchy stuff in there. If you were to come in, I'm I mean we did talk a little bit about you know your third part, Your thoughts on proprietary, But versus off the shelf, Like what. What would you want to evaluate to decide, like, Keep doing M Gear, Switch over to sort of your proprietary system, And like, give an idea of what that would look like in the in the short term?
+
+[2.125 | 00:40:05 | te] Well, typically, so because I mean, I've had this. I mean, I've been in this scenario before. Where so really, what I would do is like, Okay, I would take a character, And then I would just like rig it up with my system, Give it to you, Let you play with it, Give your feedback, and then it'd be like. Because at the end of the day, Right, it's more about well,
+
+[2.126 | 00:40:27 | te] There's two goals, Right, that you're happy, That you have all the controls, And that you're enjoying the rig, And then the second one, from my perspective, Is that I can support every aspect of it, Right, you know, like if I need to change something to support you, That I'm able to do that. So, I first off would just say, Like, hey, here's like you know one of the characters, my rig. Evaluate it. What do you think? Do you like it? These kind of thing, And yeah, And then kind of just go from there.
+
+[2.127 | 00:40:57 | te] But those are the main goals, Right? Like, I don't, I don't typically like. Typically, I rig things how the animators want them, Not necessarily how I want them. And so, So it's important that every like the animation team has what they need, And that I can just get in and manipulate the code and do what I need to do to make sure that I'm able to support it.
+
+[2.128 | 00:41:23 | Speaker 3] All right, I think we're at time for our questions. You have some questions for us.
+
+[2.129 | 00:41:30 | te] Um,
+
+[2.130 | 00:41:34 | te] So with the smear frames and stuff that you've been doing now, Like those ladles and the extra like little onion skin motion trail of the body, How are you doing that?
+
+[2.131 | 00:41:50 | Speaker 3] It's it's been done a couple of different ways. Some of them are blend shapes. Some of them are like simple geo that is like stretched out across a couple of different joints. Yeah, some of it is just hidden stuff that gets moved in via via a joint that that's hidden most of the time and shows up. I think the like. My my high level take is it's hard for me to evaluate how much the just like I want to take the geometry and stretch it and pull it like where the real bounds of that's going to be when we've kind of been using very simple geometry and been very simple just a couple of joints seems like plausible that could take us a lot further than it is right now but it also sometimes falls apart visually doing anything with blend shapes.
+
+[2.132 | 00:42:45 | Speaker 3] I go. Oh, we could craft the perfect pose, And it's also a nightmare to recreate, Or like we update the character, And then you have to update it again. Yeah. So, something, Something probably like need to be able to bake that down if we're going to if we're going to use those. Yeah. Um. Uh.
+
+[2.133 | 00:43:06 | Speaker 3] Yeah. But I think like I'm still interested in. Yeah. How much of that can we get into the rig? Versus how much of it requires some custom tooling, To like have a I can I Josmo animator can offer a perfect shape for this this circumstance without or at least close enough that we can like have like have a nice working relationship with with character art yeah where where they yeah that feels like the it feels like the hurdle okay.
+
+[2.134 | 00:43:41 | te] So is it like is it root motion or is it physics? Because they were showing me a GIF of like gameplay yesterday, And it looked like it was like more physics based, Like they were like actually bouncing off each other and stuff.
+
+[2.135 | 00:43:55 | Speaker 3] Yeah, I mean broadly speaking, We aren't actually using like root motion animation anywhere. Like it is at its core like a capsule driven game, You know, and like I think. From a game feel perspective, It feels very similar to like a a platformer. So sort of, yeah, Yeah. I mean, I think like Smash from when you're hitting people, And Mario when you're just running around.
+
+[2.136 | 00:44:24 | te] Yeah, okay, yeah. Because I originally asked if it was, You know, because Smash was one of the references, And so I was asking if it was physics based. But Sheik was like, no, it's not. And so, But then I saw, and I was like, It kind of looks physics based.
+
+[2.137 | 00:44:38 | Speaker 3] Yeah, I mean, I I would say like we are very hesitant about. He may have been thinking of like things like secondary motion, Like you know physics jiggle, And we're very hesitant about adding a lot of that. Like the character designs are, I mean, they're they're still in early phases, But I I believe they're going to land in like a fairly simplified state. And like our design team cares deeply about. Minimizing noise and like maximizing clarity on every frame, And so sometimes things like extra jiggly bits that would be totally fine in another game,
+
+[2.138 | 00:45:13 | Speaker 3] They get, you know, We get a big negative reaction to that. So that may have been probably what you're talking about.
+
+[2.139 | 00:45:19 | te] Or the human, yeah, okay, yeah.
+
+[2.140 | 00:45:24 | te] So you were saying, You were saying that like you're doing a lot of like manually importing and exporting kind of things. So is there?
+
+[2.141 | 00:45:33 | te] Are there? Do you guys have a a good set of tools, Or a lot of is a lot of like when it comes to animation, It comes you know just day to day kind of things, Or is it a lot of just more manual things, More manual steps?
+
+[2.142 | 00:45:49 | Speaker 3] I like any tools that are being used right now are all third party. Okay, Like the so things like M Gear, Things like Animbot. Um, I'll just say like. Comes to having spent, um, What twelve plus years at Bungie, But you know, Javier's here, so I can, I'll say it. I think like the rigging pipeline there is is quite quite good. Yeah. You know, and I miss having proprietary tools, But also we haven't had the internal staff to support that. Yeah. Okay.
+
+[2.143 | 00:46:24 | te] Um. So what like, Have you guys started playing around? And like, what what version of Unreal are you?
+
+[2.144 | 00:46:33 | Speaker 3] Uh, we're not five eight yet, Though. I expect us to be there. We're—I mean, we're in the fives. You know, we're just just a little bit behind whatever the most recent stuff is.
+
+[2.145 | 00:46:44 | te] Have you guys been trying to do any kind of control rig stuff?
+
+[2.146 | 00:46:50 | Speaker 3] We've done like some playing around and evaluating it of it. Um, Kind of. Our takeaway was it's not quite ready for full production yet; that it's still a little clunkier for an animator to use than it is than it is in Maya. I kind of like my internal bar is it has to be at least as good as Maya, And then, um, Uh, and then we probably need a little bit of time delay after that too,
+
+[2.147 | 00:47:21 | Speaker 3] So that enough people can train on it.
+
+[2.148 | 00:47:22 | te] Well, yeah, not necessarily to animate on it, But to like. Have it have it be like you know like so the the frog character with the long tongue right using like a control rig to like control where it actually lands like on a character like have and have it be like an additive thing on top of the animation that's driven by game data to like alter it some to like hit on target right.
+
+[2.149 | 00:47:50 | Speaker 3] Yeah, I I think we like that is a back burner thing that we have talked about, But we haven't actually we haven't actually played played around with it much. Okay. Uh oh, I saw Dmitri in here. Yeah, yeah.
+
+[2.150 | 00:48:03 | te] But I thought he's we haven't he's not here for another hour or so. I thought.
+
+[2.151 | 00:48:08 | Speaker 3] Is that true?
+
+[2.152 | 00:48:11 | te] Cause I thought, yeah, we have two hours, And then there's a break, and then I talk, Or maybe he can, or maybe he's coming, And then I have a break.
+
+[2.153 | 00:48:17 | Speaker 3] He, Dimitri, Should be here from eleven to two. All right, we'll hang out until he comes back.
+
+[2.154 | 00:48:24 | te] Okay, sounds good.
+
+[2.155 | 00:48:26 | Speaker 3] Um, unless if you want, If you want a break, feel free to take that as well.
+
+[2.156 | 00:48:30 | te] No, no, I'm good. I'm good. So right now, like, where the, um, Where are your biggest pain points?
+
+[2.157 | 00:48:38 | te] Or like your your yeah the day to day quality of life that isn't isn't there.
+
+[2.158 | 00:48:43 | Speaker 3] So like for me, We're like way at the beginning of the problem space. Like I want consistency. I like the animators that I've had are are doing some amazing animation and also like. Quite chaotic. Not great at maintaining naming conventions. Not great at always getting their work checked in or put in the right place. So that is like number one for me. Followed close behind by how I believe we have the ability to make the fidelity of shape that I want to for like a beautiful fighting pose,
+
+[2.159 | 00:49:23 | Speaker 3] A beautiful exaggerated attack, And that, Like I said, that's all been M keyer so far, And it kind of like gets you.
+
+[2.160 | 00:49:31 | te] Yeah, I don't know.
+
+[2.161 | 00:49:32 | Speaker 3] We'll say like seventy percent of the way there, But doesn't allow you to do the specific stylization.
+
+[2.162 | 00:49:37 | te] Yeah, yeah, yeah. Yeah, that's yeah. I was a yeah. It's it's it's very good in some areas, And then kind of, you know.
+
+[2.163 | 00:49:46 | Speaker 3] I mean I yeah I will say like, Considering we haven't had this role filled, We haven't had a dedicated tech artist a rigor for all this time. Like it has been very good at unlocking. Locking the team, right? Because it's so user friendly, And and it does have a lot of components you can move around. Anyway, Thank you, T. Thank you. Been a pleasure. I think we're going to leave you in Dmitry's capable hands. All right.
+
+[2.164 | 00:50:11 | te] Yep. Guys, have a good afternoon. Yep. You too. Thank you. Bye.
+
+[2.165 | 00:50:19 | te] Hello.
+
+[2.166 | 00:50:20 | Speaker 5] Hey. Hello. Sorry, it's going to change very quickly to the next segment. Okay, we will try to keep until noon, So I think it should be okay. Cool. I hope everything is doing well so far in this process. Yes. Hope it's smooth. So far, until now. Okay. Great. Okay. So what we have right now, So we we are going to talk about. So the segment is called engineering. It's really just about trying to go a little bit wide and.
+
+[2.167 | 00:50:54 | Speaker 5] Trying to assess couple, Direction and topics, Just to see a little bit how you are comfortable in different, Engine stuff. So I'm not going to focus on the, You know, the creation tool, 3ds Max or whatever. I'm going to focus more on the engine, Unreal Engine, And some algorithms, That kind of stuff. Just to go. So, My question will be in so many direction. That's okay if you cannot reply to anything.
+
+[2.168 | 00:51:24 | Speaker 5] Don't worry about that. I'm just trying to go large as much as possible.
+
+[2.169 | 00:51:29 | te] Sounds good.
+
+[2.170 | 00:51:31 | Speaker 5] Okay, cool. Very quickly because you talked to a lot of people just to you know say who I am for you to know who you are talking to. Senior game planning lead, Tina Ji, Agile. A month ago, I'm in charge of taking of the arena area, Which is everything around the the main game mobile. And I'm also product owner of the engine team and and sandbox workflow as well. And so yeah, Everything is around gameplay,
+
+[2.171 | 00:52:02 | Speaker 5] Engine performances, And stuff like that, and tools. So that's me. So now that it's there, Do you still have access to your mirror board?
+
+[2.172 | 00:52:14 | te] No, I closed that.
+
+[2.173 | 00:52:18 | Speaker 5] Okay, I can give you the address directly if you want. Copy maybe easier. Oh, done.
+
+[2.174 | 00:52:32 | Speaker 5] Let me know once you're in. Oh, you're in. Perfect. So yeah, I'm not going to do crazy stuff. I'm just copying. Oh, that's very quick. Copy pasting that kind of stuff, And and then we can talk about every topic like that. So my first exercise, it's a, Kind of easy one. It's really just to see how how would you do. Let's say, okay, You are a takeout lead. We don't have enough people doing stuff, Able to do stuff,
+
+[2.175 | 00:53:02 | Speaker 5] And we want to prototype a day-night cycle because it's at the you know at the end of art ends on tech. We think it's a good idea in this in this hypothetical example for you to try. You know, start looking at that. What the designer want is they want a very classic day-night cycle, You know, when you have a different lighting and whatever. But we also want to feel that we are in the morning, Feel we are at noon. So it's not only about light. We want the idea to make it feel,
+
+[2.176 | 00:53:34 | Speaker 5] But also how would you implement that? So what kind of rendering techniques you would use to give the different vibe of different time of the day, And how would you implement it in Unreal, like, Couple ideas like you can throw like that doesn't have to be algorithm but just ideas. So yeah, feel free to to talk out loud, Ask any question. Sure.
+
+[2.177 | 00:53:56 | te] Yeah. So I mean, to like prototype an idea, I mean, I would definitely just start with like Unreal's day night cycle that they have implemented. And so I'll take like so in this example, I'll imagine that it's outside, And then we'll have some, Buildings or something with lights, Like a little bit of combination of both. Because if you're only outside, Then you know the natural sun come and goes will do most of the work. But but so if you have a building with lights,
+
+[2.178 | 00:54:28 | te] Like man-made lights, You know to craft those, Like you'd have to do like you know basically a like a day version and a night version, Blend between them.
+
+[2.179 | 00:54:41 | te] And if it like what we what I worked on or helped work on in the past was, You know, we did these stages, But like the game was too heavy or too expensive, So we just basically did four, Four time a days, And then we just blended through them, Because like doing the, well, It was basically like we would get, You know, you get in between like a, You know, the dusk, You know, the golden hour and night. And the in between stages looked really bad,
+
+[2.180 | 00:55:13 | te] And so it didn't look good. And so we would just create. So instead of that, We would craft the four main times, Like night, golden sunrise, And then high noon, And then just kind of like blend between those, And then yeah, I mean that's where I would start and kind of see where that goes.
+
+[2.181 | 00:55:36 | te] But yeah, I guess it also depends on, Like I said, like what is like what does the world look like, You know, how much man, because the more manmade things you have, That's when you kind of have to like, Okay, when do the lights turn on, You know, your sidewalk lights or whatever kind of, you know, Your manmade structures they come on and then you know, Turn off, you know, Depending on like when then when the plane comes up,
+
+[2.182 | 00:56:03 | Speaker 5] Okay, and uh. What kind of rendering techniques you would use? Like when I say rendering technique, It's really any techniques that is about visual. So we talked about the light. What what what kind of other stuff you would use to make it feel that it has a different vibe of the thing?
+
+[2.183 | 00:56:21 | te] Well, I mean it's so the so the exponential fog is like you know a main component that is very. That helps makes looks very good. It is also one of the most expensive things in Unreal, And so it all kind of which component?
+
+[2.184 | 00:56:37 | Speaker 5] Sorry, I didn't get it. Which component?
+
+[2.185 | 00:56:40 | te] The exponential fog, Like their main fog. Okay, okay. So then it all kind of comes down like like add fog. Like I mean, if you really want, And then I mean, Okay, we'll just go all out. Like you could do that. You could do obviously like depth of field. Or like you know, focal length kind stuff. This is all going to probably be too heavy, though. Like you know, so you start looking pretty, And then you dial it back. Okay, like can we have a little bit of fog?
+
+[2.186 | 00:57:11 | te] You know, does that like does that work? If not, like then you could do like more like a like a voxel based like say the exponential fog is too expensive. You could do like more like voxel based shader, Like like a VFX to kind of give you like, A fog area,
+
+[2.187 | 00:57:31 | te] Like you could do, You could contain it within volume.
+
+[2.188 | 00:57:39 | te] So, but yeah.
+
+[2.189 | 00:57:44 | Speaker 5] Okay, makes sense. And so, Okay, we have this thing. We we talked about the lights. We talked about different states instead of a continuous one. We talk about this expansion fog. We talk about possibly a fog contained in a volume, VFX shaders, Stuff like that. Now that we have all of these things, How would you implement the actual day-night cycle that is controlling everything? Do you have an idea how you would prototype that in Unreal Engine directly?
+
+[2.190 | 00:58:12 | te] To be visible in the game. Well, like I mean, in a blueprint, I would imagine. Right. I mean, because I like so, I forget what version the like day like the day cycle was came out. Maybe it was five two, But I haven't really played with it since then. So I mean, I believe it's controlled with the blueprint, Like so, turning things on and off.
+
+[2.191 | 00:58:43 | te] Like, hey, this is driving these kind of situations.
+
+[2.192 | 00:58:47 | te] So yeah.
+
+[2.193 | 00:58:48 | Speaker 5] So. Let's say you create from scratch, So you have a blueprint. So I guess it's it's on an actor. Where does this actor live?
+
+[2.194 | 00:58:56 | te] In the world.
+
+[2.195 | 00:58:59 | Speaker 5] Okay, so you put an actor, A dynamical actor in the world. Yes. And this is controlling everything. Yeah. Okay. And so would it be something control on the server side on the client side?
+
+[2.196 | 00:59:12 | te] Client side, according to you. Well, I mean the client. Well, like I mean, okay, The the. So you'd have a, and you'd have some parameters, Right? Like what time is it, Right? The time of day that would obviously be server side for everyone within the same time, But all but most of, But most of all the heavy lifting would be client side.
+
+[2.197 | 00:59:35 | Speaker 5] Okay, yeah, that makes sense. Thank you, but yeah, it was great. So I'm going to go for the second question, As I was telling you, um, It's going to go in every direction. So now we have this situation that happened. You come in the morning, And we have a performance drop. So the framerate dropped during combat after a recent change in a prop, An object, or a character visual, Whatever. But something that the artist submitted, We don't have anybody available.
+
+[2.198 | 01:00:05 | Speaker 5] And you come in the morning and say, "Hey, can you help out here to investigate this? Maybe identify, Give some advice? How would you? How would you do that?"
+
+[2.199 | 01:00:15 | te] Yeah, so I mean, I've I've used pretty extensively like Unreal Insights. I've used NVIDIA Insight Insights,
+
+[2.200 | 01:00:25 | te] RenderDoc. So typically, You know the analysis, Or like what is it called, Analytics or something. You know, you can kind of quickly see like, Okay, what are the biggest, The largest textures in the scene. You know, you can kind of see like with RenderDoc and and, And all that you can kind of see, Like, okay, what is the most expensive during this tick? If it is like in a game, But like it happens, Like, say we're running around in the game and everything's fine,
+
+[2.201 | 01:00:57 | te] And then you hit a certain area and then it's really slow, Then it's like the NVIDIA Insight is good for that because it gives you the whole kind of profile of what of everything that's going on. Maybe it's maybe it's you know. Maybe it's a really expensive blueprint that's getting turned on that's blowing things down. You know, typically, Typically it's a light or material or logic, Because model like the topology. I mean, Unreal can kind of chew through that pretty quick, But that tends to not be the issue.
+
+[2.202 | 01:01:29 | te] So it's usually a texture or you know some form of texture or like game logic.
+
+[2.203 | 01:01:36 | Speaker 5] Okay. Okay,
+
+[2.204 | 01:01:38 | Speaker 5] That makes sense. So let's say you have a.
+
+[2.205 | 01:01:43 | Speaker 5] Is there a difference between like the frame rate constantly drop when you are arriving in an area, And we have some kind of spike very often, But it's not constant? Is there a different kind of conclusion according to these two situations?
+
+[2.206 | 01:01:59 | te] Well, I mean, you would still like you you have to evaluate like.
+
+[2.207 | 01:02:04 | te] So because Insight is really good for this, Like you just let it run. And you try to catch the spikes. You like you just try to play for as long as you can. See how many spikes you can get, And then evaluate the spike to see, Like what blocks of like what's going on at that right? Because it gives you a breakdown of everything. It'd be like, hey, Here are your draw calls. Here's what the materials. Here's like you know this is what animation was playing at the time, And then like you know logic and stuff like that.
+
+[2.208 | 01:02:34 | te] So I mean, it would be. I mean, if it's a random kind of thing, That instinctively thinks about is like logic. Maybe it's like maybe something is not being you know dropped down from the the server consistently or something you know like that and you know something like that. But that's where I would initially look. Is yeah, Gameplay logic or like you know blueprint gameplay logic. So okay,
+
+[2.209 | 01:03:03 | Speaker 5] Cool. That makes sense. Thank you. I'm going in my cell situation. You arrive in another morning, And it's also there is a lot of problem happening in the morning. And you have a game crash, And it's the same situation. We have like something that has been submitted. We think it's about something around art takeout. We don't have any see anybody available, And we would like you to start investigating, Even if it's to you know communicate with the engineer later. But how would you do that just to.
+
+[2.210 | 01:03:34 | Speaker 5] You know, kind of identify what area of the engine is crashing or what asset is crashing.
+
+[2.211 | 01:03:41 | te] I mean, it's the same kind of approach. Like, You know, if it's on a specific build, Then just sync to it and just start playing. Load up the game, play it, See, like you know, figure out like, Okay, what happened? Can I reproduce it? Okay, when then once I can reproduce it, Then it's like okay, Then that narrows it down to like okay, So something's in this area. What's in this area? Like now, evaluate like the asset here,
+
+[2.212 | 01:04:08 | Speaker 5] And then.
+
+[2.213 | 01:04:12 | Speaker 5] Okay, is there any tool or any way to identify exactly where in the engine it crashed, To find out more, Maybe directly the kind of asset or the kind of problem, Without having to play and reproduce it again and again and again. Uh.
+
+[2.214 | 01:04:31 | te] Well, I mean, are are their logs being made?
+
+[2.215 | 01:04:37 | te] So, like, are like game logs being like? So, is is something on the server being logged and do that? I mean, obviously, you could analyze like all the log data, What's kind of happening. You know, you could kind of like you could write some scripts to batch through things. Like, if you have, If you have, if you have data somewhere on the the or on the machine, Because otherwise you have to. If you're not being able to play it and create the data, Then I'm hoping the data exists somewhere. Like you could, you could create some scripts to like parse through things.
+
+[2.216 | 01:05:08 | te] Hey, like, Does anything stand out? Like, hey, find me errors or you know these kind of things and so. And then like, what I would also do is like, As these instances happened, Like so, say we keep getting like bad textures or like artists aren't like checking in things correctly. Then it'd be like making like these validation scripts. It's like, hey, I'm gonna run the script every night, And hopefully it will like auto find these kind of things. And so as the new issue happens, We can add it to the list to you know to basically you know unit test you know verify,
+
+[2.217 | 01:05:41 | te] And then you can kind of like, Then it just yeah, and then you could get like a daily report. You could be even giving, And then you could even work towards like giving the team like, Hey, here's the daily report, You know like artists like, Hey, Materials are like. Textures bases are are textures are being checked in too big too large, And so yeah, But so yeah, okay, It's finding the data however you can however the means to find it start analyzing it and then start building a like a report to like to repair it and keep it like visible so other people are kind of knowing what's going on.
+
+[2.218 | 01:06:21 | Speaker 5] Okay, yeah, that makes sense. Have you already worked with some I don't know some core stack or something like that to help with a crash?
+
+[2.219 | 01:06:29 | te] I mean, I have the logs. I mean, They like.
+
+[2.220 | 01:06:33 | Speaker 5] So, are you are you familiar with the core stack system on a crash and analyzing it?
+
+[2.221 | 01:06:41 | te] Semi, semi familiar with it. Yeah. Okay. Okay.
+
+[2.222 | 01:06:48 | Speaker 5] Cool.
+
+[2.223 | 01:06:50 | Speaker 5] Let's say you you mention you mention at some point you're doing a validation tool,
+
+[2.224 | 01:06:58 | Speaker 5] Which is a good timing because I would like to do a small exercise with you right now. Again, I'm doing very loud, So I'm doing different exercise. So this is more on the coding side, But you know. I don't expect you to do a perfect code right now. What I want you to do in this exercise is I'm going to go through the different tools and assets, And I will ask you two things: to talk,
+
+[2.225 | 01:07:30 | Speaker 5] Talk, you know, talk me through the solution you would do, And then writing some pseudocode, Python, C++, whatever you want, But even pseudocode is enough, Just for me to to look at how you would structure that in the algorithm. So basically, I'm going to explain what we are seeing right now on the screen. It's basic set of rules, And it's also a validation tool that you just talked about. Because these days there is a lot of problems when, You know, we have some a texture and they don't have the right size or they don't have mips,
+
+[2.226 | 01:08:02 | Speaker 5] And so it's become very expensive or stuff like that. So. We have some very basic rules. Again, it's not necessarily like super actual real-world rules. It's simplified, Obviously. So, and it's it's based on platform. So basically, the rules are on PS Five. Something that is categorized as character can be maximum size four thousand ninety-six. So you know, Simplified the size, Not width and height.
+
+[2.227 | 01:08:32 | Speaker 5] Just let's imagine it's just one number. Same thing for VFX. If it's texture, use for VFX. This is a maximum on PS Five. And which group require mips? We decided on PS Five only character requiring. And on Series S on Xbox, We have the character that maximum has a size of two thousand forty eight. VFX is ten twenty four. And for the Series S, We require both group character and VFX VFX to have mips. And then you have assets.
+
+[2.228 | 01:09:03 | Speaker 5] So that a designer is trying, A designer, an artist is trying to submit, And you going to your tool is going to validate them. And so we have the pass, We have the size, We have the group, And we have the platform for which they have been planned, And if they have met or not. And then we have another texture flash, And we have another one for props world.
+
+[2.229 | 01:09:30 | Speaker 5] So. What I want is to write an algorithm that passes the asset and check if they respect the rules, And we want to return a list of violation, Explaining different violation stuff like that, Or any any information we want to output for the for the tool, For people to be able to read it and understand what's wrong with the asset. So yeah, in the first step, I would like you to just you know talk me through simply, You know. Asset per asset, How you validate the rules,
+
+[2.230 | 01:10:01 | Speaker 5] And once you talk me through that, Then we can write something directly on on this one, For example.
+
+[2.231 | 01:10:10 | Speaker 5] Yeah, feel free to ask any questions, And think aloud, And all of these things. But first, I just want you to talk through it in a very plain English way, No algorithm or whatever, the first step.
+
+[2.232 | 01:10:22 | te] Yeah, I mean, so it would be like you know, For asset in assets.
+
+[2.233 | 01:10:29 | te] You know, look into this. Look into this dictionary, Per se, and then like okay. Then I would find like the dictionary key, Like because. So the goal of this is to make sure that the, For this platform, The everything is at least is, Four forty ninety six or lower, correct? And then and then we want to check all of these things, And so this is like. This group requiring MIP is like this is true,
+
+[2.234 | 01:11:01 | te] Or this is. Oh, yeah. Okay, so, so then basically I would just verify that. So like I walk into the asset, Or the the I of right, And then I would come in here. I would evaluate like okay, so. First I evaluate like what platform am I working on? So find the the key platform. Return the PS Five. Okay, so then I'd have a rule. So then is then I would verify or validate like okay so is the size like you know you know four ninety six you know is it is it less than or is it you know equal to or or less than four ninety six and then and then if it was larger then like you know exit out of it or like return this or in the validation like or you could fix it like you can resize it.
+
+[2.235 | 01:11:58 | te] And then kind of do the same thing for each, And then it's like, Okay, so, Um, And then has MIP. So I guess I'm confused on like, Okay, the has MIP, which is true, And then the the requiring MIP is character. So, you know, I don't like. Is this requiring like, Okay, so this key needs to be stated, Like, okay, if it has it, Then it's a character, Versus this, but.
+
+[2.236 | 01:12:29 | Speaker 5] Yeah, the rule is like, The rules define which character needs to have, Is required to have mips. Gotcha. Yeah, yeah, yeah. If you are part, If you're a character and you are supposed to have one, So if you don't have one, it means you have a violation. So you need to inform the people that they have a problem.
+
+[2.237 | 01:12:48 | te] Okay, so in this situation where this is the VFX and and it has mips false, But this is true. Like, do you want to set it to be true to fix this, Or is this just to inform, To create?
+
+[2.238 | 01:13:03 | Speaker 5] It's a validator. Okay. the The goal is to output, As I was saying here. The goal is to to a list of violation. Okay. So you will write, You have a problem, And you explain the problem. And when the validator, It's a validator finished. I want the validator to output any problem, Any violations.
+
+[2.239 | 01:13:21 | te] Yeah. Yeah. Okay. So yeah. So, The first, the first asset in the list of assets, Would pass.
+
+[2.240 | 01:13:33 | te] Nothing would report because it matches all the criteria. In the second asset in the list of assets, The has MIP would report as being as false or failure, Because this requires. I mean, this rule stating that VFX has a MIP. And then this is the VFX, And then here, The third one I would I would report that this is a UI asset,
+
+[2.241 | 01:14:04 | te] And so it doesn't have a rule, So so then I need to report like okay is this the correct type, You know or correct type of group, The group is mislabeled per platform. And then, Based upon, yeah, So because in in this until right, I don't I don't know what I should I don't know what the rule is for UI, So I would report the UI as an unknown group.
+
+[2.242 | 01:14:38 | Speaker 5] Okay, okay. So the first one is passing, The second one has one problem, Yep, and the third one, Yep, and the third one will be reported as. Unknown group wise, Like just to inform the person that this group doesn't have any rules. Maybe it's normal. Maybe it's not.
+
+[2.243 | 01:15:00 | Speaker 5] So, okay. Do Do you think the mix is the only problem of the second one?
+
+[2.244 | 01:15:09 | Speaker 5] So.
+
+[2.245 | 01:15:16 | te] Oh no! Yeah, sorry. So yeah, basically, like, so it would have to check. So this is like, based upon the group, The VFX is wrong because the size is too large. So the second one is reporting,
+
+[2.246 | 01:15:33 | te] Yeah, would report false that the has mip is incorrect and the size of the texture is incorrect for being a VFX.
+
+[2.247 | 01:15:42 | te] So what I would probably do in this validation, I would. Yeah, yeah, yeah, exactly. Ah, validate through the character, Validate the group, Compare it against the text size, And obviously, like, Um, is this ah ten twenty four equal to or smaller than ten twenty four? So yeah, so these two would fail.
+
+[2.248 | 01:16:05 | Speaker 5] Yep. Okay, cool, great. So yeah, ah, now that we have this, And it seems the rules of the format is understood, Ah, the rules understood, And you you get is also the format. Of the assets, so I would like you to, As I said, writing the way you want pseudo code or whatever you can use whatever. And I don't really care about the syntax; I care about the logic. So I will ask you to write something in the solution. You can use this thing again. You can, you know, You know, talk aloud.
+
+[2.249 | 01:16:36 | Speaker 5] Tell me anything if you if you need. Brainstorming of question, But yeah, feel free to write the way you want. If you are very comfortable with Python, I'm good. If you do mistake in the Python, I don't care. What I want is understanding the the logic.
+
+[2.250 | 01:16:52 | Speaker 4] Yeah, yeah, yeah. And then,
+
+[2.251 | 01:16:56 | te] So, Yeah. So basically, so you know, if you know, For.
+
+[2.252 | 01:17:10 | te] So, if like, uh,
+
+[2.253 | 01:17:15 | te] Asset,
+
+[2.254 | 01:17:19 | te] Asset, uh, blah. What are we doing? We group, group.
+
+[2.255 | 01:17:26 | te] You know is equal to character. You know, um, Like we're going to then check the texture. So. Um.
+
+[2.256 | 01:17:42 | te] Uh, is um if if asset size size is uh less or greater less than uh ten uh forty ninety six.
+
+[2.257 | 01:18:10 | te] Or we'll just say, if not,
+
+[2.258 | 01:18:15 | te] Um, You know, print or yeah, whatever. We'll just say print.
+
+[2.259 | 01:18:22 | te] You know, print.
+
+[2.260 | 01:18:23 | Speaker 5] You can just do a. You you can use a violation. So let's do like violation equal um, you know. Viol. You know, it's an array of viol violations. So we can violation push, And you push your message.
+
+[2.261 | 01:18:37 | te] Oh, like like. The validate yeah violation.
+
+[2.262 | 01:18:45 | Speaker 5] You see my question. I have an array, A list of violation, So you can just use violations, And push your message. But that that would be enough.
+
+[2.263 | 01:18:56 | te] Okay, got you. Yeah, yeah. Sorry. Just here. Yeah, yeah. Violation. Yeah.
+
+[2.264 | 01:19:09 | te] So it would be.
+
+[2.265 | 01:19:13 | Speaker 5] You can do just push, yeah, And the message you want.
+
+[2.266 | 01:19:18 | te] Yeah, something like oh yeah, Yeah, asset path. Yeah, yeah, Yeah.
+
+[2.267 | 01:19:24 | te] Texture.
+
+[2.268 | 01:19:25 | Speaker 5] So here you are.
+
+[2.269 | 01:19:27 | Speaker 5] Go ahead. So I know I I don't care. I say I don't care about the syntax, But if you put violation, And you put on brackets, You are working with the index, right? So. That's why I was saying push, But do you get the difference between the index and and the data itself?
+
+[2.270 | 01:19:46 | te] Well, like yeah, I'm adding I'm adding it to the list. I guess I'm confused. I'm what what you mean by push?
+
+[2.271 | 01:19:54 | Speaker 5] Yeah, because it's an array, right? So if you do some bracket, Usually you are just the bracket is is there for the index of the array, right?
+
+[2.272 | 01:20:04 | te] Ah, oh, Yeah. So it would be, You mean like add? So that's why I say you you can just say add or yeah exactly yeah um um yeah so okay so the texture is large or incorrect size okay and then yeah.
+
+[2.273 | 01:20:38 | Speaker 4] And then if I set equal to VFX.
+
+[2.274 | 01:21:09 | te] Oh, um.
+
+[2.275 | 01:21:11 | Speaker 4] Yeah, so then if now you go to if assets has MIPS.
+
+[2.276 | 01:21:43 | Speaker 4] Um.
+
+[2.277 | 01:21:45 | te] Yep. Is false.
+
+[2.278 | 01:21:50 | te] False.
+
+[2.279 | 01:22:16 | te] Is set correctly.
+
+[2.280 | 01:22:23 | te] So texture group. Then essentially just do the same here.
+
+[2.281 | 01:22:39 | te] Twenty forty eight.
+
+[2.282 | 01:22:43 | te] No, twenty four.
+
+[2.283 | 01:22:46 | te] Path asmips is true true oh and then I forgot the so I guess I'm curious so on this rule on the PS five when VFX is not defined so does that mean that it it doesn't matter if it has a mip.
+
+[2.284 | 01:23:17 | Speaker 5] Yep,
+
+[2.285 | 01:23:19 | Speaker 5] That's correct. Okay,
+
+[2.286 | 01:23:21 | te] So then I'd have to verify that here.
+
+[2.287 | 01:23:25 | Speaker 4] So if asset no that platform.
+
+[2.288 | 01:23:49 | Speaker 4] Is series because this one has the double rule.
+
+[2.289 | 01:23:59 | te] Series S.
+
+[2.290 | 01:24:02 | te] Ah,
+
+[2.291 | 01:24:06 | te] Then we need to verify like this and, ah, Has character.
+
+[2.292 | 01:24:29 | te] VFX.
+
+[2.293 | 01:24:36 | te] So then, this one is wrong. So I'll change this one to verify the series, And then because they'll go through and verify these, Like each one, Verify this, verify this, And verify the the mipping for the character and the VFX. So this is mipped.
+
+[2.294 | 01:24:58 | te] If it has vertex is you know, Twenty forty eight,
+
+[2.295 | 01:25:05 | te] Ten twenty four. Sorry, and then validation texture is in, And then mip. So mip texture, Mip texture mip. And then on this one, It's basically like if I do this.
+
+[2.296 | 01:25:27 | te] Forty nine six, And then it's ten twenty four, Not twenty forty eight,
+
+[2.297 | 01:25:35 | te] Twenty forty eight,
+
+[2.298 | 01:25:37 | Speaker 4] And then we remove the mip.
+
+[2.299 | 01:25:45 | te] So here we're valid validating the the texture and the mip of the character, And only the texture, Only the texture size of the VFX on. So, on uh,
+
+[2.300 | 01:25:59 | Speaker 4] Uh what PS one?
+
+[2.301 | 01:26:06 | te] Yeah, Whatever. All right. So we go through the series, The series S. We validate the texture size of the character. We validate if it has a mip. We validate the texture size of the VFX. We validate if the VFX is set as a mip. Um.
+
+[2.302 | 01:26:24 | te] Uh, and then on the, PS five. We're only we're checking the textures, The character's texture, And the character's mip, And only the character and only the VFX stuff.
+
+[2.303 | 01:26:35 | te] And then, what I would probably do is like, You know, obviously to try to make it pretty. Later is like, okay, try to remove some of these redundancies, Or like try to you know clean this up a little bit. But yeah.
+
+[2.304 | 01:26:49 | Speaker 5] Okay. So yeah. That okay. So that makes sense. Now, what's happened? If I don't know, If I'm starting to do a lot of new rules, Or if I started to to have a much more, you know,
+
+[2.305 | 01:27:10 | Speaker 5] A little bit, you know,
+
+[2.306 | 01:27:14 | Speaker 5] Different criteria, And what happens if I also add a new criteria?
+
+[2.307 | 01:27:23 | Speaker 5] And I decide because you keep seeing problem with new new problem emerging from submitted. So you say, okay, I need to you know add like ten criteria. So you will have a lot of this thing.
+
+[2.308 | 01:27:37 | Speaker 5] So it mean your algorithm, The way it is right now, Is going to become huge. Yeah. Yeah. Exactly. How would you see a way to not do that?
+
+[2.309 | 01:27:48 | Speaker 5] So a reminder: we have the rules. So this is a file that exists with a set of rules that you update every day. Once you need, not every day, But every time you have a rule, You update this file. You have these assets that are provided to your validator, So you don't really do anything. It's just an input. And now you have your algorithm that you kind of put it every rules inside.
+
+[2.310 | 01:28:11 | te] I would basically so since I have the rules. Right here, This is what I would source. So basically, I would pull the first asset, And then I would iterate all of this. I would iterate this against the rules. So okay.
+
+[2.311 | 01:28:28 | Speaker 5] So how would you do that?
+
+[2.312 | 01:28:35 | Speaker 5] Let's try to do a second version of it that you can modify or delete or redo whatever. But how? What your refactor would work to make it sustainable? And maintainable.
+
+[2.313 | 01:28:51 | Speaker 5] I think you got it.
+
+[2.314 | 01:28:54 | te] Yeah, yeah. So basically, so yeah, yeah. So what I would do is like I would compare like okay,
+
+[2.315 | 01:29:04 | te] So this is essentially a dictionary, right? So then I'd grab this, Grab the like I'd grab each key and each value. Of the asset, And then compare it against each key and each value of the of the rule, And if they did not match, Right? Well, because well then I but yeah, But then you'd have to obviously like this could be a ten twenty four or twenty forty eight, right?
+
+[2.316 | 01:29:36 | te] And then and then you'd have to account for these kind of things, But these would be a little bit more straightforward. So here, sure, that's good.
+
+[2.317 | 01:29:45 | te] I haven't done a coding test in forever.
+
+[2.318 | 01:29:49 | Speaker 5] Yeah, no worry. It's an and it's an iterative process. So you have a kind of brute force one, But it doesn't scale at all. But now I think you have at least a start of an idea of how you could make it more more robust.
+
+[2.319 | 01:30:04 | Speaker 5] So yeah, let's try to to do it. Yeah.
+
+[2.320 | 01:30:07 | te] We. Oh,
+
+[2.321 | 01:30:11 | te] I forget like a.
+
+[2.322 | 01:30:15 | te] Oh, I forget the dictionary. Like iterate,
+
+[2.323 | 01:30:20 | te] The key, like the dictionary iterator.
+
+[2.324 | 01:30:24 | Speaker 5] So again, If you don't remember any syntax or whatever in a language, Just make your language as long as it's understandable. So for me, the way I understood what you're saying is like parsing the essential not very change, It work-ish, But you need instead of. Hardcoding the value like you did, You need to pull this from the set of rules. So I guess the first thing question for you is: Let let's take an example of the first asset. How are you going to pull the right rules for this?
+
+[2.325 | 01:30:57 | Speaker 5] And then we can go on from there.
+
+[2.326 | 01:30:58 | te] The platform,
+
+[2.327 | 01:31:00 | Speaker 5] Right? Okay, that makes sense. So you get the platform from the asset, So you can get it by you're already meeting your, Yep. Yep. Good force asset platform. Yeah. And then you need this asset platform becomes a key in the list of tools, right? Yeah. And then you can pull the the right tool with this key. Yeah. Um. Yeah. All right.
+
+[2.328 | 01:31:27 | te] So.
+
+[2.329 | 01:31:30 | te] So, if asset equals like PS Five. Yeah. Then.
+
+[2.330 | 01:31:41 | Speaker 5] So you are, if if I may, um, You are redoing. Probably a better version, But you are still, Hardcoding PS Five, right? So you your code is including PS Five, And I don't want that because maybe we will have twenty platforms. Maybe it will be by CPU one time, And and then we will have a lot of different CPU.
+
+[2.331 | 01:32:03 | te] I don't know.
+
+[2.332 | 01:32:04 | Speaker 5] Well, yeah, yeah. So how can you even abstract even more?
+
+[2.333 | 01:32:10 | te] Yeah, yeah, yeah. I got, I got you. So it would basically be like. So then it's like you're comparing this against everything, And so, You know. But when you would compare, Like, okay, so I would compare my first asset against my first rule, And and if it met, As soon as it met a criteria, Then I would exit out. So like in this one, Um, I would, Like.
+
+[2.334 | 01:32:41 | te] All right, so, For asset.
+
+[2.335 | 01:32:46 | te] Ah, for ah,
+
+[2.336 | 01:32:48 | Speaker 4] Whatever here, um.
+
+[2.337 | 01:32:51 | te] In, ah, Rules.
+
+[2.338 | 01:32:55 | Speaker 4] Right, um. If.
+
+[2.339 | 01:33:05 | te] Like, if asset.
+
+[2.340 | 01:33:09 | te] Ah.
+
+[2.341 | 01:33:16 | te] Equals uh.
+
+[2.342 | 01:33:24 | te] K. Dot um.
+
+[2.343 | 01:33:25 | Speaker 4] La la.
+
+[2.344 | 01:33:29 | te] Oh, the key no.
+
+[2.345 | 01:33:32 | te] Is equal to key.
+
+[2.346 | 01:33:35 | te] Is equal to key. Then. You know. Then. Then compare.
+
+[2.347 | 01:33:39 | Speaker 5] So just just I, I think yeah. I understand.
+
+[2.348 | 01:33:45 | te] Wait, wait, it's a.
+
+[2.349 | 01:33:46 | Speaker 5] If I can,
+
+[2.350 | 01:33:48 | te] I'll just spell it out, like, like you know. Yeah. Yeah. Like that. Like this is the key, Right? Like I just was being. Yeah. Yeah. Yeah. So basically, like I'm going to take this. I'm going to if if it matches, It. I'm going to iterate through the rules. Once it matches, Then I'm going to do my, You know, my comparison. Like I see,
+
+[2.351 | 01:34:13 | Speaker 5] So before going there, I interrupt you, And I like it because we are going in a very good direction, and I like it. It means so that's a better step, Indeed, because you are not. You you don't you you don't have to know PS five whatever in your code. This is, Agnostic basically. Yeah, but you are still iterating, So we are very close of the perfect solution, At least in this part of the algorithm. Is here you are doing? I'm passing all the rules, And if the asset platform,
+
+[2.352 | 01:34:45 | Speaker 5] Which is a key, And let's say it's a string, right, Equal equal to role key, Which is a string, Then you're good. So, Is there a way to even getting instantly because you, The key in role key.
+
+[2.353 | 01:35:04 | te] Yeah, yeah, well, is actually PS five,
+
+[2.354 | 01:35:06 | Speaker 5] Right, and in the assets. The platform is also PS Five.
+
+[2.355 | 01:35:13 | te] Um, wouldn't it be like wait?
+
+[2.356 | 01:35:21 | Speaker 4] Rules key. Ah,
+
+[2.357 | 01:35:33 | Speaker 5] Right.
+
+[2.358 | 01:35:36 | Speaker 5] So, is there a way to get the key directly from the asset instead of?
+
+[2.359 | 01:35:42 | te] Well,
+
+[2.360 | 01:35:45 | te] I mean, you could do like get the key directly from the asset without, Like, through the list or the specific. I mean.
+
+[2.361 | 01:35:59 | Speaker 5] So, what is returning asset platform? What does it return?
+
+[2.362 | 01:36:05 | te] What is returning asset? Well, I mean, you have to. Don't you have to step into this dictionary to find this specific one?
+
+[2.363 | 01:36:12 | Speaker 5] So this is the asset where you are, And here you said asset platform, right? Yeah. So what does asset platform return?
+
+[2.364 | 01:36:21 | te] The.
+
+[2.365 | 01:36:22 | Speaker 5] In the first step.
+
+[2.366 | 01:36:23 | te] The PS5.
+
+[2.367 | 01:36:25 | Speaker 5] Okay, and what is the key of rules that you want?
+
+[2.368 | 01:36:30 | te] Oh well, like I need to.
+
+[2.369 | 01:36:34 | te] Yes, yes. I like. I'm. I'm. I'm wrong here. I need to figure out like if it's equal to keys, Right? Like if it's equal to any of the keys in one step, Correct?
+
+[2.370 | 01:36:48 | Speaker 5] Yes, and it's literally in front of your eyes. You are very close. That's why I try to let you because it's in this line. If you reorganize this line, you wait. Um.
+
+[2.371 | 01:37:01 | te] Oh wait wait um.
+
+[2.372 | 01:37:05 | te] Oh oh, Wait, wait this, Wait this. Oh no,
+
+[2.373 | 01:37:12 | te] Like a no. I well, I'm drawing a blank because it's basically like the asset platform, And then I want to add the like. Essentially, want to do, like,
+
+[2.374 | 01:37:28 | te] You know, keys.
+
+[2.375 | 01:37:34 | Speaker 5] Can you come back at what it was before?
+
+[2.376 | 01:37:37 | Speaker 5] Yeah. Like, keep her control Z.
+
+[2.377 | 01:37:41 | Speaker 5] Again.
+
+[2.378 | 01:37:44 | Speaker 5] Again. Yeah. Here. So, we agree that Wools key in your. Let me. Yeah. Look, pointing at it. Oh, wait a minute. I'm going to join it. Yeah, perfect. So we agree that this key. Right. Is this? It's it's PS five, right? Correct.
+
+[2.379 | 01:38:09 | Speaker 5] And rules key is going to return this time. Yeah, that's what you want to do. Um, and we also agree that this is returning PS five.
+
+[2.380 | 01:38:21 | te] Yeah, yeah. So you would return the value, Like the key value. You would pump it in here.
+
+[2.381 | 01:38:27 | Speaker 5] Yes, and then you get the rules. That is cached in a variable. And then from this you can do your comparison, right? Yeah. Does that make sense?
+
+[2.382 | 01:38:37 | te] Yes. Well, because it's like it's like yeah, Because it's not equal to. Because here it would be like, I like I forget the syntax, But like if I get like the platform, If this is like okay,
+
+[2.383 | 01:38:52 | te] Then I could get the the value of platform.
+
+[2.384 | 01:38:57 | Speaker 5] Yeah, you can have the entire set of rules if you. So how would you do that? Like rules. Key is almost that,
+
+[2.385 | 01:39:04 | te] But oh, Because then like I want to cache the the line, right? Well, yeah, cache the line.
+
+[2.386 | 01:39:12 | Speaker 5] Because Ruskie would hold the line. Oh, Um, because Ruskie is going to return the line, The entire line.
+
+[2.387 | 01:39:22 | te] Is it this? All right, sorry.
+
+[2.388 | 01:39:26 | te] As a platform,
+
+[2.389 | 01:39:29 | Speaker 5] That is correct. And so this returns a line, So it's not equally equal, right? What you want it to, What is going to return is an entire rule of this of this PS platform, right?
+
+[2.390 | 01:39:40 | te] Yeah. So no, I forget the. Yeah, no, I'm drawing a blank on this syntax of like querying it.
+
+[2.391 | 01:39:49 | Speaker 5] Oh, not worry about the syntax. Just you can write what is rule asset platform returning. It's an entire line, And you want to cache it to use it after, right?
+
+[2.392 | 01:39:58 | te] Yeah, yeah, yeah. So,
+
+[2.393 | 01:40:03 | te] Like,
+
+[2.394 | 01:40:06 | te] What my platform like that?
+
+[2.395 | 01:40:13 | te] Is that what you mean?
+
+[2.396 | 01:40:13 | Speaker 5] Yeah, my platform rule. Yeah. Yeah, and so you get that now that you have the platform rule, You are going to be able to easily access to every component of this. Yes. Line, and compare to every component of this asset. Yes. And then you will have only one chunk of of code that is yeah does only does is not even aware of size, Platform or whatever.
+
+[2.397 | 01:40:42 | te] Yeah, yeah, it would. Yeah, and then in the texture though, You'd have to still require like still work in like it could be smaller, You know, within a range, right?
+
+[2.398 | 01:40:54 | Speaker 5] Yeah. From there, you you would just say like asset size. You know, less or equal to platform rules. Dot size. Yeah, yeah. And you don't have any number, Anything. Okay, I think we are out of time. So I want to give you like five minutes for you to ask any questions. Thank you again for all of this. As I said, I'm going very large. I don't expect you know everybody to do everything. So we have a good discussion and iteration. I like that we started with very brute force and then we move.
+
+[2.399 | 01:41:26 | Speaker 5] Progressively to the to the correct one, But this would require like an entire hour to do it. So I don't expect people finishing it. I just want to have a sense of how you can stop thinking about that, And I'm good with that. So I want to give you the five minutes we have to ask any question. You probably already asked a lot of questions to people that are smarter than me in art and tech arts, But feel free to ask any question about the studio, The project, engineering,
+
+[2.400 | 01:41:52 | te] Whatever. So like what? And so, in a tech art partner, Like what, what, What kind of partner are you looking for from tech art?
+
+[2.401 | 01:42:03 | Speaker 5] That will be so. Of course, there will be a different expectation, And the expect the more important is you know what artists want, What designer want, And because it's tech art. So, but on an engineering side, On my my perspective, It's a bit. It's a bit all the questions that I asked you today. I want to take up lead of takeout to be able to help here and there. Not everything. Everybody has his strengths and his weakness, And that's totally fine. And you can learn. But what I appreciate when I work in takeout in in my career is like,
+
+[2.402 | 01:42:38 | Speaker 5] Hey, they can jump in if we have a problem of a day night cycle and we have a bug and I don't have time and it's really between design and art. So takeout seems that's the right you know age of plus, And they can investigate. Hey, the performance on exponential fog. Or whatever. Oh, I know it's very expensive. I'm a tech out. I've done it in my in my past, And this is my proposition. You can do some volume. You can do some VFX, Or we can reduce. We should not do continuous because blending between material and skybox or whatever is very expensive.
+
+[2.403 | 01:43:09 | Speaker 5] That's the kind of things that I I think it's interesting because otherwise everything will go on engineers that are already doing all the stuff. And tech out is really there to kind of being as intersection and help in every direction. I would expect, Like, hey, we have a crash. Can you help? And so this person can go on the profiler, On the call stack, On logs, And the profiler would be for performance, obviously. So all of these questions that I ask, I would expect a tech to technically know some of them.
+
+[2.404 | 01:43:41 | Speaker 5] So that covers a little bit. So.
+
+[2.405 | 01:43:43 | te] All right. So, what are the biggest challenges right now that you're seeing? Like, are the are the big the the gaps? Or, either,
+
+[2.406 | 01:43:54 | Speaker 5] It's that question is tough for me because we, As you know, we are still in in the out and take out. We we it's very small team. We have people from outside coming, So I don't have personally yet. Ah, so the limitation because it was really a kind of scoped team that were doing a lot of tests in a in a different branch, Trying different take out visual out visual. Trying to have a set of, You know, pipelines. They need so it was really at the beginning,
+
+[2.407 | 01:44:25 | Speaker 5] And so on. My perspective right now, I don't have any problem because I've been very disconnected for that. It was really the art team working all together, And sometimes an engineer was coming to help on animation side, Animation tool. So I will say, All the people you will meet except me will have a better answer than that. I know a takeout in my previous company when we were going in preprod and stuff like that. We're doing a lot for helping on the you know, Material issue,
+
+[2.408 | 01:44:56 | Speaker 5] Performances for assets. How are we going to do? I don't know customization of a character that can have different assets on it, And how do we split character and stuff like that? You know, takeouts usually helping that kind of stuff, And my guess is like. That would be that, but also all the pipeline between the DCC and you know the engine and all of this stuff. That's what I would expect as well, of course.
+
+[2.409 | 01:45:26 | Speaker 5] Okay. But as I say, other people will have better answers than me on this specific question.
+
+[2.410 | 01:45:32 | te] Okay. Okay. Cool. I guess. Well, like last. So, have you? You know, have you ever? Have you played with AngelScript?
+
+[2.411 | 01:45:44 | te] Are you using the script?
+
+[2.412 | 01:45:45 | Speaker 5] Not yet. No, we don't. We don't use Enderscript. Enderscript is only for the version six, Right, of Unreal Engine?
+
+[2.413 | 01:45:53 | te] No, standalone.
+
+[2.414 | 01:45:54 | Speaker 5] Oh no, you're talking about Enderscript. I was versed. I I was. No, Enderscript is something we want to test, Just as a test. I don't think we we want to adopt it, But it's something we want to test soon.
+
+[2.415 | 01:46:07 | te] It's brilliant.
+
+[2.416 | 01:46:07 | Speaker 5] At least to have a kind of a good vision of what it is, Because we have a lot of custom tech already. That are working very intricately with blueprint, And we are thinking, You know, moving from that. All the designer will have to change their mindsets the way they script, But also our custom tech like networking will have to be redone to expose the tools. But it's definitely something we want to evaluate. Yeah. So I guess you did.
+
+[2.417 | 01:46:34 | te] Yeah. No, it's it's very good. I mean, the speed of it, And I mean, it's just so much cleaner from blueprints, You know, but. I mean, it's. I mean, for my. I mean, but it's. You know. I mean, I think. I think code is more human readable. You know, so it's like if you don't. Yeah.
+
+[2.418 | 01:46:51 | Speaker 5] Have you tested it in a in a, Have you tested it in a in a configuration of a real production with designer and and like in a real production? Yeah. How did it How did it work? How did it, You know, work in terms of people ramping up on that when they are used to?
+
+[2.419 | 01:47:07 | te] It was pretty. I mean, it was pretty quick. I mean. All the designers were, I mean, pretty fairly technical, Any you know to start with. So like they picked it up pretty quick, And and then yeah, And it's kind of just you know full adoption.
+
+[2.420 | 01:47:23 | Speaker 5] Because how how would you evaluate like if a designer is not super technical, Like a designer who never wrote code but has always been in blueprints?
+
+[2.421 | 01:47:32 | te] Well, like because you can still like you can still have blueprints, right? And but it's just a it's yeah. The root, the the blueprint is a is an Angel script, And then they can hook things up, And it's just like for designers, I think what it really is important, Or like the benefit it has is because it's hot live, right? Like you, It's instant. Like you change a parameter, And you can see it in the game running instantly, And you don't have to compile, And you know you don't have to do all that stuff, And and then it can just convert.
+
+[2.422 | 01:48:03 | te] I mean, it it converts to C plus plus like very easily, and so. So like with my like my like little game that I'm making, You know my GASTIS and the gameability system, I'm still using it in blueprint form. Like I'm still connecting things, But every all of it is root. The root code of it is AngelScript.
+
+[2.423 | 01:48:26 | te] So like from a non protect non technical perspective, Like if they just wanted to use a node network, A node graph kind of thing, They would be they would interact with it identically.
+
+[2.424 | 01:48:39 | Speaker 5] So you mean you have like three layers now? You will have a node in C plus plus, Then we we will have a layer in AngelScript to expose some new parameters, The same way we were exposing new parameters in Blueprint, But now they are in Angel, so they are more easy to to compile and stuff like that. And then you still have the layer of the Blueprint that can use the C plus some C plus stuff, But there's also some Angel stuff.
+
+[2.425 | 01:49:02 | te] Well, yeah, yeah. I mean, you're you're interacting with the like AngelScript version of the like node. So, like in a blueprint, See it, and then yeah, you can like you know.
+
+[2.426 | 01:49:13 | Speaker 5] Yeah, yeah, yeah. No, that that's something we we want to evaluate.
+
+[2.427 | 01:49:19 | Speaker 5] Yeah, as I said, because there are so many custom tech, Like we will need maybe to redo stuff. So, but yeah, Interesting things.
+
+[2.428 | 01:49:26 | te] So what? Yeah. Well, real quick, what is custom? Like, what are all the custom things you guys have?
+
+[2.429 | 01:49:33 | Speaker 5] Oh, we have a lot of a big custom tech, Which is our networking model. So we have a very different networking padding that you know Unreal is using. You know, even game capability system or the actual just blueprint event system, Or and just even all of this stuff. We don't use that because it was not it it was judge not reactive enough. So we have our custom one. So for example, we have specific variables that can be compatible and replicated. We have states,
+
+[2.430 | 01:50:04 | Speaker 5] And we have a simulation, And we have two servers. One server for input and one server for simulation, And then everything is fully predicted on every client that talk to each other. Which is this second server, And then they are resimulated. If the dedicated server say, "Oh, you your local prediction was not great, " And so that bring a lot of things. When we don't use, We cannot use gameplayability system, And we cannot use grouping. So that's why every you know that's the kind of change that we need to keep in mind when we do that.
+
+[2.431 | 01:50:38 | Speaker 5] I don't think it's impossible, But using another scripting leverage that probably has been done, You know, to work with this kind of how do we replicate stuff will have to be adapted to our system.
+
+[2.432 | 01:50:52 | te] Yeah, yeah, because yeah, I guess it's also like because I guess like in five eight now they have the new mover, Is what they call it. Like they have this. And and that is basically how their how Epic is handling all their prediction stuff.
+
+[2.433 | 01:51:08 | Speaker 5] Oh, yeah, for the movement, Yeah, for the movement,
+
+[2.434 | 01:51:11 | te] It's called Mover, Is what they're calling it. But yeah, it's like yeah,
+
+[2.435 | 01:51:15 | Speaker 5] I mean, it's to replace the character movement component. Yep, and they use Mover. Yeah, we are using that for the movement. We are still using that, but for the simulation, Completely. Like, are you in this state? Are you in these abilities? Are you in this and this? We are doing full prediction per client. And then the server cannot fix that, But yeah, That's that's one of our big takes that that we focused a lot the past years, And so we need to check. But yeah, for JavaScript,
+
+[2.436 | 01:51:45 | Speaker 5] Yeah, it's a it's a good point. We we we have a plan to test it soon at some point to see what what the benefit we could have from from that computer fully blueprint.
+
+[2.437 | 01:51:56 | te] Nice, okay.
+
+[2.438 | 01:51:57 | Speaker 5] Which studio did you did you use that?
+
+[2.439 | 01:52:01 | te] At Tencent,
+
+[2.440 | 01:52:04 | te] So like yeah, yeah, yeah. We like the Tencent Seattle studio that we you know built or armed or whatever. Yeah.
+
+[2.441 | 01:52:12 | Speaker 4] So. Okay. Good to know. Yeah. Okay. Cool.
+
+[2.442 | 01:52:17 | Speaker 5] Yeah, we are out of time. So yeah, thank you very much again for your time, And do that those little exercise with me. Hopefully, it was not too awful. I appreciate you. You did it.
+
+[2.443 | 01:52:30 | te] Yeah, definitely rusty. Definitely rusty, but you know.
+
+[2.444 | 01:52:33 | Speaker 5] No worry. I understand that completely. Okay. Thank you very much. Thank you. Talk to you later. Bye.

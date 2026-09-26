@@ -1,0 +1,118 @@
+{
+  "reason": "User requested removing office/on-site roles from latest scan for now; preserve for later",
+  "packets": [
+    {
+      "id": "5c0288ab-280c-46cb-844d-297ac2a6ffe8",
+      "company": "Supercell",
+      "title": "Senior Technical Artist, Project R.I.S.E",
+      "url": "https://jobs.ashbyhq.com/supercell/5c0288ab-280c-46cb-844d-297ac2a6ffe8",
+      "source": "E:\\Apps\\job-hunter\\applications\\2026-09-26-supercell-senior-technical-artist-rise",
+      "destination": "E:\\Apps\\job-hunter\\applications\\archive\\2026-09-26-supercell-senior-technical-artist-rise",
+      "old_path": "applications/2026-09-26-supercell-senior-technical-artist-rise",
+      "new_path": "applications/archive/2026-09-26-supercell-senior-technical-artist-rise",
+      "original_hashes": {
+        "cover-letter.md": "872d23fd5e97215f6316b3ec5d5839dcd475e5d8f2f299b60e36cd841570b68b",
+        "job-description.md": "bae84da6738168c85c650386b6c86bdc9fc98042c96550f567a8dff2412761f9",
+        "notes.md": "a24512c2cab37621e73a440c663cd6fbb4084aae10159edae676908a873c3e5f",
+        "resume.md": "e7251c4bcebc202297c5e3eaee6e97a972417952d16b353dd7892724efd6939f"
+      },
+      "prepared_hashes": {
+        "cover-letter.md": "872d23fd5e97215f6316b3ec5d5839dcd475e5d8f2f299b60e36cd841570b68b",
+        "job-description.md": "0329643fa9017761452e8de6c6ab967a2b114e4044117bfb8e33b648e113350e",
+        "notes.md": "cada744bc9139637c77dad3d76352581cbff03c34938ca2dc92063b2dc812f94",
+        "resume.md": "e7251c4bcebc202297c5e3eaee6e97a972417952d16b353dd7892724efd6939f"
+      }
+    },
+    {
+      "id": "4f61b95e-2bb4-4fa1-a503-b1660a5df114",
+      "company": "Avalanche Studios",
+      "title": "Technical Artist (Profiling) Fixed Term",
+      "url": "https://jobs.lever.co/avalanchestudios/4f61b95e-2bb4-4fa1-a503-b1660a5df114",
+      "source": "E:\\Apps\\job-hunter\\applications\\2026-09-26-avalanche-technical-artist-profiling",
+      "destination": "E:\\Apps\\job-hunter\\applications\\archive\\2026-09-26-avalanche-technical-artist-profiling",
+      "old_path": "applications/2026-09-26-avalanche-technical-artist-profiling",
+      "new_path": "applications/archive/2026-09-26-avalanche-technical-artist-profiling",
+      "original_hashes": {
+        "cover-letter.md": "b403461793de80cf3474b4e40bcf5bfa0f28bb954d043aaa1c91b2c5a6c3621f",
+        "job-description.md": "9556567a8c2dbd3490d874440e3522fa9a1873322ed4bc903a00ccfdcf9ca346",
+        "notes.md": "1abbbd28db72d734d88d1d2addbeff9d12bf9f10857fe57d090ea62c7dc9d75c",
+        "resume.md": "e7251c4bcebc202297c5e3eaee6e97a972417952d16b353dd7892724efd6939f"
+      },
+      "prepared_hashes": {
+        "cover-letter.md": "b403461793de80cf3474b4e40bcf5bfa0f28bb954d043aaa1c91b2c5a6c3621f",
+        "job-description.md": "edc92194aaf3bd033c478bf8405639a5c5a23215e80336135bd85dfe9cb232e5",
+        "notes.md": "90013e1be7b459a46fe70833bcea7e026ceb8ee1ac59d951db29702e9d3cf652",
+        "resume.md": "e7251c4bcebc202297c5e3eaee6e97a972417952d16b353dd7892724efd6939f"
+      }
+    },
+    {
+      "id": "216095",
+      "company": "Electronic Arts",
+      "title": "Technical Artist - Asset & World Data Systems",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Asset-World-Data-Systems/216095",
+      "source": "E:\\Apps\\job-hunter\\applications\\2026-09-26-ea-technical-artist-asset-world-data",
+      "destination": "E:\\Apps\\job-hunter\\applications\\archive\\2026-09-26-ea-technical-artist-asset-world-data",
+      "old_path": "applications/2026-09-26-ea-technical-artist-asset-world-data",
+      "new_path": "applications/archive/2026-09-26-ea-technical-artist-asset-world-data",
+      "original_hashes": {
+        "cover-letter.md": "21ff5fae8aeb6e542dec799d80cde0901bb504f8ebffef8df1bf05c7678a5aed",
+        "job-description.md": "7aeca872a6afc95a39bdeae504192ed621187c456534c49745dc77749c7a41c0",
+        "notes.md": "7ab888095c7abadea6c2283459d57072ab1cea6c4b383009efb23f45b0b2f219",
+        "resume.md": "eeb91d6de04f0e9f1e006124cd19a30a52ec4d104d3fbea5f86bd4056348b7e1"
+      },
+      "prepared_hashes": {
+        "cover-letter.md": "21ff5fae8aeb6e542dec799d80cde0901bb504f8ebffef8df1bf05c7678a5aed",
+        "job-description.md": "9ff6492a56f6c6d8e94e3426eac798a1b1f8361075796ab11f3452489b360132",
+        "notes.md": "2494bcb602dd0184f77fa92bacfcf8fb10c4ed90a0be0e508e286ac18df48612",
+        "resume.md": "eeb91d6de04f0e9f1e006124cd19a30a52ec4d104d3fbea5f86bd4056348b7e1"
+      }
+    },
+    {
+      "id": "216017",
+      "company": "Electronic Arts",
+      "title": "Technical Artist - Rigging and Animation, EA SPORTS F1",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Rigging-and-Animation-EA-SPORTS-F1/216017",
+      "source": "E:\\Apps\\job-hunter\\applications\\2026-09-26-ea-f1-technical-artist-rigging-animation",
+      "destination": "E:\\Apps\\job-hunter\\applications\\archive\\2026-09-26-ea-f1-technical-artist-rigging-animation",
+      "old_path": "applications/2026-09-26-ea-f1-technical-artist-rigging-animation",
+      "new_path": "applications/archive/2026-09-26-ea-f1-technical-artist-rigging-animation",
+      "original_hashes": {
+        "cover-letter.md": "2a13bf270cc1e9e227489b951f4ce99fd562ff6429a510eeb991fc819cae3f28",
+        "job-description.md": "466e984e5ac3d14c4bbcc94f17eeaaad0184a967b6e9d551de7bcbd75303311e",
+        "notes.md": "eb279e0403a2e5cf4dfe66c49d640aaca6f9c389d7a07877350160a382609035",
+        "resume.md": "2e5f1ec59daf7cfe4f97c04bb7547c2871a989861b3673a2579fd5e800143ac3"
+      },
+      "prepared_hashes": {
+        "cover-letter.md": "2a13bf270cc1e9e227489b951f4ce99fd562ff6429a510eeb991fc819cae3f28",
+        "job-description.md": "7b12732fb3a56f82d0a86868c86d03ab3e53e7b9609144ee1973a2dbf60d4bde",
+        "notes.md": "267a4bf7cc2214f6b6584c6026553917d44d1eb8e847b70e45b759dff977524b",
+        "resume.md": "2e5f1ec59daf7cfe4f97c04bb7547c2871a989861b3673a2579fd5e800143ac3"
+      }
+    },
+    {
+      "id": "REF31213U",
+      "company": "Ubisoft",
+      "title": "Senior Rigger [Rainbow Six]",
+      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000132836590",
+      "source": "E:\\Apps\\job-hunter\\applications\\2026-09-26-ubisoft-senior-rigger-rainbow-six-newcastle",
+      "destination": "E:\\Apps\\job-hunter\\applications\\archive\\2026-09-26-ubisoft-senior-rigger-rainbow-six-newcastle",
+      "old_path": "applications/2026-09-26-ubisoft-senior-rigger-rainbow-six-newcastle",
+      "new_path": "applications/archive/2026-09-26-ubisoft-senior-rigger-rainbow-six-newcastle",
+      "original_hashes": {
+        "cover-letter.md": "788deff91bde5c3095caf0bdedf1b671e61f4cc538d9e75075dedaf1ba1b2085",
+        "job-description.md": "60e7c3c1b496a33bbd97431d08d865c01a4ad00cc93e312803687d7629d1aaa5",
+        "notes.md": "a4a94c0f2f18ecca5e996f694077c4a6d75a4fb3913d20d49d0b7ef3913509ad",
+        "resume.md": "4ce9847edacc969554a1950780f76895cfe56bc67a3d8f84cb529e78f37a2f4e"
+      },
+      "prepared_hashes": {
+        "cover-letter.md": "788deff91bde5c3095caf0bdedf1b671e61f4cc538d9e75075dedaf1ba1b2085",
+        "job-description.md": "d8e60fa73649c8b896852e5dbd69fd9d76cca1d09b82cf63b0f1c08318773e12",
+        "notes.md": "b822d193b1685797c887b5e5ebb3ab6ddcddf02448c5f96dea8d7c62fbd78a7b",
+        "resume.md": "4ce9847edacc969554a1950780f76895cfe56bc67a3d8f84cb529e78f37a2f4e"
+      }
+    }
+  ],
+  "resume_and_letter_bytes_preserved": true,
+  "archived_links_verified": true,
+  "remaining_remote_unconfirmed": 12
+}

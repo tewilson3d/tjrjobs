@@ -212,7 +212,7 @@ def render_pdf(blocks, out, font, size, margin):
     from reportlab.lib.units import inch
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.ttfonts import TTFont
-    from reportlab.platypus import ListFlowable, ListItem, Paragraph, SimpleDocTemplate, Spacer
+    from reportlab.platypus import KeepTogether, ListFlowable, ListItem, Paragraph, SimpleDocTemplate, Spacer
 
     base, bold, ital = "Helvetica", "Helvetica-Bold", "Helvetica-Oblique"
     faces = {
@@ -249,14 +249,15 @@ def render_pdf(blocks, out, font, size, margin):
         "sub":    ParagraphStyle("sub", fontName=base, fontSize=size, leading=size + 3,
                                  alignment=TA_CENTER, spaceAfter=2),
         "h2":     ParagraphStyle("h2", fontName=bold, fontSize=size + 1, leading=size + 3,
-                                 spaceBefore=11, spaceAfter=3),
+                                 spaceBefore=11, spaceAfter=3, keepWithNext=True),
         "h3":     ParagraphStyle("h3", fontName=bold, fontSize=size + 0.5, leading=size + 2.5,
-                                 spaceBefore=8, spaceAfter=1),
+                                 spaceBefore=8, spaceAfter=1, keepWithNext=True),
         "para":   ParagraphStyle("para", fontName=base, fontSize=size, leading=size * 1.32,
                                  spaceAfter=4),
         "bullet": ParagraphStyle("bullet", fontName=base, fontSize=size, leading=size * 1.32,
                                  spaceAfter=2),
     }
+    S["date"] = ParagraphStyle("date", parent=S["para"], keepWithNext=True)
 
     story, pending = [], []
 
@@ -268,14 +269,24 @@ def render_pdf(blocks, out, font, size, margin):
             ))
             pending.clear()
 
+    role_start = None
     for kind, text in blocks:
         if kind == "bullet":
             pending.append(esc(text))
             continue
         flush_bullets()
+        if kind in ("h2", "h3") and role_start is not None:
+            story[role_start:] = [KeepTogether(story[role_start:])]
+            role_start = None
+        if kind == "h3":
+            role_start = len(story)
         style = S["h2"] if kind == "h2" else S.get(kind, S["para"])
+        if kind == "para" and re.match(r"^\*\*~?\d{4}\s*[–-]\s*\d{4}\*\*", text):
+            style = S["date"]
         story.append(Paragraph(esc(text.upper() if kind == "h2" else text), style))
     flush_bullets()
+    if role_start is not None:
+        story[role_start:] = [KeepTogether(story[role_start:])]
     # NOTE: no trailing Spacer — a spacer after the final paragraph can overflow onto a
     # phantom blank page when the last page is nearly full.
 

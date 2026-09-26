@@ -24,6 +24,10 @@ list whichever the posting asks for.*
 
 ## DCC Applications
 
+**Star Atlas clarification (Te, 2026-09-26):** designed and managed character/vehicle
+rigging tools across Maya, Blender and **3ds Max**. This confirms 3ds Max in that tooling
+context; it does not establish a new proficiency ranking across all DCC applications.
+
 **Lead with:** Maya (primary — rigging, animation, tool development, Maya API),
 Blender, Houdini, **MotionBuilder**
 

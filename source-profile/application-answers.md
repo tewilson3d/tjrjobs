@@ -37,9 +37,9 @@ Work authorization, sponsorship, notice period, and start date live in
 
 | Field | Answer |
 |---|---|
-| Willing to relocate | **Yes.** Remote is the preference, not a gate; relocation is offer-dependent (settled 2026-08-10, [CLAUDE_CONTEXT.md](CLAUDE_CONTEXT.md)). 🇨🇦 **Canada specifically: yes, for the right opportunity** (Te, 2026-08-21) |
+| Willing to relocate | **Do not reuse the old blanket Yes.** Remote work is required (Te, 2026-09-26). Relocation to attend an office is outside current search criteria except for explicitly approved roles: Amazon FAR 10450289 is an approved on-site exception (2026-09-26). Virtuos Lead Technical Artist 1955 / LinkedIn 4401924388 is also an approved on-site exception (2026-09-26). Specific relocation timing and terms remain unspecified. Relocation solely to meet the geographic rules of a fully remote role has not been reconfirmed; clarify for a specific opportunity if needed. |
 | ⚠️ Relocation vs. eligibility | **Not the same question, and forms ask both.** Willingness to relocate does not answer *"are you legally authorized to work in X?"* Where a posting requires existing rights and rules out sponsorship, willingness is irrelevant. Authorization by country: [private-answers.md](private-answers.md) |
-| Willing to work on-site / hybrid | Yes, offer-dependent |
+| Willing to work on-site / hybrid | **No by default. I require a remote role.** Confirmed 2026-09-26; overrides the earlier offer-dependent answer. **Approved exceptions (2026-09-26): Amazon FAR 10450289 and Virtuos Lead Technical Artist 1955 / LinkedIn 4401924388.** On-site willingness applies to these roles; other roles require remote work. |
 | Languages | English (native). **No French** (2026-08-10), **no Mandarin** (2026-08-17) |
 
 ## Compensation

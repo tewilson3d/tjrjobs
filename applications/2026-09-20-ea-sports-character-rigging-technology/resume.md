@@ -15,6 +15,7 @@ Technical art director and principal technical artist with 20+ years in games. D
 
 - Built a prompt-driven Avatar Creator for Maya, Blender, and HTML, cutting avatar creation from **over a week to roughly 5 minutes**
 - Developed and managed the Maya and Blender tools for the character and environment teams
+- Set technical direction for 3D game content across multiple game types, serving as the primary expert for character and environment pipelines
 
 ### Technical Art Director | Star Atlas
 **2022 – 2024**
@@ -22,12 +23,17 @@ Technical art director and principal technical artist with 20+ years in games. D
 - Built a modular rigging toolset supporting all characters and vehicles
 - Built the DCC exporters for skinned and **Nanite** Unreal assets
 - Set quality and performance benchmarks for the entire art pipeline
+- Built the character and vehicle production pipelines
+- Designed and managed rigging tools across Maya, Blender, and 3ds Max
+- Supported vehicle rigging across **15+ vehicle assets** in DCC and Unreal
+- Managed **4 external vendor studios** across the animation, rigging, and vehicle teams
 
 ### Technical Art Director | Tencent, Kaiju Studio (TiMi Seattle)
 **2020 – 2022**
 
 - Designed and built the complete rigging and animation pipeline toolset
 - Drove rigging standardization across Tencent's central game teams in coordination with HQ
+- Handled all monster and creature rigging
 
 ### Technical Art Director | Bonfire Studios, *Arkheron*
 **2019 – 2020**
@@ -39,6 +45,7 @@ Technical art director and principal technical artist with 20+ years in games. D
 **2017 – 2019**
 
 - Built an RBF-driven clothing system that auto-fit **every garment across all 14 Xbox Avatar proportions**, replacing manual per-proportion fitting
+- Ran the game-content creation pipeline across DCC and Unreal tooling for first-party developer support
 
 ### Principal Technical Artist | Riot Games, *Valorant* / Cinematics
 **~2014 – 2017**
@@ -46,6 +53,8 @@ Technical art director and principal technical artist with 20+ years in games. D
 - Built the character and weapon rigging systems and toolset covering **all agents and all weapons**, the foundation Valorant shipped on
 - Built a **custom joint-based facial tool mimicking a blendshape FACS system**, covering facial rigging across FACS-based and feature-animation-style setups
 - Wrote a **runtime rig in Unreal 4 driving recoil, lean, and most first-person actions** for characters and weapons, building before Control Rig existed
+- Sole rigging technical artist supporting an animation and modeling team of 6–8
+- Delivered facial and body rigging for three cinematic productions (unreleased)
 
 ### Lead Character Technical Artist | Riot Games, *League of Legends*
 **~2012 – 2014**
@@ -59,12 +68,15 @@ Technical art director and principal technical artist with 20+ years in games. D
 
 - Built the modular rigging components, cloth tools, animation workflow tooling, and DCC↔engine importers/exporters for Overwatch during its Titan-era development
 - Delivered the daily toolset for an 8–12 person animation and art team, working across the tech art, design, animation, and engineering groups
+- **Out of all the characters worked on, 8 shipped in Overwatch**, including Tracer, Reaper, Soldier: 76, Genji, Zenyatta, Widowmaker, and Reinhardt
 
 ### Senior Character TD / Animator | Electronic Arts
 **2005 – 2010**
 
 - Worked with the UCap (Universal Capture) performance-capture facial system on *Tiger Woods PGA Tour*
 - Delivered rigging and animation tools for in-game and cinematic production on *Dante's Inferno*
+- Handled character and prop rigging on *Godfather II*
+- Shipped across six titles spanning photoreal sports, stylized cartoon, dark fantasy, and crime drama
 
 ### Additional Experience
 **1996 – 2009**

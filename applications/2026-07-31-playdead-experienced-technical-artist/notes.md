@@ -1,5 +1,7 @@
 # Notes — Playdead, Experienced Technical Artist (Copenhagen)
 
+> **Current resume:** expanded from the master on September 26. Existing resume PDF/DOCX exports are stale; re-export is required. Cover letter unchanged.
+
 **Status:** Drafted — ⭐ **reworked 2026-08-14 around the Huddle-talk angle at Te's
 request. Te: "a game studio that I really would love to work at… everyone there is very
 multi-disciplined."** His stated desire elevates this in *attention* priority even where
@@ -110,3 +112,17 @@ come up, and having a view on it is the kind of thing this studio notices.
 roughly half the role, so it can't be papered over. See notes.md.*
 
 *(Was an italic footer inside cover-letter.md; the exporter only strips blockquotes, so it leaked into the exported PDFs. Editorial notes now live here or in `>` blockquotes only.)*
+
+## Master-depth correction, September 26
+
+Expanded from 28 to 31 bullets after Te rejected over-trimming. Existing content retained; all added achievement bullets selected verbatim from resume-master.md. Review emphasis: general. No new factual claims.
+
+Restored evidence:
+
+- Technical Art Director | Star Atlas: Built the character and vehicle production pipelines
+- Technical Art Director | Star Atlas: Designed and managed rigging tools across Maya, Blender, and 3ds Max
+- Technical Art Director | Star Atlas: Built the DCC exporters for skinned and **Nanite** Unreal assets
+
+Selection review: retained existing role-specific evidence and restored distinct tools, systems and production scope. This is not a requirement to include every master bullet. Unrelated specialist detail and alternate descriptions of the same work remain unselected; the Series prototype/end-to-end alternatives are never combined. For rigging roles, creature/body/facial systems, cross-DCC tools, integration and animator support were checked separately. For other roles, leadership, AI, mobile delivery or general pipeline evidence remains the emphasis.
+
+These are Markdown revisions only. Pagination must be checked at the next requested export; do not remove restored evidence solely to fit two pages. Any existing resume PDF/DOCX is now stale. Cover letters and their exports are unchanged. Application, interview and location-eligibility status are unchanged.

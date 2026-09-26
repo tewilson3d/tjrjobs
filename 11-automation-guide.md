@@ -170,8 +170,9 @@ tuned in one batch; use these settings when re-exporting so page counts stay sta
 | All cover letters | defaults (10.5 / 0.6) | 1 page |
 
 The threshold is structural, not purely word count — section headers and skills rows
-weigh as much as prose. If a resume is within ~30 words of the ceiling and still spills,
-cut one bullet or compress one skills row rather than shrinking type below 9.8pt.
+weigh as much as prose. If a resume still spills, compact skills and whitespace before
+considering content changes. Do not shrink type below 9.8pt or drop a distinct relevant
+master achievement merely to remove a page.
 
 The script prints nothing about page count, so check it:
 
@@ -179,8 +180,11 @@ The script prints nothing about page count, so check it:
 python -c "import re,sys;d=open(sys.argv[1],'rb').read();print(len(re.findall(rb'/Type\s*/Page[^s]',d)),'pages')" "<path.pdf>"
 ```
 
-**If typography alone won't get it to two pages, cut content.** Three pages is never the
-answer — see [01-resume-guide.md](01-resume-guide.md).
+**Master coverage comes before page fitting (Te, 2026-09-26).** Review the packet's
+master-coverage notes before exporting. Cut only duplication or unrelated material with
+a recorded reason. If distinct relevant evidence still requires more than two readable
+pages, preserve it and report the page count. Never silently reduce an employer to one
+or two highlights. See [01-resume-guide.md](01-resume-guide.md).
 
 **What the script does deliberately** (don't "fix" these):
 - Parses the markdown **once** and renders both formats from the same block list, so the

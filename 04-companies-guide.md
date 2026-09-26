@@ -7,6 +7,8 @@ they match the craft-plus-AI intersection.
 
 Criteria SSOT: [03-jobs-guide.md](03-jobs-guide.md) · Comp posture: [09-negotiation-guide.md](09-negotiation-guide.md)
 
+**Current work-arrangement rule (Te, 2026-09-26): remote required.** Company-level remote history, a possible remote exception, or relocation support is not enough. Verify the specific role and allowed work location. Older company notes below are research context, not permission to recommend office/hybrid roles. Hold unspecified arrangements as remote unconfirmed.
+
 ---
 
 ## Market Intelligence — read this before applying anywhere

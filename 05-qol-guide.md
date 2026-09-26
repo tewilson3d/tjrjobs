@@ -19,9 +19,9 @@ QoL factors across opportunities.
 - 401(k) match: **[NEED — minimum acceptable?]**
 
 ### Location & Flexibility
-- **Fully remote — hard requirement.** No hybrid, no on-site.
+- **Fully remote — hard requirement, reconfirmed by Te 2026-09-26.** Working on-site is problematic; no regular hybrid/on-site attendance. See the current criteria in [03-jobs-guide.md](03-jobs-guide.md).
 - **Deal breaker:** any in-office requirement
-- **Deal breaker:** relocation requirement
+- **Relocation:** do not reuse the former offer-dependent Yes to approve office attendance. Geography-only relocation for a fully remote role remains unconfirmed.
 - Location for LinkedIn/tax/timezone purposes: **[NEED — city, state]**
 - **Get remote status in writing in the offer letter.** "Remote-friendly" and
   "remote-first" are not the same as "remote," and RTO mandates have retroactively
@@ -102,7 +102,7 @@ Games-specific and worth screening deliberately:
 ## Deal Breakers
 1. **Any on-site or hybrid requirement** — non-negotiable
 2. **Base below $150k** (the floor — target is far above it)
-3. Relocation requirement
+3. Relocation tied to office/hybrid attendance; a remote role's geographic requirements need separate review
 4. Pure people-management with no technical ownership
 5. Documented crunch culture
 

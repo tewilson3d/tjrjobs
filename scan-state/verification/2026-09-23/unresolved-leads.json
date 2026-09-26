@@ -1,0 +1,29 @@
+[
+  {
+    "id": "R107762",
+    "company": "Tencent",
+    "title": "Principal Technical Artist",
+    "location": "Los Angeles",
+    "url": "https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/US-California-Los-Angeles/Principal-Technical-Artist_R107762-1",
+    "status": "unverified lead: needs manual employer check",
+    "reason": "Search discovery only; Workday detail returned an empty JavaScript shell and CXS requests returned 403. This does not establish either an open vacancy or closure. No packet built."
+  },
+  {
+    "id": "R106497",
+    "company": "Tencent",
+    "title": "Senior Technical Artist, AI Solutions",
+    "location": "London",
+    "url": "https://tencent.wd1.myworkdayjobs.com/en-US/OA_Huoshui_Platform/job/Senior-Software-Engineer_R106497",
+    "status": "unverified lead: needs manual employer check",
+    "reason": "Search discovery only; Workday detail returned an empty JavaScript shell and CXS requests returned 403. This does not establish either an open vacancy or closure. No packet built. Discovery URL is on an internal-platform site and uses an older software-engineer slug; confirm the external posting and exact current title."
+  },
+  {
+    "id": "JR40467",
+    "company": "Netflix",
+    "title": "Principal Technical Artist, Games R&D, Tech Lab",
+    "location": "USA remote",
+    "url": "https://netflix.wd108.myworkdayjobs.com/Netflix/job/USA---Remote/Principal-Technical-Artist---Games-R-D---Tech-Lab_JR40467",
+    "status": "unverified lead: needs manual employer check",
+    "reason": "Search discovery only; Workday detail returned an empty JavaScript shell and CXS requests returned 403. This does not establish either an open vacancy or closure. No packet built."
+  }
+]

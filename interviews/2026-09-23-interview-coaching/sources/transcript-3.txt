@@ -1,0 +1,335 @@
+[3.001 | 00:00:00 | Speaker 1] Hi T.
+
+[3.002 | 00:00:00 | Speaker 2] Hello, hello.
+
+[3.003 | 00:00:03 | Speaker 1] If you'll just give me a second, I'm trying. My laptop is being slow, and I'm trying to get to my note. How's your how How's the interview process going so far?
+
+[3.004 | 00:00:27 | Speaker 2] It's going great. Yeah,
+
+[3.005 | 00:00:30 | Speaker 3] Awesome. Yeah, it's going great on this end, and you know, I think it. I think everything's being received well, so that's feeling good.
+
+[3.006 | 00:00:38 | Speaker 1] Ah, any anything that you heard or anybody that you you spoke to excited you about anything or anything you're excited about or worried about?
+
+[3.007 | 00:00:50 | Speaker 2] Oh well, no, I mean, I mean, I'm excited. Like I, I mean, I love solving problems, and so there seems like there's some good challenges, and you know. You know some good things to tackle himself, so that's exciting. Yeah, you know it's always like it's you know if the game is already figured out and everything's kind of like done, it's not as you know from a technical like perspective, it's not quite as fun or it's not like because you're like oh hey how are we gonna try to do this because usually like once you get like laid into production, it's just like okay you know the routine, it's just like rinse and repeat.
+
+[3.008 | 00:01:25 | Speaker 1] Yeah, no that makes sense. Yeah, no, I I really describe where we're at. We're we're part of the game is kind of in early production, but most overall, I think we're still at the tail end of pre-production, and especially when it comes to art and tech art, I'd say art is a little bit behind. And so, yes, there are definitely plenty of of meaty problems to be solved. Yes.
+
+[3.009 | 00:01:55 | Speaker 1] So, you know, we met we met earlier today. Again, my name is Chris Muller. I use the pronouns she/her. I am the executive producer here at Team LFG. Let me give you a little bit of background about me before we get started. So, I've been in interactive entertainment for about twenty five years now. I started out in the games industry at Volition as an environment artist. Did that for a while. Moved on to the Walt Disney Company, made games for kids. Somewhere along the way, I took the path to the dark side and became a producer, and haven't turned around since. So, I understand a bit of the the art pipeline. I understand a bit about the art process. I understand, you know, I've.
+
+[3.010 | 00:02:51 | Speaker 1] I'm from the day of, and and had to argue for that. Oh, we need a tech artist, not just a generalist, and you know created those JDS and things like that. My in my previous life, but I'm a was a producer at Walt Disney. Then I moved over to Walt Disney Imagineering in their R&D division. Did lots of Using gaming philosophy and technology, but doing real space interactions. So did like AI-driven escape rooms, autonomous robots, things like that. Then I was a production director at Bungie, working on Destiny 2. And I've been with Team LFG for about five months now. So ramping up, getting to learn the team and.
+
+[3.011 | 00:03:48 | Speaker 1] Trying to figure out how we're going to get it all done.
+
+[3.012 | 00:03:51 | Speaker 2] Well, that's good. Yeah, I mean, yeah, I mean, all my all my favorite producers of you know they were at one point artists because I think it is like, you know, it's kind of like you know I was an animator, and then I think that that like and also like all a lot of really good you know when they come from the craft that, you come from a craft and then you evolve to supporting that craft. Yeah, and that and then also like I mean. Volition like produced a lot of amazing tech artists. I know a few people that worked from there, and it was like that whole like it just seemed like it was a tech art studio.
+
+[3.013 | 00:04:25 | Speaker 1] Yeah. No, there were there were a lot of really good tech artists. A lot of uh, and it's funny a lot of them moved on to Bungie. Yeah. But uh, but but yeah, no, they they they had a strong tech team there for sure. Yeah. So cool, cool. So before we get started, I'm I'm going to give you a little bit of my general preamble. So in an effort to be as unbiased as possible, I have a predefined list of questions that I ask every candidate. If it sounds like I'm reading a script, it's because I'm absolutely reading a script. We'll probably spend the first part of our time together on these questions. Then at the end, I'll be happy to spend the rest of the time.
+
+[3.014 | 00:05:07 | Speaker 1] Answering questions you have about the job, the studio, or anything else that you're curious about. But throughout this, please feel free to interrupt me at any time. I want this to be a conversation. So if you need clarification or have anything else, please go ahead. I just want. I'm trying to make it through the questions so that I could compare apples to apples when I'm when I'm thinking about the the conversations I have with different candidates. Makes sense. Makes sense. Okay.
+
+[3.015 | 00:05:38 | Speaker 1] So, why don't we start? You you know you've been working at I can't remember the name of it. It's an AI company, an AI driven company.
+
+[3.016 | 00:05:46 | Speaker 2] Series Entertainment.
+
+[3.017 | 00:05:48 | Speaker 1] Series Entertainment. So what? So it sounded to me you mentioned today that they were trying to use as much AI as possible so that just two people could make a game. So what was that team like? What what was was it just you and somebody else? You were the two people making the game, or were you building the platform so that two other people could make the game?
+
+[3.018 | 00:06:16 | Speaker 2] No, no, yeah, I mean, so there's like four of us, and then like five at one point, and we were like our pod, and then each one of us was building an initiative. Like I was building those games, the other two were building other different games, and one was building. Interactive experience,
+
+[3.019 | 00:06:33 | Speaker 1] And so yeah. Okay, so you were building the whole thing, whole thing yourself.
+
+[3.020 | 00:06:39 | Speaker 2] I yeah, vibe coded the whole thing. I did all the art for it. I did everything except for some of the. There had to be some server work to get into the platform, and I did. Okay, I didn't do that. An engineer did that.
+
+[3.021 | 00:06:52 | Speaker 3] Okay. So that's a little bit less traditional in terms of.
+
+[3.022 | 00:07:01 | Speaker 1] Like team dynamics and and and things like that. My my you know I've got a series of questions. I'm going to ask you to to to go back a bit rather than your most recent experience.
+
+[3.023 | 00:07:16 | Speaker 2] Lots of experiences or lots of places. Okay, would be more like standard.
+
+[3.024 | 00:07:21 | Speaker 1] Yeah. Okay. So then, can you talk talk to me about a team, like an experience you've had where you had like a team of tech artists? How many were there? You know, how many people did you lead? Where was that?
+
+[3.025 | 00:07:34 | Speaker 2] Uh, yeah, yeah. So I mean, it's. I mean, my first lead role was on Lull, or or yeah, and you know we followed we followed the, the military convention so. In the military, like you, they don't give you more than like eight direct reports because efficiency. So that's how we had. So like, yeah, my cap there was eight. When I moved after I left Riot, like you know, I was went to Tencent. Like, so I went to Bonfire for a bit, and then me and then the my previous art director from Valorant, went and formed a Tencent studio in Seattle.
+
+[3.026 | 00:08:16 | Speaker 2] And so that was like I was like the second employee, and every so, I helped hire all the directors. The only the animation director he was the only one that was already hired, and then I help. I was a part of all leading roles. I had like I had two direct reports myself. I was a part of like all hires. Me, the art director and the technical director. We we define like studio values, how our hiring. Like how we interviewed, like how people got promoted, like all the things outside of that, and so and then as well as like you know, in all because in all of my lead and director roles, I've always had a full IC workload, so it's like okay, like hey, I'm responsible about standing the pipeline up, getting things going, as well as like yeah, the the the management kind of style.
+
+[3.027 | 00:09:11 | Speaker 1] So you've you've.
+
+[3.028 | 00:09:15 | Speaker 1] I a mentor of mine at R and D was a programmer, and he would often say, " No, I need to keep typing. I need to keep my fingers busy. I need to I need to keep up to date on the code and the things that I need to keep typing." So you so you you you kept your skills, yeah, fresh by always having guys see work.
+
+[3.029 | 00:09:37 | Speaker 2] Yeah, well, yeah. I mean, because I just like I love I like it's. It's imperative for me to keep growing and keep doing things and like keep learning, you know. I never want to be like an old dinosaur that just sits there or whatever. And then like and then real quick also like so at Star Atlas was a different thing. So Star Atlas all the directors were the full were were in house full time, and then everything else was vendors. So I helped. So we managed like cut three, three and four like it would like go on and off four different co dev.
+
+[3.030 | 00:10:10 | Speaker 2] Studio and then so like I was met like I was the like I was the tech art lead but then I was also product manager on one of the maps and and so like managed like was managing like thirty people but it was not like you know it was basically all work management like I didn't obviously like.
+
+[3.031 | 00:10:30 | Speaker 3] It wasn't it wasn't worry about development management.
+
+[3.032 | 00:10:33 | Speaker 2] Career growth and all that it's like yeah work so I've had like yeah like both sides of the fence so to speak.
+
+[3.033 | 00:10:40 | Speaker 1] Okay, so in in your past, you know, how how have you tracked your work or how managed your work? Like, what software have you used? What methodologies? What you know, Jira or Asana or like?
+
+[3.034 | 00:10:58 | Speaker 2] I mean, I don't know. I I think I've used them all. Like, Combon, Jira, like you know, I mean. I mean, professionally, Jira's the most. Like, I mean, I've used like, Cello. Like, what's there's another like shotgun. Like, all kinds of. Okay, I think I've touched. I think I've at one point in time, touched them all.
+
+[3.035 | 00:11:20 | Speaker 1] You've touched all of that. When you've been around for a while, you get to try every new every new software that everybody thinks is going to replace the last one. Yeah. Okay. We we use a combination of of of Jira. And Shotgun, we use Shotgun mostly for we're not necessarily tracking tasks in Shotgun. We're using it for art feedback, and and so using its skills there. But we're Jira. We're actually in the process of migrating from Jira Data Center to Jira Cloud, and hopefully we'll get some.
+
+[3.036 | 00:12:04 | Speaker 1] Better functionality out of that for our team.
+
+[3.037 | 00:12:06 | Speaker 3] Okay.
+
+[3.038 | 00:12:07 | Speaker 1] Do you you so like your your current company now? Is there anything that you've really enjoyed, or your current or recent company? Is there anything that you've enjoyed in your work experience? Anything that you'd want to make sure that is similar or true in in your future roles?
+
+[3.039 | 00:12:31 | Speaker 2] Well, I mean, yeah, I mean, I think the, well, well, parts of the you know the current it's just like exploring new techs, like you know solving things, like you know I've never done like you know getting into marketing, like you know we do a lot of like video stuff and you know typical like things I haven't ever done before. That's been exciting. Being a like making the game itself, like being responsible for that, like. You know, like being able to strengthen that design skill, like, hey, how to like find the fun in something? Because I've always like, again, I always, whenever I can, whenever I can be a part of like a player-facing attribute or feature, it's very it's very rewarding, right? To like, okay, you know, when you can, when when something that actually affects the player, like you know, it's yeah, it's just it's very rewarding. I love I love that so.
+
+[3.040 | 00:13:27 | Speaker 2] You know, being like what, kind of like excites me here is, yeah, just being like it seems like there's definitely opportunity to, you know, to share like thoughts and opinions about like, hey, what about this? Like, you know, how to make this championship fun? Like, you know, the different, all the different kits, that go into like a space. I mean, all that is super exciting. Yeah.
+
+[3.041 | 00:13:55 | Speaker 1] Well, um, is there is there anything that from your past that you didn't enjoy? Something that you want to make sure is changed in your next role.
+
+[3.042 | 00:14:03 | Speaker 2] Well, I mean, my current role there's something. So, like, we, I would say that the the the company has suffered from a lack of like a strong vision. You know, we aren't really making games anymore. Like, all we're like now, all I do is. Make this AI video slop, and it's not okay. It's like I want I want to make games, so that's been like a lesson. Like yeah, and it's just yeah, you know. Like I think it's you know a lot of experiences. Right when the vision is strong, and there's a and there's a strong vision holder, things flow. So.
+
+[3.043 | 00:14:49 | Speaker 2] So so much more smoothly and so easy, and just feels so much more enjoyable. When when leadership doesn't know what they want, or they're you know, then it like it can kind of cause like anxiety and stuff, you know, because like the teams are like, okay, what are we doing? Like you know, this kind of thing,
+
+[3.044 | 00:15:07 | Speaker 1] And so, yep. No, that makes a lot of sense. I've been in those situations. They're not something I want to repeat. So, what about what about culture and studio culture? What's been has there been a a favorite studio culture that you've been a part of.
+
+[3.045 | 00:15:27 | Speaker 2] I mean,
+
+[3.046 | 00:15:31 | Speaker 1] How would you describe it?
+
+[3.047 | 00:15:34 | Speaker 2] I mean, Blizzard, Riot, Tencent was like. I mean, well, because at Tencent we were all basically a lot of us were ex - Riots. And so we kind of like took we took all the things that we really loved about Riot, and you know kind of embodied them there. And so I think it's just you know it's, um. Like willingness, like you know. You know to be able to like you know share opinions, give feedback, you know the ability to like, you know have a voice and e but also like understand that you know there's a an appropriate time.
+
+[3.048 | 00:16:16 | Speaker 2] Uh, for you know, like all things, and so yeah.
+
+[3.049 | 00:16:21 | Speaker 3] Okay,
+
+[3.050 | 00:16:23 | Speaker 1] That's great. Um, well, and you know, as I mentioned, I I happen to be a producer. I'm going to ask you some questions about production. Uh, have you worked with producers and production? Uh, at your current company or past companies?
+
+[3.051 | 00:16:41 | Speaker 2] Yep. I mean,
+
+[3.052 | 00:16:43 | Speaker 3] Yeah. I mean, I think I've worked in every style. Like, I mean, you know, EA was very production heavy. Okay. Blizzard was less production heavy. We only had like we had like a like he was more of like art manager slat. Like he leaned more on the art manager side. But yeah, he was like our only one. Yep.
+
+[3.053 | 00:17:09 | Speaker 2] Riot was a mix, you know. Riot was, they had a good fair amount of like, you know, like production style people, and so yeah. So I've I've worked, you know, because I mean, typically it's I haven't. I mean, the current one would probably be the most like self-owned production. Like I am my own producer, and I communicate stuff as as if a producer would, and like scheduling, timing, and or like hey, we can do this all this stuff. But in the past, yeah, I mean. You know, I've always had some sort of you know, department or art producer that is like, you know, with the other producers and yeah, doing all that stuff.
+
+[3.054 | 00:17:51 | Speaker 1] And and so when you have worked with a production partner like that, what's worked for you, or or or what's been a challenge? What what what wouldn't you want to see happen again.
+
+[3.055 | 00:18:01 | Speaker 2] Ah well, like in like you know. Like your scenario, some you know when they come from the discipline, the the what works well is you know we all kind of speak the same language, we get the lingo, and then and then it just comes to to having to resolve much easier. It's like and like hey, we have these kind of things. What about this? It's like okay, well, here are the current themes on the board. We can kind of squeeze it in time wise.
+
+[3.056 | 00:18:34 | Speaker 2] But you know, in some instances, it's like, well, if we want to do this, then we have to drop something else, and then it's just being able to, when they understand, right? Then you know, it just makes that conversation flow much quicker and.
+
+[3.057 | 00:18:49 | Speaker 3] More effortless.
+
+[3.058 | 00:18:53 | Speaker 2] Effortless.
+
+[3.059 | 00:18:53 | Speaker 1] Thank you. Ah, oh my gosh, my computer keeps popping up. I am. I mentioned that we're we were migrating, and my producer is migrating a bunch of items. And I keep getting — I haven't set my email settings right, and I keep getting pop - ups in the corner of my screen about all my jury tickets.
+
+[3.060 | 00:19:23 | Speaker 3] Okay, um.
+
+[3.061 | 00:19:33 | Speaker 1] So how much? So so there's there's a couple of different production philosophies. One is waterfall, where it's like you do this, then you do this, then you do this. The other one is agile, which is more like you you choose a body of work to do for two or three weeks, and then you try to get all that work done, and then you do the next body of work. Have you worked in either of either or both of those?
+
+[3.062 | 00:20:00 | Speaker 2] Both,
+
+[3.063 | 00:20:00 | Speaker 1] Yeah. Which which do you prefer? One over the other,
+
+[3.064 | 00:20:06 | Speaker 2] Or? Well, I think it it comes down to the team. Okay, like I don't I don't think all teams can be work best in in agile situation where some teams and some basically like dynamics work better in a waterfall. You know, like it all depends on how. Like, if you have a team of very like. Strong, independent, like self initiators. You know, then you can be more agile, and you can be like you. But I guess it's like the more some teams just need more structure. You know.
+
+[3.065 | 00:20:49 | Speaker 1] Yeah. Yep. So I.
+
+[3.066 | 00:20:54 | Speaker 1] I personally am agnostic when it comes to to production philosophies. I believe that you take whatever bits and pieces work for the team that you're in today. Yeah. I will say that here at Team LFG, we are mostly agile based. But we do have deadlines, and we do have milestones that we need to hit. So there are times where it's like, no, this is we we need to make sure we we do a walk back schedule, a work back schedule of, this is when we have to launch. How how do we how do we make sure that we actually get that done on time? So, we we we we lean heavily agile with a little bit of waterfall influence. I'd say.
+
+[3.067 | 00:21:38 | Speaker 2] Okay. Yeah, I mean, I'd say the same. I mean, I'm pretty. I mean, at this. You know, stage in my career, you know, I can, I, I adapt, I, I can adapt pretty easily to anything. So, okay.
+
+[3.068 | 00:21:51 | Speaker 3] Okay. So, different teams have different goals and different ways of working. Some are more story oriented. Some are more art oriented.
+
+[3.069 | 00:22:07 | Speaker 1] Here at Team LFG, we're really player experience oriented. We do when we're writing our tasks. A lot of times, we we write them in the format of, as a player, I want to do this so that I can do this. But it's always comes back to what is the player experience? What's the clarity of the action in the game? What what is what are their goals? And then to manage that, we're broken up into different areas or groups, and then small teams under that. Each one of those areas has a product owner or an area product owner. So you've got your leadership team thinking of the big picture and the strategy.
+
+[3.070 | 00:22:58 | Speaker 1] And then they're giving those goals to your area product owner, and then they're working with the team to figure out how are they going to make it, how are they going to execute on it. So, how how do you imagine that working? Do you think you would have to adjust your typical work process to align with the player experience oriented culture?
+
+[3.071 | 00:23:21 | Speaker 2] No, because I mean that's the way Riot was, and that's what I put up too. Is like it's you know like. Like what is like what is the value of this? Like how does this like yeah bit of like how does this give player value? And yeah, so that's you know I've worked I've been working that way since or like I I guess developed that or learned that matured in the at Riot and so since then it's all I've always adopted that so okay.
+
+[3.072 | 00:23:56 | Speaker 1] What about this idea of there being, you know, this this product owner who kind of owns the vision and then has a team of, say, thirty people that that don't necessarily report to them? As we're talking, like they're they're not managed by them, but they hold the vision and and share that and drive the team towards delivering on it.
+
+[3.073 | 00:24:21 | Speaker 2] How does that sound?
+
+[3.074 | 00:24:24 | Speaker 1] Yeah. Is that something that you've had experience with? Yeah, yeah. It sounds like a little bit with your pro being the product manager for the maps that you mentioned before. Yeah. So you've been in that type of role in that type of situation. Yep. Um. Other other studios. Some studios are very top down. They give this is what we want to see. What what we what we want to happen here. We're more goals oriented, and so we'll we'll say okay, this is the goal. This is what we want to achieve. And it's really down to the areas, the po the apos, and the the smaller teams to really figure out what that execution is.
+
+[3.075 | 00:25:09 | Speaker 2] Yep, yeah. No, that feels good. I mean, I've definitely like I mean I've been in. I'd say less favorable top down like orgs. I've been in some top down org where, uh, the it was the vision or the vision and the direction was very clear and very like right point on, and so then it being top down, it didn't feel as bad because I I believed in the person. Okay. I believed in the vision and believed in the person, and so. Okay. But yeah.
+
+[3.076 | 00:25:42 | Speaker 2] But yeah, again, like you know, yeah, working in a in a goal structure scenario is like very desirable.
+
+[3.077 | 00:25:52 | Speaker 3] Okay.
+
+[3.078 | 00:25:55 | Speaker 1] Uh. All right. Uh, can you tell me a time about a time when you've been in a situation where art schools and the overall project priorities didn't align? And and how did you navigate that?
+
+[3.079 | 00:26:13 | Speaker 2] Okay, where the art goals didn't align with the product goals. Yep. Um. Uh. Well, I mean, on. So at Riot, I guess there's many instances where. You know the art the. Like. Some champ like Art wanted to do champions that we could technically do, you know. Okay. They're just because of engine constraint, it would have been too challenging, or or that, or like on you know on Valorant, you know. So in a shooter space, so we had our abilities or our spells be always casted from the left hand. Then that way, okay. You know, because that way you're always holding the gun. You're never, you know.
+
+[3.080 | 00:27:03 | Speaker 2] And so you know, we had a we had an artist who wanted to have it switched, you know. Okay. We're like, well, then we'd have to create an entire we'd have to have to have an entire separate animation set just for this one character, and you know, and there's like, well, this doesn't this doesn't really flow with the design or whatever, and you know, just kind of, you know, trying to not like, you know, trying to not shoot someone's idea down, but like. Have to you know be explain to them in in a reasonable way of like hey you know this this is the kind of the the goal and direction and then you know and and how we and the kind of the constraints we work in right like I mean at the end of the day right I mean video games are you know we're still trying to do like I mean Valorant we were a hundred forty four FPS so but I mean when you're trying to do you know.
+
+[3.081 | 00:27:59 | Speaker 2] When you're trying to render a whole world at sixty fps, there's like, there's still like we can't just we can't do everything that we can dream of, you know. We still yeah, yeah.
+
+[3.082 | 00:28:10 | Speaker 1] So, um. So, what steps did you take to make sure you understood the high level project priorities at that point.
+
+[3.083 | 00:28:22 | Speaker 2] I mean. Communication, really. I mean, it's you know, like always. I've always been in. Like I'm always like I'm never really just the type to just sit at my desk and just like you know. Oh, I wonder about this. I like you know, always getting up talking with people. If I had questions, like hey, go talk to you know my lead, the director, whoever. Like hey, what do we do? Or like understanding, you know, especially on lull, like where.
+
+[3.084 | 00:28:56 | Speaker 2] You know, a lot of times I would just go the designer or the design director and go, " Okay, hey, what are we trying to achieve here?" You know, and then be able to disseminate that and then bring it back to like, okay, yeah. So I mean, it's really it's all it's about communication, communication, making you know building those relationships.
+
+[3.085 | 00:29:14 | Speaker 3] You know. Okay. Um, and then you already went through that.
+
+[3.086 | 00:29:28 | Speaker 3] So so, how how do you know when.
+
+[3.087 | 00:29:31 | Speaker 1] To when to deprioritize what art art needs? How do you how do you know where to draw the line between oh this is a crazy art ask, but maybe this one's not so. Maybe we could actually pull this one off. How do you how do you draw the line of knowing when to advocate for arts needs and when to deprioritize what art needs?
+
+[3.088 | 00:29:58 | Speaker 2] Oh, I mean it. So, so if something say there's something that like there's a feature or a character or something that the entire team is just super excited about, but maybe it's like okay, well, you know, maybe it's not a full known of like okay how to execute it or stuff like that. I will typically try anyway. You know, maybe. Just put a little bit extra time. I mean,
+
+[3.089 | 00:30:26 | Speaker 1] With little prototype.
+
+[3.090 | 00:30:28 | Speaker 2] Yeah, just a little prototype. Do something that maybe you know, do something in, and in the extra time, a little off hours type thing. Try to get it, you know, to see like, okay, how it, how is this, you know, show something the team, and then kind of like work through the problem. Like, okay, so, based upon this like little prototype, it informed like, okay, so this is how much work it probably take roughly, and then just be come back and bring that in. It's like, okay, well, we could do this, but, You know, this is what it's going to cost. Okay. But I try not to like. I mean, you know, especially like when I get excited about it, or like if someone shows me something and it excites me, and like, okay, well, you know, I'll put in the extra work to try it.
+
+[3.091 | 00:31:10 | Speaker 3] That you know. Awesome. Um.
+
+[3.092 | 00:31:21 | Speaker 1] Has there ever been a time when there's been a misalignment between your personal goals and the project goals.
+
+[3.093 | 00:31:27 | Speaker 2] Um, my personal goals and project goals. Ah, let's see. I'm sure there has been. I'm trying to think of like.
+
+[3.094 | 00:31:49 | Speaker 1] You blocked them all.
+
+[3.095 | 00:31:50 | Speaker 2] Out. Sometimes, not. I'm actually no. I'm actually drawing a blank. I'm sure there is, but like I think. Well, my like. So I would say maybe not my like. I would say my personal goal is in the sense of like the team's goal, like the art team goal is like okay. You know, oh, maybe this maybe this one, maybe not. Okay, so on on Valorant, and Valorant they didn't want to do skins for the characters, only for the weapons, and I thought that was crazy. I was like, well, as a player, I want I want to be able to get cool character skins, not just weapon skins. Okay, and so I did some prototypes. I did like I spent like a day building these prototypes inside a substance.
+
+[3.096 | 00:32:47 | Speaker 2] To show them, like, hey, we could do these things, and they would be super easy, and and then, but they just like leadership didn't really care for it, or or they just didn't, they just, I don't even know really why they didn't want to do it, but okay, maybe that's an example of it. I don't know,
+
+[3.097 | 00:33:03 | Speaker 1] But that's okay. So, so the way you approached it then is that you did some quick prototypes again to show them what it could look like, how much time it would take.
+
+[3.098 | 00:33:13 | Speaker 2] I was trying to build excitement. I was trying to get them excited about the idea because maybe, maybe, maybe I thought that they just didn't see it or didn't think it would be cool. But yeah. But I typically like I find it best, you know, when you're trying to convey like maybe a new tool or something, or like an idea, like visuals work the best. Like something you could put in someone's hands or like, hey, see, this is you know that works always better than like a doc or like just yeah yeah so.
+
+[3.099 | 00:33:44 | Speaker 2] Or at least from at least on the art side of things. Engineers are they're better at just like hey, here's a doc, like here's a proposal plan. What do you guys think of it? You know, they're fine with reading. Artists don't like to read as much.
+
+[3.100 | 00:33:59 | Speaker 1] Yeah, visual people. I have a lot of that tendency to need to see things visually to understand it. Yeah. Um, so uh. Let's switch over to like lead and management duties. So, can you tell me about a time when you've had to deal with misaligned expectations between someone on your team and the project's goals.
+
+[3.101 | 00:34:23 | Speaker 2] So. Well, I would say that, like, so yeah. So I'm like, I mean, on Star Atlas, like, it was there was a lot of the, I mean, so I don't know how much you know about Unreal, but like, so when the project was originally started, they started with this example pack of like architectural. Like, it's not very performant. It's meant to just be rendered. Not, it's not like.
+
+[3.102 | 00:35:10 | Speaker 2] Okay. Real time, and so when the first game, when I first started, the game was only running like at ten FPS, and that was they were they were going all out because the initial directive that was given to them was make it as good looking as possible. Okay. At the highest quality as possibly can, and so but then it just it just ran like poop, and so then yeah there was like. You know, a lot of work there to like kind of convey like, hey, why like you know, you know why it it needs why it needs to be good. It's kind of like you know, just I just would simply ask questions. I mean, have you ever played a game that was ten P.S.? Did you enjoy it? Was it a good experience? Why do why do we want to, you know, why are we not treating that as like a game that we'd actually play and stuff? That was like one. I mean, let's see.
+
+[3.103 | 00:36:04 | Speaker 1] Well, what about what about more like there's somebody on your team, somebody that you're managing or leading, and they're not delivering something that's in that that maybe they were delivering something that was causing higher frame rate, or they were they weren't getting the the project goals and were weren't weren't hitting the mark. How how would you approach something like that?
+
+[3.104 | 00:36:32 | Speaker 2] Well, yeah. So I had I had a one individual that like he was he was very like he could easily get distracted. Okay. You know he you know he'd be chasing something new and shiny or something like that, and you know, and it was basically it was a lot of like you know. Just a lot of work to just try to keep him on track, like you know, kind of minimize the ADD, ADHD aspects, and just like, hey, like let's just focus on this, just get this one thing done before we move on to another thing. You know, there were times where like things were only getting half done, and then, you know, because what happens is like what happens in tech art is, you know, tech art is like a service role, and a lot of times when people go, hey, something's broken.
+
+[3.105 | 00:37:23 | Speaker 2] You know, a lot of he was very eager to jump on the problem to unblock the person, but but his work was then getting left behind, and so he he's always just jumping around trying to you know fix everyone's problems, but you know, but instead of like you know some of the things could have easily been triaged, you know, and then we tackle a layer day they weren't like you know show stoppers. You know, they're just like some bugs. Or some bugs are livable, or you know, you can live with them for a little bit.
+
+[3.106 | 00:37:56 | Speaker 1] There's workarounds.
+
+[3.107 | 00:37:57 | Speaker 2] Yeah, yeah, yeah.
+
+[3.108 | 00:37:58 | Speaker 1] So, so how did you how did you handle that situation and get them back on track?
+
+[3.109 | 00:38:04 | Speaker 2] Just communicate. I mean, I mean, everything's all really just like communication and how you do it. It's like, you know, just like go in, like, hey, check in on them. You know, just like you know, because we sat right next to each other, so you know, I'd get up and walk around. You know, I could see what he was working on and stuff, and they just like, hey, how's it how's it going? How's that thing going? You know, just be like, you know, have these like very like mild, timid, you know, like little check - ins,
+
+[3.110 | 00:38:32 | Speaker 1] And you know. So you were reminding him of the other work that he had to do,
+
+[3.111 | 00:38:39 | Speaker 2] And and yeah, yeah, because if they're like, you know, he was working on he's working on New Champion, and he's just like, oh hey, you know, hey, how are things going? How's it looking? You know, and then that that kind of check in and yeah, okay, soft you know soft little nudges.
+
+[3.112 | 00:38:57 | Speaker 3] Um.
+
+[3.113 | 00:39:03 | Speaker 1] Without getting into any PII details, can you tell me about the hardest or worst managerial experience you've ever had.
+
+[3.114 | 00:39:15 | Speaker 2] Um.
+
+[3.115 | 00:39:21 | Speaker 2] Yeah, I mean, I guess it was uh, so I had another individual, uh, like, he was he was very emotional, okay, and he would uh, and he was very easily like I guess, set off or like, you know, like, become un under distress and just like, and very emotional and a lot of like um. Calming down, you know, constantly calming them down and stuff like that. And but it was it was uh, like, you know, some of the it was hard to understand sometimes. Like, I mean, I guess maybe I just have a thicker skin or something. But you know, I'm trying to understand like, okay, what is like, what is the real reason here? Like, like what's really going on here? Because you know, okay,
+
+[3.116 | 00:40:08 | Speaker 1] What's the root cause?
+
+[3.117 | 00:40:10 | Speaker 2] Yeah, yeah, and just understand that because, like, in like a lot of like relationships, you know, you know the things that we. Complain about aren't necessarily the root of it. It's just something that's been layered on that triggers it and stuff like that. So it's just like, but it was a um, I it was hard in the sense that it was hard to like fix it or like you know help him with because I didn't really fully like you know be able to get like okay like what's going on and then yeah so.
+
+[3.118 | 00:40:45 | Speaker 1] So so, how did you how did you try to handle it? What what type of what what did you what did you do to try to calm them down or try to redirect them?
+
+[3.119 | 00:40:54 | Speaker 2] You know, so this is so this is that ride, and so like you know, we like we go into the fish bowls. They're basically like the little rooms with just the glass where you'd have like a one - on - one meeting. That's what we called them. Yeah. So we'd go to go in the fish bowl and just be like talking. Like, hey man, what's going on? Like what? Okay. Like you know, why are you like why are you upset? You know, he'd tell me like, "Hey, man, there's. I mean, it's fine. There's nothing to be. You're not doing anything like. You're not doing anything wrong. You know, just like, you know, typical kind of like, calming down. Yeah, yeah. And then it just was a lot of that. It's just like personal, like one-on-one talks with him, trying to understand him, trying to get you know, reassure him that you know things were fine. Yeah."
+
+[3.120 | 00:41:41 | Speaker 1] You you mentioned also working in situations where it was you. There were a few directors on the team, and then a lot of outsourcing. Do you and co-development management? Do you how do you do you approach those situations any differently than you do a a full-time team that you have?
+
+[3.121 | 00:42:10 | Speaker 2] No, no, because I think it's important that everyone feels like they're a part of the team. Okay, like because if you start treating teams differently, or like treating them like an outsourcing, you know, it can be demoralizing. And I just, you know, I don't think that that's fair. And I think, I think when everyone is, when everyone feels like they are, they belong to the team, and they're making, you know, and the work that they're doing is important. You tend to get better work out of everyone. Okay.
+
+[3.122 | 00:42:42 | Speaker 3] And then, do you?
+
+[3.123 | 00:42:54 | Speaker 1] What are some? Are there any hurdles that you found in working in co - dev type situations for for tech art? Does it take longer for onboarding? Do you need more documentation? Any any kind of hurdles from that?
+
+[3.124 | 00:43:11 | Speaker 2] Well, yeah. I mean, you definitely like everything has to be written down. Everything has to be very clear and all that. The only hurdles I've had in code dev, it was, it was. Does I mean it was basically decisions by the leadership. Well, because the code dev, the one, it was a. I forget they're in Texas. I forget their name. But basically, what the way they like to work is that, like, they would just take, like, hey, we're gonna take half of the game, and we're gonna do everything ourselves. Okay. And then, so then it was kind of like it was challenging. Okay, well, if they're doing their own rigs, if they're doing all their own assets, like, how are we gonna merge it into this? How are we going to control and manage, like, content, like performance, you know, kind of thing? Oh yeah. So it's like it because there's some things that, yeah, I mean.
+
+[3.125 | 00:44:02 | Speaker 2] Oh, in in when you have in a game when you have a pipeline, right? I mean, the reason why you have a pipeline is so you can have predictability and.
+
+[3.126 | 00:44:11 | Speaker 1] And scalability.
+
+[3.127 | 00:44:12 | Speaker 2] Yeah, exactly. And so, like when people start branching out of that, then it creates way more. Like, okay, how are we going to manage this and this kind of thing? And so,
+
+[3.128 | 00:44:21 | Speaker 1] Yeah. So we're we're um we're we're a small team. Right now, we want to keep the team small. We want to keep that flexibility of being small, so that if we need to pivot, we can pivot. So, there's different approaches to co-development. Some is more traditional, where like they own a portion of the game, they're delivering maps, they're delivering heroes, they're delivering something else, and then there's a more.
+
+[3.129 | 00:44:56 | Speaker 1] More like a partner sourcing where you're taking their individuals and embedding them directly on your teams. You may have a have a team with one or two Coda individuals partnered with your FTEs. We're doing more of the latter now. We're we're still. You you meant I laughed earlier. You meant you mentioned use the phrase "built the plane while you're flying it." Yeah, it's what we're doing. Definitely, we're trying to make the game while we're building the tools to do it. We don't feel like we're at a point where we can hand it off to somebody else because we're trying to still figure it out ourselves. Yeah, but eventually.
+
+[3.130 | 00:45:35 | Speaker 1] We in in the distant future, I could see that being our course, where we where we you know train people up on our processes and our systems and our pipelines, but they would use the things we've already developed to create more characters, to create more more maps or things like that. So so a little bit more, not throwing out the baby with the bathwater. They still use our tools and our systems to be able to build parts of the own parts of the game.
+
+[3.131 | 00:46:05 | Speaker 2] Yeah, yeah, no, I have yeah, because in the previous panel we were talking about like co dev and like Sony's desire to do more co dev kind of stuff. Yeah, and I have like actually like I have some good colleagues and friends who over the course who I've worked with now are they've branched off and they have like little co dev outside companies. Oh, okay. Yeah, and so I like so if you guys ever need to do that, I know some very good people and.
+
+[3.132 | 00:46:33 | Speaker 1] You Have a Rolodex that you could bring with you,
+
+[3.133 | 00:46:35 | Speaker 2] Yeah, and they were different price points too. So okay,
+
+[3.134 | 00:46:38 | Speaker 1] Yeah, I think the the biggest problem that we're having right now is, especially with art, is finding. Someone with experience with our art style. We're not a triple A realistic game. We're not a. We're we're we're kind of niche. We're kind of east, east, west. We're kind of, and we're the the biggest problem that we're having from a co-development standpoint is finding people who fit in with our style and really understand that pretty pretty quickly. And so that's the having that that niche.
+
+[3.135 | 00:47:28 | Speaker 1] Characteristic of our game is what's what's proving to be difficult to find a partner for. Yeah. Cool. We got through my whole my whole list of questions. Thank you so much for for answering all of them. We've got about ten minutes left. What questions do you have for me.
+
+[3.136 | 00:47:50 | Speaker 2] Have you been playing the game.
+
+[3.137 | 00:47:54 | Speaker 1] Every week. How do you like it? We have a we every Friday from from ten yeah from ten thirty to eleven we play. I absolutely love it. Sure. I. Oh no,
+
+[3.138 | 00:48:10 | Speaker 2] Go ahead and now I have a follow up for you.
+
+[3.139 | 00:48:12 | Speaker 1] Okay. I.
+
+[3.140 | 00:48:19 | Speaker 1] One, it's funny. It's hilarious. I actually, I specifically come into the office on. We're hybrid. You can work in the office, out of the office. I come in on Fridays specifically so I could be in the office while other people are playing, because you hear everybody laughing, you hear everybody shouting at each other, and it's just, it's just a lot of fun. Um, I've, I, I. For me, it's a game where it's like, okay, you've got these skills that you need to learn and then master, and then just keep getting better and better. I suck. I absolutely suck, but at least under I. But but the concepts are grockable. The the okay, I need to do these things, and I can keep playing. No two games feel the same.
+
+[3.141 | 00:49:13 | Speaker 1] And there's enough character variety that I can find something that fits the my play style. So that's what I've been enjoying.
+
+[3.142 | 00:49:22 | Speaker 2] So how roughly how many heroes do you have?
+
+[3.143 | 00:49:25 | Speaker 1] Are there now? I think about six or seven. It's hard for me to tell. Some are still in pro. We're doing a lot of prototypes. Yeah. Um. So, so we're not all of them are locked down, but right now there's generally about six or seven that we could choose from in the game.
+
+[3.144 | 00:49:51 | Speaker 2] Okay. Cool.
+
+[3.145 | 00:49:54 | Speaker 1] Well, we plan on shipping with with at least double of that.
+
+[3.146 | 00:49:57 | Speaker 2] But yeah, well, I heard twenty. People keep asking about twenty.
+
+[3.147 | 00:50:02 | Speaker 1] Or twenty is the target. Fifteen is the MVP.
+
+[3.148 | 00:50:07 | Speaker 2] So okay, okay, sounds good. Um. Let's see. So, how many other so like how many other like production kind of people are there? Like so, you know, me being like one of one tech artists, we obviously have the art director. There's three animators, I believe, and two or three modelers. So, does like does the art team have a producer production person?
+
+[3.149 | 00:50:41 | Speaker 1] So, the I mentioned earlier we have we have different areas. Yeah, and so we've got artists embedded. So we've got an arena area which is focused on the arena gameplay. We've got a social area that is focused on the social half of the game. So we have artists embedded in both of those teams. And those producers are are responsible for art, for design, for for the whole stack of that, squad. Okay, if you know we have thoughts, we may as we grow need to get to more of a shared art role where we've got an art producer that's negotiating with other producers to for art for artists that are shared across teams.
+
+[3.150 | 00:51:32 | Speaker 1] But right now we're small enough that it makes sense, and we're still in that heavy heavy iteration stage that it makes sense just to have the artists embedded directly with the team that they're working on. There has been talk when you're talking tech art, we have been talking about creating kind of a a small tech art group with our systems of workflows group, so that they're kind of related. Sitting a little bit more, sitting closely with engineering, but then having access to to work with the artists and and take in customer needs.
+
+[3.151 | 00:52:13 | Speaker 2] Okay. Okay, it sounds good. Let's see. So. So, like, what is the percentage of like top down versus kind of flat org?
+
+[3.152 | 00:52:32 | Speaker 1] So we've got so. We've got a leadership team with you know you've got your art director, your narrative director, your game director, your general manager, your EP, your I think is your engineering director. So you've got like eight folks leadership roles. Then you've got Two APOs who are your product owners for each of those areas, area product owners. Then we've got a couple of product owners, and then it's all ICs. But so so not trying to keep a balance. We, you know, we we just hired on myself and our product manager.
+
+[3.153 | 00:53:29 | Speaker 1] As well as we've increased our production footprint, and we're starting to worry about oh, are we hiring too many project manage management type people instead of ICs? We're trying to because we're trying to stay lean and small. We're very conscious of not over - indexing on too much management and not enough people actually doing work and solving problems.
+
+[3.154 | 00:53:53 | Speaker 2] Okay, did you did you and you came straight from Bungie, or? Yep. Okay. Um. Let's see. Uh. Okay. So I guess from a production standpoint, what's been the biggest hurdle or headache dealing with the art team.
+
+[3.155 | 00:54:15 | Speaker 3] Uh. Sorry,
+
+[3.156 | 00:54:21 | Speaker 1] I'm writing these down. Uh. So what I will say the biggest hurdle with with dealing with the art team was that when I came on, they were in between art directors, and the previous art director, in my opinion, didn't.
+
+[3.157 | 00:54:53 | Speaker 1] Didn't understand the problems that they were setting up, and were slow to act, slow to decide. There wasn't a solid art style. There was a generalist without game experience, and and was not concerned enough about pipelines and building things at scale. There was a lot of there, is so much concept art. There's so much concept art, but no actual—not not a lot of actual art that people said, "Yes, this is the style and tone that we're looking for in the game." So the the biggest problem and hurdle with dealing with art in my time here was one: the morale on the art team was a bit down because they'd been not making progress, not making progress, and then they were without an art director for some time. But.
+
+[3.158 | 00:55:51 | Speaker 1] In that time, we've brought on Chic. Shikaya had started off as kind of an interim art director to help, but then took on the full art director position full time, which has been great because we're Chic is very.
+
+[3.159 | 00:56:13 | Speaker 1] He's very decisive, and so we've been able to take a lot of ideas and hone it down to okay, this the direction that we're heading. So we finally have direction. We finally have. We we finally have more of a focus on okay, this the the gameplay readability. These are the The design things that are important to making the game, and we have agreement between art and and design as to what those elements are. So, so the so the biggest problems have have been really, biggest hurdle has been you know building up the the art team's morale and trust in Shigai, and then also building out that roadmap for.
+
+[3.160 | 00:57:06 | Speaker 1] And and trying to get us back on track and back caught up with the rest of the game. Okay, but we're making good progress towards it. That was like when I first started. Right now we've got good progress. The team is feeling solid. They're gelling together. We've got a roadmap. Now we need to. Now our biggest hurdle is we need to hire some key people that will make us successful and able to scale.
+
+[3.161 | 00:57:31 | Speaker 2] Nice. So how often do you guys do like little team outings or like you know try to bring people together outside of the outside of like the workday you know to like mingle or that kind of thing.
+
+[3.162 | 00:57:44 | Speaker 1] So it's it's it's it's tough because we're hybrid. Not everybody is located in Seattle. Yeah. We in terms of coming into the office, that's that's completely optional. But people do. We've got some people who are here every day. I come in a couple times a week, and that helps build some of the morale and FaceTime and and grabbing lunch together or coffee together and things like that. Formally, once a year, we have a full team onsite where we fly out everybody. We just did that in July.
+
+[3.163 | 00:58:29 | Speaker 1] So so we do that once a year, and then we do have a Discord channel with various different conversations. Sometimes people who are local meet up and get together there. We've got a group of people in.
+
+[3.164 | 00:58:52 | Speaker 1] Seattle, not Seattle, in LA near the Santa Monica Studios. They want to start coming into that office to meet up in person sometimes, so we're arranging that with Santa Monica Studios. But formal, like let's all go get a beer, let's all get go go to the movies. Not very often, okay. Not that I've seen.
+
+[3.165 | 00:59:10 | Speaker 2] Okay, cool. Um, all right. Well, I think that's all the stuff I can kind of think of at the moment.
+
+[3.166 | 00:59:18 | Speaker 1] And that's all the time we have, so it's perfect. Nice. Well, I want to thank you very much for your time today. It was great getting to know you a little bit better, and I wish you luck on the rest of your loop.
+
+[3.167 | 00:59:30 | Speaker 2] Well, thank you. It was a pleasure talking with you as well.
+
+[3.168 | 00:59:34 | Speaker 1] All right, you take care. Bye bye.

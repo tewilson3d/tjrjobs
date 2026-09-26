@@ -291,6 +291,7 @@ stricter still (no form filling at all).
 - **Resume bullets follow the house cadence** — one system per line, verb-first, metric
   attached, no rationale appendages. Defined in
   [01-resume-guide.md](01-resume-guide.md) § "Te's bullet cadence."
+- **Preserve master depth (Te, repeated correction 2026-09-26).** No default one- or two-bullet cap per employer. Review the full master and preserve distinct relevant rigging, tools, pipelines, integration, shipped work and team scope. Tailor by emphasis and ordering; cut duplication before achievements. Record a master-coverage review in packet notes. A two-page target never authorizes silently dropping relevant evidence. Follow `01-resume-guide.md` § "Master coverage is required"; it supersedes older aggressive-trimming instructions.
 - **Never write an em dash in a document Te sends** (Te, 2026-08-16). The metric rides the
   bullet after a comma, not a dash. Colons, parentheses, and second sentences are the other
   tools. En dashes in ranges are fine. Rule in

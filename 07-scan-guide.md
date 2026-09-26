@@ -180,9 +180,17 @@ they surface companies that never post to a board.*
 - `AI content pipeline technical artist`
 - `tools engineer games remote Python`
 
-**Filter rules** (aligned with standing decisions, 2026-08-03):
-- **Remote strongly preferred**; hybrid/on-site with relocation support is reportable,
-  not auto-discarded (relocation softened 2026-07-30)
+**Filter rules** (remote requirement updated 2026-09-26; criteria SSOT: `03-jobs-guide.md`):
+- **Fully remote required, including Thailand-local searches.** Do not recommend or build
+  new packets for roles requiring regular office/hybrid attendance, unless Te explicitly
+  requests a specific exception. Record a location hold in the tracker/seen log instead.
+  **Approved exception: Amazon FAR 10450289** (Te, 2026-09-26); on-site accepted for this requisition. Keep eligible to pursue. Other Amazon roles still follow the remote requirement.
+  **Additional approved exception: Virtuos Lead Technical Artist 1955 / LinkedIn 4401924388**, Ho Chi Minh City (Te, 2026-09-26). Employer-confirmed on-site; keep eligible to pursue. Other Virtuos roles still follow the remote requirement.
+- If remote status is unstated, label **remote unconfirmed** and hold for employer
+  clarification before packet generation. Do not infer remote from missing office language.
+- Verify each remote role's allowed countries/states, residence and work-authorization
+  requirements, time-zone overlap and mandatory attendance. Remote is not automatically
+  work-from-anywhere. Earlier relocation willingness does not waive the remote requirement.
 - Below a stated $150k base → report but flag as below-floor (US track); **Thailand
   local track runs on separate market terms** and ignores the floor
 - Flag AI/generative pipeline mentions as **high priority** — the differentiator match
@@ -190,6 +198,8 @@ they surface companies that never post to a board.*
   fit-gating
 
 ### Step 3 — Verify every listing
+
+**Work-arrangement extraction:** inspect employer custom fields as well as description text. Ubisoft SmartRecruiters stores `Work flexibility: Office-based` in `customField`, outside `jobAd.sections`; omitting it caused eight office-based roles to be mislabeled remote-unconfirmed on September 26. Save and check this field before remote classification or packet generation.
 **NEVER report a listing without loading the actual page to confirm it's live.**
 - If 404 / "job has been removed" → discard
 - If JS-rendered / login wall → include URL with note "verify manually"
@@ -241,6 +251,8 @@ Previously seen listings still active: [count] on file.
 ```
 
 ## Key Findings
+
+- **2026-09-26: SmartRecruiters detail API 200 does not prove an active opening.** CD PROJEKT RED REF1484E and Endava REF1437H still return full API descriptions, while their public application pages explicitly say expired. Cross-check the current employer postings list and public page. Ubisoft's board (`https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings?q=technical&limit=100`) yielded new rigging/pipeline roles. Dedup `refNumber`: Newcastle Senior Rigger / Senior Technical Animator share REF31213U, and Annecy French / English Animation Director share REF31643E. Paginate when `totalFound` exceeds returned records.
 
 Track patterns from your scans here:
 - 🔴 **2026-09-18 — write BOTH state files, every scan.** Three finds this run

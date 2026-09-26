@@ -1,0 +1,1325 @@
+[
+  {
+    "company": {
+      "identifier": "Ubisoft2",
+      "name": "Ubisoft"
+    },
+    "id": "744000151103220",
+    "name": "Expert Technical Artist - Shader  (F/H/NB) ",
+    "uuid": "1aed9c28-3432-4498-852d-7c1b26286fc8",
+    "jobAdId": "f06f3eb4-c29d-42fd-929b-b6998f4d62e2",
+    "defaultJobAd": true,
+    "refNumber": "REF31464G",
+    "releasedDate": "2026-09-22T17:49:45.760Z",
+    "location": {
+      "city": "Annecy",
+      "region": "Auvergne-Rhône-Alpes",
+      "country": "fr",
+      "remote": false,
+      "hybrid": false,
+      "latitude": "45.9058956",
+      "longitude": "6.1259117",
+      "fullLocation": "Annecy, Auvergne-Rhône-Alpes, France"
+    },
+    "industry": {
+      "id": "entertainment",
+      "label": "Entertainment"
+    },
+    "department": {
+      "id": "13847731",
+      "label": "Ubisoft"
+    },
+    "function": {
+      "id": "art_creative",
+      "label": "Art/Creative"
+    },
+    "typeOfEmployment": {
+      "id": "permanent",
+      "label": "Full-time"
+    },
+    "experienceLevel": {
+      "id": "mid_senior_level",
+      "label": "Mid-Senior Level"
+    },
+    "customField": [
+      {
+        "fieldId": "56c253c2e4b0cabf01d19d37",
+        "fieldLabel": "Organizational Unit",
+        "valueId": "432993ab-6da4-49ff-9ad6-0a04b18fa0d7",
+        "valueLabel": "Annecy studio"
+      },
+      {
+        "fieldId": "5bb3995c6d8bc56bc081b87d",
+        "fieldLabel": "Contract",
+        "valueId": "b5a86fc0-2681-4b3c-98b6-b73a4be23ef1",
+        "valueLabel": "Permanent"
+      },
+      {
+        "fieldId": "68e4ce369c52964c7125078a",
+        "fieldLabel": "Job Family",
+        "valueId": "f0fbddbb-5538-41ec-a9ea-849548505b2d",
+        "valueLabel": "Art"
+      },
+      {
+        "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+        "fieldLabel": "Brands",
+        "valueId": "default",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "6904811aa8fa2db78e2ee2ed",
+        "fieldLabel": "Job  Function",
+        "valueId": "674ad512-f55c-43e8-8d3f-8bffaaec02b2",
+        "valueLabel": "Technical Art"
+      },
+      {
+        "fieldId": "691ca2ee342dfb96e5364508",
+        "fieldLabel": "Reference Job",
+        "valueId": "31878a71-481a-41ab-8706-d2e36a60b849",
+        "valueLabel": "Technical Artist"
+      },
+      {
+        "fieldId": "6a158e3c77b1f5657b57af9d",
+        "fieldLabel": "Management Unit (New)",
+        "valueId": "36d02bfd-569a-4aef-9905-8679f578380c",
+        "valueLabel": "CREATIVE NETWORK"
+      },
+      {
+        "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+        "fieldLabel": "Department",
+        "valueId": "13847731",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "COUNTRY",
+        "fieldLabel": "Country/Region",
+        "valueId": "fr",
+        "valueLabel": "France"
+      },
+      {
+        "fieldId": "6904797c56f594d5ed50988d",
+        "fieldLabel": "Work flexibility",
+        "valueId": "ccb10278-8410-4710-b0e7-698fc2195139",
+        "valueLabel": "Office-based"
+      },
+      {
+        "fieldId": "5def94650389ad3cc4be9d17",
+        "fieldLabel": "OU sub location (select when applicable)",
+        "valueId": "ac8ae7ad-70a6-491d-b848-4625c10b9609",
+        "valueLabel": "N/A"
+      }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings/744000151103220",
+    "creator": {
+      "name": "Anna Konwinski"
+    },
+    "language": {
+      "code": "en",
+      "label": "English",
+      "labelNative": "English (US)"
+    }
+  },
+  {
+    "company": {
+      "identifier": "Ubisoft2",
+      "name": "Ubisoft"
+    },
+    "id": "744000147277289",
+    "name": "Senior UI Technical Artist [Tom Clancy's The Division 2: Survivors]",
+    "uuid": "d4e0f7f0-7e54-4ef2-ac9e-aa9433963ecb",
+    "jobAdId": "468863a2-94e8-4c2b-ae1d-3a5974e70568",
+    "defaultJobAd": true,
+    "refNumber": "REF31809J",
+    "releasedDate": "2026-09-03T14:51:51.745Z",
+    "location": {
+      "city": "Malmö",
+      "region": "Skåne County",
+      "country": "se",
+      "remote": false,
+      "hybrid": false,
+      "latitude": "55.604981",
+      "longitude": "13.003822",
+      "fullLocation": "Malmö, Skåne County, Sweden"
+    },
+    "industry": {
+      "id": "entertainment",
+      "label": "Entertainment"
+    },
+    "department": {
+      "id": "13847731",
+      "label": "Ubisoft"
+    },
+    "function": {
+      "id": "production",
+      "label": "Production"
+    },
+    "typeOfEmployment": {
+      "id": "permanent",
+      "label": "Full-time"
+    },
+    "experienceLevel": {
+      "id": "mid_senior_level",
+      "label": "Mid-Senior Level"
+    },
+    "customField": [
+      {
+        "fieldId": "56c253c2e4b0cabf01d19d37",
+        "fieldLabel": "Organizational Unit",
+        "valueId": "7862c554-1fb0-4d27-8f72-34c74ba3c5af",
+        "valueLabel": "Massive studio"
+      },
+      {
+        "fieldId": "5bb3995c6d8bc56bc081b87d",
+        "fieldLabel": "Contract",
+        "valueId": "b5a86fc0-2681-4b3c-98b6-b73a4be23ef1",
+        "valueLabel": "Permanent"
+      },
+      {
+        "fieldId": "68e4ce369c52964c7125078a",
+        "fieldLabel": "Job Family",
+        "valueId": "f0fbddbb-5538-41ec-a9ea-849548505b2d",
+        "valueLabel": "Art"
+      },
+      {
+        "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+        "fieldLabel": "Brands",
+        "valueId": "default",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "6904811aa8fa2db78e2ee2ed",
+        "fieldLabel": "Job  Function",
+        "valueId": "674ad512-f55c-43e8-8d3f-8bffaaec02b2",
+        "valueLabel": "Technical Art"
+      },
+      {
+        "fieldId": "691ca2ee342dfb96e5364508",
+        "fieldLabel": "Reference Job",
+        "valueId": "31878a71-481a-41ab-8706-d2e36a60b849",
+        "valueLabel": "Technical Artist"
+      },
+      {
+        "fieldId": "6a158e3c77b1f5657b57af9d",
+        "fieldLabel": "Management Unit (New)",
+        "valueId": "bcf70a0a-6bfc-42f2-9485-c329726bcba6",
+        "valueLabel": "CREATIVE HOUSE 2"
+      },
+      {
+        "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+        "fieldLabel": "Department",
+        "valueId": "13847731",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "COUNTRY",
+        "fieldLabel": "Country/Region",
+        "valueId": "se",
+        "valueLabel": "Sweden"
+      },
+      {
+        "fieldId": "6904797c56f594d5ed50988d",
+        "fieldLabel": "Work flexibility",
+        "valueId": "ccb10278-8410-4710-b0e7-698fc2195139",
+        "valueLabel": "Office-based"
+      },
+      {
+        "fieldId": "5def94650389ad3cc4be9d17",
+        "fieldLabel": "OU sub location (select when applicable)",
+        "valueId": "ac8ae7ad-70a6-491d-b848-4625c10b9609",
+        "valueLabel": "N/A"
+      }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings/744000147277289",
+    "language": {
+      "code": "en",
+      "label": "English",
+      "labelNative": "English (US)"
+    }
+  },
+  {
+    "company": {
+      "identifier": "Ubisoft2",
+      "name": "Ubisoft"
+    },
+    "id": "744000145284701",
+    "name": "UI Technical Artist (March of Giants)",
+    "uuid": "1efa14c2-583b-43e8-9a0d-05bba7d69f20",
+    "jobAdId": "137359b9-1c71-41a7-959e-cfc6bc72efff",
+    "defaultJobAd": false,
+    "refNumber": "REF31803I",
+    "releasedDate": "2026-08-24T13:56:40.852Z",
+    "location": {
+      "city": "Montreal",
+      "region": "QC",
+      "country": "ca",
+      "remote": false,
+      "hybrid": false,
+      "latitude": "45.5018869",
+      "longitude": "-73.56739189999999",
+      "fullLocation": "Montreal, QC, Canada"
+    },
+    "industry": {
+      "id": "computer_games",
+      "label": "Computer Games"
+    },
+    "department": {
+      "id": "13847731",
+      "label": "Ubisoft"
+    },
+    "function": {
+      "id": "art_creative",
+      "label": "Art/Creative"
+    },
+    "typeOfEmployment": {
+      "id": "permanent",
+      "label": "Full-time"
+    },
+    "experienceLevel": {
+      "id": "mid_senior_level",
+      "label": "Mid-Senior Level"
+    },
+    "customField": [
+      {
+        "fieldId": "56c253c2e4b0cabf01d19d37",
+        "fieldLabel": "Organizational Unit",
+        "valueId": "21cb51c2-24e9-4088-8f65-52ce10f74bcf",
+        "valueLabel": "Montréal studio"
+      },
+      {
+        "fieldId": "56c2539de4b0cabf01d19d36",
+        "fieldLabel": "Recruitment Programs",
+        "valueId": "cb9660da-dde8-48ec-ba09-d33d9bb77edc",
+        "valueLabel": "N/A"
+      },
+      {
+        "fieldId": "5bb3995c6d8bc56bc081b87d",
+        "fieldLabel": "Contract",
+        "valueId": "b5a86fc0-2681-4b3c-98b6-b73a4be23ef1",
+        "valueLabel": "Permanent"
+      },
+      {
+        "fieldId": "68e4ce369c52964c7125078a",
+        "fieldLabel": "Job Family",
+        "valueId": "f0fbddbb-5538-41ec-a9ea-849548505b2d",
+        "valueLabel": "Art"
+      },
+      {
+        "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+        "fieldLabel": "Brands",
+        "valueId": "default",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "6904811aa8fa2db78e2ee2ed",
+        "fieldLabel": "Job  Function",
+        "valueId": "674ad512-f55c-43e8-8d3f-8bffaaec02b2",
+        "valueLabel": "Technical Art"
+      },
+      {
+        "fieldId": "691ca2ee342dfb96e5364508",
+        "fieldLabel": "Reference Job",
+        "valueId": "31878a71-481a-41ab-8706-d2e36a60b849",
+        "valueLabel": "Technical Artist"
+      },
+      {
+        "fieldId": "6a158e3c77b1f5657b57af9d",
+        "fieldLabel": "Management Unit (New)",
+        "valueId": "bcf70a0a-6bfc-42f2-9485-c329726bcba6",
+        "valueLabel": "CREATIVE HOUSE 2"
+      },
+      {
+        "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+        "fieldLabel": "Department",
+        "valueId": "13847731",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "COUNTRY",
+        "fieldLabel": "Country/Region",
+        "valueId": "ca",
+        "valueLabel": "Canada"
+      },
+      {
+        "fieldId": "6904797c56f594d5ed50988d",
+        "fieldLabel": "Work flexibility",
+        "valueId": "ccb10278-8410-4710-b0e7-698fc2195139",
+        "valueLabel": "Office-based"
+      },
+      {
+        "fieldId": "5def94650389ad3cc4be9d17",
+        "fieldLabel": "OU sub location (select when applicable)",
+        "valueId": "8282aec3-a755-4c6d-b27f-88e4344879af",
+        "valueLabel": "Canada"
+      }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings/744000145284701",
+    "language": {
+      "code": "en",
+      "label": "English",
+      "labelNative": "English (US)"
+    }
+  },
+  {
+    "company": {
+      "identifier": "Ubisoft2",
+      "name": "Ubisoft"
+    },
+    "id": "744000140758612",
+    "name": "Senior Character Rigger - [Rainbow Six Siege]",
+    "uuid": "acd334b3-80cf-43f5-a903-15f8c5c9a2c9",
+    "jobAdId": "bd6dd11a-d9c6-4e2c-bfb9-3ce21cca314c",
+    "defaultJobAd": false,
+    "refNumber": "REF31734P",
+    "releasedDate": "2026-07-30T19:07:38.619Z",
+    "location": {
+      "city": "Montreal",
+      "region": "QC",
+      "country": "ca",
+      "remote": false,
+      "hybrid": false,
+      "latitude": "45.5018869",
+      "longitude": "-73.56739189999999",
+      "fullLocation": "Montreal, QC, Canada"
+    },
+    "industry": {
+      "id": "computer_games",
+      "label": "Computer Games"
+    },
+    "department": {
+      "id": "13847731",
+      "label": "Ubisoft"
+    },
+    "function": {
+      "id": "information_technology",
+      "label": "Information Technology"
+    },
+    "typeOfEmployment": {
+      "id": "permanent",
+      "label": "Full-time"
+    },
+    "experienceLevel": {
+      "id": "mid_senior_level",
+      "label": "Mid-Senior Level"
+    },
+    "customField": [
+      {
+        "fieldId": "56c253c2e4b0cabf01d19d37",
+        "fieldLabel": "Organizational Unit",
+        "valueId": "6d6d2cb9-85dc-43d1-bb06-59ba92373062",
+        "valueLabel": "Vantage - Rainbow Six"
+      },
+      {
+        "fieldId": "5bb3995c6d8bc56bc081b87d",
+        "fieldLabel": "Contract",
+        "valueId": "b5a86fc0-2681-4b3c-98b6-b73a4be23ef1",
+        "valueLabel": "Permanent"
+      },
+      {
+        "fieldId": "68e4ce369c52964c7125078a",
+        "fieldLabel": "Job Family",
+        "valueId": "ce557660-3506-47c5-9474-ecb45248af0a",
+        "valueLabel": "Animation"
+      },
+      {
+        "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+        "fieldLabel": "Brands",
+        "valueId": "default",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "6904811aa8fa2db78e2ee2ed",
+        "fieldLabel": "Job  Function",
+        "valueId": "232738df-f671-43a9-baba-009985fba16d",
+        "valueLabel": "Technical Animation"
+      },
+      {
+        "fieldId": "691ca2ee342dfb96e5364508",
+        "fieldLabel": "Reference Job",
+        "valueId": "826d893f-c30e-4d2b-8ef2-05bb4c16ed93",
+        "valueLabel": "Technical Animator"
+      },
+      {
+        "fieldId": "6a158e3c77b1f5657b57af9d",
+        "fieldLabel": "Management Unit (New)",
+        "valueId": "e1df3931-286e-4c89-9b05-0d21a80c28de",
+        "valueLabel": "VANTAGE STUDIOS"
+      },
+      {
+        "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+        "fieldLabel": "Department",
+        "valueId": "13847731",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "COUNTRY",
+        "fieldLabel": "Country/Region",
+        "valueId": "ca",
+        "valueLabel": "Canada"
+      },
+      {
+        "fieldId": "6904797c56f594d5ed50988d",
+        "fieldLabel": "Work flexibility",
+        "valueId": "adb94eae-8cd3-4e16-8fe3-83940095adbc",
+        "valueLabel": "Hybrid"
+      },
+      {
+        "fieldId": "5def94650389ad3cc4be9d17",
+        "fieldLabel": "OU sub location (select when applicable)",
+        "valueId": "8282aec3-a755-4c6d-b27f-88e4344879af",
+        "valueLabel": "Canada"
+      }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings/744000140758612",
+    "creator": {
+      "name": "Jeff Piilo"
+    },
+    "language": {
+      "code": "en",
+      "label": "English",
+      "labelNative": "English (US)"
+    }
+  },
+  {
+    "company": {
+      "identifier": "Ubisoft2",
+      "name": "Ubisoft"
+    },
+    "id": "744000140063159",
+    "name": "Technical Animation Director (F/H/NB) [AAA Project]",
+    "uuid": "de546839-d7cc-488e-aeb6-84295664ade4",
+    "jobAdId": "2f123b0c-077f-4d77-844d-76e2380e127d",
+    "defaultJobAd": true,
+    "refNumber": "REF31643E",
+    "releasedDate": "2026-07-27T17:35:50.978Z",
+    "location": {
+      "city": "Annecy",
+      "region": "Auvergne-Rhône-Alpes",
+      "country": "fr",
+      "remote": false,
+      "hybrid": false,
+      "latitude": "45.9058956",
+      "longitude": "6.1259117",
+      "fullLocation": "Annecy, Auvergne-Rhône-Alpes, France"
+    },
+    "industry": {
+      "id": "entertainment",
+      "label": "Entertainment"
+    },
+    "department": {
+      "id": "13847731",
+      "label": "Ubisoft"
+    },
+    "function": {
+      "id": "art_creative",
+      "label": "Art/Creative"
+    },
+    "typeOfEmployment": {
+      "id": "permanent",
+      "label": "Full-time"
+    },
+    "experienceLevel": {
+      "id": "mid_senior_level",
+      "label": "Mid-Senior Level"
+    },
+    "customField": [
+      {
+        "fieldId": "56c253c2e4b0cabf01d19d37",
+        "fieldLabel": "Organizational Unit",
+        "valueId": "432993ab-6da4-49ff-9ad6-0a04b18fa0d7",
+        "valueLabel": "Annecy studio"
+      },
+      {
+        "fieldId": "5bb3995c6d8bc56bc081b87d",
+        "fieldLabel": "Contract",
+        "valueId": "b5a86fc0-2681-4b3c-98b6-b73a4be23ef1",
+        "valueLabel": "Permanent"
+      },
+      {
+        "fieldId": "68e4ce369c52964c7125078a",
+        "fieldLabel": "Job Family",
+        "valueId": "ce557660-3506-47c5-9474-ecb45248af0a",
+        "valueLabel": "Animation"
+      },
+      {
+        "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+        "fieldLabel": "Brands",
+        "valueId": "default",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "6904811aa8fa2db78e2ee2ed",
+        "fieldLabel": "Job  Function",
+        "valueId": "232738df-f671-43a9-baba-009985fba16d",
+        "valueLabel": "Technical Animation"
+      },
+      {
+        "fieldId": "691ca2ee342dfb96e5364508",
+        "fieldLabel": "Reference Job",
+        "valueId": "7baf02ee-b4c6-423d-a91a-37778ba5aa5e",
+        "valueLabel": "Technical Animation Director"
+      },
+      {
+        "fieldId": "6a158e3c77b1f5657b57af9d",
+        "fieldLabel": "Management Unit (New)",
+        "valueId": "36d02bfd-569a-4aef-9905-8679f578380c",
+        "valueLabel": "CREATIVE NETWORK"
+      },
+      {
+        "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+        "fieldLabel": "Department",
+        "valueId": "13847731",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "COUNTRY",
+        "fieldLabel": "Country/Region",
+        "valueId": "fr",
+        "valueLabel": "France"
+      },
+      {
+        "fieldId": "6904797c56f594d5ed50988d",
+        "fieldLabel": "Work flexibility",
+        "valueId": "ccb10278-8410-4710-b0e7-698fc2195139",
+        "valueLabel": "Office-based"
+      },
+      {
+        "fieldId": "5def94650389ad3cc4be9d17",
+        "fieldLabel": "OU sub location (select when applicable)",
+        "valueId": "ac8ae7ad-70a6-491d-b848-4625c10b9609",
+        "valueLabel": "N/A"
+      }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings/744000140063159",
+    "creator": {
+      "name": "Anna Konwinski"
+    },
+    "language": {
+      "code": "fr",
+      "label": "French",
+      "labelNative": "français"
+    }
+  },
+  {
+    "company": {
+      "identifier": "Ubisoft2",
+      "name": "Ubisoft"
+    },
+    "id": "744000139610310",
+    "name": "Senior Character Rigger - [Assassin's Creed: Codename Invictus]",
+    "uuid": "c15bc899-bfc6-441f-be5b-29e3f26da120",
+    "jobAdId": "b18462b9-4aba-44e2-8015-abe9e2f14188",
+    "defaultJobAd": false,
+    "refNumber": "REF31683K",
+    "releasedDate": "2026-07-24T13:48:11.476Z",
+    "location": {
+      "city": "Montreal",
+      "region": "QC",
+      "country": "ca",
+      "remote": false,
+      "hybrid": false,
+      "latitude": "45.5018869",
+      "longitude": "-73.56739189999999",
+      "fullLocation": "Montreal, QC, Canada"
+    },
+    "industry": {
+      "id": "computer_games",
+      "label": "Computer Games"
+    },
+    "department": {
+      "id": "13847731",
+      "label": "Ubisoft"
+    },
+    "function": {
+      "id": "information_technology",
+      "label": "Information Technology"
+    },
+    "typeOfEmployment": {
+      "id": "permanent",
+      "label": "Full-time"
+    },
+    "experienceLevel": {
+      "id": "mid_senior_level",
+      "label": "Mid-Senior Level"
+    },
+    "customField": [
+      {
+        "fieldId": "56c253c2e4b0cabf01d19d37",
+        "fieldLabel": "Organizational Unit",
+        "valueId": "4e4bc077-69bc-4b0c-a857-da516f0be39f",
+        "valueLabel": "Vantage - Assassin's Creed"
+      },
+      {
+        "fieldId": "5bb3995c6d8bc56bc081b87d",
+        "fieldLabel": "Contract",
+        "valueId": "b5a86fc0-2681-4b3c-98b6-b73a4be23ef1",
+        "valueLabel": "Permanent"
+      },
+      {
+        "fieldId": "68e4ce369c52964c7125078a",
+        "fieldLabel": "Job Family",
+        "valueId": "ce557660-3506-47c5-9474-ecb45248af0a",
+        "valueLabel": "Animation"
+      },
+      {
+        "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+        "fieldLabel": "Brands",
+        "valueId": "default",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "6904811aa8fa2db78e2ee2ed",
+        "fieldLabel": "Job  Function",
+        "valueId": "232738df-f671-43a9-baba-009985fba16d",
+        "valueLabel": "Technical Animation"
+      },
+      {
+        "fieldId": "691ca2ee342dfb96e5364508",
+        "fieldLabel": "Reference Job",
+        "valueId": "826d893f-c30e-4d2b-8ef2-05bb4c16ed93",
+        "valueLabel": "Technical Animator"
+      },
+      {
+        "fieldId": "6a158e3c77b1f5657b57af9d",
+        "fieldLabel": "Management Unit (New)",
+        "valueId": "e1df3931-286e-4c89-9b05-0d21a80c28de",
+        "valueLabel": "VANTAGE STUDIOS"
+      },
+      {
+        "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+        "fieldLabel": "Department",
+        "valueId": "13847731",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "COUNTRY",
+        "fieldLabel": "Country/Region",
+        "valueId": "ca",
+        "valueLabel": "Canada"
+      },
+      {
+        "fieldId": "6904797c56f594d5ed50988d",
+        "fieldLabel": "Work flexibility",
+        "valueId": "ccb10278-8410-4710-b0e7-698fc2195139",
+        "valueLabel": "Office-based"
+      },
+      {
+        "fieldId": "5def94650389ad3cc4be9d17",
+        "fieldLabel": "OU sub location (select when applicable)",
+        "valueId": "8282aec3-a755-4c6d-b27f-88e4344879af",
+        "valueLabel": "Canada"
+      }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings/744000139610310",
+    "creator": {
+      "name": "Jeff Piilo"
+    },
+    "language": {
+      "code": "en",
+      "label": "English",
+      "labelNative": "English (US)"
+    }
+  },
+  {
+    "company": {
+      "identifier": "Ubisoft2",
+      "name": "Ubisoft"
+    },
+    "id": "744000139154617",
+    "name": "Technical Animation Director (unannounced project)",
+    "uuid": "dfd96aa3-0252-4fec-877c-fa9d99cdef53",
+    "jobAdId": "6b45cff6-c7e2-40fb-bf16-6e452e116bc7",
+    "defaultJobAd": false,
+    "refNumber": "REF31686K",
+    "releasedDate": "2026-07-22T20:42:55.995Z",
+    "location": {
+      "city": "Montreal",
+      "region": "QC",
+      "country": "ca",
+      "remote": false,
+      "hybrid": false,
+      "latitude": "45.5018869",
+      "longitude": "-73.56739189999999",
+      "fullLocation": "Montreal, QC, Canada"
+    },
+    "industry": {
+      "id": "computer_games",
+      "label": "Computer Games"
+    },
+    "department": {
+      "id": "13847731",
+      "label": "Ubisoft"
+    },
+    "function": {
+      "id": "information_technology",
+      "label": "Information Technology"
+    },
+    "typeOfEmployment": {
+      "id": "permanent",
+      "label": "Full-time"
+    },
+    "experienceLevel": {
+      "id": "mid_senior_level",
+      "label": "Mid-Senior Level"
+    },
+    "customField": [
+      {
+        "fieldId": "56c253c2e4b0cabf01d19d37",
+        "fieldLabel": "Organizational Unit",
+        "valueId": "4bbfa589-b040-49cf-bf6d-7a42ae833a99",
+        "valueLabel": "Vantage - Far Cry"
+      },
+      {
+        "fieldId": "5bb3995c6d8bc56bc081b87d",
+        "fieldLabel": "Contract",
+        "valueId": "b5a86fc0-2681-4b3c-98b6-b73a4be23ef1",
+        "valueLabel": "Permanent"
+      },
+      {
+        "fieldId": "68e4ce369c52964c7125078a",
+        "fieldLabel": "Job Family",
+        "valueId": "ce557660-3506-47c5-9474-ecb45248af0a",
+        "valueLabel": "Animation"
+      },
+      {
+        "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+        "fieldLabel": "Brands",
+        "valueId": "default",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "6904811aa8fa2db78e2ee2ed",
+        "fieldLabel": "Job  Function",
+        "valueId": "232738df-f671-43a9-baba-009985fba16d",
+        "valueLabel": "Technical Animation"
+      },
+      {
+        "fieldId": "691ca2ee342dfb96e5364508",
+        "fieldLabel": "Reference Job",
+        "valueId": "7baf02ee-b4c6-423d-a91a-37778ba5aa5e",
+        "valueLabel": "Technical Animation Director"
+      },
+      {
+        "fieldId": "6a158e3c77b1f5657b57af9d",
+        "fieldLabel": "Management Unit (New)",
+        "valueId": "e1df3931-286e-4c89-9b05-0d21a80c28de",
+        "valueLabel": "VANTAGE STUDIOS"
+      },
+      {
+        "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+        "fieldLabel": "Department",
+        "valueId": "13847731",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "COUNTRY",
+        "fieldLabel": "Country/Region",
+        "valueId": "ca",
+        "valueLabel": "Canada"
+      },
+      {
+        "fieldId": "6904797c56f594d5ed50988d",
+        "fieldLabel": "Work flexibility",
+        "valueId": "adb94eae-8cd3-4e16-8fe3-83940095adbc",
+        "valueLabel": "Hybrid"
+      },
+      {
+        "fieldId": "5def94650389ad3cc4be9d17",
+        "fieldLabel": "OU sub location (select when applicable)",
+        "valueId": "8282aec3-a755-4c6d-b27f-88e4344879af",
+        "valueLabel": "Canada"
+      }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings/744000139154617",
+    "creator": {
+      "name": "Jeff Piilo"
+    },
+    "language": {
+      "code": "en",
+      "label": "English",
+      "labelNative": "English (US)"
+    }
+  },
+  {
+    "company": {
+      "identifier": "Ubisoft2",
+      "name": "Ubisoft"
+    },
+    "id": "744000132836590",
+    "name": "Senior Rigger [Rainbow Six]",
+    "uuid": "e316d8a4-d9b6-4844-bd53-e2fffb69e1fb",
+    "jobAdId": "fe579e5c-3bd9-4172-b520-7cee59aa3e44",
+    "defaultJobAd": false,
+    "refNumber": "REF31213U",
+    "releasedDate": "2026-06-18T10:59:38.883Z",
+    "location": {
+      "city": "Newcastle upon Tyne",
+      "region": "England",
+      "country": "gb",
+      "remote": false,
+      "hybrid": false,
+      "latitude": "54.978252",
+      "longitude": "-1.61778",
+      "fullLocation": "Newcastle upon Tyne, England, United Kingdom"
+    },
+    "industry": {
+      "id": "computer_games",
+      "label": "Computer Games"
+    },
+    "department": {
+      "id": "13847731",
+      "label": "Ubisoft"
+    },
+    "function": {
+      "id": "art_creative",
+      "label": "Art/Creative"
+    },
+    "typeOfEmployment": {
+      "id": "permanent",
+      "label": "Full-time"
+    },
+    "experienceLevel": {
+      "id": "mid_senior_level",
+      "label": "Mid-Senior Level"
+    },
+    "customField": [
+      {
+        "fieldId": "56c253c2e4b0cabf01d19d37",
+        "fieldLabel": "Organizational Unit",
+        "valueId": "013a8fc7-81f5-4cc6-a28a-16d4663a70a5",
+        "valueLabel": "Reflections studio"
+      },
+      {
+        "fieldId": "56c2539de4b0cabf01d19d36",
+        "fieldLabel": "Recruitment Programs",
+        "valueId": "cb9660da-dde8-48ec-ba09-d33d9bb77edc",
+        "valueLabel": "N/A"
+      },
+      {
+        "fieldId": "5bb3995c6d8bc56bc081b87d",
+        "fieldLabel": "Contract",
+        "valueId": "b5a86fc0-2681-4b3c-98b6-b73a4be23ef1",
+        "valueLabel": "Permanent"
+      },
+      {
+        "fieldId": "68e4ce369c52964c7125078a",
+        "fieldLabel": "Job Family",
+        "valueId": "ce557660-3506-47c5-9474-ecb45248af0a",
+        "valueLabel": "Animation"
+      },
+      {
+        "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+        "fieldLabel": "Brands",
+        "valueId": "default",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "6904811aa8fa2db78e2ee2ed",
+        "fieldLabel": "Job  Function",
+        "valueId": "232738df-f671-43a9-baba-009985fba16d",
+        "valueLabel": "Technical Animation"
+      },
+      {
+        "fieldId": "691ca2ee342dfb96e5364508",
+        "fieldLabel": "Reference Job",
+        "valueId": "826d893f-c30e-4d2b-8ef2-05bb4c16ed93",
+        "valueLabel": "Technical Animator"
+      },
+      {
+        "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+        "fieldLabel": "Department",
+        "valueId": "13847731",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "COUNTRY",
+        "fieldLabel": "Country/Region",
+        "valueId": "gb",
+        "valueLabel": "United Kingdom"
+      },
+      {
+        "fieldId": "6904797c56f594d5ed50988d",
+        "fieldLabel": "Work flexibility",
+        "valueId": "ccb10278-8410-4710-b0e7-698fc2195139",
+        "valueLabel": "Office-based"
+      },
+      {
+        "fieldId": "5def94650389ad3cc4be9d17",
+        "fieldLabel": "OU sub location (select when applicable)",
+        "valueId": "ac8ae7ad-70a6-491d-b848-4625c10b9609",
+        "valueLabel": "N/A"
+      }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings/744000132836590",
+    "creator": {
+      "name": "Luke Murtagh"
+    },
+    "language": {
+      "code": "en-GB",
+      "label": "English (UK)",
+      "labelNative": "English (UK)"
+    }
+  },
+  {
+    "company": {
+      "identifier": "Ubisoft2",
+      "name": "Ubisoft"
+    },
+    "id": "744000120685617",
+    "name": "Senior Technical Animator [Rainbow Six]",
+    "uuid": "892f508b-8b8e-45b0-9e8a-e9a623b3289b",
+    "jobAdId": "12e5781c-5e84-4679-a536-3358757bf680",
+    "defaultJobAd": true,
+    "refNumber": "REF31213U",
+    "releasedDate": "2026-04-14T12:05:46.470Z",
+    "location": {
+      "city": "Newcastle upon Tyne",
+      "region": "England",
+      "country": "gb",
+      "remote": false,
+      "hybrid": false,
+      "latitude": "54.978252",
+      "longitude": "-1.61778",
+      "fullLocation": "Newcastle upon Tyne, England, United Kingdom"
+    },
+    "industry": {
+      "id": "computer_games",
+      "label": "Computer Games"
+    },
+    "department": {
+      "id": "13847731",
+      "label": "Ubisoft"
+    },
+    "function": {
+      "id": "art_creative",
+      "label": "Art/Creative"
+    },
+    "typeOfEmployment": {
+      "id": "permanent",
+      "label": "Full-time"
+    },
+    "experienceLevel": {
+      "id": "mid_senior_level",
+      "label": "Mid-Senior Level"
+    },
+    "customField": [
+      {
+        "fieldId": "56c253c2e4b0cabf01d19d37",
+        "fieldLabel": "Organizational Unit",
+        "valueId": "013a8fc7-81f5-4cc6-a28a-16d4663a70a5",
+        "valueLabel": "Reflections studio"
+      },
+      {
+        "fieldId": "56c2539de4b0cabf01d19d36",
+        "fieldLabel": "Recruitment Programs",
+        "valueId": "cb9660da-dde8-48ec-ba09-d33d9bb77edc",
+        "valueLabel": "N/A"
+      },
+      {
+        "fieldId": "5bb3995c6d8bc56bc081b87d",
+        "fieldLabel": "Contract",
+        "valueId": "b5a86fc0-2681-4b3c-98b6-b73a4be23ef1",
+        "valueLabel": "Permanent"
+      },
+      {
+        "fieldId": "68e4ce369c52964c7125078a",
+        "fieldLabel": "Job Family",
+        "valueId": "ce557660-3506-47c5-9474-ecb45248af0a",
+        "valueLabel": "Animation"
+      },
+      {
+        "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+        "fieldLabel": "Brands",
+        "valueId": "default",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "6904811aa8fa2db78e2ee2ed",
+        "fieldLabel": "Job  Function",
+        "valueId": "232738df-f671-43a9-baba-009985fba16d",
+        "valueLabel": "Technical Animation"
+      },
+      {
+        "fieldId": "691ca2ee342dfb96e5364508",
+        "fieldLabel": "Reference Job",
+        "valueId": "826d893f-c30e-4d2b-8ef2-05bb4c16ed93",
+        "valueLabel": "Technical Animator"
+      },
+      {
+        "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+        "fieldLabel": "Department",
+        "valueId": "13847731",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "COUNTRY",
+        "fieldLabel": "Country/Region",
+        "valueId": "gb",
+        "valueLabel": "United Kingdom"
+      },
+      {
+        "fieldId": "6904797c56f594d5ed50988d",
+        "fieldLabel": "Work flexibility",
+        "valueId": "ccb10278-8410-4710-b0e7-698fc2195139",
+        "valueLabel": "Office-based"
+      },
+      {
+        "fieldId": "5def94650389ad3cc4be9d17",
+        "fieldLabel": "OU sub location (select when applicable)",
+        "valueId": "ac8ae7ad-70a6-491d-b848-4625c10b9609",
+        "valueLabel": "N/A"
+      }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings/744000120685617",
+    "creator": {
+      "name": "Luke Murtagh"
+    },
+    "language": {
+      "code": "en-GB",
+      "label": "English (UK)",
+      "labelNative": "English (UK)"
+    }
+  },
+  {
+    "company": {
+      "identifier": "Ubisoft2",
+      "name": "Ubisoft"
+    },
+    "id": "744000111535185",
+    "name": "Senior Technical Animator (Assassin's Creed)",
+    "uuid": "635c9d62-31e9-4696-b2c4-a078d91ec042",
+    "jobAdId": "a9379f7c-4aff-4171-8c64-3f5f17b9ccca",
+    "defaultJobAd": true,
+    "refNumber": "REF24909F",
+    "releasedDate": "2026-02-26T05:28:58.957Z",
+    "location": {
+      "city": "Chengdu",
+      "region": "Sichuan",
+      "country": "cn",
+      "remote": false,
+      "hybrid": false,
+      "latitude": "30.5722599",
+      "longitude": "104.0665099",
+      "fullLocation": "Chengdu, Sichuan, China"
+    },
+    "industry": {
+      "id": "entertainment",
+      "label": "Entertainment"
+    },
+    "department": {
+      "id": "775462",
+      "label": "Animation"
+    },
+    "function": {
+      "id": "production",
+      "label": "Production"
+    },
+    "typeOfEmployment": {
+      "id": "permanent",
+      "label": "Full-time"
+    },
+    "experienceLevel": {
+      "id": "mid_senior_level",
+      "label": "Mid-Senior Level"
+    },
+    "customField": [
+      {
+        "fieldId": "56c253c2e4b0cabf01d19d37",
+        "fieldLabel": "Organizational Unit",
+        "valueId": "c0a81ca2-50f6-4480-aab5-006f0c3f08e7",
+        "valueLabel": "Chengdu studio"
+      },
+      {
+        "fieldId": "5bb3995c6d8bc56bc081b87d",
+        "fieldLabel": "Contract",
+        "valueId": "13fc9592-054a-487d-9188-bae103fb70af",
+        "valueLabel": "Fixed Term"
+      },
+      {
+        "fieldId": "68e4ce369c52964c7125078a",
+        "fieldLabel": "Job Family",
+        "valueId": "ce557660-3506-47c5-9474-ecb45248af0a",
+        "valueLabel": "Animation"
+      },
+      {
+        "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+        "fieldLabel": "Brands",
+        "valueId": "default",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "6904811aa8fa2db78e2ee2ed",
+        "fieldLabel": "Job  Function",
+        "valueId": "232738df-f671-43a9-baba-009985fba16d",
+        "valueLabel": "Technical Animation"
+      },
+      {
+        "fieldId": "691ca2ee342dfb96e5364508",
+        "fieldLabel": "Reference Job",
+        "valueId": "826d893f-c30e-4d2b-8ef2-05bb4c16ed93",
+        "valueLabel": "Technical Animator"
+      },
+      {
+        "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+        "fieldLabel": "Department",
+        "valueId": "775462",
+        "valueLabel": "Animation"
+      },
+      {
+        "fieldId": "COUNTRY",
+        "fieldLabel": "Country/Region",
+        "valueId": "cn",
+        "valueLabel": "China"
+      },
+      {
+        "fieldId": "6904797c56f594d5ed50988d",
+        "fieldLabel": "Work flexibility",
+        "valueId": "ccb10278-8410-4710-b0e7-698fc2195139",
+        "valueLabel": "Office-based"
+      },
+      {
+        "fieldId": "5def94650389ad3cc4be9d17",
+        "fieldLabel": "OU sub location (select when applicable)",
+        "valueId": "ac8ae7ad-70a6-491d-b848-4625c10b9609",
+        "valueLabel": "N/A"
+      }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings/744000111535185",
+    "language": {
+      "code": "en",
+      "label": "English",
+      "labelNative": "English (US)"
+    }
+  },
+  {
+    "company": {
+      "identifier": "Ubisoft2",
+      "name": "Ubisoft"
+    },
+    "id": "744000110207267",
+    "name": "Senior Technical Artist - (Tool & Art Pipelines) (W/M/NB)",
+    "uuid": "39bc57c8-321c-4c75-bcb9-1f465f82f0ca",
+    "jobAdId": "05c43cae-8042-4150-8293-0b7fc32d4564",
+    "defaultJobAd": true,
+    "refNumber": "REF30716Q",
+    "releasedDate": "2026-02-19T16:52:56.184Z",
+    "location": {
+      "city": "Saint-Mandé",
+      "region": "IDF",
+      "country": "fr",
+      "postalCode": "94160",
+      "remote": false,
+      "hybrid": false,
+      "latitude": "48.84283199999999",
+      "longitude": "2.4178639",
+      "fullLocation": "Saint-Mandé, IDF, France"
+    },
+    "industry": {
+      "id": "entertainment",
+      "label": "Entertainment"
+    },
+    "department": {
+      "id": "775445",
+      "label": "Art"
+    },
+    "function": {
+      "id": "art_creative",
+      "label": "Art/Creative"
+    },
+    "typeOfEmployment": {
+      "id": "permanent",
+      "label": "Full-time"
+    },
+    "experienceLevel": {
+      "id": "mid_senior_level",
+      "label": "Mid-Senior Level"
+    },
+    "customField": [
+      {
+        "fieldId": "56c253c2e4b0cabf01d19d37",
+        "fieldLabel": "Organizational Unit",
+        "valueId": "b6238e80-d8bd-4869-a2f4-be419c944379",
+        "valueLabel": "Mobile HQ Special Prod Projects"
+      },
+      {
+        "fieldId": "56c2539de4b0cabf01d19d36",
+        "fieldLabel": "Recruitment Programs",
+        "valueId": "cb9660da-dde8-48ec-ba09-d33d9bb77edc",
+        "valueLabel": "N/A"
+      },
+      {
+        "fieldId": "5bb3995c6d8bc56bc081b87d",
+        "fieldLabel": "Contract",
+        "valueId": "b5a86fc0-2681-4b3c-98b6-b73a4be23ef1",
+        "valueLabel": "Permanent"
+      },
+      {
+        "fieldId": "68e4ce369c52964c7125078a",
+        "fieldLabel": "Job Family",
+        "valueId": "f0fbddbb-5538-41ec-a9ea-849548505b2d",
+        "valueLabel": "Art"
+      },
+      {
+        "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+        "fieldLabel": "Brands",
+        "valueId": "default",
+        "valueLabel": "Ubisoft"
+      },
+      {
+        "fieldId": "6904811aa8fa2db78e2ee2ed",
+        "fieldLabel": "Job  Function",
+        "valueId": "674ad512-f55c-43e8-8d3f-8bffaaec02b2",
+        "valueLabel": "Technical Art"
+      },
+      {
+        "fieldId": "691ca2ee342dfb96e5364508",
+        "fieldLabel": "Reference Job",
+        "valueId": "31878a71-481a-41ab-8706-d2e36a60b849",
+        "valueLabel": "Technical Artist"
+      },
+      {
+        "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+        "fieldLabel": "Department",
+        "valueId": "775445",
+        "valueLabel": "Art"
+      },
+      {
+        "fieldId": "COUNTRY",
+        "fieldLabel": "Country/Region",
+        "valueId": "fr",
+        "valueLabel": "France"
+      },
+      {
+        "fieldId": "6904797c56f594d5ed50988d",
+        "fieldLabel": "Work flexibility",
+        "valueId": "ccb10278-8410-4710-b0e7-698fc2195139",
+        "valueLabel": "Office-based"
+      },
+      {
+        "fieldId": "5def94650389ad3cc4be9d17",
+        "fieldLabel": "OU sub location (select when applicable)",
+        "valueId": "ac8ae7ad-70a6-491d-b848-4625c10b9609",
+        "valueLabel": "N/A"
+      }
+    ],
+    "visibility": "PUBLIC",
+    "ref": "https://api.smartrecruiters.com/v1/companies/Ubisoft2/postings/744000110207267",
+    "creator": {
+      "name": "François Gauthier"
+    },
+    "language": {
+      "code": "en",
+      "label": "English",
+      "labelNative": "English (US)"
+    }
+  }
+]

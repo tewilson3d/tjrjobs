@@ -8,6 +8,10 @@ tewilson3d@gmail.com | tewilson.exe.xyz | linkedin.com/in/te-wilson
 > posting into `applications/<folder>/resume.md`. See [01-resume-guide.md](01-resume-guide.md).
 > Items marked **[NEED]** are missing metrics — filling them is the highest-value work
 > available on this document.
+> **Depth rule (Te, 2026-09-26):** Use this master as the baseline for substantive experience,
+> not a menu of one or two highlights per employer. Preserve distinct relevant systems,
+> tools, production scope and leadership; tailor by emphasis and ordering. See the required
+> master-coverage review in `01-resume-guide.md` before removing evidence for length.
 
 ---
 
@@ -18,6 +22,8 @@ Technical art director and principal technical artist with 20+ years in games. D
 *Alternate openings by track, pick one per application:*
 
 **Game content pipelines:** Technical art director and principal technical artist with 20+ years building game content pipelines across characters, environments, animation, weapons, and vehicles. Develops shared tools, asset workflows, and DCC-to-engine integration for production teams, from hands-on development through technical leadership. Most recently led AI R&D pipeline development at Series Entertainment, building creative tools and releasing games for mobile and HTML5.
+
+**Technical art leadership:** Lead technical artist with 20+ years in games, combining hands-on pipeline development with team leadership. Experienced in managing and mentoring technical artists, directing cross-discipline production, and setting priorities and performance standards. Builds character and environment pipelines across DCC tools and game engines, with recent experience guiding teams in AI workflows and developing games from prototype through release.
 
 **Track A (Director):** Technical art director with 20+ years in games and 8+ years
 leading technical art at Microsoft, Tencent, Riot, and Star Atlas. Set studio and
@@ -69,10 +75,19 @@ Principal Technical Artist" when the posting is AI-first rather than games-first
 
 - Built a prompt-driven Avatar Creator for Maya, Blender, and HTML, cutting avatar creation from **over a week to roughly 5 minutes**
 - Built AI-powered production pipelines for the narrative, art, character, and marketing teams
+- Guided teams in using AI tools and choosing workflows for their production needs
+- Set technical direction for 3D game content across multiple game types, serving as the primary expert for character and environment pipelines
 - Evaluated and integrated image and 3D mesh generation models into production workflows, including Stable Diffusion, Flux, Gemini image, Tripo, Meshy.ai, and Hunyuan3D
 - Prototyped games for mobile and HTML5 in Three.js, Phaser, and Unity, taking three to public release
+- Built mobile and HTML5 games end to end in Three.js, Phaser, and Unity, taking three to public release
 - Built custom pixel-art tooling
 - Developed and managed the Maya and Blender tools for the character and environment teams
+
+> **Series leadership clarification (Te, 2026-09-26):** the AI guidance, technical direction
+> and end-to-end game-development bullets are grounded in experience_01.md. Select either
+> the "Prototyped games" or "Built mobile and HTML5 games end to end" bullet, not both;
+> they describe the same body of work. End-to-end development does not mean sole technical
+> artist at the studio or exclude collaborators.
 
 > **Removed 2026-09-18 (Te):** the *"Built a prompt-driven video editing tool generating
 > layouts and imagery for production and marketing"* bullet. The fact stays in
@@ -84,10 +99,12 @@ Principal Technical Artist" when the posting is AI-first rather than games-first
 **2022 – 2024** | Remote
 
 - Directed technical art across vehicles, environments, and outsourced production for a UE5 open-world space title
-- Managed **4 external vendor studios** across the animation, rigging, and vehicle teams
+- Directed work for up to **30 artists** across technical art, environment technical art, and environment art
+- Served as product lead for the main map, setting day-to-day priorities and making delivery decisions against performance requirements
+- Managed **4 external vendor studios** across all art disciplines
+- Designed and managed art tools across Maya, Blender, and 3ds Max
 - Built a modular rigging toolset supporting all characters and vehicles
-- Built the DCC exporters for skinned and **Nanite** Unreal assets
-- Supported vehicle rigging across **15+ vehicle assets** in DCC and Unreal
+- Built the DCC exporters for skinned and **Vehicle Nanite** Unreal assets
 - Built procedural environment pipelines using Unreal's PCG system
 - Built an Unreal look-dev review tool that enforced a consistent quality bar across four outsourced studios on daily asset approvals
 - Set quality and performance benchmarks for the entire art pipeline

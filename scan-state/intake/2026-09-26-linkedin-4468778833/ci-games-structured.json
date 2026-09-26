@@ -1,0 +1,37 @@
+{
+  "@context": "http://schema.org/",
+  "@type": "JobPosting",
+  "title": "Senior Technical Animator - Freelance",
+  "description": "&lt;p&gt;Join CI Games and be part of shaping the future of gaming&lt;strong&gt;.&lt;/strong&gt; As we embark on an ambitious strategic roadmap with major releases planned for 2026-2028, we&#39;re seeking a talented and dedicated &lt;strong&gt;Senior Technical Animator&lt;/strong&gt; to help us create ground-breaking experiences that captivate players worldwide.&lt;/p&gt;&lt;h2&gt;Key Responsibilities:&lt;/h2&gt;&lt;h3&gt;Technical Implementation &amp;amp; Animation Systems (Unreal)&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Act as a key contributor to Unreal animation technology, helping to implement and&lt;/p&gt;&lt;p&gt;maintain the technical vision for character pipelines and runtime systems.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Design and maintain complex animation systems within Unreal Engine, with a heavy&lt;/p&gt;&lt;p&gt;focus on Animation Blueprints and Control Rig.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Contribute to the integration of new characters by implementing their Physics and&lt;/p&gt;&lt;p&gt;Cloth assets, and fine-tuning their LODs.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Research and prototype new techniques to enhance animation quality and workflow&lt;/p&gt;&lt;p&gt;efficiency for the wider team.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Characters &amp;amp; Pipeline Support (Maya)&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Participate in the creation of high-quality character and weapon rigs that meet the demands of our artistic and gameplay vision, using our internal Maya rigging tools.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Skinning high density characters with optimal deformation&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Modifying and adapting Python-based rig definitions so as to address unique character requirements, all the while keeping the codebase consistent&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Collaborate with engineers to solve complex technical challenges and ensure the performance and stability of all animation systems.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Collaboration &amp;amp; Mentorship&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Provide technical guidance and feedback to junior and mid-level technical&lt;/p&gt;&lt;p&gt;animators, fostering their skills and growth.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Collaborate closely with the Technical Animation Lead and Director to translate&lt;/p&gt;&lt;p&gt;artistic needs into robust technical solutions.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Document best practices for the technical animation pipeline to ensure consistency&lt;/p&gt;&lt;p&gt;and quality across all projects.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Track your progress on a daily basis and help evaluating and scheduling upcoming&lt;/p&gt;&lt;p&gt;tasks&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;Key Requirements:&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;5+ years of experience in technical animation, with a proven track record in a senior capacity.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Shipped at least one AA+ title in a technical animation capacity.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Expert-level expertise with Unreal Engine, specifically with Animation Blueprints, State Machines, and Control Rigs.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Solid knowledge of dynamic asset types, in particular Physics and Cloth Assets.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Proven skills in Maya character rigging and skinning for realistic characters.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Strong proficiency with python tools programming.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Outstanding communication skills and the ability to collaborate effectively with artists and engineers.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;Desirable:&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Proficiency in C++&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Experience with procedural animation techniques&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;A deep passion for and expertise in the Action-RPG or Soulslike genre&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h2&gt;What we offer:&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;5 months freelance contract with immediate start&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Remote work with flexible schedules (core working hours 10am-4pm CET), allowing you to work alongside talented individuals from around the world.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;An opportunity to work with cutting-edge technologies and stay at the forefront of the gaming industry.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;A diverse and inclusive workplace that celebrates all backgrounds, regardless of race, religion, gender, sexual orientation, national origin, age, disability, or social status.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;",
+  "identifier": {
+    "@type": "PropertyValue",
+    "name": "CI Games",
+    "value": "8413283"
+  },
+  "datePosted": "2026-09-21T08:35:44+01:00",
+  "employmentType": "FULL_TIME",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "CI Games",
+    "logo": "https://images.teamtailor-cdn.com/images/s3/teamtailor-production/logotype-v3/image_uploads/36b21f9a-5241-4658-bd23-15f12d714a81/original.png",
+    "sameAs": "https://cigames.teamtailor.com"
+  },
+  "jobLocationType": "TELECOMMUTE",
+  "applicantLocationRequirements": {
+    "@type": "Country",
+    "name": "Poland"
+  },
+  "jobLocation": [
+    {
+      "@type": "Place",
+      "address": {
+        "streetAddress": null,
+        "addressLocality": "London",
+        "postalCode": null,
+        "addressCountry": "GB",
+        "addressRegion": "Europe",
+        "@type": "PostalAddress"
+      }
+    }
+  ]
+}

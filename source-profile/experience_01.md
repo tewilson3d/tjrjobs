@@ -22,9 +22,20 @@ Location: Remote
 
 ## Overview
 
-Series Entertainment builds AI-powered entertainment and games. Te leads technical AI R&D and
+Series Entertainment builds AI-powered entertainment and games. Te led technical AI R&D and
 pipeline development, building production tooling that puts generative AI directly into
 the hands of narrative, art, character, and marketing teams.
+
+### Cross-team leadership and game development (Te, 2026-09-26)
+
+Te clarified the leadership scope for the Virtuos application:
+
+- Built pipelines for multiple teams and walked teams through how to use AI and choose useful approaches for their work. This supports technical guidance and enablement; no formal course, training headcount or adoption metric is claimed.
+- Defined technical direction for 3D game content across multiple game types. He was the primary expert for characters and content pipelines supporting character art and environment art. This is technical leadership, not a claim to have been the studio's Art Director or to have managed every artist directly.
+- Described himself as "essentially like a one-person team" responsible for building games from start to end. The confirmed publishable scope is end-to-end game development. This does not reintroduce the previously corrected claim that he was Series Entertainment's only technical artist. Do not infer that no collaborators contributed to any game or all studio projects.
+- Existing release facts remain unchanged: mobile/HTML5 work in Three.js, Phaser and Unity, with three games reaching public release. Do not add a new game count or imply all prototypes shipped.
+
+Resume phrasing should show direction, cross-team guidance, production pipelines and complete game delivery alongside the specific tools. The Avatar Creator remains evidence of results; it is not the whole leadership story.
 
 ## Key Responsibilities
 

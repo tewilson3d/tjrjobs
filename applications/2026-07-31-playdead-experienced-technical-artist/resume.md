@@ -40,6 +40,9 @@ Comfortable owning ambiguous problems that don't cleanly belong to anyone.
   against rendering and lighting output, one quality bar across 4 vendor studios
 - Built the vehicle rigging toolset covering all DCC and Unreal vehicle assets, 15+ vehicles
 - Set quality and performance benchmarks for the entire art pipeline
+- Built the character and vehicle production pipelines
+- Designed and managed rigging tools across Maya, Blender, and 3ds Max
+- Built the DCC exporters for skinned and **Nanite** Unreal assets
 
 ### Technical Art Director | Tencent, TiMi Seattle / Studio J3
 **2020 – 2022** | Seattle, WA

@@ -41,6 +41,9 @@ teams at Riot, Microsoft, Tencent, and Star Atlas built against.
 - Built procedural environment pipelines using Unreal's PCG system
 - **Set quality and performance benchmarks** for the entire art pipeline
 - Managed 4 external vendor studios across animation, rigging, and vehicle teams
+- Built the character and vehicle production pipelines
+- Designed and managed rigging tools across Maya, Blender, and 3ds Max
+- Built the DCC exporters for skinned and **Nanite** Unreal assets
 
 ### Technical Art Director | Tencent, TiMi Seattle / Studio J3
 **2020 – 2022** | Seattle, WA

@@ -1,0 +1,389 @@
+[1.001 | 00:00:00 | Speaker 1] Hi. Hi. Good morning. No, good evening. No, no.
+
+[1.002 | 00:00:06 | te] Good morning. I'm on. I'm on your time zone.
+
+[1.003 | 00:00:10 | Speaker 1] You are. Sorry. Which time zone?
+
+[1.004 | 00:00:12 | te] I'm in Bangkok.
+
+[1.005 | 00:00:14 | Speaker 1] Okay. Okay. Good. You living in Bangkok?
+
+[1.006 | 00:00:18 | te] I live in Bangkok.
+
+[1.007 | 00:00:20 | Speaker 1] Okay. Makes that easy. Ah. Easier. Yes.
+
+[1.008 | 00:00:26 | Speaker 1] I'm in on the time zone. So usually Ming is here to make the introductions. I don't know if he just forgets us.
+
+[1.009 | 00:00:36 | Speaker 1] That would I think that will be fine. We can do by ourselves. Thank you for your time. First, so your your name is T right, Or how do you pronounce it? T. T. Okay. Okay, my name is Camille. Camille Thomas. I'm French, As you can hear from the French accents here. My roots are Chinese, And no, I'm not Vietnamese. I don't speak Vietnamese. Okay, so shall we start?
+
+[1.010 | 00:01:09 | te] Let's do it. Yeah. Okay.
+
+[1.011 | 00:01:12 | Speaker 1] So, I just want to check with you first. So, I was reading some notes about Akram, And also Ming. I just want to make sure that you well aware about the role and. And about Sparks, And if not, I can give a bit of a few words or so, Just to have some confirmations and make sure that it's clean on our side. Yeah,
+
+[1.012 | 00:01:41 | te] No, no, I've yeah, No, I've I've done my research. Sparks, like what they told me about the kind of the role and the history, The project and the studio, and so yeah.
+
+[1.013 | 00:01:53 | Speaker 1] Okay, so we good about this, I would say.
+
+[1.014 | 00:01:58 | te] I mean, because I mean, I, I, I mean, I think I've not like directly, But like you know, I've been at studios that have worked with you, Direct or you know, And and I've I've worked with you guys in passing, so. Okay. I mean, I've I've been I've been aware of you. I mean, I I mean, I I know who you are, so.
+
+[1.015 | 00:02:19 | Speaker 1] Okay. Yeah. Uh. Yeah. Also, Vitrus is pretty big. Yeah. I would say so. Sometimes. Spax is part of Virtus, So we have also our own company cultures, Designs, and things like this. So it's mainly a game art studio with 600 people, I think. You know this. Do not hesitate to ask any questions if any.
+
+[1.016 | 00:02:49 | Speaker 1] Yeah. Okay. So let's start.
+
+[1.017 | 00:02:56 | Speaker 1] So maybe how about just I give you a bit on traditions of myself and why I need a technical director maybe to hear from me that would be just to check also if it's aligned with the talent acquisitions and Akram because Akram is on the group.
+
+[1.018 | 00:03:17 | Speaker 1] So I'm Cami Thomas. I'm I'm the general manager of Sparks since. I've been working at Virtus and at Spas for four years already, And I started as operations director. Operations director at Spas was mainly overseeing non-production spots, Which is IT, finance, And HR. And then I was promoted to be general manager of Spas for three years.
+
+[1.019 | 00:03:49 | Speaker 1] Specific to myself, I've been. Working for more than twenty plus years, Twenty five, I think, But mainly as a financial person. So I'm very, So I was a controller, Finance director, Stuff that is a bit scary for art people. Believe me, I have all my director just scaring of me sometimes, And I'm trying to be nice. So I'm not a producer.
+
+[1.020 | 00:04:22 | Speaker 1] By experience, I'm not a tech person. By experience, And I'm not an art person. By experience, So total imposter. The only thing I know to do is Excel fine, And now with AI, Doesn't mean anything to just being proficient to Excel. And so, Why I need also. Because we we are replacing a a person who left as technical art director,
+
+[1.021 | 00:04:59 | Speaker 1] The team is not a small team. They were growing from a small team to now forty technical artists. So it's pretty big one I would say for a size of five hundred person as productions.
+
+[1.022 | 00:05:19 | Speaker 1] This is organized in some ways. That means it's. It was like this. It's that. It's the legacy. Doesn't mean it's the right structures and organization. But it was the previous technical director, Who at that time was organizing this as is. Is that? At Sparks, We are doing art code developments on doing end to end to client on different big service major. Services like end to end character,
+
+[1.023 | 00:05:52 | Speaker 1] So we are producing skins. We do have a very good long established relationship with Riot, Riot LA, And now Riot Singapore. We are doing different project with them. It's it's it's an important contributions of the revenue of the studio.
+
+[1.024 | 00:06:20 | Speaker 1] One of the example. I just want to give you an example of the end-to-end character, But we also can do also end-to-end character for all the parts or all the clients. One of the major specializations of Sparks, Comparing among Virtuos, Is the cinematics. Okay.
+
+[1.025 | 00:06:43 | Speaker 1] We are the kind of only studios doing cinematics at Virtuos. There's another one which smaller scale, More expensive, Based in LA. Is is is a studio of less than hundreds of people, I think. No, even less. So, is a different scale. But us, we are able to provide a end-to-end cinematics. We have a major project at the moment, And still working with them until next year.
+
+[1.026 | 00:07:16 | Speaker 1] And we are providing the creation, The creative directions, And things like this. So, creative director, We do not have it, But it's a contractor working with us for some times already, etc. So, this is one of the niche thing that we do have at Spans. And the third one is end to end level. So, we, Of course, we starting as an assets studio, And we were growing on doing more level, Especially now. There's a lot of discussions about props,
+
+[1.027 | 00:07:48 | Speaker 1] AI, and things like this. We also need to be able to up skills and to provide more than just props and great props. One of the niche thing that we like to also sell and say we were starting to do films and movies before at Sparks. We were before acquisitions, Before acquired by Virtuos. We were doing. We were an animation studio,
+
+[1.028 | 00:08:20 | Speaker 1] So you still have the DNA of movies, Feature films, and things. Even though we're not doing this anymore, We are a game art studio. But we still have a bit of nostalgia sometimes. So that means we are keeping good relation with ILM, With Lucasfilm. We're trying if we have the opportunity to do some TV series and things, But TV series sometimes the rate is lower. So there's a lot of discussions about business objective and business goals on this one.
+
+[1.029 | 00:08:53 | Speaker 1] But if I were, I have the luxury to to give it to the team. They will be happy to because it's super cool to do.
+
+[1.030 | 00:09:03 | Speaker 1] The the last Star Wars, The style is one or whatever, Or the of the Marvel one because it's so cool to say, Oh, I'm on the credit on this one. Even financial speaking, It's not that interesting, but we don't care, You know. Sometimes it's just the appealing thing to put on the portfolio. So, just two pictures, A bit of space as is, And we're trying all the time to upscale and to be. The best on the offer and service,
+
+[1.031 | 00:09:36 | Speaker 1] And especially to support the the clients and to do co dev. This is important. I know that it's not just a trendy word. It's is something that I I believe we need to work on it because we we are not just doing only execution. It would be wrong if I'm telling you that, Of course, we are doing some execution. We still have some very disciplined, Siloed mandates and easy thing. But what we want to go and the direction is to towards to do more co-dev,
+
+[1.032 | 00:10:07 | Speaker 1] Because this is where we probably will keep our work in coming days or months or years. So come back to the tech part.
+
+[1.033 | 00:10:22 | Speaker 1] We need to be also having the tech team an important influence of how to train, Mentor our artists. Not to do okay. You are an artist. You do art, and I'm doing all the integrations and things, And I'm doing the tech. We need to have also embedded discussion and synergy about this. Yeah. Honestly, I'm not. Totally sure that I'm there yet on the studio side,
+
+[1.034 | 00:10:54 | Speaker 1] So that's why I'm looking for someone who has an appetite of working with art team, Yep, and having the the synergy and the discussion. We cannot do tech by tech, And we cannot do a game by with only tech, And we cannot do just a game only by artists without any.
+
+[1.035 | 00:11:19 | Speaker 1] Appetite or knowledge about just performance and and tech, At least a bit, And I think at spots we've been counting a bit too much on the tech side and saying, Okay, I'm doing the part of myself and the tech will do it, And this is not the directions we should go. So that's why this is important for me that I'm looking for someone who is a have an appetite of managing the team. Also 40%,
+
+[1.036 | 00:11:51 | Speaker 1] But also being able to work with the art team. So that's what I would like to have these discussions today with you about how much you are keen and wanted to take this challenge with all these trying to get you a very quick pictures of Spang and how do you think you will fit in?
+
+[1.037 | 00:12:16 | te] Yeah, yeah. I mean. I mean, it sounds. I mean, yeah. So, like, kind of managing the teams. I mean, it sounds very exciting. Managing the teams, Taking and and you know, Kind of ensuring that you know we're on the right path to develop. You know that we're building the right things for the right reasons. Making sure that we're just, Um, you know that. Because, like you know, A lot of a lot of you know,
+
+[1.038 | 00:12:47 | te] My big thing is, I like I just like to solve problems, You know, you know I like working with people and I like solving problems, And so and then and doing that at scale, You know how to how do you do, Now how do you do this one thing? We came up with this amazing idea, And how do we like reproduce it? You know, yeah,
+
+[1.039 | 00:13:07 | Speaker 1] Yeah, yeah, And have have you because I recently, You've been. Mostly doing on remote. I know that you've been having also some management experience before. How do you? What was your choice of being on remote? Is this because you prefer to be on the R and D stages, And you are more what? What comes to your your current positions right now,
+
+[1.040 | 00:13:38 | Speaker 1] And is there any?
+
+[1.041 | 00:13:43 | Speaker 1] Yeah, just because if I understand about the notes of Akram here is that here you are more like a remote and expert track on on AI and R and D. If I'm not wrong, and before you were having management.
+
+[1.042 | 00:13:58 | te] Yeah, yeah. I mean, so right. Like in in all of my lead and director roles, I I still had a full IC workload, So I just never. So I was always working, And I was always managing. I was always building teams. After, after Riot, You know, and the time there, Went to Tencent, Helped build the team, In the the Seattle office.
+
+[1.043 | 00:14:27 | te] You know, I was like the I was the third hire. I helped hire the art director, The tech director, The character art director, the environment art director, And all of their and all of their direct reports. I hired. I helped hire every director level. You know, except for the animation director, Because he was, he was hired. He was hired before me, But he was he was a gentleman that I already worked with at EA. And then it's you know beyond like yeah, Sitting and and figuring out how we we sat together and we figured out like okay what is our what is our studio values?
+
+[1.044 | 00:15:03 | te] How do we hire? How do we interview? How do how do people get promotions? How do we how do how does the team know? Be successful because basically we're all a bunch of ex riders, And so we were just like, okay, We're going to take these like values, The good values that we like of ride, And like, okay, so this is how a team would grow, You know, and then with the obviously with the challenges ahead, And then so yeah, so and then after that, I went to Star Atlas,
+
+[1.045 | 00:15:33 | te] Which was you know, The internal team was all directors and everyone else was. All all artists were vendors, So yeah. So we had four vendor studios. I managed. I was a product lead on the like on on our main like map. It's like the the hub. You everyone logs into that. Everyone logs into the train station and then you go off into space. So I managed that map.
+
+[1.046 | 00:16:04 | te] Managed the all the teams on all disciplines on doing it. Yeah, and just basically making sure that things were you know coming in. You know, performance was a big thing because this was the early early days of Unreal Five, And so understanding and and being able to like, You know, understand the new tech, Understand how to squeeze the most out of it, And then yeah, And so yeah, and so and then I and then I've always been I'm always.
+
+[1.047 | 00:16:37 | te] If you've ever like, if you've ever done the five strengths, You know there's that like book, The five strengths where like your five, Like mine is my my number one is future. It's like I'm, you know, Thinking ahead. I'm thinking like you know, Okay, so how do we, What do we need? What are we gonna need? Is this thing going to work like two months from now? You know, a year from now? Because it's kind of like you know that was a good it was a good lesson also, You know, from riot is like. Building, building something,
+
+[1.048 | 00:17:07 | te] Working in a live service, Is you know, or building a game for a live service, Is very you know, Unique because you have to think about like, okay, well. You you know, once it's done, It's it's it still has to be worked on. You can't, so you have to like make sure that all your, You're you're happy with all of your decisions.
+
+[1.049 | 00:17:34 | Speaker 1] Okay. Oh yeah, you stayed quite a long time on riot, indeed. Okay. Um. For example, you were mentioning because I will probably yeah, Having these conversations, Uh, more toward management and team leadership. Yeah. Um. For example, um, If you were, Arriving here as the studio technical director with a team of forty,
+
+[1.050 | 00:18:09 | Speaker 1] What will be your first things usually that you will do with your team and and the studio? What is usually what you your way of getting on board and getting aware of people and things?
+
+[1.051 | 00:18:25 | te] I really just like kind of like you know just like assessing and learning. Me like you know, Getting some work. You know, maybe like seeing what everyone's doing, Contributing in some way. Maybe making you know, Maybe I could feel the pain of the pipeline or something like that. And just you know, Being able to like sit and and understand like the goals of the team, Of the studio, And of the organization, And then align my you know.
+
+[1.052 | 00:18:56 | te] And then align my, You know, align my values to that.
+
+[1.053 | 00:19:02 | Speaker 1] Okay, interesting. And for you, What is the, And and so you were mentioning about your just to to able to sit and to understand the goal in the studio, While we, We were having sorry we were having an interim.
+
+[1.054 | 00:19:22 | Speaker 1] A technical director who was a lead. Why our our director left since March already. So on the strategy wise, It's a bit, I would say, floating. That means we we try to make sure that management, The skill, the the team is still here and maintaining the existing, but.
+
+[1.055 | 00:19:47 | Speaker 1] In in your analysis of the current industry, What is the main thing that a technical team, A game art studio needs to be done and make sure that they are at the top of what they are doing? What is the current challenges of a tech art?
+
+[1.056 | 00:20:10 | te] So what is what is the current analysis of my, Of the industry, of where like tech art, Yeah, tech teams need to be to be successful. Yeah. Well, I mean, it's basically staying on top of you know current trends. You know, like with you know now. Previous, previously, You know, games always kind of like followed behind film a bit. It's like, What did film do? How are they doing these kind of things?
+
+[1.057 | 00:20:42 | te] These techniques kind of come down, And when it becomes kind of more relevant in a real time, In a in a real time manner, Then you know we start adopting things. Now it's like, It's like how with you know with AI, Like where is it reasonable and sensible to,
+
+[1.058 | 00:21:03 | te] Where can that where can that be a powerful tool? You know, it's basically just like it's it's always it's always, You know. Having your kind of like your nose in the industry, Understanding like the trends, Knowing what's there, And being able to just—I mean, Because I—I mean, I I tend to I tend to play with all new tech, Anything that comes out. I was like, oh, hey, is this you know? I'll play with it. Is this interesting? Is there something here that we could take or use with it for it?
+
+[1.059 | 00:21:37 | te] And so yeah, it's basically just being able to build that you know. That roster of tools,
+
+[1.060 | 00:21:43 | Speaker 1] You know, to be yeah.
+
+[1.061 | 00:21:47 | Speaker 1] Okay.
+
+[1.062 | 00:21:49 | Speaker 1] Yeah,
+
+[1.063 | 00:21:51 | Speaker 1] Because I think the the first challenge of the TAD at Spas will be also gaining the trust to the team. I would say because there are some absence of leaderships for some times already from March. Even though the associate technical director was doing greatly his job on maintaining the team, But I think we need also someone being able to spearhead the strategy to lead the team,
+
+[1.064 | 00:22:26 | Speaker 1] And especially,
+
+[1.065 | 00:22:30 | te] Yeah, yeah. So like, I mean, it's kind of like this. The oh, I was reading like I forget. I think it's the. The trillion dollar coach book, Or whatever, But it's basically like there's kind of philosophies, Right? There's like teaching, there's mentoring, And there's coaching, Right? Teaching is you're kind of just telling someone what to do. Mentoring is you're kind of mentoring them, And but you don't really have like you know like a coach.
+
+[1.066 | 00:23:01 | te] A coach is in the team, But a coach has the same accountability, right? He need like in order for the coach to be successful, He needs to be success. You know, the team needs to be successful, And so it's kind of like a, You know, yeah, embedding, Obviously, yeah, Gaining trust with everyone and having them understand that, Like, you know, we're all in this together, And yeah, and figuring out where, Where we need to go, But let let them know that you know,
+
+[1.067 | 00:23:31 | te] It isn't a, Like just that top down kind of, You know, because I like the I like the coaching paradigm, you know.
+
+[1.068 | 00:23:43 | Speaker 1] Yeah. Yeah. Yeah.
+
+[1.069 | 00:23:46 | Speaker 1] We we need definitely to have coaching and mentoring, Rather than just only teaching. I think this is how we influence also, The team about leaderships and logical thinking.
+
+[1.070 | 00:24:04 | Speaker 1] For you, just can you walk me through on a few things about what was your largest team that you were supervising in your previous experience?
+
+[1.071 | 00:24:15 | te] Thirty.
+
+[1.072 | 00:24:17 | Speaker 1] I may guess. Thirty.
+
+[1.073 | 00:24:19 | te] Yeah, it was like it was thirty plus artists across all. Okay.
+
+[1.074 | 00:24:25 | Speaker 1] Okay. And and so it was thirty plus, And it was different culture. It was a.
+
+[1.075 | 00:24:32 | te] On remote or how was the how was the truck structure? Yeah, it was. They were UK, Russia, Ukraine, And Australia. So, yeah, we had we had different cultures, Different time zones, And yeah, and different, Different like definitely different like, You know, working dynamics. Yeah.
+
+[1.076 | 00:24:58 | Speaker 1] Okay. So it was all on remote,
+
+[1.077 | 00:25:02 | te] Right? It was all remote, yes.
+
+[1.078 | 00:25:04 | Speaker 1] Okay, working, And they were all the thirty you mentioned was only takeout, right? And you were working with artists.
+
+[1.079 | 00:25:15 | te] No, no, no. I was working with all the artists. Like I was working with the environment artists, The the the character artists, You know. All I was worried. I like because because I was the product lead, I just managed the whole product, Everything that went into it. Engineering, like you know, I would I would also work with engineering. Like, hey, Is this? How do we get this? How can we improve this? You know, type.
+
+[1.080 | 00:25:45 | Speaker 1] Okay, so just just to be, So your your thirty plus team was more artists. Over artist and also what you mentioned was um artist engineer, So because you were the product lead on on this one, You also have TA under you or you you were having how was exactly the structure? You have some to understand that you have artist, You have engineer, you have also TA. I'm a guess to have so to work on this.
+
+[1.081 | 00:26:17 | te] Yeah, so each studio had their kind of like TA lead, Or whatever. And so, basically, partnered and paired with them, You know, build the rapport, like you know, kind of like okay, You know, see what they're thinking, See how this is like okay, This is the vision, Like you know, their ideas, Taking their ideas, You know, they were you know they were very good, So it was it was pretty easy, You know, we kind of gelled pretty, You know, we gelled very well, And then yeah, just just in like okay,
+
+[1.082 | 00:26:47 | te] Then it was like.
+
+[1.083 | 00:26:49 | te] You know, working with them, Building the plan, Promoting and facilitating that upward, To you know to, Like, you know when we go into the directors meetings, Like, with engineers, Like, hey, well, you know, Art needs these kind of things, you know, yeah, These number of things.
+
+[1.084 | 00:27:11 | Speaker 1] So I think each each company has different structures and things. So that was is pretty interesting. So you were the product lead on this one. Do you have is is this also a relations of managing? That means you were also in charge of their performance and evaluations. Or is that they have also their own manager? How how was?
+
+[1.085 | 00:27:31 | te] Well, I mean, it's yeah yeah no. I I didn't I managed everything but like their careers right. You know that was managed by their own studio, But at but at Riot and Tencent, I was you know I had direct reports where I like did career growth, you know.
+
+[1.086 | 00:27:51 | te] Yeah.
+
+[1.087 | 00:27:51 | Speaker 1] Yeah. But how do how do you manage, For example, when you were because you are in charge of the product, And that you have a thirty plus team, So some will be having maybe some. Struggling on the technical, On the art, and everything, And you were having some performance issues because the or or maybe velocity issues and things like this, Or maybe the person was not skills, Not skills enough in order to make it the product done.
+
+[1.088 | 00:28:25 | Speaker 1] I would say how how what was what was your leverage on doing this because since you it's more about the video was.
+
+[1.089 | 00:28:33 | te] Yeah, I mean, so whenever there's like kind of whenever someone has been struggling or whatever, Because I've always been, I feel very comfortable being hands-on. You know, I can still get in. I can still get in. I know all parts of the engine. I know all parts of the pipeline. I can get in and kind of help figure out like, Okay, where they're struggling, What's going on, Help show like, you know, Maybe like, You know, maybe maybe they're stuck, You know, in like. They're more tunnel vision,
+
+[1.090 | 00:29:03 | te] And then you know, like, You know, I can expose them to more of a bird's eye view, Like pulling back a bit. But yeah.
+
+[1.091 | 00:29:14 | Speaker 1] Okay, you were mentioning that it's pretty hands on. I just want to re-emphasize to all the, All the management because sometimes, So that's why it's it's different from one studio. So that's why there's a. Pretty much, I would say on the role. If I need to put to percentage, I would say it's mostly forty-fifty percent of the role is also to manage the team, To manage and to coach and and things,
+
+[1.092 | 00:29:45 | Speaker 1] And to run the performance review and things like this, Which could be pretty heavy because it's not as I would say flexible and as as good as Riot for the again it's. Very heavy. It's a quarterly review. There's gradings and things like this that none of the managers love. That just to put gradings to say, Okay, you're doing not good and you're doing good and everything.
+
+[1.093 | 00:30:12 | te] Yeah, ten cent was that way. It was it was you know. Oh yeah. It was a very thorough process.
+
+[1.094 | 00:30:22 | Speaker 1] And do you like? Yeah, exactly. Timi, CF. Yeah. So ten cents. How? How did you handle this part? How much you were liking it? Because as a technical hands-on, Who loves the tech rather than doing just review and report and managing and everything, How much you were liking it?
+
+[1.095 | 00:30:44 | te] Well, I mean, I like. For me, I thrive when the team thrives, Right? Like me, Like if if I have a happy team, Then I'm then I'm happy. And then, because you know, And everything's moving smooth. Everyone's, you know, Everyone's learning. Everyone's growing. You know that is that in itself is the the best excitement.
+
+[1.096 | 00:31:11 | Speaker 1] And how about when they are not happy, And they are complaining, And they say, "Okay, how do you how do you handle us people when they are saying,'Okay'?" I'm stuck in my career path because I've been a lead for some times, And I don't see any career path and things. How you will usually handle this?
+
+[1.097 | 00:31:39 | te] Well, I mean, I mean, obviously, You know, every person in every situation is very unique. You'd have to like kind of like analyze and kind of understand like the full picture, Like this individual, Like okay, the work like. Okay, what is the work they're producing? Where is their goals that they're going? Under under understanding what they're doing and understanding what they want and understanding how that aligns with the core of the company. Then you get like once you have all those factors,
+
+[1.098 | 00:32:12 | te] Then then like you know it's once I have the data, Then I can you know I can I can shape it into yeah a solution. But I mean, but you know, But people are, but it, You know, people are complex. Everyone's people are complex. Humans are different. You know, no, like there is, You know, I don't really like. I've always said that, you know. Like my management style is like it's. It has to be very adaptive because you can't manage, Can't manage everyone exactly the same,
+
+[1.099 | 00:32:45 | te] Right? Because we're all because everyone's different. You know, there's all all obviously different. Things and culture, You know, and personality and stuff, And so you have to, You have to be able to assess, like, okay, You have to be able to assess and see all the factors that are going on. And then, like, and then, and then, Once you can, once you have that data, Then, then, Making a making a strategic plan forward, Is, You know, it comes to life.
+
+[1.100 | 00:33:18 | Speaker 1] Yeah.
+
+[1.101 | 00:33:21 | Speaker 1] Um, I see that you are mostly, And in fact, Only on the dev studio part. Any experience on outsourcing?
+
+[1.102 | 00:33:34 | te] Yeah, I mean, I was like, I mean,
+
+[1.103 | 00:33:38 | te] I mean, I my first time I managed outsourcing was, I mean, it was back at EA, Like when we were, EA was working with.
+
+[1.104 | 00:33:50 | te] Shanghai and I forget. There's also before EA had EA Shanghai. They there was a there was a outsourced EA a Chinese outsourced studio that we were working with. Okay, and it was like you know writing up documents, Documentation, You know, presenting like okay, Here's here's what we need. Here are the deliverables and all this kind of stuff, And you know checking work and these kind of things. So I mean, and then yeah. Yeah, I mean, I mean, I've had co-dev experience,
+
+[1.105 | 00:34:23 | te] You know, like the kaiju, Which is the Tencent Studio, The Seattle Tencent Studio, Under the Timmy umbrella. We were going to be a co-dev. We were going to be a co-dev company or studio with. It was someone in. It was someone in Texas. Someone in. But yeah, So so we were prepping the plant, Or we were prepping the pipeline to be able to like. You know, Offshoot that as well. So, so I've had like I've had like I've had tons of like outsourcing,
+
+[1.106 | 00:34:56 | te] You know, outsourcing management kind of in kind of like all aspects of like the code dev, you know, you know.
+
+[1.107 | 00:35:04 | Speaker 1] Yeah, and what is your because EA was some times ago now.
+
+[1.108 | 00:35:11 | te] I mean, we've been right. So when I first joined Riot.
+
+[1.109 | 00:35:18 | te] All, all the artists inside of Riot, All they did was manage outsourcing.
+
+[1.110 | 00:35:23 | Speaker 1] Yeah, I did.
+
+[1.111 | 00:35:24 | te] Yeah, so animation, All the animators, all they did was managing the animation, The the outsourcing. Like we at Riot, I mean, we had like we worked with a ton of outsourcing,
+
+[1.112 | 00:35:35 | Speaker 1] And so. And what should be the posture as of outsourcing nowadays for you? That change when.
+
+[1.113 | 00:35:44 | Speaker 1] When usually the dev studio is having more lean and core team and working more with partners and outsourcing, What should, For example, sparks and what should a TA from a game art studio should be and how it should be? I mean, as a posture, Do you think it's only executing or how we can just be more an extended team and what what is the things we must.
+
+[1.114 | 00:36:14 | te] Are are you saying culture or posture?
+
+[1.115 | 00:36:17 | Speaker 1] No, it's not culture, Posture. But the posture, the values, And the way of working, The mindset that we should have as a game art studio, Especially as those outsourcing and vendors.
+
+[1.116 | 00:36:30 | te] Well, I mean, I think it's you know, So being on on this side of it, Right? Is you know, I I think it's important that everyone. Everyone be treated equally, You know. Yeah. And then, and that tend that always yields the best results. Like when everyone feels like they're on the team, You know. And so it's kind of, I mean, that would be an interesting thing to,
+
+[1.117 | 00:37:01 | te] You know, if you're if you're working with a studio that has, If you're working with two studios with wildly different cultures. And then, and then internally, Like, how do you kind of like, Yeah, how do you, how do you, How do you retain your own? How do you, how do you acclimate, You know, and perform well, But you know, still like kind of, You know, retain your own identity. I think it's just like, You know, it's well, Obviously local local culture,
+
+[1.118 | 00:37:33 | te] Or or well, I guess you say I should.
+
+[1.119 | 00:37:40 | te] Or switch it back to being pot, You know how to posture. I mean, I think it's just like you.
+
+[1.120 | 00:37:48 | te] You be, You know, you assess the evaluate, You assess the, You assess the work. You be truth and faithful about like, Hey, these are the things we can do. This is what we can't do. Here's where here's, You know, here's where we might need to be able to push a little bit, And here's where we. You know, can't push, You know, because some at the end of the day, Right? Sometimes games just need a little bit of extra work,
+
+[1.121 | 00:38:18 | te] You know. Timelines and deadlines and all that stuff, And so sometimes you just got to work a little bit extra, And then so it's but how to make it how to make it not feel like work, You know? Make it feel like, You know, when people like I mean I I'll just speak for myself. When I'm engaged in, You know, in a project or on a, In on a task or whatever, It's a very like, It doesn't it doesn't feel like work, right?
+
+[1.122 | 00:38:49 | te] It just is very rewarding, And I'm just in my flow.
+
+[1.123 | 00:38:53 | Speaker 1] Mm-hmm.
+
+[1.124 | 00:38:55 | Speaker 1] Mm-hmm. Okay.
+
+[1.125 | 00:39:00 | Speaker 1] Questions on yeah, So it's more general questions about how was, And I guess that Ming was contacting you rather than you were applying. I don't know. Usually he's pretty good on contacting people.
+
+[1.126 | 00:39:15 | te] I I forget how we I forget how it started, But I think I no maybe I think I applied. I don't know. I forget. Yeah.
+
+[1.127 | 00:39:22 | Speaker 1] Okay. Okay. How do you, What will be the driver and things that you were saying? Okay, working aspects will be interesting for me, And and yeah, And you. So you were living. You now you're living in Bangkok. What will be your driver and things that it will be just all the prawns that all the argument that you say. Okay, it's worth to come here. What was something that was driving you to.
+
+[1.128 | 00:39:53 | Speaker 1] Say what? Why not talking with with Sparks?
+
+[1.129 | 00:39:57 | te] Well, I mean, like, I mean, you know, the vast variety of work that you guys have done is is has been amazing. I'm I'm actually a fan of like you know a lot of the a lot of the cinematic stuff you guys do. Plus, you know, The you know, And and again and again, I've been aware I've been aware of Sparks for a while, so. So, I mean, I think like, You know, it's a it's a well like a new new opportunity.
+
+[1.130 | 00:40:30 | te] Like, well, like a new. I mean, I've been to Vietnam. I've been to Vietnam twice. I loved like I did. Basically, the month October before the pandemic, I rode. Okay. I rode motorcycles all over Vietnam, And absolutely just like loved it. And so I've always loved Vietnam. And yeah, I mean, I think like coming in and helping build and shape a team because I think it's like we're in a very interesting age, right? The game industry is not doing very well right now.
+
+[1.131 | 00:41:02 | te] I mean, it's kind of like you know, And and everyone is like scared of AI. What is what's going on and all this kind of stuff. But it's kind of like it's how to like shape to help be able to shape the foundation of something to like that that evolves into the. The next thing, I mean, it's super exciting. Where it's like, yeah, it's because it's going to be a mix of like, you know, AI. I mean, AI is not going away, You know. But like, but but people are not going away either.
+
+[1.132 | 00:41:34 | te] So it's going to be like, How do you marry those that world of like, You know, okay, we have all this talent, Right? Now, how can we just, You know, empower them even more?
+
+[1.133 | 00:41:47 | Speaker 1] Because yeah, You you you were.
+
+[1.134 | 00:41:52 | Speaker 1] Focusing on the technical part, On the AI and R and D pipeline in your present work, right? Of course, Virtus is our CEO is AI everywhere, Everything. So discussions, But still, I don't think we are very. So we change our postures. I think maybe last year we do have office here. Just saying, you know, AI. But you—that's why Asia is so great.
+
+[1.135 | 00:42:25 | Speaker 1] I would say because how people shift their mindset could be quick, And they are also very much appetite of learning more than maybe Europe. I know very much French, For example. So there's a dynamic. On things, even though there, Of course, people was afraid and scared about AI. Now I would say, yeah, Okay, we can accept. And even though we are still probably going in the other way,
+
+[1.136 | 00:43:00 | Speaker 1] When I have artists generating 5, 000 generated image, While he just can do one or two, And he's using a token like crazy, Where this, you know, This kind of thing. So I think we we just need to educate, And and have a way to use it properly and the smart way. I still doesn't have the answer. Yeah, how to use it the smart way, Especially on art and tech.
+
+[1.137 | 00:43:29 | te] But I think yeah, Yeah, because like so, a series, Right? Like so, when series did their first initial series A funding, It also included basically they inquired they inquired two studios, Two existing. Game studios, mobile game studios, Pickleberry, and I forget the other one. And so they, we had two full teams of existing artists who were not AI friendly at all. And but the whole the whole mantra of the studio was like,
+
+[1.138 | 00:44:01 | te] "Hey, this is we're an AI company. We want AI to do ninety percent of everything, You know." And so it was a lot of like, It was a lot of, you know.
+
+[1.139 | 00:44:13 | te] Working with them, Showing them that this is like, Hey, see, this this how I can help you here. This is, you know, It's it's not, You know, to try to try to like relieve those fears that artists have. Because I mean, I I even remember like, I mean, like, because I've been in I've been working since like 1998, So I remember like people were just, I remember people were complaining about computers, you know.
+
+[1.140 | 00:44:42 | Speaker 1] Yeah, yeah, of course.
+
+[1.141 | 00:44:43 | te] And so, Like, it's just, it's just, I, it's just like, It's just a new, more, It's a newer, more extreme version of that. But I think it's a,
+
+[1.142 | 00:44:53 | te] You know, I think like really, It's, it's, it's artist assisted, Assisted AI. You know, there's so many tools out there where, Like, I can just like I can quickly just start painting something loose, And it just does it. Right, and then so like we have it. We we are we are forming the vision ourselves. The team is like, hey, I know what I want now. I can just like render it, You know, you know, twenty times faster,
+
+[1.143 | 00:45:26 | te] You know, because I can just do broad strokes. I don't need to worry about details. I can do like, okay, Here's a broad stroke. Excuse me, concept. Here's another broad stroke. And then, and then you let it worry about the details. And then, if you want to go in and do details, Then you can go in and you know fine tune things. Because it still like it it still is like I gave this talk at at series, Is like the illusion of AI. Everyone thinks that you can just like hit a button and an asset will go into a game,
+
+[1.144 | 00:45:57 | te] And it's just not that. It's not that way. I mean, there's so many.
+
+[1.145 | 00:46:01 | Speaker 1] No, it's yeah.
+
+[1.146 | 00:46:02 | te] Because once it starts fitting into the pipeline. There's a lot of constraints. There's a lot of like you know you have a lot of like rules and guidelines, And it just doesn't. AI just doesn't. It can't do all of it. So,
+
+[1.147 | 00:46:15 | Speaker 1] So how would you introduce you in a team in a studio, And how how you will see education should start at at start, What is here about AI assistics workflow and things like that. What how you will how you see the approach. To have a smart AI, On tech, and we've educating the artists to work in a smart way.
+
+[1.148 | 00:46:44 | te] Well, yeah, I mean, well, like, I mean, if yeah, Like the leadership of the studio was like, Hey, we like we want to try this. Let's see if we can get any leverage out of it.
+
+[1.149 | 00:46:56 | te] You know, something you could do is like you could just do like a little fun, Like you know, we would like a hackathon. You know, kind type of thing where, Like, hey, we're gonna make we're gonna make a little project, Or we're gonna do this little thing,
+
+[1.150 | 00:47:09 | Speaker 1] Yeah, and yeah,
+
+[1.151 | 00:47:10 | te] Everyone and everyone's we're just gonna work, But we're gonna use these tools to the goal, And just as like a trial run, Get them to play with it and go, Oh, hey, you know, yeah.
+
+[1.152 | 00:47:22 | Speaker 1] So yeah, yeah.
+
+[1.153 | 00:47:25 | Speaker 1] Okay, um, have still ten minutes? Do you have any questions for me or? Or or Vietnam or Ho Chi Minh or any any things that you would like to know about Sparks that I was missing to describe or tell you.
+
+[1.154 | 00:47:45 | te] Well, I mean, I just really like like you know what is the you know what does the first 60 days look like for success? You know, or what are you looking for? Like, what are the yeah? Like, tell me more about what you need.
+
+[1.155 | 00:48:02 | Speaker 1] Okay, what I need is that the person who will come as a studio technical director has a big challenge on the team. That's why I was really just driving the conversations toward this. Why? Because we were lacking, And I use this word lacking of leadership since March, Because he he left. And it was very hard to to find candidates, And because of A,
+
+[1.156 | 00:48:33 | Speaker 1] B, C, D reasons and things like this, And so it can you can imagine a team of forty without a director, a lead, That floating because everyone lead and they have seniority, but. Is living is not improving, And and and I did not also give to the interim, And he will he will be the associate technical director.
+
+[1.157 | 00:49:05 | Speaker 1] He needs to do other things than just building a strategy. I I was very clear about this that he will not he will not be able to do the strategy. So, just to have a very short answers about your questions, What will be the success is to regain. Make sure regain trust. It's not regain trust.
+
+[1.158 | 00:49:25 | te] Is build trust.
+
+[1.159 | 00:49:27 | Speaker 1] Build trust. Build trust about okay. I'm here. I have experience outside. I'm here to be also humble. To and yeah. And one of the things that I'm I'm expecting for director, but it's not. Is also being able to be humble. Also, it's very important for me and for the cultures of Spans. And to be okay to say that I don't know, And to be okay to just hear from the person who's been here for ten years.
+
+[1.160 | 00:50:00 | Speaker 1] Even the guy is a senior and stuck in his positions. He probably knows more than you on the cultures and the people. So the success will be to build the trust with you and what you have here with your previous experience. But still, keeping being humble and wanting to change things little by little. Yeah, I not necessarily.
+
+[1.161 | 00:50:31 | Speaker 1] Rev the revolution doesn't doesn't work. Okay.
+
+[1.162 | 00:50:34 | te] Yeah, pivoting the whole ship all at once never works.
+
+[1.163 | 00:50:38 | Speaker 1] No, but no change also doesn't work. Yes. So no execution and talking doesn't work, And it happens. You know, when we are going in a director level, We love to say things, And finally, we don't execute because we forget that doing things and being hands-on makes the things changing. We can have a strategy, But we need also to go in detail sometimes. So it's a balance of that, And and the challenge of this person or you will be.
+
+[1.164 | 00:51:16 | Speaker 1] You will be in front of people who's been here for a long time, So it won't be easy. You won't be necessarily be welcome and say, "Hey guys, I have we have a new director. That's super awesome. " It will be difficult. I I cannot just just sell you space and think it's amazing team. It's already structures. There's a lot of work.
+
+[1.165 | 00:51:40 | te] I mean, like yeah, I mean, really, is the you know, Going out for food. And like, hey, hey, guys, You want to go? You want to go eat some food? And you know that food and drink usually are like a good.
+
+[1.166 | 00:51:54 | te] Slowly, like you chip away at that wall, And you're like, hey, we're you know we're in this together. We're I'm you know.
+
+[1.167 | 00:52:02 | Speaker 1] Yeah. Yeah. Food works a lot. Yes.
+
+[1.168 | 00:52:08 | Speaker 1] Food works a lot. Humility, humble works also, And coming with experience. Coming with, With hands on because you know I I think I don't know if Thailand is the same but there's still a lot of respect and I love that we still have Teachers Day for example same as in China is that there's Appreciations Day for teacher and for people who teach so teach means for me mentoring and coaching but we we use the word teaching there's it it's an honor to just honor.
+
+[1.169 | 00:52:45 | Speaker 1] The teacher, the guy who teach me new things, Whatever it could be, It could be just a tool, Just the skills, Or anything. But we always very open, And and there are so many talented young generations, Half my age now, That is just, And you will get everything in return. Just double the thing you give, You will receive just ten times more. But it takes time.
+
+[1.170 | 00:53:17 | Speaker 1] You have also the language barrier because not everyone speaks well English.
+
+[1.171 | 00:53:23 | Speaker 1] So you need to be creative. There are few things that you won't understand because because admin here is sometimes very headache. But luckily you've been in Southeast Asia, You know, a bit Thailand and things like this, So you know that it's not smooth. And everything coming here also, And an expat, It's just tons of documents. And usually, I forgot to tell this during the meeting.
+
+[1.172 | 00:53:54 | Speaker 1] But after, I realized that when expat is, Sometimes dropping off, Dropping the offer, It's not because of the the role. It because it's a mountain of paperwork. You need to give everything. You need to give your resume, Your experience. Every personal data.
+
+[1.173 | 00:54:15 | te] Yeah, no, my my diploma. I digged up my. I had to dig up my my diploma. Yeah, I had to do like. Yeah, I had to get like. I have to yeah get HR like proof proof employment and all this kind of stuff.
+
+[1.174 | 00:54:31 | Speaker 1] Yeah. Yeah, and it's very heavy. I give you an example. We were having a hiring a game producers two years ago, And it was great. He, the guy, was great. And in France, You know, in US, You make mistakes when you were young. Okay, I don't know what was it, But I think it's a small thing, Weed thing, or there was something written in the criminal records. Is it possible to take him?
+
+[1.175 | 00:55:03 | Speaker 1] Because it's just forbidding by the law and things like this.
+
+[1.176 | 00:55:09 | te] Yeah, yeah, yeah. All because yeah, he ran yeah he ran me through all that. Like yeah, I have like yeah, I don't yeah my my I'm I'm clean. I'm I'm clean.
+
+[1.177 | 00:55:17 | Speaker 1] No, I know, but all fronts. And and you cannot imagine before and now it's better that you should do educations which is related to if you were doing history, For example, As a major. And now you are technical director, They will say no, You can't have the working part. But now it's it's more flexible, So I think it's okay. But few years back, If you were not doing the education, Which is fitting,
+
+[1.178 | 00:55:48 | Speaker 1] Who in game industry?
+
+[1.179 | 00:55:50 | te] Oh, if you were is doing, yeah, yeah,
+
+[1.180 | 00:55:53 | Speaker 1] It's impossible. I mean, I did.
+
+[1.181 | 00:55:55 | te] I mean, I did teach. I mean, my first, Like my first. One of my first jobs, Or when I first well, Not my first job, When I first moved to California, One of the jobs I had was I was working at Expression Center, Which is a school, You know, teaching. And then I, Yeah, so I have some. Yeah, I have some official teaching skill or experience.
+
+[1.182 | 00:56:21 | Speaker 1] Anyway, okay, Good. Any some last questions on your side and thanks. Have I answered the things about what I was expecting? No,
+
+[1.183 | 00:56:32 | te] I mean, yeah, yeah. I, I, I think I have a good. I think I have a good overview of,
+
+[1.184 | 00:56:36 | Speaker 1] You know, the situation. Okay.
+
+[1.185 | 00:56:38 | te] Okay. Exciting. I mean, yeah. I think it's like a, You know, I think the, You know, the team dynamic, Is a very, You know, exciting and interesting one. You know, because, You know, I've, I've been, I've been there too. I've been at companies where I've, you know. People come in, and you know, There's resistance a bit, And so,
+
+[1.186 | 00:57:02 | Speaker 1] Yeah, for sure you will have resistance as you are 500%. No one is welcoming someone else from outside. Just like, It would be hypocrite. Yeah. Anyway, yeah. Okay, great. Probably what's next. Usually, what we are doing on the hiring process is that we're trying to. You also it's a both way things that you being seeing also different person and different angle,
+
+[1.187 | 00:57:33 | Speaker 1] And usually you are not working with me most of the time. You are working with your team or productions. So usually on the hiring process, I love to see our production manager, Or sometimes it's a mixed interview with the production manager and. Kind of a line producer, But line producer you can, Yeah, because it's coming from the films. Yeah. But it's kind of EP kind of thing, okay. Yeah.
+
+[1.188 | 00:58:04 | Speaker 1] So it's more about production driven and things like this, Because there will be mainly the stakeholders working with them. So it's more interesting to have a 360 kind of interview to ensure that things could fit. Yeah. And also. There is a is a both way things. They also can give you some insight about productions and how they see things, And whether it goes with your values and directions on how you see take art.
+
+[1.189 | 00:58:43 | Speaker 1] Yes, I want to make sure this the take art is a very big word for everything, But Spac is a bit specific. I'm not so sure that we necessarily have the same definitions of tech pad that you had. In other, More how do you say, Mature mature team. For example, I didn't, I I forgot to ask you about your team maturity, But you were mentioning that is artists and things, So there were probably senior independents.
+
+[1.190 | 00:59:15 | Speaker 1] Here we do have a lot of junior, So there's a lot of hands hands on. Handholding, And also probably you will be having some very surprising observations at the first time when you see that. Oh, I thought that TechArt would be like this, And we would be doing like this, But finally we are only doing integrations, And so we still have a lot of things to to be at the top of TechArt.
+
+[1.191 | 00:59:47 | Speaker 1] Yeah, let's say. I know that is a very very simple illustrations. Let's say that we are level zero and one of the takeout. You probably are up. So this is something that you need to think of. Are you willing to? Yeah. Build something. Of course. Not to take something already done because it's nothing. Like this. Yeah. As much, especially on the takeout. Okay. Yeah. No.
+
+[1.192 | 01:00:15 | te] No. No. I love building things.
+
+[1.193 | 01:00:18 | Speaker 1] Okay.
+
+[1.194 | 01:00:22 | Speaker 1] I don't need a director who already just come and sit and just do some reports. I need to someone to build things. Exactly. Yeah, yeah. Okay, cool. I talk to you later. I will I will keep you posted with uh with Ming. Okay, that's all right.
+
+[1.195 | 01:00:40 | te] Thank you. It's a pleasure meeting you. Thank you. Bye.

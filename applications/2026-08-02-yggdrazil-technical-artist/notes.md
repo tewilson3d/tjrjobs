@@ -1,5 +1,7 @@
 # Notes — Yggdrazil Group, Technical Artist / Technical Director
 
+> **Current resume:** expanded from the master on September 26. Existing resume PDF/DOCX exports are stale; re-export is required. Cover letter unchanged.
+
 **Status:** Drafted, not sent
 **Created:** 2026-08-02
 **URL:** https://ygg-cg.com/join-us/ — ✅ verified 2026-08-02
@@ -35,3 +37,17 @@ King) + AI R&D spread better than any other Thai studio.
 - [ ] **[NEED — Te]: what is the Thailand connection?** Living there, moving there,
   visa status? This decides how the local angle gets played in interviews and whether
   work authorization needs addressing. Not stated anywhere in `source-profile/`.
+
+## Master-depth correction, September 26
+
+Expanded from 25 to 28 bullets after Te rejected over-trimming. Existing content retained; all added achievement bullets selected verbatim from resume-master.md. Review emphasis: general. No new factual claims.
+
+Restored evidence:
+
+- Technical Art Director | Star Atlas: Built the character and vehicle production pipelines
+- Technical Art Director | Star Atlas: Designed and managed rigging tools across Maya, Blender, and 3ds Max
+- Technical Art Director | Star Atlas: Built the DCC exporters for skinned and **Nanite** Unreal assets
+
+Selection review: retained existing role-specific evidence and restored distinct tools, systems and production scope. This is not a requirement to include every master bullet. Unrelated specialist detail and alternate descriptions of the same work remain unselected; the Series prototype/end-to-end alternatives are never combined. For rigging roles, creature/body/facial systems, cross-DCC tools, integration and animator support were checked separately. For other roles, leadership, AI, mobile delivery or general pipeline evidence remains the emphasis.
+
+These are Markdown revisions only. Pagination must be checked at the next requested export; do not remove restored evidence solely to fit two pages. Any existing resume PDF/DOCX is now stale. Cover letters and their exports are unchanged. Application, interview and location-eligibility status are unchanged.

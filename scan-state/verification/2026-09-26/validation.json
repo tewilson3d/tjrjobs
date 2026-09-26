@@ -1,0 +1,22 @@
+{
+  "date": "2026-09-26",
+  "counts": {
+    "drafted vacancy": 17,
+    "hold: compensation": 3,
+    "recorded: outside focus": 6,
+    "duplicate: existing lead": 1,
+    "duplicate: same requisition": 1,
+    "closed: expired": 2
+  },
+  "packet_files_verified": 68,
+  "master_bullets_verified": true,
+  "relative_links_verified": true,
+  "amazon_frozen_packet_hashes_preserved": true,
+  "amazon_supplied_description_unchanged": true,
+  "seen_prefix_bytes": 73274,
+  "seen_prefix_sha256": "894d3546c59495ef577e335d49e6dec75b792773b39b06ed83c57402a844f395",
+  "seen_append_only_verified": true,
+  "mirror_staged": true,
+  "mirror_synced_and_byte_verified": true,
+  "mirror_sha256": "2293ca3f1d1415879a9803a7a0264698027995932643efa6bf0ff378edde4efb"
+}

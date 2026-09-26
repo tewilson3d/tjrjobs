@@ -1,0 +1,46 @@
+{
+  "additional": "",
+  "additionalPlain": "",
+  "categories": {
+    "commitment": "Temporary Full-Time",
+    "department": "Art",
+    "location": "Vancouver, BC, Canada",
+    "team": "Technical Art",
+    "allLocations": [
+      "Vancouver, BC, Canada"
+    ]
+  },
+  "createdAt": 1790276815195,
+  "descriptionPlain": "Blackbird Interactive is a creative-fueled, future-driven, independent game studio where the best talent in the industry can find long-term careers to help grow their abilities while working on a wide range of projects, which encompass world-class IPs as well as our own creations across multiple genres.\n \nOur studio operates as a remote-first workplace, offering flexible work arrangements.\n \nPLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work in Canada and reside within Canada.\n\n\nBlackbird Interactive is looking for a passionate and experienced Senior Technical Artist to join our team and play a key role at the intersection of art and engineering. Do you want to build stylish and compelling interactive experiences? Do you enjoy collaborating with designers, artists, and programmers to create ambitious in-game content that is both visually compelling and performant?\nYou will be part of a small, high-performing team that can rapidly explore ideas and deliver elegant solutions to complex technical and creative challenges. As a Senior Technical Artist, you will work closely with art and engineering to support content creation, improve workflows and pipelines, and help push the visual quality of our games while working within technical constraints.\n",
+  "description": "<div>Blackbird Interactive is a creative-fueled, future-driven, independent game studio where the best talent in the industry can find long-term careers to help grow their abilities while working on a wide range of projects, which encompass world-class IPs as well as our own creations across multiple genres.</div>\n<div>&nbsp;</div>\n<div>Our studio operates as a remote-first workplace, offering flexible work arrangements.</div>\n<div>&nbsp;</div>\n<div><strong>PLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work in Canada and reside within Canada.</strong></div><div><br></div><div>\n<p>Blackbird Interactive is looking for a passionate and experienced <strong>Senior Technical Artist</strong> to join our team and play a key role at the intersection of art and engineering. Do you want to build stylish and compelling interactive experiences? Do you enjoy collaborating with designers, artists, and programmers to create ambitious in-game content that is both visually compelling and performant?</p>\n<p>You will be part of a small, high-performing team that can rapidly explore ideas and deliver elegant solutions to complex technical and creative challenges. As a Senior Technical Artist, you will work closely with art and engineering to support content creation, improve workflows and pipelines, and help push the visual quality of our games while working within technical constraints.</p>\n</div>",
+  "id": "fc427213-d70e-4429-9b73-7be6ae4c3e6e",
+  "lists": [
+    {
+      "text": "Responsibilities",
+      "content": "<div>\n\n<li>\n<p>Act as a bridge between Art, Engineering, and the game engine, helping teams communicate effectively and solve cross-disciplinary problems</p>\n</li>\n<li>\n<p>Support artists with art-to-engine integration, including asset setup, debugging, and optimization</p>\n</li>\n<li>\n<p>Design, build, and maintain tools, scripts, and workflows that improve artist productivity and content quality</p>\n</li>\n<li>\n<p>Collaborate with artists across animation, modeling, texturing, shaders, VFX, and other real-time content disciplines</p>\n</li>\n<li>\n<p>Identify visual and performance issues and develop high-quality solutions within technical constraints</p>\n</li>\n<li>\n<p>Contribute to the development and maintenance of procedural tools, art pipelines, and production processes</p>\n</li>\n<li>\n<p>Create clear, concise documentation for tools, workflows, and pipelines</p>\n</li>\n<li>\n<p>Take ownership of technical challenges, work with minimal supervision, and proactively identify opportunities for improvement</p>\n</li>\n\n</div>"
+    },
+    {
+      "text": "Requirements",
+      "content": "<div>\n\n<li>\n<p>Strong understanding of real-time content development and game art pipelines</p>\n</li>\n<li>\n<p>Technical proficiency in one or more art disciplines (e.g., animation, modeling, texturing, or VFX), with a solid understanding of how they interact within a game engine</p>\n</li>\n<li>\n<p>Professional experience working in Unreal Engine 5</p>\n</li>\n<li>\n<p>Experience with procedural workflows and content creation using tools such as Unreal Engine PCG and Houdini</p>\n</li>\n<li>\n<p>Experience supporting or developing production tools and workflows</p>\n</li>\n<li>\n<p>Experience working with DCC tools such as Maya</p>\n</li>\n<li>\n<p>Programming or scripting experience using C++, C#, Python, or a similar language</p>\n</li>\n<li>\n<p>Understanding of asset management and version control practices</p>\n</li>\n<li>\n<p>Strong problem-solving skills, curiosity, and a collaborative mindset</p>\n</li>\n\n</div>"
+    },
+    {
+      "text": "Pluses",
+      "content": "<div>\n\n<li>\n<p>Understanding of shader development and material systems</p>\n</li>\n<li>\n<p>Experience with particle systems and real-time visual effects</p>\n</li>\n<li>\n<p>Familiarity with animation rigs and game animation systems</p>\n</li>\n<li>\n<p>Knowledge of performance profiling and optimization for real-time content</p>\n</li>\n<li>\n<p>Experience with Perforce (P4V)</p>\n</li>\n<li>\n<p>Strong interest in video game culture, art, and design</p>\n</li>\n\n</div>"
+    }
+  ],
+  "salaryRange": {
+    "min": 120000,
+    "max": 155000,
+    "currency": "CAD",
+    "interval": "per-year-salary"
+  },
+  "text": "Senior Technical Artist (7-month contract)",
+  "country": "CA",
+  "workplaceType": "remote",
+  "opening": "<div>Blackbird Interactive is a creative-fueled, future-driven, independent game studio where the best talent in the industry can find long-term careers to help grow their abilities while working on a wide range of projects, which encompass world-class IPs as well as our own creations across multiple genres.</div>\n<div>&nbsp;</div>\n<div>Our studio operates as a remote-first workplace, offering flexible work arrangements.</div>\n<div>&nbsp;</div>\n<div><strong>PLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work in Canada and reside within Canada.</strong></div>",
+  "openingPlain": "Blackbird Interactive is a creative-fueled, future-driven, independent game studio where the best talent in the industry can find long-term careers to help grow their abilities while working on a wide range of projects, which encompass world-class IPs as well as our own creations across multiple genres.\n \nOur studio operates as a remote-first workplace, offering flexible work arrangements.\n \nPLEASE NOTE: At this time, we are only able to hire candidates who are legally eligible to work in Canada and reside within Canada.\n",
+  "descriptionBody": "<div>\n<p>Blackbird Interactive is looking for a passionate and experienced <strong>Senior Technical Artist</strong> to join our team and play a key role at the intersection of art and engineering. Do you want to build stylish and compelling interactive experiences? Do you enjoy collaborating with designers, artists, and programmers to create ambitious in-game content that is both visually compelling and performant?</p>\n<p>You will be part of a small, high-performing team that can rapidly explore ideas and deliver elegant solutions to complex technical and creative challenges. As a Senior Technical Artist, you will work closely with art and engineering to support content creation, improve workflows and pipelines, and help push the visual quality of our games while working within technical constraints.</p>\n</div>",
+  "descriptionBodyPlain": "Blackbird Interactive is looking for a passionate and experienced Senior Technical Artist to join our team and play a key role at the intersection of art and engineering. Do you want to build stylish and compelling interactive experiences? Do you enjoy collaborating with designers, artists, and programmers to create ambitious in-game content that is both visually compelling and performant?\nYou will be part of a small, high-performing team that can rapidly explore ideas and deliver elegant solutions to complex technical and creative challenges. As a Senior Technical Artist, you will work closely with art and engineering to support content creation, improve workflows and pipelines, and help push the visual quality of our games while working within technical constraints.\n",
+  "hostedUrl": "https://jobs.lever.co/blackbirdinteractive/fc427213-d70e-4429-9b73-7be6ae4c3e6e",
+  "applyUrl": "https://jobs.lever.co/blackbirdinteractive/fc427213-d70e-4429-9b73-7be6ae4c3e6e/apply"
+}

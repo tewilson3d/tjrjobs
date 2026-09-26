@@ -8,18 +8,20 @@ technical art leadership, senior IC, and TA/developer hybrid roles.
 ## Target Criteria
 
 ### Must-Have
-- **Remote preferred — ✅ but relocation is open. Settled 2026-08-10.**
-  Te: *"I believe it's a remote gig but depends on the offer — I'm willing to relocate."*
-  **Relocation is offer-dependent, not country-gated.** The old "fully remote only"
-  requirement and every per-country question behind it (Singapore, Australia, Ireland,
-  Spain, Denmark, Canada, UK, France, Thailand) are **retired**.
-  **What this changes in practice:** stop filing on-site and hybrid postings as location
-  mismatches — they're in scope. What decides them is the package, so **surface comp and
-  relocation support early** in any non-remote process rather than treating location as
-  the screening question. *(History: remote-only was the original hard rule; softened
-  2026-07-30 for Riot/Singapore; opened generally 2026-08-10.)*
-  ⚠️ **Not a blank cheque** — the offer still has to clear the floor. Asobo (Bordeaux) is
-  in scope on location and out of scope on comp; those are separate tests now.
+- **Remote work is required (Te, 2026-09-26).** Te: "I need a remote job. Working internally or working on site is problematic."
+  This supersedes the August 10 remote-preferred / offer-dependent office-relocation policy.
+  Exclude roles requiring regular on-site or hybrid attendance from recommendations and
+  new packet generation, unless Te explicitly asks to consider a specific exception.
+  A strong fit, compensation, or relocation support does not waive this requirement.
+  If the work arrangement is unstated, mark **remote unconfirmed** and hold it for
+  clarification; do not present it as a remote match or assume a remote exception.
+  For remote roles, verify permitted countries/states, required residence, work authorization,
+  time-zone overlap and any mandatory office attendance. **Remote does not mean worldwide.**
+  This requirement also applies to the Thailand local track. Geography-only relocation
+  for a fully remote role, occasional travel and temporary onboarding were not settled
+  by this clarification; do not infer approval from older relocation answers.
+- **Approved exception (Te, 2026-09-26): Amazon FAR, Member of Technical Staff - Simulation (Synthetic Data Generation), requisition 10450289.** Te confirmed it is on-site and explicitly authorized this role as an exception. Keep it eligible to pursue; do not place it on a remote-confirmation hold or archive it for location. This exception applies only to this requisition.
+- **Approved exception (Te, 2026-09-26): Virtuos Lead Technical Artist, Ho Chi Minh City, requisition 1955 / LinkedIn 4401924388.** Employer confirms on-site; Te explicitly approved this posting as another exception. Keep eligible to pursue. This does not reopen the rejected Sparx director application or waive compensation criteria.
 - **Base salary $150k floor (private) — targeting $220k+, asking $260–280k.**
   Aim high by default; the floor is a walk-away line, not a goal. Full posture and
   anchoring rules in [09-negotiation-guide.md](09-negotiation-guide.md).
@@ -45,8 +47,8 @@ technical art leadership, senior IC, and TA/developer hybrid roles.
 - Small-to-mid team where one person's tooling visibly moves the whole art team
 
 ### Deal Breakers
-- ~~On-site or hybrid requirements~~ — ✅ **no longer a deal breaker (2026-08-10).**
-  Relocation is open and offer-dependent; see Must-Have above.
+- **Required on-site or hybrid attendance** (remote required, reconfirmed 2026-09-26).
+  Employer relocation support does not override this requirement. The explicitly approved Amazon FAR 10450289 and Virtuos Lead TA 1955 exceptions above remain eligible.
 - Base below $150k
 - Roles that are pure people-management with no technical ownership
 - Crunch-culture studios (check Glassdoor and industry press before applying)
@@ -152,6 +154,15 @@ traditional studios that happen to post a remote role.
 
 ## Active Applications Tracker
 
+### Star Atlas master update, September 26
+
+Synced Te's revised Star Atlas bullets to all six September 26 drafts (both MotionX roles, both Netflix INK roles, Snail Games and Virtuos) plus Steamroller Rigging. Steamroller was subsequently re-exported and verified; other earlier resume exports remain stale. [Scope and verification](resumes/reviews/2026-09-26-star-atlas-master-sync.md).
+
+### Resume depth correction, September 26
+
+Reviewed 30 active resume files and restored missing master evidence in 29. Asobo remains unchanged on Te's explicit hold; DataAnnotation has no resume file. Applied, archived and live interview records were excluded. **Previously exported resumes for revised packets remain stale, including CI Games and Virtuos. Steamroller Rigging was subsequently re-exported and verified.** Cover letters are unchanged. No applications submitted or location decisions changed. [Coverage review](resumes/reviews/2026-09-26-master-depth.md).
+
+
 Status flags drive [11-automation-guide.md](11-automation-guide.md):
 `needs-resume` · `needs-cover-letter` · `needs-answers` · `needs-prep` →
 `done-*` when generated.
@@ -160,7 +171,7 @@ Status flags drive [11-automation-guide.md](11-automation-guide.md):
 
 | Company | Role | Stage | Date | Notes |
 |---|---|---|---|---|
-| **Sparx*** (Virtuos) | Technical Art, management-forward; exact title TBC | **GM interview scheduled; prep started** | **2026-09-17** (from ?tomorrow? on Sep 16; time/format TBC) | **Camille Thomas**, General Manager. HR call previously completed. Client communication and team leadership emphasized. [Prep](interviews/2026-08-25-sparx-technical-art-director-vietnam/prep.md) ? [Notes](interviews/2026-08-25-sparx-technical-art-director-vietnam/notes.md). Prior row 48 moved here; resume transmission not confirmed. |
+| **Amazon / Frontier AI & Robotics** | **[Member of Technical Staff - Simulation (Synthetic Data Generation)](https://www.amazon.jobs/en/jobs/10450289/member-of-technical-staff-simulation-synthetic-data-generation-frontier-ai-robotics-far)** (10450289) | **Coding test preparation** (Te, 2026-09-26); format not yet recorded | Not recorded | San Francisco, on-site; **approved remote-rule exception**. [Interview packet](interviews/2026-09-20-amazon-far-simulation-synthetic-data/notes.md). Existing resume, cover letter and exports retained. [Coding prep](interviews/2026-09-20-amazon-far-simulation-synthetic-data/prep.md) and [practice drills](interviews/2026-09-20-amazon-far-simulation-synthetic-data/coding-practice.md) created. Python is the practice language; test date, duration and permitted tools are pending. |
 | **teamLFG** (PlayStation Studios) | **[Tech Art Lead](https://job-boards.greenhouse.io/teamlfg/jobs/5659232004)** | 🔥 **FINAL LOOP: 2 days, 6 sessions** | **2026-09-09 + 09-10** (R1: 2026-08-11 ✅ advanced) | Sony studio out of Bungie incubation ("Team Gummy Bears"). ✅ **US Remote confirmed**. 🟢 **Comp published: $143k–$215k base** + SIE benefits and bonus — **name no number.** **Round 2 = second main interview with the whole team** (Te, 2026-08-27) — matches the known stage-5 final panel (2–3 hrs: collaboration, live-service cadence, cultural fit). **Prep doc: [round-2-panel.md](interviews/2026-08-11-teamlfg-tech-art-lead/round-2-panel.md)**. ✅ **Mock question set COMPLETE — reorganized 2026-09-02 into six numbered sheets matching the loop order (47 core + 26 teardown drills from Te's three UE 5.8 teardown artifacts)**: [1 origin](interviews/2026-08-11-teamlfg-tech-art-lead/sheet-1-origin-story.md) · [2 production/leadership](interviews/2026-08-11-teamlfg-tech-art-lead/sheet-2-production-leadership.md) · [3 product alignment](interviews/2026-08-11-teamlfg-tech-art-lead/sheet-3-product-alignment.md) · [4 rigging/tech art](interviews/2026-08-11-teamlfg-tech-art-lead/sheet-4-rigging-tech-art.md) · [5 engineering](interviews/2026-08-11-teamlfg-tech-art-lead/sheet-5-engineering.md) · [6 design](interviews/2026-08-11-teamlfg-tech-art-lead/sheet-6-design.md). 🔴 **22 open questions only Te can answer** are tabled at the end of the prep doc. Still to build: the Origin Story deck rebuild (cut to their 10-min spec, restore the missing twenty years), the reel, the mini-deck, and the printed 90-day plan; then refreshed cheat sheets → vault pocket versions. ⚠️ **No paid art test recorded between rounds** (Bungie-lineage pattern expects one) — confirm skipped vs pending. ⏳ Still unlogged: R1 debrief. Role is **Lead + IC** (recruiter: IC-first — build the character rigging pipeline, then tools); he'd be their **first character tech artist**. R1 rehearsal: [mock-interview.md](interviews/2026-08-11-teamlfg-tech-art-lead/mock-interview.md). |
 
 > ⏳ **Both loop dates have now passed (flagged 2026-09-11).** The row above still describes
@@ -174,6 +185,104 @@ Status flags drive [11-automation-guide.md](11-automation-guide.md):
 *Surfaced 2026-08-02 — the process predates the tracker; how it originated (recruiter,
 referral, application) isn't recorded. [NEED: origin, interviewer names, stage/format,
 recruiter contact.]*
+
+### Remote requirement updated, 2026-09-26
+
+**Remote work is now required.** Earlier scan rankings and location assessments used the
+former relocation-open policy and are superseded on work arrangement. Preserve the
+existing packets and application history. Hold office/hybrid roles and roles whose remote
+arrangement is unconfirmed; do not advance them merely because a packet already exists.
+This does not mark an employer vacancy closed, withdraw an application, or change an
+interview outcome. **Amazon FAR 10450289 and Virtuos Lead TA 1955 are explicitly approved on-site exceptions.** Remote roles still need country/residency and work-authorization checks.
+
+### Intake 2026-09-26: Jobgether Senior Technical Animator
+
+Two identical URLs (LinkedIn **4468778833**) processed once. Probable repost of the existing **CI Games 8413283** five-month freelance role based on the distinctive duties, duration and core hours; Jobgether does not name its partner, so identity remains unconfirmed. Existing CI Games packet refreshed, no duplicate application added. Resume subsequently expanded to 29 exact master bullets at Te's request to preserve the depth of relevant experience. **Location eligibility hold:** Europe remote; Thailand not established. Numeric rate unpublished. [Full reconciliation](scan-state/intake/2026-09-26-linkedin-4468778833/review.md) | [Packet](applications/2026-09-21-ci-games-senior-technical-animator-freelance/notes.md).
+
+### Intake 2026-09-26: Snail Games Senior Technical Artist - UE5
+
+| Company | Role | Location | Compensation | Status | Packet |
+|---|---|---|---|---|---|
+| **Snail Games USA** | [Senior Technical Artist - UE5](https://snail-games-usa-inc.hiringthing.com/job/1055366/senior-technical-artist-ue5) (1055366 / LinkedIn 4461901190) | Remote in 18 U.S. states; LA preferred; Thailand not listed | $100,000-$150,000 annually; USD inferred from U.S. posting, only ceiling meets floor | **Drafted; location decision pending**. Eligible-state relocation not assumed. Current employer listing checked 2026-09-26; not exported/submitted. | [Review](applications/2026-09-26-snail-games-senior-technical-artist-ue5/notes.md), [resume](applications/2026-09-26-snail-games-senior-technical-artist-ue5/resume.md), [letter](applications/2026-09-26-snail-games-senior-technical-artist-ue5/cover-letter.md). Broad Unreal/tools/character/environment fit; distinct from rendering/shader req 1051804. |
+
+### Intake 2026-09-26: Virtuos Lead Technical Artist
+
+| Company | Role | Location | Compensation | Status | Packet |
+|---|---|---|---|---|---|
+| **Virtuos** | [Lead Technical Artist](https://www.linkedin.com/jobs/view/4401924388/) (1955 / LinkedIn 4401924388) | Ho Chi Minh City, Vietnam; **on-site, explicitly approved exception** | Not published; band and relocation/work-permit support to clarify | **Resume expanded after export; resume PDF/DOCX stale; not submitted**. Public posting and matching employer API checked 2026-09-26. | [Review](applications/2026-09-26-virtuos-lead-technical-artist-hcmc/notes.md), [resume](applications/2026-09-26-virtuos-lead-technical-artist-hcmc/resume.md), [cover letter](applications/2026-09-26-virtuos-lead-technical-artist-hcmc/cover-letter.md). Leadership revision: Series multi-team pipelines, AI guidance, 3D content direction and end-to-end game delivery; Riot five direct reports and shared repository for 60+ artists; Tencent hiring; Star Atlas character/vehicle pipelines, Maya/Blender/3ds Max rigging tools, work direction for up to 30 artists and main-map product leadership. Reporting structure for the 30-person scope pending; not claimed as direct reports. Separate from rejected Sparx director role. |
+
+### Job scan and inbox, 2026-09-26
+
+**17 new vacancy packets drafted; not exported or submitted.** Three compensation holds, six outside-focus roles, two expired leads and two requisition/title reconciliations recorded. New to this tracker, not necessarily posted today. Both inboxes clear of new queued items. [Full scan, source evidence and requirements](scan-state/2026-09-26-scan.md).
+
+**After the September 26 remote-only correction:** thirteen of the seventeen new roles are removed from the active list, including all nine Ubisoft requisitions. Twelve packets are archived; the Rainbow Six Montreal packet folder was already absent, so its saved JD is linked in the deferred record. The four remaining drafts (two Netflix INK and two MOTIONX roles) remain on hold pending remote confirmation. None is a verified remote match.
+
+| Company / role | Requisition | Location | Published compensation | Assessment | Review |
+|---|---|---|---|---|---|
+| **Netflix / INK**: [Software Engineer 4- Ink](https://explore.jobs.netflix.net/careers/job/790317940553) | JR42236 | Los Angeles,California,United States of America | USD 250,000-372,250 total compensation; base split not published | drafted; **hold: remote unconfirmed** | [Review](applications/2026-09-26-netflix-ink-software-engineer-4/notes.md) |
+| **MOTIONX Studio**: [Technical Animator](https://www.motionx.studio/career/#job-technical-animator) | motionx-job-technical-animator | Bangkok, Thailand | Not published; Thailand local-market track | drafted; **hold: remote unconfirmed** | [Review](applications/2026-09-26-motionx-senior-technical-animator-bangkok/notes.md) |
+| **Netflix / INK**: [CG Experimental Artist - Ink](https://explore.jobs.netflix.net/careers/job/790315702145) | JR40255 | Los Angeles,California,United States of America | Conditional collective-agreement minimum USD 62.74/hour; no ceiling stated | drafted; **hold: remote unconfirmed** | [Review](applications/2026-09-26-netflix-ink-cg-experimental-artist/notes.md) |
+| **MOTIONX Studio**: [Technical artist / Visual effect artist](https://www.motionx.studio/career/#job-tech-art) | motionx-job-tech-art | Bangkok, Thailand | Not published; Thailand local-market track | drafted; **hold: remote unconfirmed** | [Review](applications/2026-09-26-motionx-technical-artist-vfx-bangkok/notes.md) |
+
+**Other reviewed listings:**
+
+| Company / role | Requisition | Location | Published compensation | Assessment | Review |
+|---|---|---|---|---|---|
+| **Blackbird Interactive**: [Senior Technical Artist (7-month contract)](https://jobs.lever.co/blackbirdinteractive/fc427213-d70e-4429-9b73-7be6ae4c3e6e) | fc427213-d70e-4429-9b73-7be6ae4c3e6e | Vancouver, BC, Canada | CAD 120,000-155,000 annual salary; 7-month contract | Annual ceiling about USD 109,579, below floor. Also requires current Canadian residence and work eligibility, which the saved profile does not satisfy. | [Review](scan-state/verification/2026-09-26/fc427213-d70e-4429-9b73-7be6ae4c3e6e.md) |
+| **Electronic Arts**: [Technical Artist (UI / Frontend), EA SPORTS NHL](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist/215806) | 215806 | Vancouver, Canada; temporary; hybrid | CAD 104,500-142,800 annual pay | Published Vancouver ceiling about USD 100,954, below floor. Temporary UI/front-end role. | [Review](scan-state/verification/2026-09-26/215806.md) |
+| **Netflix / INK**: [CG Experimental Artist- Ink](https://explore.jobs.netflix.net/careers/job/790317300617) | JR41754 | Los Angeles,California,United States of America | Conditional collective-agreement minimum USD 47.01/hour | Explicit early-career/recent-graduate assistant CG role, not the experienced CG Experimental Artist requisition JR40255. | [Review](scan-state/verification/2026-09-26/790317300617.md) |
+| **Netflix**: [Technical Trainer - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790316474684) | JR41229 | Sydney,Australia | Not published | Training/curriculum/LMS role, not technical-art systems or production pipeline development. | [Review](scan-state/verification/2026-09-26/790316474684.md) |
+| **Netflix / INK**: [Software Engineer 3- Ink](https://explore.jobs.netflix.net/careers/job/790317144081) | JR41639 | Los Angeles,California,United States of America | USD 180,000-266,250 total compensation | INK Engineer 3 focuses on executing assigned tasks under senior engineers, versus the saved preference for system/architecture responsibility. Engineer 4 is the stronger technical-ownership target; lower level recorded, no duplicate substitute packet. | [Review](scan-state/verification/2026-09-26/790317144081.md) |
+| **Netflix**: [Software Engineer 6 - Creative Studio](https://explore.jobs.netflix.net/careers/job/790315757011) | JR40353 | Los Gatos,California,United States of America | USD 499,000-820,000 compensation range; salary/stock election described | Advertising backend services, microservices and cloud infrastructure at 9+ years specialist backend depth. Outside current art/content-tool and pipeline track despite Creative Studio title. | [Review](scan-state/verification/2026-09-26/790315757011.md) |
+| **Ubisoft**: [Technical Animation Director (F/H/NB) [AAA Project]](https://jobs.smartrecruiters.com/Ubisoft2/744000140063159) | REF31643E | Annecy, Auvergne-Rhône-Alpes, France | Not published | French-language posting 744000140063159 is the same REF31643E as previously tracked English posting 744000140063175. No new requisition or duplicate packet. Office-based; existing lead deferred to the archive section. | [Review](scan-state/verification/2026-09-26/744000140063159.md) |
+| **Ubisoft**: [Senior Technical Animator [Rainbow Six]](https://jobs.smartrecruiters.com/Ubisoft2/744000120685617) | REF31213U | Newcastle upon Tyne, England, United Kingdom | Not published | Alternate Senior Technical Animator title shares REF31213U with Senior Rigger. One packet retained for the requisition; both source pages preserved. | [Review](scan-state/verification/2026-09-26/744000120685617.md) |
+| **Snail Games USA**: [Senior Technical Artist - Rendering & Shaders](https://snail-games-usa-inc.hiringthing.com/job/1051804/senior-technical-artist-rendering-shaders) | 1051804 | Remote in 18 listed US states; Los Angeles preferred | 100,000-130,000 annually (US posting; currency not explicitly labeled) | Below USD 150,000 floor if USD, as suggested by the US-only locations. Currency not explicitly stated; no claim that an unspecified currency is verified USD. No packet built. | [Review](scan-state/verification/2026-09-26/1051804.md) |
+| **MOTIONX Studio**: [AI Engineer](https://www.motionx.studio/career/#job-AI-engineer) | motionx-job-AI-engineer | Bangkok, Thailand | Not published; Thailand local-market track | Production CV/SLAM/ROS and cloud ML engineering, not generative creative-tool workflows; no such specialist background established. | [Review](scan-state/verification/2026-09-26/motionx-job-AI-engineer.md) |
+| **MOTIONX Studio**: [Game developer](https://www.motionx.studio/career/#job-game-dev) | motionx-job-game-dev | Bangkok, Thailand | Not published; Thailand local-market track | General senior game-systems programmer role; not a technical-art or art-pipeline opening. Tools/animation role at the same studio is the clearer target. | [Review](scan-state/verification/2026-09-26/motionx-job-game-dev.md) |
+| **CD PROJEKT RED**: [Senior Technical Artist](https://jobs.smartrecruiters.com/CDPROJEKTRED/744000056496125-senior-technical-artist-) | REF1484E | Boston | Not assessed: expired | Public application page explicitly says This job has expired. Old detail API still returns a description, but the role is absent from the current employer search board. No packet built. | [Review](scan-state/verification/2026-09-26/744000056496125.md) |
+| **Endava**: [Senior Technical Artist](https://jobs.smartrecruiters.com/Endava/744000053368122-senior-technical-artist) | REF1437H | Madrid | Not assessed: expired | Public application page explicitly says This job has expired. Old detail API still returns a description, but the role is absent from the current employer search board. No packet built. | [Review](scan-state/verification/2026-09-26/744000053368122.md) |
+
+**Amazon intake reconciliation:** supplied 10450289 was unchanged and verified live September 26. **Te confirmed on-site and approved a role-specific exception to the remote requirement; keep eligible to pursue.** Te moved this role into the active interview section on September 26. Packet is now in `interviews/`; resume, cover letter and exports are unchanged. Interview date and round are not yet recorded. [Reconciliation](scan-state/intake/2026-09-26-amazon-far-10450289/review.md).
+
+### Job scan and inbox, 2026-09-23
+
+**Nine draft packets: six current vacancies and three talent pools.** New to this tracker, not necessarily newly posted. Both inboxes have no new items. **Nine compensation holds** and **six outside-focus records** also reviewed; three Workday leads remain unverified. [Full scan, requirements, holds and saved evidence](scan-state/2026-09-23-scan.md).
+
+All new vacancies have pay, eligibility or specialist-experience questions. Steamroller rigging is restricted to British Columbia; Netflix Sydney supervision requires substantial film/TV/VFX pipeline experience. The two Vancouver TD pay bands omit currency. No new draft has confirmed compensation and eligibility clearing all criteria. Steamroller Rigging TD BC was subsequently exported on September 23 at Te's request (resume and letter, PDF/DOCX); the remaining packets are Markdown drafts. None submitted.
+
+| Company / role | Requisition | Location | Published pay | Status | Packet |
+|---|---|---|---|---|---|
+| **Netflix Animation Studios**: [Associate Technical Supervisor - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790316455886) | JR41193 | Sydney,Australia | Not published | drafted vacancy | [Review](applications/2026-09-23-netflix-associate-technical-supervisor-sydney/notes.md) |
+| **Netflix Animation Studios**: [Technical Supervisor - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790316291428) | JR41094 | Sydney,Australia | Not published | drafted vacancy | [Review](applications/2026-09-23-netflix-technical-supervisor-sydney/notes.md) |
+| **Steamroller Animation**: [Rigging TD, Independent Contractor (B.C., Canada)](https://ats.rippling.com/steamroller-animation/jobs/c08080dc-ec1d-42d8-8e38-50e2d0882a95) | c08080dc-ec1d-42d8-8e38-50e2d0882a95 | British Columbia, Canada; remote within BC only | Not published | **Re-exported 2026-09-26 after master updates: resume + letter PDF/DOCX verified; not submitted** | [Review](applications/2026-09-23-steamroller-rigging-td-bc-contract/notes.md) |
+| **Steamroller Animation**: [Mid-Level Software Engineer (Pipeline)](https://ats.rippling.com/steamroller-animation/jobs/dab41fdc-d9de-4a4d-9db1-c2b57c08dd66) | dab41fdc-d9de-4a4d-9db1-c2b57c08dd66 | Saint Pierre, Mauritius | Not published | drafted vacancy | [Review](applications/2026-09-23-steamroller-pipeline-software-engineer-mauritius/notes.md) |
+| **Netflix Animation Studios**: [Technical Director PaFX (Houdini) - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790315772884) | JR40392 | Vancouver,Canada | $120,000-180,000 total compensation; currency omitted | drafted vacancy | [Review](applications/2026-09-23-netflix-houdini-pafx-technical-director-vancouver/notes.md) |
+| **Netflix Animation Studios**: [Technical Director Lighting - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790315772885) | JR40390 | Vancouver,Canada | $120,000-180,000 total compensation; currency omitted | drafted vacancy | [Review](applications/2026-09-23-netflix-lighting-technical-director-vancouver/notes.md) |
+| **Netflix Animation Studios**: [Expression of Interest - Rigging - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790301384045) | JR32089 | Vancouver,Canada | Not published | drafted talent pool | [Review](applications/2026-09-23-netflix-rigging-interest-vancouver/notes.md) |
+| **Netflix Animation Studios**: [Expression of Interest - Rigging - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790301384078) | JR32090 | Sydney,Australia | Not published | drafted talent pool | [Review](applications/2026-09-23-netflix-rigging-interest-sydney/notes.md) |
+| **Netflix Animation Studios**: [Expression of Interest - Technical Directors and R&D Engineers - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790301385075) | JR32107 | Sydney,Australia | Not published | drafted talent pool | [Review](applications/2026-09-23-netflix-technical-director-rd-interest-sydney/notes.md) |
+
+**Verified roles without new packets:**
+
+| Role / requisition | Location | Published pay | Assessment | Source |
+|---|---|---|---|---|
+| **Netflix Animation Studios**: [Associate Technical Supervisor (Front End) - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790316431938) (JR41170) | Vancouver,Canada | CAD 160,000-200,000 total compensation | Published ceiling is approximately USD 142,207 at USD 1 = CAD 1.4064 (Bank of Canada, September 22). Below the USD 150,000 base floor even before distinguishing total compensation from base. No packet built. | [Full source](scan-state/verification/2026-09-23/JR41170.md) |
+| **Netflix Animation Studios**: [Associate Technical Supervisor (Back-End) - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790315043614) (JR39656) | Vancouver,Canada | CAD 160,000-200,000 total compensation | Published ceiling is approximately USD 142,207 at USD 1 = CAD 1.4064 (Bank of Canada, September 22). Below the USD 150,000 base floor even before distinguishing total compensation from base. No packet built. | [Full source](scan-state/verification/2026-09-23/JR39656.md) |
+| **Netflix Animation Studios**: [Technical Director Pre-Production - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790301728220) (JR32404) | Vancouver,Canada | CAD 120,000-180,000 total compensation | Published ceiling is approximately USD 127,986 at USD 1 = CAD 1.4064 (Bank of Canada, September 22). Below the USD 150,000 base floor even before distinguishing total compensation from base. No packet built. | [Full source](scan-state/verification/2026-09-23/JR32404.md) |
+| **Netflix Animation Studios**: [Technical Director Core Assets - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790315772882) (JR40391) | Vancouver,Canada | CAD 120,000-180,000 total compensation | Published ceiling is approximately USD 127,986 at USD 1 = CAD 1.4064 (Bank of Canada, September 22). Below the USD 150,000 base floor even before distinguishing total compensation from base. No packet built. | [Full source](scan-state/verification/2026-09-23/JR40391.md) |
+| **Netflix Animation Studios**: [Associate Technical Supervisor (Performance) - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790316432046) (JR41175) | Vancouver,Canada | CAD 160,000-200,000 total compensation | Published ceiling is approximately USD 142,207 at USD 1 = CAD 1.4064 (Bank of Canada, September 22). Below the USD 150,000 base floor even before distinguishing total compensation from base. No packet built. | [Full source](scan-state/verification/2026-09-23/JR41175.md) |
+| **Electronic Arts**: [Technical Artist, EA SPORTS FC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-EA-SPORTS-FC/215917) (215917) | Vancouver, BC, Canada; hybrid | CAD 104,500-142,800 annual pay | Published ceiling is approximately USD 101,536 at USD 1 = CAD 1.4064 (Bank of Canada, September 22). Below the USD 150,000 base floor even before distinguishing total compensation from base. No packet built. | [Full source](scan-state/verification/2026-09-23/215917.md) |
+| **Electronic Arts**: [Technical Artist, Rigging, EA SPORTS Technology](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Rigging-EA-SPORTS-Technology/216316) (216316) | Vancouver, BC, Canada; hybrid | CAD 86,600-118,600 annual pay; 12-month contract | Published ceiling is approximately USD 84,329 at USD 1 = CAD 1.4064 (Bank of Canada, September 22). Below the USD 150,000 base floor even before distinguishing total compensation from base. No packet built. | [Full source](scan-state/verification/2026-09-23/216316.md) |
+| **Electronic Arts**: [Technical Interface Designer, EA SPORTS FC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Interface-Designer-EA-SPORTS-FC/216176) (216176) | Vancouver, BC, Canada; hybrid | CAD 86,600-118,600 annual pay; temporary | Published ceiling is approximately USD 84,329 at USD 1 = CAD 1.4064 (Bank of Canada, September 22). Below the USD 150,000 base floor even before distinguishing total compensation from base. No packet built. | [Full source](scan-state/verification/2026-09-23/216176.md) |
+| **Certain Affinity**: [Senior Advanced Technical Artist](https://certainaffinityinc.applytojob.com/apply/SRSgETy6oX/Senior-Advanced-Technical-Artist) (SRSgETy6oX) | British Columbia, Alberta, Ontario or Nova Scotia, Canada only | CAD 145,000-175,000 salary | Published ceiling is approximately USD 124,431 at USD 1 = CAD 1.4064 (Bank of Canada, September 22). Below the USD 150,000 base floor even before distinguishing total compensation from base. No packet built. | [Full source](scan-state/verification/2026-09-23/SRSgETy6oX.md) |
+| **Netflix Animation Studios**: [Head of Character Effects (CFX) - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790317396721) (JR41810) | Sydney,Australia | Not published | Specialist Head of CFX: requires deep hair/fur/feather/cloth simulation leadership, ten years of CFX and 5-7 years of feature/VFX supervision. Outside the current rigging/tooling and technical-art role focus. | [Full source](scan-state/verification/2026-09-23/JR41810.md) |
+| **Netflix Animation Studios**: [Head of Character Effects (CFX) - Netflix Animation Studios](https://explore.jobs.netflix.net/careers/job/790314413902) (JR39105) | Vancouver,Canada | CAD 205,000-259,000 total compensation | Specialist Head of CFX, rather than character rigging/pipeline leadership. Required hair/fur/feather simulation craft and feature CFX leadership are not established. Total compensation is not a confirmed base band. | [Full source](scan-state/verification/2026-09-23/JR39105.md) |
+| **Electronic Arts**: [AI Engineer (Internship)](https://jobs.ea.com/en_US/careers/JobDetail/AI-Engineer/216236) (216236) | Vancouver, BC, Canada; hybrid | CAD 65,000-70,000 annual pay | Student internship requiring enrollment and graduation no earlier than December 2027; outside current senior role tracks. | [Full source](scan-state/verification/2026-09-23/216236.md) |
+| **Electronic Arts**: [Development Director, AI](https://jobs.ea.com/en_US/careers/JobDetail/Development-Director-AI/216197) (216197) | Stockholm, Sweden or Bucharest, Romania; hybrid | Not published | Delivery/production management across agentic engineering, data and documentation; no hands-on technical-art or pipeline architecture remit specified. Outside current technical-ownership requirement. | [Full source](scan-state/verification/2026-09-23/216197.md) |
+| **Roblox**: [Senior Software Engineer, Automation Tools](https://careers.roblox.com/jobs/8187491) (8187491) | San Mateo, CA, United States; hybrid | USD 196,750-243,290 base | App Test platform: device farms, test orchestration and engineering test infrastructure. Distinct from creator/art content tools; outside current content-pipeline focus. | [Full source](scan-state/verification/2026-09-23/8187491.md) |
+| **Roblox**: [Senior Software Engineer, Developer Tools](https://careers.roblox.com/jobs/8211271) (8211271) | San Mateo, CA, United States; hybrid | USD 243,290-295,250 base | App Test platform: distributed test infrastructure and AI-assisted test lifecycle. Distinct from Roblox Studio/art-content tooling; outside current content-pipeline focus. | [Full source](scan-state/verification/2026-09-23/8211271.md) |
+
+**Manual employer verification:** Tencent R107762 (Principal TA), Tencent R106497 (AI Solutions), Netflix JR40467 (Games R&D Tech Lab). Workday shells/403 responses do not establish closure or availability. Not counted as current openings; [lead evidence](scan-state/verification/2026-09-23/unresolved-leads.json).
 
 ### Applied-folder liveness audit, 2026-09-21
 
@@ -200,7 +309,7 @@ Sydney is the closer direct match; Singapore is broader multidisciplinary art le
 
 **28 new draft packets: 26 current vacancies and two talent pools.** Both inboxes clear of new items. Verified against employer sources; new to this tracker, not necessarily posted today. **14 additional roles on compensation hold**, plus 12 outside-track records and two duplicate/application reconciliations. [Full scan and hold list](scan-state/2026-09-21-scan.md).
 
-Prioritize Roblox Studio Tools / Avatar Animation (US), EA Generative Engine Tools, Hasbro AI Creative Solution Partner, EA Principal TA, and CI Games freelance animation. Unknown salary and work authorization remain screening questions. All are Markdown drafts; **not exported or submitted**. Existing interview and sent-packet states are unchanged.
+Prioritize Roblox Studio Tools / Avatar Animation (US), EA Generative Engine Tools, Hasbro AI Creative Solution Partner, EA Principal TA, and CI Games freelance animation. Unknown salary and work authorization remain screening questions. CI Games was exported September 26 (resume and letter, PDF/DOCX); the other packets remain Markdown drafts. **None submitted.** Existing interview and sent-packet states are unchanged.
 
 | Order | Company / role | Location | Published base / terms | State | Packet |
 |---|---|---|---|---|---|
@@ -209,7 +318,7 @@ Prioritize Roblox Studio Tools / Avatar Animation (US), EA Generative Engine Too
 | 3 | **Electronic Arts**: [Développeur.se de logiciels sénior.e - outils de moteur génératif / Senior Software Developer - Generative Engine Tools](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Software-Developer-Generative-Engine-Tools/216094) | Redwood City, California, United States of America; Vancouver, British Columbia, Canada; Montreal, Quebec, Canada; Hybrid | California USD 165,000-256,000; BC CAD 141,400-204,400 | drafted | [Review](applications/2026-09-21-ea-generative-engine-tools/notes.md) |
 | 4 | **Hasbro**: [AI Creative Solution Partner ](https://job-boards.greenhouse.io/hasbro/jobs/4331771009) | Hong Kong | Not published | drafted | [Review](applications/2026-09-21-hasbro-ai-creative-solution-partner/notes.md) |
 | 5 | **Electronic Arts**: [Artiste technique principal.e / Principal Technical Artist](https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Artist/215623) | Montreal, Quebec, Canada; Hybrid | Not published | drafted | [Review](applications/2026-09-21-ea-principal-technical-artist/notes.md) |
-| 6 | **CI Games**: [Senior Technical Animator - Freelance](https://cigames.teamtailor.com/jobs/8413283-senior-technical-animator-freelance) | Remote; Europe listed; core hours 10:00-16:00 CET; five-month freelance contract | Not published; five-month freelance rate required | drafted | [Review](applications/2026-09-21-ci-games-senior-technical-animator-freelance/notes.md) |
+| 6 | **CI Games**: [Senior Technical Animator - Freelance](https://cigames.teamtailor.com/jobs/8413283-senior-technical-animator-freelance) | Remote; Europe listed; core hours 10:00-16:00 CET; five-month freelance contract | Not published; freelance rate required | **Resume expanded after export; resume PDF/DOCX stale; location eligibility on hold; not submitted** | [Review](applications/2026-09-21-ci-games-senior-technical-animator-freelance/notes.md). Direct employer reverified live. [Jobgether 4468778833](scan-state/intake/2026-09-26-linkedin-4468778833/review.md) processed once from two identical URLs; probable repost, hidden employer identity unconfirmed. Thailand eligibility / European residence and work rights unresolved. |
 | 7 | **Behaviour Interactive**: [Senior Technical Animator - Dead by Daylight / Animateur·rice Technique Sénior·e - Dead by Daylight.](https://jobs.lever.co/bhvr/27959b6d-7071-4005-99aa-f035b74f0e65) | Montreal, QC | Not published | drafted | [Review](applications/2026-09-21-behaviour-senior-technical-animator-dbd/notes.md) |
 | 8 | **Electronic Arts**: [Senior Technical Artist – Tools and Pipelines – EA SPORTS F1](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-Tools-and-Pipelines-EA-SPORTS-F1/215748) | Birmingham, West Midlands, United Kingdom; Southam, Warwickshire, United Kingdom; Guildford, Surrey, United Kingdom; Manchester, Cheshire, United Kingdom; Hybrid | Not published | drafted | [Review](applications/2026-09-21-ea-f1-senior-technical-artist-tools-pipelines/notes.md) |
 | 9 | **Electronic Arts**: [Développeur.se sénior.e d’outils /Senior Tools Developer (Apex Legends)](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Tools-Developer-Apex-Legends/212777) | Vancouver - Great Northern Way, British Columbia, Canada; Los Angeles - Chatsworth, California, United States of America; Montreal, Quebec, Canada; Hybrid | California USD 165,000-256,000; BC CAD 141,400-204,400 | drafted | [Review](applications/2026-09-21-ea-apex-senior-tools-developer/notes.md) |
@@ -251,7 +360,7 @@ All original duplicate notes are preserved in `inbox/processed/2026-09-20-obsidi
 
 | Company | Role | Location | Compensation | Status | Notes |
 |---|---|---|---|---|---|
-| **Amazon / Frontier AI & Robotics** | [Member of Technical Staff - Simulation (Synthetic Data Generation)](https://www.amazon.jobs/en/jobs/10450289/member-of-technical-staff-simulation-synthetic-data-generation-frontier-ai-robotics-far) (10450289) | San Francisco, CA; remote not stated | **$150,000–$300,000 base across U.S. markets**, potential equity/sign-on | **`drafted` 2026-09-20; verified live; exported PDF/DOCX on Te's request; not sent** | User-supplied priority. [Packet](applications/2026-09-20-amazon-far-simulation-synthetic-data/notes.md): resume PDF 2 pages, letter PDF 1 page; PDF layouts and Word content verified. Screening notes and verbatim JD saved. Strong 3D pipeline / PCG / Python / profiling match; adjacent robotics domain. C++ supported; USD/OpenVDB and direct synthetic-data experience unconfirmed. Actual B.A. Computer Animation; employer decides equivalence. Exact software-development and architecture years await Te. |
+| **Amazon / Frontier AI & Robotics** | [Member of Technical Staff - Simulation (Synthetic Data Generation)](https://www.amazon.jobs/en/jobs/10450289/member-of-technical-staff-simulation-synthetic-data-generation-frontier-ai-robotics-far) (10450289) | San Francisco, CA; on-site per Te; **approved remote-rule exception (2026-09-26)** | **$150,000–$300,000 base across U.S. markets**, potential equity/sign-on | **Active interview process (Te, 2026-09-26); packet moved to interviews/. Exported 2026-09-20; posting verified live 2026-09-26.** | User-supplied priority. [Packet](interviews/2026-09-20-amazon-far-simulation-synthetic-data/notes.md): resume PDF 2 pages, letter PDF 1 page; PDF layouts and Word content verified. Screening notes and verbatim JD saved. Strong 3D pipeline / PCG / Python / profiling match; adjacent robotics domain. C++ supported; USD/OpenVDB and direct synthetic-data experience unconfirmed. Actual B.A. Computer Animation; employer decides equivalence. Exact software-development and architecture years await Te. |
 
 ### Intake 2026-09-20: Mob Entertainment
 
@@ -371,8 +480,6 @@ company's own board or ATS API rather than an aggregator.
 | **Epic Games** | [Senior Technical Artist](https://epicgames.com/careers/jobs/6143677004) | CA / NYC / WA 🇺🇸 | **CA $166,744–277,906** | **Highest published band of the scan.** Ceiling is above the $260–280k stretch ask |
 | **Epic Games** | [Senior TA, World and Content Creation](https://epicgames.com/careers/jobs/6144080004) | CA / NY / WA 🇺🇸 | **CA $166,744–244,558** | UE **PCG**, Houdini, Maya, procedural content. ⚠️ jid `6144329004` is the **Vancouver** twin (CAD band, Canada gate) — easy to conflate |
 | **Netflix** | [Technical Director, Unannounced Cloud Game](https://explore.jobs.netflix.net/careers/job/790315772163) (JR40381) | **USA Remote** | not published | ✅ **Remote confirmed 2026-08-25** — see the resolved contradiction below. The only true US-remote senior req in the whole scan |
-| **Ubisoft** | [Technical Animation Director](https://jobs.smartrecruiters.com/Ubisoft2/744000140063175) (AAA Project) | Annecy, France, office-based | not published | Closest **discipline** match found: Animation TD, MotionBuilder/Maya, advanced Python, rigging + Havok ragdoll, body and facial mocap |
-| **Ubisoft** | [Technical Art Director (Unreal)](https://jobs.smartrecruiters.com/Ubisoft2/744000137122146) | Montreal, office-based | not published | Exact Track A title, leads 3 TAs + 1 Principal TA. 🔴 Canada work-rights gate |
 | **Tripledot Studios** | [Principal Technical Artist](https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4952612101) | Dallas, TX 🇺🇸 | **$150,000–170,000** | Only other above-floor published band. ⚠️ Quals lead with **casual-mobile pedigree**, which he does not have |
 | **2K Games** | [Senior TA (**Rigger**), NBA 2K](https://job-boards.greenhouse.io/2k/jobs/7978391003) | Novato CA, on-site, **temporary** | 🔴 **$54–75/hr** | ⭐ **Purest title match on record** — Maya Python API, PyMel, Qt, ngSkinTools, **FACS**, skinweight maps. Blocked only by being temp and hourly. ✅ **Duplicate resolved 2026-09-18: this row and the 09-18 row are one requisition, `R_118611`.** The two IDs recorded here on 09-11 (`2k/7930922003`, `visualconcepts/7930598003`) are **both dead** (GH API returns nothing). The live pair is `2k/7978391003` + `visualconcepts/7964938003`. **One seat, apply once.** [Hold record](applications/2026-09-18-2k-visual-concepts-senior-technical-artist-rigger/notes.md) |
 
@@ -464,7 +571,6 @@ work.***
 | **Supercell** | [Studio Tools Lead](https://jobs.ashbyhq.com/supercell/fc3bfdb7-e09a-4a66-b2fe-00e47e57e56b) | Helsinki | not stated | Posted 2026-09-09. **Full relocation support stated**, which clears the location test under the 2026-08-10 ruling |
 | **Frontier Developments** | [Lead Technical Artist](https://jobs.eu.lever.co/frontier/4194453b-5448-4132-b074-eed50376c7f4) | Cambridge UK, hybrid min 3 days, **relocation offered** | "competitive" | Posted 2026-09-10. Level and discipline both match: Python, Maya, pipeline, asset management, leading a TA team |
 | **ILM / Disney** | [Senior TA, ILM San Francisco (Project Hire)](https://www.disneycareers.com/en/job/san-francisco/senior-technical-artist-expression-of-interest-ilm-san-francisco-project-hire/391/96229134928) | San Francisco, onsite | 🟡 **$134,300–$171,800** | Python, Maya, Unreal Blueprints and material networks, real-time sim, shaders. 🔴 Band bottom below floor; **fixed-term project hire** |
-| **Ubisoft** | [Technical Art Director (Unreal)](https://jobs.smartrecruiters.com/Ubisoft2/744000137122146) | Montreal, office-based | not stated | ⭐ Exact Track A title. 🔴 **Canada work rights confirmed absent** |
 | **Larian Studios** | [Technical Artist, Pipeline & Tools](https://jobs.lever.co/larian/1dc05a1f-50ad-419b-8772-d2c4bd5cad57) | Barcelona, onsite | not stated | Closest pure title match of the token sweep. Larian also runs standing **open applications** for Technical Animator/Rigger and Technical Artist |
 
 **Below floor but verified live:** Blizzard **Senior TA I, Pipeline** (Irvine, on-site,
@@ -1014,6 +1120,56 @@ written before this material existed:
 ---
 
 ## Archived / Rejected
+
+### Ubisoft work-arrangement correction, 2026-09-26
+
+All nine Ubisoft requisitions drafted in the latest scan explicitly list **Work flexibility:
+Office-based** in the employer's SmartRecruiters metadata. The prior remote-unconfirmed
+classification missed this field. Newcastle was already archived; the remaining eight
+role entries are removed from the active list here. Seven existing packets were moved
+intact after status/link preparation. The Rainbow Six Montreal packet folder was already
+absent when the move was attempted; its original job description and source snapshot
+remain saved. No employer closure, application withdrawal or rejection is inferred.
+
+| Company / role | Requisition | Location | Published compensation | Status | Packet / source |
+|---|---|---|---|---|---|
+| **Ubisoft**: [Technical Animation Director (unannounced project)](https://jobs.smartrecruiters.com/Ubisoft2/744000139154617) | REF31686K | Montreal, QC, Canada | Not published | **Archived: employer lists Office-based** | [Review](applications/archive/2026-09-26-ubisoft-technical-animation-director-montreal/notes.md) |
+| **Ubisoft**: [Senior Technical Artist - (Tool & Art Pipelines) (W/M/NB)](https://jobs.smartrecruiters.com/Ubisoft2/744000110207267) | REF30716Q | Saint-Mandé, IDF, France | Not published | **Archived: employer lists Office-based** | [Review](applications/archive/2026-09-26-ubisoft-senior-technical-artist-tools-pipelines/notes.md) |
+| **Ubisoft**: [Senior Character Rigger - [Rainbow Six Siege]](https://jobs.smartrecruiters.com/Ubisoft2/744000140758612) | REF31734P | Montreal, QC, Canada | Not published | **Deferred: Office-based; packet folder already absent** | [Saved JD](scan-state/verification/2026-09-26/744000140758612.md) |
+| **Ubisoft**: [Senior Character Rigger - [Assassin's Creed: Codename Invictus]](https://jobs.smartrecruiters.com/Ubisoft2/744000139610310) | REF31683K | Montreal, QC, Canada | Not published | **Archived: employer lists Office-based** | [Review](applications/archive/2026-09-26-ubisoft-senior-character-rigger-invictus/notes.md) |
+| **Ubisoft**: [Senior Technical Animator (Assassin's Creed)](https://jobs.smartrecruiters.com/Ubisoft2/744000111535185) | REF24909F | Chengdu, Sichuan, China | Not published | **Archived: employer lists Office-based** | [Review](applications/archive/2026-09-26-ubisoft-senior-technical-animator-assassins-creed-chengdu/notes.md) |
+| **Ubisoft**: [Expert Technical Artist - Shader  (F/H/NB)](https://jobs.smartrecruiters.com/Ubisoft2/744000151103220) | REF31464G | Annecy, Auvergne-Rhône-Alpes, France | Not published | **Archived: employer lists Office-based** | [Review](applications/archive/2026-09-26-ubisoft-expert-technical-artist-shaders-annecy/notes.md) |
+| **Ubisoft**: [Senior UI Technical Artist [Tom Clancy's The Division 2: Survivors]](https://jobs.smartrecruiters.com/Ubisoft2/744000147277289) | REF31809J | Malmö, Skåne County, Sweden | Not published | **Archived: employer lists Office-based** | [Review](applications/archive/2026-09-26-ubisoft-senior-ui-technical-artist-survivors/notes.md) |
+| **Ubisoft**: [UI Technical Artist (March of Giants)](https://jobs.smartrecruiters.com/Ubisoft2/744000145284701) | REF31803I | Montreal, QC, Canada | Not published | **Archived: employer lists Office-based** | [Review](applications/archive/2026-09-26-ubisoft-ui-technical-artist-march-of-giants/notes.md) |
+
+Two older office-based Ubisoft leads are also deferred from active recommendation tables:
+
+- [Technical Animation Director, Annecy / REF31643E](https://jobs.smartrecruiters.com/Ubisoft2/744000140063175): the French alias was rechecked in the latest scan; employer field is Office-based.
+- [Technical Art Director (Unreal), Montreal](https://jobs.smartrecruiters.com/Ubisoft2/744000137122146): already recorded as office-based in earlier scans; no new liveness claim. Two repeated historical recommendation rows consolidated here.
+
+
+
+### Deferred for remote requirement, 2026-09-26
+
+Five September 26 scan packets archived at Te's request because they require office/hybrid
+attendance. Retained for possible later review. These are user-deferred opportunities,
+not employer rejections or verified posting closures. Resumes and letters preserved unchanged.
+
+| Company / role | Requisition | Location | Published compensation | Status | Packet |
+|---|---|---|---|---|---|
+| **Electronic Arts**: [Technical Artist - Asset & World Data Systems](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Asset-World-Data-Systems/216095) | 216095 | Montreal / Vancouver in structured locations; Redwood City also named in description; hybrid 3 days | BC CAD 122,300-170,700; other-location bands not published | **Archived / deferred 2026-09-26: remote required** | [Review](applications/archive/2026-09-26-ea-technical-artist-asset-world-data/notes.md) |
+| **Electronic Arts**: [Technical Artist - Rigging and Animation, EA SPORTS F1](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Rigging-and-Animation-EA-SPORTS-F1/216017) | 216017 | Birmingham / Southam / Leamington Spa / Guildford / Manchester, UK; hybrid 3 days | Not published | **Archived / deferred 2026-09-26: remote required** | [Review](applications/archive/2026-09-26-ea-f1-technical-artist-rigging-animation/notes.md) |
+| **Supercell**: [Senior Technical Artist, Project R.I.S.E](https://jobs.ashbyhq.com/supercell/5c0288ab-280c-46cb-844d-297ac2a6ffe8) | 5c0288ab-280c-46cb-844d-297ac2a6ffe8 | Shanghai | Not published | **Archived / deferred 2026-09-26: remote required** | [Review](applications/archive/2026-09-26-supercell-senior-technical-artist-rise/notes.md) |
+| **Avalanche Studios**: [Technical Artist (Profiling) Fixed Term](https://jobs.lever.co/avalanchestudios/4f61b95e-2bb4-4fa1-a503-b1660a5df114) | 4f61b95e-2bb4-4fa1-a503-b1660a5df114 | Stockholm | Not published | **Archived / deferred 2026-09-26: remote required** | [Review](applications/archive/2026-09-26-avalanche-technical-artist-profiling/notes.md) |
+| **Ubisoft**: [Senior Rigger [Rainbow Six]](https://jobs.smartrecruiters.com/Ubisoft2/744000132836590) | REF31213U | Newcastle upon Tyne, England, United Kingdom | Not published | **Archived / deferred 2026-09-26: remote required** | [Review](applications/archive/2026-09-26-ubisoft-senior-rigger-rainbow-six-newcastle/notes.md) |
+
+
+### Sparx decision reported September 23, 2026
+
+| Company | Role | Outcome | Reported date | Record |
+|---|---|---|---|---|
+| **Sparx*** (Virtuos) | **Technical Art Director** | **Employer declined to proceed after the GM conversation.** Reported directly by Te; no specific employer reason supplied. Exact decision date unconfirmed. | 2026-09-23 | [Preserved packet](applications/archive/2026-08-25-sparx-technical-art-director-vietnam/notes.md) ? [Interview debrief](applications/archive/2026-08-25-sparx-technical-art-director-vietnam/debrief-2026-09-23.md) ? [Coaching review](interviews/2026-09-23-interview-coaching/review.md) |
+
 
 ### Posting closures verified September 21, 2026
 

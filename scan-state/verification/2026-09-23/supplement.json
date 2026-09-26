@@ -1,0 +1,73 @@
+[
+  {
+    "name": "tencent-principal",
+    "url": "https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/job/US-California-Los-Angeles/Principal-Technical-Artist_R107762-1",
+    "status": 403
+  },
+  {
+    "name": "tencent-ai",
+    "url": "https://tencent.wd1.myworkdayjobs.com/wday/cxs/tencent/Tencent_Careers/job/UK-London/Senior-Software-Engineer_R106497",
+    "status": 403
+  },
+  {
+    "name": "netflix-principal",
+    "url": "https://netflix.wd108.myworkdayjobs.com/wday/cxs/netflix/Netflix/job/USA---Remote/Principal-Technical-Artist---Games-R-D---Tech-Lab_JR40467",
+    "status": 403
+  },
+  {
+    "name": "steamroller-board",
+    "url": "https://ats.rippling.com/steamroller-animation/jobs",
+    "status": 200,
+    "links": [
+      {
+        "title": "Mid-Level Software Engineer (Pipeline)",
+        "url": "/steamroller-animation/jobs/dab41fdc-d9de-4a4d-9db1-c2b57c08dd66"
+      },
+      {
+        "title": "Rigging TD — Independent Contractor (B.C., Canada)",
+        "url": "/steamroller-animation/jobs/c08080dc-ec1d-42d8-8e38-50e2d0882a95"
+      }
+    ]
+  },
+  {
+    "name": "cad-usd",
+    "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3",
+    "status": 200,
+    "data": {
+      "terms": {
+        "url": "https://www.bankofcanada.ca/terms/"
+      },
+      "seriesDetail": {
+        "FXUSDCAD": {
+          "label": "USD/CAD",
+          "description": "Daily average exchange rate of the US dollar in Canadian dollars.",
+          "dimension": {
+            "key": "d",
+            "name": "Date"
+          }
+        }
+      },
+      "observations": [
+        {
+          "d": "2026-09-22",
+          "FXUSDCAD": {
+            "v": "1.4064"
+          }
+        },
+        {
+          "d": "2026-09-21",
+          "FXUSDCAD": {
+            "v": "1.4021"
+          }
+        },
+        {
+          "d": "2026-09-18",
+          "FXUSDCAD": {
+            "v": "1.4002"
+          }
+        }
+      ]
+    },
+    "text": ""
+  }
+]
