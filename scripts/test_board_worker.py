@@ -75,7 +75,12 @@ class WorkerTest(unittest.TestCase):
                  'url': 'https://th.linkedin.com/jobs/view/x-1234567890'},
                 {'company': 'Uncited', 'role': 'Quality Manager', 'location': 'Thailand',
                  'url': 'https://www.linkedin.com/jobs/view/2345678901'}])}]}]}}
-        with patch.object(w, '_http', return_value='event: response.completed\ndata: ' + json.dumps(response)) as http:
+        # Some gateway completions carry output only in output_item.done frames.
+        items = response['response'].pop('output')
+        frames = [{'type': 'response.output_item.done', 'output_index': i, 'item': item}
+                  for i, item in enumerate(items)] + [response]
+        stream = '\n\n'.join('data: ' + json.dumps(frame) for frame in frames)
+        with patch.object(w, '_http', return_value=stream) as http:
             self.assertIn('1 unverified leads', w.run('scan'))
         request = http.call_args.kwargs['payload']
         self.assertEqual([x['type'] for x in request['tools']], ['web_search'])

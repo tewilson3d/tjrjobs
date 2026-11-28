@@ -81,12 +81,17 @@ def _gpt(system, data, *, discovery=False):
                              'Accept': 'text/event-stream' if gateway else 'application/json', **headers})
         if gateway:
             response = {}
+            streamed_output = {}
             for event in raw.split('\n'):
                 event = event.rstrip('\r')
                 if event.startswith('data: ') and event[6:] != '[DONE]':
                     frame = json.loads(event[6:])
                     if frame.get('type') == 'response.completed':
                         response = frame['response']
+                    elif frame.get('type') == 'response.output_item.done':
+                        streamed_output[frame['output_index']] = frame['item']
+            if response and not response.get('output'):
+                response['output'] = [streamed_output[i] for i in sorted(streamed_output)]
         else:
             response = json.loads(raw)
         if response['status'] != 'completed':
