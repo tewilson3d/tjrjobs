@@ -32,7 +32,8 @@ def job(p):
     match = re.search(r"^## (.+)$", desc, re.M)
     url = re.search(r"https://(?:[a-z0-9-]+\.)*(?:linkedin\.com|jobsdb\.com|jobthai\.com)/[^\s<>()\]]+", desc, re.I)
     return dict(id=p.name, title=match[1] if match else p.name, description=desc,
-                sourceUrl=url[0].rstrip(".,;") if url else None, notes=read(p / "notes.md") or "",
+                sourceUrl=url[0].rstrip(".,;") if url else None,
+                notes="\n\n".join(filter(None, (read(p / "notes.md"), read(p / "draft-review.md")))),
                 resume=read(p / "resume.md"), posting=read(p / "full-posting.txt"))
 
 
