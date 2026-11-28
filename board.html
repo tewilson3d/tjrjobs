@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Desk · Personal workspace</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #22392d;
+      --muted: #486251;
+      --green: #244d37;
+      --line: #cdd6c9;
+      --paper: #f7f6f1;
+      --white: #fff;
+      --wash: #e8eee5;
+      --alert: #8a361a;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 system-ui, sans-serif; }
+    header, main { max-width: 780px; margin: auto; padding-left: 16px; padding-right: 16px; padding-inline: clamp(16px, 5vw, 28px); }
+    header {
+      min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    header b { font-size: 22px; letter-spacing: -.04em; }
+    small, .eyebrow { font-size: 11px; letter-spacing: .12em; font-weight: 750; text-transform: uppercase; color: var(--muted); }
+    main { padding-top: 32px; padding-bottom: 48px; padding-block: clamp(30px, 7vw, 52px) 48px; }
+    h1, h2 { font: normal 39px/1.08 Georgia, serif; font-size: clamp(35px, 8vw, 56px); margin: 8px 0 12px; }
+    h2 { font-size: 32px; margin: 0; }
+    h3, label { font-size: 15px; font-weight: 740; margin: 0 0 8px; }
+    p { margin: 0; }
+    .intro { max-width: 51ch; color: var(--muted); }
+    .actions { display: flex; flex-wrap: wrap; margin: 20px -8px -8px 0; }
+    .actions > * { margin: 0 8px 8px 0; }
+    button, .button {
+      font: inherit; font-weight: 650; min-height: 44px; max-width: 100%; padding: 9px 15px; cursor: pointer;
+      background: var(--white); color: var(--green); border: 1px solid #819e8a; border-radius: 8px;
+    }
+    .button { display: inline-block; text-decoration: none; }
+    .button:hover { text-decoration: underline; }
+    button.primary { background: var(--green); color: var(--white); border-color: var(--green); }
+    button:disabled { opacity: .55; cursor: default; }
+    :focus { outline: 2px solid #216d51; outline-offset: 3px; }
+    :focus:not(:focus-visible) { outline: none; }
+    [hidden] { display: none !important; }
+    #status {
+      margin-top: 14px; display: flex; gap: 9px; align-items: baseline;
+      color: var(--muted); font-size: 14px; overflow-wrap: anywhere;
+    }
+    .dot { flex: none; width: 8px; height: 8px; margin-right: 2px; background: #62866a; border-radius: 50%; }
+    #status[data-state="busy"] .dot { background: #a76d18; }
+    #status[data-state="error"] .dot { background: var(--alert); }
+    .notice { color: var(--muted); font-size: 14px; margin-top: 8px; overflow-wrap: anywhere; }
+    .warning { color: var(--alert); }
+    .board { border-top: 1px solid var(--line); margin-top: 28px; padding-top: 22px; }
+    .board-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 12px; }
+    #count { color: var(--muted); font-size: 14px; white-space: nowrap; }
+    article, .empty { margin-top: 10px; background: var(--white); border: 1px solid #d7ddd4; border-radius: 10px; }
+    article { padding: 15px; }
+    .title { font: 700 19px/1.35 system-ui, sans-serif; margin: 5px 0 9px; word-wrap: break-word; }
+    .empty { padding: 18px; color: var(--muted); }
+    summary {
+      cursor: pointer; font-weight: 700; padding: 11px 0; min-height: 44px;
+      line-height: 1.45; overflow-wrap: anywhere; list-style-position: inside;
+    }
+    summary::marker { color: var(--green); }
+    .badge {
+      display: inline-block; vertical-align: middle; background: var(--wash);
+      color: var(--green); border-radius: 30px; padding: 2px 8px; font-size: 11px; font-weight: 700;
+    }
+    .notes { color: var(--muted); font-size: 14px; word-wrap: break-word; }
+    .notes p + p { margin-top: 7px; }
+    .card-body > section { border-top: 1px solid var(--line); padding-top: 14px; margin-top: 14px; }
+    .copy { white-space: pre-wrap; word-wrap: break-word; overflow-wrap: anywhere; margin: 0; font: inherit; }
+    .description {
+      background: var(--paper); border-radius: 7px; padding: 12px; max-height: 45vh; overflow: auto;
+      overscroll-behavior: contain; color: var(--muted); font-size: 14px;
+    }
+    form, label { display: block; }
+    textarea {
+      display: block; width: 100%; min-height: 220px; resize: vertical; background: var(--white);
+      color: var(--ink); border: 1px solid #819e8a; border-radius: 7px; padding: 10px; font: inherit;
+    }
+    .editor .actions { margin-top: 10px; }
+    .editor .saved-text { font-size: 14px; color: var(--muted); }
+    .document { margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <header><b>Job Desk</b><small>Personal workspace</small></header>
+  <main>
+    <p class="eyebrow">Your search board</p>
+    <h1>Find your next role.</h1>
+    <p class="intro">Search for openings and process anything you’ve added to the inbox. Review each job and make the résumé your own.</p>
+    <div class="actions">
+      <button type="button" class="primary" id="refresh" disabled>Search &amp; process inbox</button>
+      <button type="button" id="process" disabled>Prepare résumés</button>
+      <button type="button" id="retry" hidden>Refresh board</button>
+    </div>
+    <p id="status" role="status"><span class="dot" aria-hidden="true"></span><span id="statusText">Loading your board…</span></p>
+    <p class="notice" id="processHint"></p>
+    <p class="notice" id="actionMessage" role="status"></p>
+    <section class="board" aria-labelledby="jobsTitle">
+      <div class="board-heading"><h2 id="jobsTitle">Your jobs</h2><span id="count"></span></div>
+      <p class="empty" id="empty">Loading jobs…</p>
+      <div id="jobs"></div>
+    </section>
+  </main>
+  <template id="jobTemplate">
+    <article>
+      <span class="badge"></span>
+      <h3 class="title"></h3>
+      <div class="notes" hidden></div>
+      <div class="card-body">
+        <section>
+          <a class="button source" target="_blank" rel="noopener noreferrer" hidden>Open official posting</a>
+          <details>
+            <summary>View job description</summary>
+            <pre class="copy description" tabindex="0" aria-label="Job description"></pre>
+          </details>
+        </section>
+      </div>
+    </article>
+  </template>
+  <template id="editorTemplate">
+    <section class="editor">
+      <h4 style="font-size:15px;margin:0 0 8px"></h4>
+      <div class="saved-view">
+        <p class="saved-text"></p>
+        <div class="actions">
+          <button type="button" class="show" aria-expanded="false" hidden></button>
+          <button type="button" class="edit"></button>
+          <a class="button download" hidden>Download résumé</a>
+        </div>
+        <pre class="copy document description" tabindex="0" hidden></pre>
+      </div>
+      <form hidden>
+        <label></label>
+        <textarea></textarea>
+        <p class="notice draft-state"></p>
+        <div class="actions">
+          <button type="submit" class="primary save"></button>
+          <button type="button" class="cancel">Cancel</button>
+          <button type="button" class="latest" hidden></button>
+        </div>
+      </form>
+      <p class="notice feedback" role="status"></p>
+    </section>
+  </template>
+  <script>
+    'use strict';
+    const byId = id => document.getElementById(id);
+    const jobs = byId('jobs');
+    const cards = new Map();
+    const el = {
+      refresh: byId('refresh'), process: byId('process'), retry: byId('retry'),
+      status: byId('status'), statusText: byId('statusText'), actionMessage: byId('actionMessage'),
+      processHint: byId('processHint'), count: byId('count'), empty: byId('empty'),
+      template: byId('jobTemplate'), editorTemplate: byId('editorTemplate')
+    };
+    const fields = {
+      posting: {
+        heading: 'Full job posting', label: 'Paste the full current detail-page text (not a snippet or summary)',
+        empty: 'Paste the full posting before preparing a tailored résumé.',
+        add: 'Paste full posting', update: 'Edit posting', name: 'posting', path: 'posting'
+      },
+      resume: {
+        heading: 'Résumé', label: 'Résumé text',
+        empty: 'No résumé yet. Write your own or prepare a draft from a full posting.',
+        add: 'Create résumé', update: 'Edit résumé', name: 'résumé', path: 'save'
+      }
+    };
+    let board = null, active = null, reading = false, refreshQueued = false, failed = false, awaitingFresh = false;
+    let generation = 0, serial = 0;
+    const normalize = value => (value || '').replace(/\r\n?/g, '\n');
+    const savedValue = editor => typeof editor.card.job[editor.field] === 'string' ? editor.card.job[editor.field] : null;
+    const dirty = editor => editor.editing && editor.input.value !== normalize(editor.original);
+    const changedUpstream = editor => editor.editing && editor.original !== savedValue(editor);
+    const hasPosting = job => Boolean(job.posting && job.posting.trim());
+    const canProcess = () => board && board.configured && board.jobs.some(hasPosting);
+    const canWrite = () => board && !board.busy && !active && !failed && !awaitingFresh;
+    const text = (node, value) => { if (node.textContent !== value) node.textContent = value; };
+    const warnOnLeave = event => { event.preventDefault(); event.returnValue = ''; };
+    function syncLeaveWarning() {
+      if (Array.from(cards.values()).some(card => card.editors.some(dirty))) window.addEventListener('beforeunload', warnOnLeave);
+      else window.removeEventListener('beforeunload', warnOnLeave);
+    }
+
+    function renderCard(card) {
+      text(card.title, card.job.title);
+      text(card.desc, card.job.description || 'No description available.');
+      text(card.badge, !card.present ? 'Removed' : card.editors.some(dirty) ? 'Unsaved changes'
+        : !hasPosting(card.job) ? 'Needs full posting' : card.job.resume && card.job.resume.trim() ? 'Résumé ready' : 'Ready to process');
+      if (card.sourceValue !== card.job.sourceUrl) {
+        card.sourceValue = card.job.sourceUrl;
+        card.source.removeAttribute('href');
+        card.source.hidden = true;
+        if (typeof card.sourceValue === 'string' && /^https:\/\/(?:[a-z0-9-]+\.)*(?:linkedin\.com|jobsdb\.com|jobthai\.com)\//i.test(card.sourceValue)) {
+          card.source.href = card.sourceValue;
+          card.source.hidden = false;
+        }
+      }
+      renderNotes(card);
+      for (const editor of card.editors) renderEditor(editor);
+    }
+
+    function renderNotes(card) {
+      if (card.notesValue === card.job.notes) return;
+      card.notesValue = card.job.notes;
+      card.notes.textContent = '';
+      const lines = typeof card.notesValue === 'string' ? card.notesValue.split(/\r?\n/) : [];
+      for (const line of lines) {
+        const clean = line.trim().replace(/^#+\s+/, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+        if (!clean || /^(?:Notes|Next step)$/i.test(clean)) continue;
+        const p = document.createElement('p');
+        clean.replace(/\s*Tracker:.*$/, '').split(/\*\*/).forEach((part, index) => {
+          if (index % 2) {
+            const strong = document.createElement('strong');
+            strong.textContent = part;
+            p.appendChild(strong);
+          } else p.appendChild(document.createTextNode(part));
+        });
+        card.notes.appendChild(p);
+      }
+      card.notes.hidden = !card.notes.childElementCount;
+    }
+
+    function renderEditor(editor) {
+      const spec = fields[editor.field], exists = editor.card.present, value = savedValue(editor);
+      const isDirty = dirty(editor), conflict = changedUpstream(editor);
+      const hasValue = Boolean(value && value.trim());
+      const invalidDraft = !editor.input.value.trim() || editor.input.value.length > 100000;
+      editor.savedText.hidden = hasValue;
+      text(editor.savedText, spec.empty);
+      editor.show.hidden = !hasValue;
+      text(editor.show, `${editor.expanded ? 'Hide' : 'View'} ${spec.name}`);
+      editor.show.setAttribute('aria-expanded', editor.expanded ? 'true' : 'false');
+      editor.document.hidden = !hasValue || !editor.expanded;
+      text(editor.document, editor.expanded && hasValue ? value : '');
+      editor.download.hidden = editor.field !== 'resume' || !hasValue || !exists;
+      text(editor.edit, hasValue ? spec.update : spec.add);
+      editor.edit.disabled = !exists;
+      editor.view.hidden = editor.editing;
+      editor.form.hidden = !editor.editing;
+      editor.input.readOnly = editor.saving;
+      editor.cancel.disabled = editor.saving;
+      editor.latest.hidden = !exists || !conflict;
+      editor.latest.disabled = editor.saving;
+      editor.save.disabled = !canWrite() || !exists || conflict || !isDirty || invalidDraft;
+      text(editor.save, editor.saving ? 'Saving…' : `Save ${spec.name}`);
+      editor.draftState.classList.toggle('warning', !exists || conflict);
+      text(editor.draftState, !exists ? 'This job is no longer on the board. You can copy your changes before closing the editor.'
+        : conflict ? `The saved ${spec.name} changed while you were editing. Copy any changes you want to keep, then load the latest version.`
+        : isDirty && invalidDraft ? 'Enter between 1 and 100,000 characters.'
+        : isDirty ? 'Unsaved changes.' : `Changes aren’t saved until you tap Save ${spec.name}.`);
+    }
+
+    function render() {
+      const configured = board && board.configured, busy = board && board.busy, count = board ? board.jobs.length : 0;
+      el.refresh.disabled = !canWrite();
+      el.process.disabled = !canWrite() || !canProcess();
+      el.retry.hidden = !failed;
+      el.retry.disabled = reading || !!active;
+      text(el.refresh, active === 'refresh' ? 'Starting search…' : 'Search & process inbox');
+      text(el.process, active === 'process' ? 'Starting preparation…' : 'Prepare résumés');
+      el.status.dataset.state = failed ? 'error' : active || busy ? 'busy' : 'idle';
+      text(el.statusText, failed ? 'Couldn’t refresh the board. Retrying automatically.'
+        : !board ? 'Loading your board…' : active === 'refresh' ? 'Starting the search and inbox processing…'
+        : active === 'process' ? 'Requesting résumé preparation…' : busy ? (board.status || 'A task is running…')
+        : awaitingFresh ? 'Refreshing the board…' : (board.status || 'Ready.'));
+      const hint = !board ? '' : !configured ? 'Automatic résumé preparation isn’t set up yet. You can still search and edit.'
+        : count && !canProcess() ? 'Save a full job posting to enable résumé preparation.' : '';
+      text(el.processHint, hint);
+      el.processHint.hidden = !hint;
+      text(el.count, board ? `${count} ${count === 1 ? 'job' : 'jobs'}` : '');
+      el.empty.hidden = cards.size > 0;
+      text(el.empty, !board ? (failed ? 'Jobs couldn’t be loaded.' : 'Loading jobs…')
+        : 'No jobs yet. Start with Search & process inbox.');
+      for (const card of cards.values()) renderCard(card);
+    }
+
+    function edit(editor) {
+      editor.editing = true;
+      editor.original = savedValue(editor);
+      editor.input.value = editor.original || '';
+      message(editor.feedback, '');
+      renderCard(editor.card);
+      syncLeaveWarning();
+      editor.input.focus();
+    }
+
+    function closeEditor(editor) {
+      const { card } = editor;
+      editor.editing = false;
+      editor.input.value = '';
+      if (!card.present && !card.editors.some(item => item.editing)) {
+        card.root.remove();
+        cards.delete(card.job.id);
+        render();
+      } else {
+        renderCard(card);
+        if (card.present) editor.edit.focus();
+      }
+      syncLeaveWarning();
+    }
+
+    function createCard(job) {
+      const root = el.template.content.firstElementChild.cloneNode(true);
+      const get = selector => root.querySelector(selector);
+      const card = { job, root, present: true, title: get('.title'), badge: get('.badge'), desc: get('.description'),
+        source: get('.source'), notes: get('.notes') };
+      card.editors = Object.keys(fields).map(field => createEditor(card, field, get('.card-body')));
+      cards.set(job.id, card);
+      jobs.appendChild(root);
+      return card;
+    }
+
+    function createEditor(card, field, container) {
+      const root = el.editorTemplate.content.firstElementChild.cloneNode(true);
+      const get = selector => root.querySelector(selector);
+      const editor = { card, field, editing: false, saving: false, expanded: false, original: null,
+        view: get('.saved-view'), savedText: get('.saved-text'), edit: get('.edit'), form: get('form'),
+        input: get('textarea'), cancel: get('.cancel'), latest: get('.latest'), save: get('.save'),
+        draftState: get('.draft-state'), feedback: get('.feedback'),
+        show: get('.show'), document: get('.document'), download: get('.download') };
+      const spec = fields[field];
+      text(get('h4'), spec.heading);
+      text(get('label'), spec.label);
+      text(editor.latest, `Load latest ${spec.name}`);
+      editor.input.id = field + '-' + ++serial;
+      editor.document.id = 'saved-' + serial;
+      editor.document.setAttribute('aria-label', 'Saved ' + spec.name);
+      editor.show.setAttribute('aria-controls', editor.document.id);
+      editor.input.spellcheck = field === 'resume';
+      get('label').htmlFor = editor.input.id;
+      if (field === 'resume') {
+        editor.download.href = '/api/download/' + encodeURIComponent(card.job.id);
+        // Older Safari can follow the link using the server's attachment header.
+        editor.download.setAttribute('download', '');
+      }
+      editor.show.onclick = () => { editor.expanded = !editor.expanded; renderEditor(editor); };
+      editor.edit.onclick = () => edit(editor);
+      editor.input.oninput = () => { renderCard(card); syncLeaveWarning(); };
+      editor.cancel.onclick = () => {
+        if (!dirty(editor) || confirm(`Discard your unsaved ${spec.name} changes?`)) {
+          message(editor.feedback, '');
+          closeEditor(editor);
+        }
+      };
+      editor.latest.onclick = () => {
+        if (!dirty(editor) || confirm(`Replace your unsaved changes with the latest saved ${spec.name}?`)) edit(editor);
+      };
+      editor.form.onsubmit = event => { event.preventDefault(); save(editor); };
+      container.appendChild(root);
+      return editor;
+    }
+
+    function applyBoard(next) {
+      board = next;
+      const ids = new Set(next.jobs.map(job => job.id));
+      for (const [id, card] of cards) {
+        if (ids.has(id)) continue;
+        if (card.editors.some(editor => editor.editing)) card.present = false;
+        else { card.root.remove(); cards.delete(id); }
+      }
+      for (const job of next.jobs) {
+        const card = cards.get(job.id) || createCard(job);
+        card.present = true;
+        card.job = job;
+        // Keep the editor and its original snapshot intact between polls.
+      }
+    }
+
+    function request(method, path, payload) {
+      // XHR also works in Safari versions without fetch or AbortController.
+      return new Promise((resolve, reject) => {
+        const xhr = new XMLHttpRequest();
+        xhr.open(method, path, true);
+        xhr.timeout = method === 'GET' ? 10000 : 30000;
+        if (method === 'POST') xhr.setRequestHeader('Content-Type', 'application/json');
+        xhr.onload = () => {
+          let data;
+          try { data = JSON.parse(xhr.responseText); } catch (error) { data = null; }
+          if (xhr.status < 200 || xhr.status >= 300 || !data) {
+            reject(new Error((data && data.message) || `Request failed (${xhr.status}).`));
+          } else {
+            resolve(data);
+          }
+        };
+        xhr.onerror = () => reject(new Error('Couldn’t connect. Check your connection and try again.'));
+        xhr.ontimeout = () => reject(new Error('No response yet. Check the board before trying again.'));
+        xhr.send(method === 'POST' ? JSON.stringify(payload) : null);
+      });
+    }
+
+    function refresh() {
+      if (active) return;
+      if (reading) { refreshQueued = true; return; }
+      reading = true;
+      const started = generation;
+      return request('GET', '/api/board').then(next => {
+        if (!Array.isArray(next.jobs)) throw new Error('Invalid board response');
+        if (started === generation) { applyBoard(next); failed = false; awaitingFresh = false; }
+      }).catch(() => {
+        if (started === generation) { failed = true; awaitingFresh = false; }
+      }).then(() => {
+        reading = false;
+        render();
+        if (refreshQueued) { refreshQueued = false; refresh(); }
+      });
+    }
+
+    function post(action, payload) {
+      return request('POST', '/api/' + action, payload).then(data => {
+        if (typeof data.message !== 'string') throw new Error('Couldn’t confirm the result. Check the board before trying again.');
+        return data.message;
+      });
+    }
+
+    function message(node, value, isError = false) {
+      node.classList.toggle('warning', isError);
+      text(node, value);
+    }
+
+    function finishWrite() {
+      active = null;
+      awaitingFresh = true;
+      render();
+      return refresh();
+    }
+
+    function run(action) {
+      if (!canWrite() || (action === 'process' && !canProcess())) return;
+      generation++;
+      active = action;
+      message(el.actionMessage, '');
+      render();
+      return post(action, {}).then(
+        result => message(el.actionMessage, result),
+        error => message(el.actionMessage, error.message, true)
+      ).then(finishWrite);
+    }
+
+    function save(editor) {
+      const { card, field, original } = editor;
+      const value = editor.input.value;
+      if (!canWrite() || !card.present || changedUpstream(editor) || !dirty(editor)
+          || !value.trim() || value.length > 100000) return;
+      generation++;
+      active = 'save';
+      editor.saving = true;
+      message(editor.feedback, '');
+      render();
+      return post(fields[field].path, { id: card.job.id, [field]: value, original }).then(result => {
+        card.job = Object.assign({}, card.job, { [field]: value });
+        closeEditor(editor);
+        message(editor.feedback, result);
+      }, error => {
+        message(editor.feedback, error.message, true);
+      }).then(() => {
+        editor.saving = false;
+        return finishWrite();
+      });
+    }
+
+    el.refresh.onclick = () => run('refresh');
+    el.process.onclick = () => run('process');
+    el.retry.onclick = refresh;
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
+    setInterval(() => { if (!document.hidden) refresh(); }, 5000);
+    refresh();
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+[Unit]
+Description=Private Job Desk
+After=network-online.target
+[Service]
+User=exedev
+WorkingDirectory=/home/exedev/tjrjobs
+EnvironmentFile=/etc/tjrjobs.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 board_server.py
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/home/exedev/tjrjobs
+[Install]
+WantedBy=multi-user.target

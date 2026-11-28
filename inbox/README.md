@@ -21,3 +21,28 @@ The supplied resume and references PDF remains at `resumes/Thitirat_Supakditnont
 6. Move local intake files to `processed/` only after checking that the extracted information and provenance were saved. Preserve original supplied documents. Do not delete material from an external inbox or account.
 
 Receiving a job link or processing a document does not authorize sending a message, uploading applicant information, or submitting an application.
+
+## What Job Desk can import
+
+The board can import UTF-8 `.txt` and `.md` files placed directly in
+`job-descriptions/` that identify one LinkedIn, JobsDB Thailand, or JobThai
+listing by its detail URL. A link or summary is saved as an **unverified
+lead**, not a full posting. Notes, résumés, unsupported files, and conflicts
+stay in the inbox for manual review. The board does not merge profile facts
+or verify whether a listing is still open.
+
+To supply a full posting, use an explicit source and marker as shown below,
+then paste the complete listing verbatim. `Title:` is optional.
+
+```text
+Title: Example company — Quality Manager
+Source: https://www.linkedin.com/jobs/view/1234567890
+
+Full posting:
+[Paste the full listing here.]
+```
+
+If a packet already exists, additional source material is saved beside its
+research notes, not in place of them. A different existing full posting
+requires manual review. Files are moved to `processed/` only after the saved
+evidence is checked.
