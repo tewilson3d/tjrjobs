@@ -1,257 +1,87 @@
-# Te Wilson
+# Thitirat Supakditnont
 
-**Technical Art Director · Principal Technical Artist**
+**Quality Management · Supplier Quality · Continuous Improvement**
 
-tewilson3d@gmail.com | tewilson.exe.xyz | linkedin.com/in/te-wilson
+Chonburi, Thailand · thitirat.supakditnont@outlook.com · 064-539-9422
 
-> **This is the master superset — never send it as-is.** Tailor a 2-page variant per
-> posting into `applications/<folder>/resume.md`. See [01-resume-guide.md](01-resume-guide.md).
-> Items marked **[NEED]** are missing metrics — filling them is the highest-value work
-> available on this document.
-> **Depth rule (Te, 2026-09-26):** Use this master as the baseline for substantive experience,
-> not a menu of one or two highlights per employer. Preserve distinct relevant systems,
-> tools, production scope and leadership; tailor by emphasis and ordering. See the required
-> master-coverage review in `01-resume-guide.md` before removing evidence for length.
+> Working master for tailoring to individual vacancies. Confirm contact details, current location, target roles, and the reported achievement figures with Thitirat before use. The [original résumé](resumes/Thitirat_Supakditnont_Resume___References.pdf) and [career evidence](source-profile/career-history.md) support the content below. Education, personal certifications, language levels, and LinkedIn URL remain unconfirmed and are omitted.
 
----
+## Professional Summary
 
-## Summary
+Manufacturing quality and operations leader experienced in quality management systems, supplier quality, audits, customer issue resolution, and continuous improvement. Most recently served as Quality Manager at Stanley Black & Decker, working with local and overseas suppliers, global quality teams, and technical centers in Taiwan and the United States. Earlier roles span electronics quality assurance, garment manufacturing engineering, document control, maintenance, and production leadership.
 
-Technical art director and principal technical artist with 20+ years in games. Deep experience in rigging and animation systems across DCC and game engines, building tools and supporting artists from hands-on production through technical leadership. Most recently led AI R&D pipeline development at Series Entertainment, developing creative tools and releasing games for mobile and HTML5.
+## Core Capabilities
 
-*Alternate openings by track, pick one per application:*
+Quality Management Systems (QMS) · Audit Management · Corrective and Preventive Action (CAPA) · Root-Cause Analysis · 8D / PDCA / 5 Why / Fishbone · Statistical Process Control (SPC) · Supplier Quality · PPAP / SPPAP · New Product Quality · Document and Inspection Control · Calibration · Process Improvement · Team Development · Industrial Engineering · 5S
 
-**Game content pipelines:** Technical art director and principal technical artist with 20+ years building game content pipelines across characters, environments, animation, weapons, and vehicles. Develops shared tools, asset workflows, and DCC-to-engine integration for production teams, from hands-on development through technical leadership. Most recently led AI R&D pipeline development at Series Entertainment, building creative tools and releasing games for mobile and HTML5.
+## Professional Experience
 
-**Technical art leadership:** Lead technical artist with 20+ years in games, combining hands-on pipeline development with team leadership. Experienced in managing and mentoring technical artists, directing cross-discipline production, and setting priorities and performance standards. Builds character and environment pipelines across DCC tools and game engines, with recent experience guiding teams in AI workflows and developing games from prototype through release.
+### Stanley Black & Decker, Inc.
 
-**Track A (Director):** Technical art director with 20+ years in games and 8+ years
-leading technical art at Microsoft, Tencent, Riot, and Star Atlas. Set studio and
-cross-studio technical standards, managed external vendor studios, and ran the character
-pipelines on League of Legends, Valorant, and Overwatch.
+**Quality Manager** · August 2021–October 2026
+Bangpakong, Chachoengsao, Thailand
 
-**Track B (IC, multi-hat):** Principal technical artist with 20+ years building game
-content pipelines for some of the biggest games, including League of Legends, Valorant,
-Overwatch, and Star Atlas. Ships tools *and* games, with three games taken to public
-release for mobile and HTML5 in Three.js, Phaser, and Unity. Python/Qt tools engineering
-across Maya, Blender, Houdini, Unreal, Unity, GoDot, and Phazer, plus recent production AI pipeline work.
+- Led quality management systems, policies, and procedures to meet customer, regulatory, industry, and company requirements.
+- Managed internal and external audits, CAPA follow-up, inspection processes, document control, and quality records; communicated performance, risks, and improvement plans to leadership.
+- Implemented Global Quality Procedures at the Thailand plant and worked with operations, engineering, supply chain, customer service, distribution centers, and global quality teams to resolve nonconformances and customer complaints.
+- Led local and overseas supplier audits, evaluations, NCMR follow-up, and SPPAP reviews and approvals; collaborated with global and regional supplier quality engineers on common procedures and supplier improvement.
+- Supported NPD Phase Gate milestones and PPAP qualification with Taiwan and US teams; aligned laboratory testing SOPs with global technical centers and planned test-equipment upgrades.
+- Developed quality team members and promoted quality awareness across manufacturing functions.
 
-Unreal: deep experience with Blueprints, Animation Blueprints, the Gameplay Ability
-System (GAS), AngelScript, Control Rig, World Partition, Nanite, and performance
-profiling and optimization.
+**Selected achievements**
 
-*{Selection note (Te, 2026-08-24): not every item fits every role — surface the subset
-that matches the posting. World Partition fits general and environment roles and
-"doesn't hurt" on character ones; AnimBP/Control Rig/GAS are character-and-gameplay
-facing; Nanite/profiling are environment-and-performance facing; Blueprints always.
-Full guidance table: source-profile/technical_programming.md § Per-role Unreal subset.
-When the posting fits no bucket, ask Te which items matter.}*
+- Reduced scrap from **over 3.43% in 2022 to 1.88% year to date through September 2026**.
+- Completed **17 PcX process excellence projects during 2024–2026**, with approximately **US$600,000 in annual savings** reported, and advanced proactive manufacturing process controls.
+- Served as QMR, maintaining and renewing plant ISO 9001:2015 certification, EU/UK quality system approvals for material measures of length, and Thailand CWM certifications for tape products.
+- Facilitated Q3 Leader Level Set Training in **September 2024** for managers, plant leaders, and cross-functional teams at Bang-Pakong and Ayuthaya plants, covering quality culture, root-cause problem solving, and continuous improvement.
 
-*(Track C folded into Track B, 2026-08-24 — Te: someone at his senior level should always
-be wearing multiple hats, so the ships-tools-AND-games identity belongs in the IC opening
-rather than a separate track. Adjust the leading title per the level-match rule: Senior /
-Principal / plain, matching the posting. Track D keeps its letter because it mirrors the
-role-track taxonomy in 03-jobs-guide.)*
+**Quality Engineer** · October 2010–August 2021
+Bangpakong, Chachoengsao, Thailand
 
-**Track D (AI R&D / Generative):** AI pipeline and workflow developer who turns raw model
-capability into production-ready creative systems. Designs and productionizes node-based
-ComfyUI workflows and web tools across art, character, narrative, and editorial use cases,
-most recently an Avatar Creator that cut character creation from over a week to roughly
-five minutes. trains custom LoRAs, deep experience using Stable Diffusion, Flux, Gemini, Qwen, LTX, WAN, Seedance, and all 3D mesh-generation models.
-Behind it, 20+ years building content pipelines and artist-facing tools where quality,
-speed, usability, and consistency all had to coexist: the production mindset that makes
-generative workflows genuinely useful rather than merely novel.
+- Supported QMS implementation, internal process and product audits, external audits, and CAPA follow-up.
+- Investigated process failures, nonconformances, and customer complaints using 8D, 5 Why, PDCA, and Fishbone methods; worked with operations, process engineering, and maintenance to prevent recurrence.
+- Monitored first-pass yield, scrap, and defect trends; performed SPC analysis and presented findings to quality and plant management.
+- Maintained inspection standards, work instructions, Quality Workstation Standards, and quality records.
+- Supported supplier audits, evaluations, NCMR follow-up, and SPPAP/PPAP review and approval; trained inspectors, technicians, and operators in quality standards and inspection practices.
 
-*(Track D draws on `resumes/Te_Wilson_CV_AI_Master.docx`, the AI-forward variant. Use its
-"AI Pipeline & Workflow Developer" title line in place of "Technical Art Director ·
-Principal Technical Artist" when the posting is AI-first rather than games-first.)*
+### Majic Link Garment Co., Ltd.
 
----
+**Assistant Engineering Manager / Acting Manager, Engineering Department** · June 2009–July 2010
+Banpho, Chachoengsao, Thailand
 
-## Experience
+- Led plant improvement projects and managed Industrial Engineering and Maintenance / Facilities sections.
+- Directed productivity initiatives; reviewed operation breakdowns, manpower allocation, Standard Allowed Minutes, and line layouts for new and revised styles.
+- Analyzed efficiency and production bottlenecks and developed improvement plans with engineering and production teams.
+- Managed maintenance budgets, spare parts, facility programs, and equipment reliability; supported sewing technicians and production operations.
 
-### Technical AI R&D Pipeline Lead / Game Developer | Series Entertainment
-**2024 – 2026** | Remote
+### Delta Electronics Co., Ltd.
 
-- Built a prompt-driven Avatar Creator for Maya, Blender, and HTML, cutting avatar creation from **over a week to roughly 5 minutes**
-- Built AI-powered production pipelines for the narrative, art, character, and marketing teams
-- Guided teams in using AI tools and choosing workflows for their production needs
-- Set technical direction for 3D game content across multiple game types, serving as the primary expert for character and environment pipelines
-- Evaluated and integrated image and 3D mesh generation models into production workflows, including Stable Diffusion, Flux, Gemini image, Tripo, Meshy.ai, and Hunyuan3D
-- Prototyped games for mobile and HTML5 in Three.js, Phaser, and Unity, taking three to public release
-- Built mobile and HTML5 games end to end in Three.js, Phaser, and Unity, taking three to public release
-- Built custom pixel-art tooling
-- Developed and managed the Maya and Blender tools for the character and environment teams
+**QA Senior Engineer (Engineer Level 4)** · July 2005–May 2009
+Wellgrow Industrial Estate, Chachoengsao, Thailand
 
-> **Series leadership clarification (Te, 2026-09-26):** the AI guidance, technical direction
-> and end-to-end game-development bullets are grounded in experience_01.md. Select either
-> the "Prototyped games" or "Built mobile and HTML5 games end to end" bullet, not both;
-> they describe the same body of work. End-to-end development does not mean sole technical
-> artist at the studio or exclude collaborators.
+- Delivered quality engineering support for rotor and plastic injection parts, working with engineering, QC, and assembly teams on failure analysis and corrective action.
+- Investigated customer-returned defects using 8D reports and monitored defect trends to reduce scrap and rejection.
+- Coordinated inspection-tool selection, calibration, and use; reviewed First Article Inspection and Lot Acceptance Inspection reports against customer requirements.
+- Established and maintained customer-specific workmanship standards.
 
-> **Removed 2026-09-18 (Te):** the *"Built a prompt-driven video editing tool generating
-> layouts and imagery for production and marketing"* bullet. The fact stays in
-> [experience_01.md](source-profile/experience_01.md) (SSOT is never trimmed); it is no longer
-> a resume bullet and must not be selected into variants. Active packets were swept the same
-> day; `interviews/` and frozen packets were left as they were.
+### Wacoal Kabinburi Co., Ltd.
 
-### Technical Art Director | Star Atlas
-**2022 – 2024** | Remote
+**Engineer / Acting Manufacturing Technology & DCC Department Head** · September 2003–February 2005
+Sahapat Industrial Park, Kabinburi, Prachinburi, Thailand
 
-- Directed technical art across vehicles, environments, and outsourced production for a UE5 open-world space title
-- Directed work for up to **30 artists** across technical art, environment technical art, and environment art
-- Served as product lead for the main map, setting day-to-day priorities and making delivery decisions against performance requirements
-- Managed **4 external vendor studios** across all art disciplines
-- Designed and managed art tools across Maya, Blender, and 3ds Max
-- Built a modular rigging toolset supporting all characters and vehicles
-- Built the DCC exporters for skinned and **Vehicle Nanite** Unreal assets
-- Built procedural environment pipelines using Unreal's PCG system
-- Built an Unreal look-dev review tool that enforced a consistent quality bar across four outsourced studios on daily asset approvals
-- Set quality and performance benchmarks for the entire art pipeline
+- Helped establish ISO 9001:2000 QMS with external consultants; served as Internal Quality Audit Lead Auditor and a management committee member.
+- Managed the Document Control Center, production specifications, quality documents, and plant calibration system.
+- Directed QC/QA activities and coordinated new-style introductions, in-process inspection improvements, and manufacturing development.
+- Supervised industrial sewing-machine maintenance and spare parts control; coordinated company-wide 5S and improvement activities.
 
-### Technical Art Director | Tencent, Kaiju Studio (TiMi Seattle)
-**2020 – 2022** | Seattle, WA
+### Maxima Electronics Co., Ltd.
 
-- Second hire at Kaiju, Tencent's new Seattle studio under TiMi, which grew to ~25: helped hire four directors (art, technical, environment art, character art) and sat in on every engineering and art hire
-- Co-authored the studio's values with the Art and Technical Directors and ran the technical art initiative, art pipeline, and performance from day one
-- Designed and built the complete rigging and animation pipeline toolset
-- Handled all monster and creature rigging
-- Partnered with engineering on monster pathfinding to define movement and game feel
-- Drove rigging standardization across Tencent's central game teams in coordination with HQ
-- Set Unreal quality and performance standards
+**Production Control Staff / Acting Assistant Section Head** · June 2001–June 2003
+Khon Kaen, Thailand
 
-### Technical Art Director | Bonfire Studios, *Arkheron*
-**2019 – 2020** | Irvine, CA
+- Controlled final assembly, re-inspection, and packing operations against production plans and performance targets.
+- Managed approximately **300 production operators** and supported efficient workforce allocation.
+- Developed and maintained production areas to meet clean-room standards and coordinated process improvements and new model introductions.
+- Advised on 5S and QC activities and designed and delivered technical and operational training.
 
-- Built and managed the character rigging and animation pipeline across all DCC applications and Unity for a 5-person team
-- Built the Unity tooling that carried content from DCC into the game
-
-### Technical Art Director | Microsoft, Global Publishing / Xbox Avatars
-**2017 – 2019** | Redmond, WA
-
-- Set visual quality and technical standards across Microsoft's first-party game portfolio
-- Ran the game-content creation pipeline across DCC and Unreal tooling for first-party developer support
-- Built an RBF-driven clothing system that auto-fit **every garment across all 14 Xbox Avatar proportions**, replacing manual per-proportion fitting
-
-> **Two roles at Riot, not three** (confirmed 2026-08-01). Lead on *League of Legends*,
-> then **promoted to Principal at the move off League** — covering the cinematics work and
-> then *Valorant*. Years are marked approximate because Te has confirmed the split but not
-> the exact boundary. Keep the `~` on Riot applications, where their own records can check.
-
-### Principal Technical Artist | Riot Games, *Valorant* / Cinematics
-**~2014 – 2017** | Los Angeles, CA
-
-- Built the character and weapon rigging systems and toolset covering **all agents and all weapons**, the foundation Valorant shipped on
-- Wrote a **runtime rig in Unreal 4 driving recoil, lean, and most first-person actions** for characters and weapons, building before Control Rig existed
-- Designed and built an **asynchronous, bidirectional Maya ↔ Unreal 4 environment tool** using Maya scene assembly and a **custom Unreal plug-in** reading JSON, the placement system behind essentially every object in the environment
-- Sole rigging technical artist supporting an animation and modeling team of 6–8
-- Built a **custom joint-based facial tool mimicking a blendshape FACS system**, covering facial rigging across FACS-based and feature-animation-style setups
-- Delivered facial and body rigging for three cinematic productions (unreleased)
-
-> **The joint-based FACS bullet was promoted into the master 2026-08-24**, during the Sony
-> intake. It is not new material: Te confirmed the tool 2026-08-14 and
-> [source-profile/experience_06.md](source-profile/experience_06.md) § B1 names it *"the lead
-> facial credential in letters and resume summaries."* It had never reached the master, so no
-> variant could select it and every facial-facing posting was answered with deformation
-> language alone. Standing source phrasing: *"facial rigging across FACS-based and
-> feature-animation-style systems, including a custom tool that mimics a blendshape FACS
-> system using joints."*
-> **[NEED — Te]:** tool name, why joints instead of blendshapes (performance? pipeline?),
-> whether it fed the Valorant-era pipeline, and any numbers (rig count, controls, time saved).
-> A metric would make this one of the stronger bullets on the document.
-
-### Lead Character Technical Artist | Riot Games, *League of Legends*
-**~2012 – 2014** | Los Angeles, CA
-
-- Led technical art for the champion and skins teams with **5 direct reports**, growing people into senior and lead roles
-- Designed and wrote the initial Maya rigging and animation toolset for League of Legends, used for **Darius (#87) and every champion since**
-- Managed and contributed to the central tech art code repository used by **60+ artists across Riot**
-
-### Senior Technical Artist | Blizzard Entertainment, *Overwatch* / Titan
-**2010 – 2012** | Irvine, CA
-
-- Built the modular rigging components, cloth tools, animation workflow tooling, and DCC↔engine importers/exporters for Overwatch during its Titan-era development
-- **Out of all the characters worked on, 8 shipped in Overwatch**, including Tracer, Reaper, Soldier: 76, Genji, Zenyatta, Widowmaker, and Reinhardt
-- Delivered the daily toolset for an 8–12 person animation and art team, working across the tech art, design, animation, and engineering groups
-
-### Senior Character TD / Animator | Electronic Arts
-**2005 – 2010** | Redwood Shores, CA
-
-- Worked with the UCap (Universal Capture) performance-capture facial system on *Tiger Woods PGA Tour*
-- Delivered rigging and animation tools for in-game and cinematic production on *Dante's Inferno*
-
-> ⚠️ **UCap corrected 2026-09-18 (Te):** *"I didn't build the UCAP system. I just worked
-> with it. It's an invention from another person."* The former bullet, *"Built a UCap facial
-> system with 80 joints plus a data-transfer pipeline to in-game characters … covering 10
-> characters"*, is retired and must not be selected into any variant. The bullet above is
-> the conservative replacement. **[NEED: Te]** whether any of the 80-joint game-side rig,
-> the data-transfer pipeline, or the 10-character count was his own work; until he says so,
-> none of it goes on a document. Packets in `applied/` still carry the old wording and are
-> frozen; see [experience_08.md](source-profile/experience_08.md) for the full record.
-- Handled character and prop rigging on *Godfather II*
-- Contributed character rigging and animation tools across *The Simpsons Game*, *The Godfather*, and *Catch of the Day*
-- Shipped across six titles spanning photoreal sports, stylized cartoon, dark fantasy, and crime drama
-
-### Additional Experience
-**1996 – 2009**
-
-- **mGear 3.0** (Open-Source Contributor), Contributed to the mGear 3.0 development team, helping extend the framework (originally film-focused) toward game-development workflows
-- **Cogswell Polytechnical College**: Character TD Consultant / Mentor (2009, concurrent with EA), Rebuilt the character rig and pipeline; mentored students through final-production character setups for *Project X*
-- **Gener8Xion Entertainment**, Character TD / Animator (2004–2005), Maya and Massive rigs for the feature film *One Night With the King*; built animation libraries for the Massive crowd pipeline
-- **Namco Hometek**: Character TD / Animator (2004), Cinematic and in-game animation, character setup, and tool development on *Kill Switch*, *Adversary*, and *Displacement: City Under Siege*
-- **CritterPix Studios**, Character TD / Animator (2003–2004), Animated short pilot for a feature film under aggressive timelines
-- **Ronin Entertainment**, Character TD / Animator (2000–2003), Animated eight martial-arts fighting styles for *Bruce Lee*; contributed to *American McGee's Oz*
-- **TribeFX**: Character TD / Animator (1998–1999), Character setup, animation, modeling, and lighting on an architectural fly-through; five-person team
-- **Intelecon**: Animator / Modeler (1996–1998), Character, logo, and product animation for broadcast, trade shows, commercials, and music videos
-
----
-
-## Selected Systems
-
-*Use on longer variants or when the posting is systems-heavy. Cut for 2-page versions
-where the experience bullets already carry these.*
-
-**Prompt-Driven Avatar Creator** (Series Entertainment): Generates avatars from natural-language prompts across Maya, Blender, and HTML. Single system, three incompatible runtimes. Cut creation from over a week to ~5 minutes.
-
-**Runtime Weapon & Character Rig, Unreal 4** (Riot / *Valorant*): Runtime rig driving recoil, lean, and first-person actions. Written before Control Rig existed, because the engine offered no equivalent.
-
-**Asynchronous Maya ↔ Unreal Environment Tool** (Riot / *Valorant*), Bidirectional, round-trip-safe object placement via Maya scene assembly and a custom UE4 plug-in reading JSON. Placed essentially every object in the environment.
-
-**RBF Auto-Fit Clothing System** (Microsoft), Radial-basis-function deformation auto-fitting every garment across all 14 Xbox Avatar proportions.
-
-**League of Legends Rigging Toolset** (Riot), Original Maya rigging and animation toolset for the champion pipeline. Darius (#87) was the first champion built in it; every champion since has shipped through it.
-
-> **UCap Facial System (EA) removed from Selected Systems 2026-09-18.** Te worked with the
-> system; he did not build it. See the correction note under the EA experience block.
-
-**Unreal Look-Dev Review Tool** (Star Atlas), Consistent quality bar enforced across four outsourced vendor studios on daily asset approvals.
-
----
-
-## Technical Skills
-
-| Domain | Detail |
-|---|---|
-| **Technical Art** | Character, creature, weapon, and vehicle rigging; facial and body deformation; blendshape and FACS-based facial systems; RBF systems; skinning and weight painting; ragdoll and cloth simulation; performance capture pipelines |
-| **Pipeline** | Cross-DCC architecture, asynchronous DCC↔engine sync, Unreal and Unity tool development, look-dev tooling, procedural pipelines (Unreal PCG), animation libraries, data-transfer systems |
-| **Languages** | Python, C#, C++, TypeScript, JavaScript, HLSL/GLSL, MEL |
-| **DCC** | Maya (incl. Maya API, scene assembly), Blender, Houdini, MotionBuilder; Adobe Creative Cloud, Affinity suite, Substance Painter & Designer |
-| **Engines** | Unreal Engine 4 & 5 (Control Rig, runtime rigging, **custom C++ plug-in development**, Gameplay Ability System (GAS), AngelScript, World Partition, Nanite, Chaos, Anim Dynamics, Rigid Bodies, Cloth, PCG, Blueprints, Animation Blueprints, MetaHuman), proprietary engines (EA, Blizzard, Riot; 2005–2017), Unity, Three.js, Phaser |
-| **Performance** | Whole-game profiling (RenderDoc, NVIDIA Nsight, Unreal Insights); draw-call, CPU, GPU, and memory optimization; long-running game-logic and per-tick profiling; material and texture budgets; LOD and per-platform targets |
-| **Tools / UI** | Qt, PySide, artist-facing tool development, mGear, Perforce, Git, Jira |
-| **AI / Generative** | ComfyUI, Stable Diffusion, Flux, Gemini image, ControlNet, **LoRA training & fine-tuning**, PyTorch, diffusers, transformers, Hugging Face, Claude/GPT APIs; 3D mesh generation (Tripo, Meshy.ai, Hunyuan3D); video (LTX, WAN, Runway) |
-| **Leadership** | Technical art direction, direct reports, external vendor studio management, cross-studio standards, mentoring |
-
----
-
-## Selected Credits
-
-League of Legends · Valorant · Overwatch · Xbox Avatars · Star Atlas · Dante's Inferno ·
-Tiger Woods PGA Tour · Godfather II · The Simpsons Game · The Godfather ·
-Bruce Lee · American McGee's Oz · Kill Switch · One Night With the King
-
----
-
-## Education
-
-**B.A., Computer Animation** | Art Institute of Dallas | 1994–1998
+> Tailoring notes: Keep the full chronology in this master. Select and order relevant evidence for each application without altering facts. The latest source employment ends in October 2026; current work status and availability are unconfirmed. The scrap figures compare a 2022 result with a September 2026 YTD result. The US$600,000 figure is approximate annual savings reported in the source, not a cumulative three-year total. Organizational certifications belong under work experience, not personal credentials. Do not add referees or sensitive personal details from PDF p. 1 to application copies by default.

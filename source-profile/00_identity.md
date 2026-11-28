@@ -1,54 +1,25 @@
+# Thitirat Supakditnont
 
-# Te Wilson
+## Source and status
 
-Email: tewilson3d@gmail.com
-Website / Portfolio: https://tewilson.exe.xyz/
-LinkedIn: linkedin.com/in/te-wilson
+Primary source: [Thitirat Supakditnont — Resume & References](../resumes/Thitirat_Supakditnont_Resume___References.pdf), five pages, supplied by the user on 24 November 2026. This profile describes the user's friend. Facts below come from the PDF unless explicitly identified as a user instruction or an open question.
 
-**Location is deliberately omitted** from resumes and cover letters (Te's call,
-2026-08-01). Do not add a city/state line to any generated document. Remote-only is
-the posture; relocation willingness, when it applies to a specific posting, belongs in
-the cover letter body, not in a header location field.
-*(LinkedIn is the one exception — see [06-linkedin-guide.md](../06-linkedin-guide.md).)*
-Professional Credential: *(none listed — see education.md)*
+| Field | Source fact | Status |
+|---|---|---|
+| Name | Thitirat Supakditnont | PDF pp. 1–5 |
+| Professional positioning | Quality management leader and operational excellence specialist | PDF p. 2 |
+| Email | thitirat.supakditnont@outlook.com | PDF p. 1; confirm preferred application email |
+| Telephone | 064-539-9422 | PDF p. 1; formatting normalized from 0645399422; confirm current number |
+| Broad location | Chonburi, Thailand | PDF p. 1 contact address; confirm current location before public use |
+| Latest recorded employer | Stanley Black & Decker, Inc., Bangpakong, Chachoengsao, Thailand | PDF pp. 2–3 |
+| Latest recorded role | Quality Manager, August 2021–October 2026 | PDF p. 2; current work status and availability are unconfirmed |
+| LinkedIn profile | Not supplied | Ask for exact URL |
+| Website | Not supplied | Ask for exact URL if relevant |
 
-## Overview
+The user confirmed Thailand as the job-search country and JobsDB and LinkedIn as the desired job boards. This does not confirm specific provinces, relocation willingness, commute limits, work arrangements, job titles, or compensation.
 
-Te Wilson is a senior technical artist and technical art director with 20+ years in
-games and animation, including 8+ years of senior creative leadership at major studios.
+## Personal information and references
 
-Experience spanning:
+The original PDF p. 1 contains a photograph, full street address, personal demographic details, and two professional references with telephone numbers. Keep the original PDF unchanged. Do not copy the street address, date of birth, marital status, religion, height, weight, or referee contact details into shareable drafts. Confirm permission and suitability before providing references to an employer.
 
-• Character, creature, and weapon rigging — from tools to shipped systems
-• Animation and character pipeline architecture across Maya, Blender, Houdini, Unreal, Unity
-• Technical art leadership — team leads, direct reports, external vendor management
-• Python/Qt tool development for production art teams
-• AI R&D: prompt-driven content pipelines and AI-powered production tooling
-• Real-time and web game development (Three.js, Phaser, Unity, HTML5)
-
-Distinctive combination: deep character/rigging craft earned on some of the largest game
-franchises ever shipped (League of Legends, Valorant, Overwatch), paired with current
-hands-on AI pipeline R&D — a bridge between traditional DCC production and AI-augmented
-content creation that very few technical artists have.
-
-## Franchise Credits
-
-League of Legends · Valorant · Overwatch · Star Atlas · Dante's Inferno · Tiger Woods PGA Tour ·
-The Godfather / Godfather II · The Simpsons · Bruce Lee · American McGee's Oz ·
-Kill Switch · Xbox Avatars
-
-*Franchise recognition is a real differentiator in games hiring — lead with it.*
-
-## Player perspective
-
-**Three maxed League of Legends accounts** — a decade-plus as a long-term player of a game
-he also built pipeline for (confirmed by Te, 2026-08-12).
-
-This is a separate credential from the Riot work and it is worth deploying deliberately:
-it's firsthand evidence of the *long-term player* experience and its recurring pain points,
-which is what lets him judge a technical decision by whether it fixes something players
-actually feel. **Interview material, not resume material** — it belongs in conversation about
-player focus, readability, responsiveness, or how he decides what to build.
-
-⚠️ **Always attach it to a specific pain point.** Stated alone it's a playtime brag; the pain
-point is the argument. And never use it to critique Riot — he helped build that pipeline.
+No additional email, website, or LinkedIn URL was supplied with the initial request. Do not reuse the previous candidate's contact details or links.

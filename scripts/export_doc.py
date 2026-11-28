@@ -8,9 +8,9 @@ USAGE
 
 EXAMPLES
     # Whole packet, both formats
-    python scripts/export_doc.py applications/2026-08-01-netflix-*/resume.md \\
-                                 applications/2026-08-01-netflix-*/cover-letter.md \\
-                                 --company Netflix
+    python scripts/export_doc.py applications/2026-11-24-company-role/resume.md \\
+                                 applications/2026-11-24-company-role/cover-letter.md \\
+                                 --company "Company"
 
     # Every drafted packet at once
     python scripts/export_doc.py applications/*/resume.md applications/*/cover-letter.md
@@ -19,7 +19,8 @@ EXAMPLES
     python scripts/export_doc.py <file.md> --size 10 --margin 0.5
 
 Output lands in the document's own folder under `submitted/`, named per the convention in
-CLAUDE.md: "Te Wilson - Resume - Netflix.docx".
+CLAUDE.md: "Applicant Name - Resume - Company.docx". The applicant name comes from
+the top-level heading in resume-master.md, unless --name is supplied explicitly.
 
 DESIGN NOTE
     The markdown is parsed **once** into a block list, then rendered to .docx and .pdf from
@@ -30,7 +31,7 @@ ATS SAFETY (deliberate — do not "improve" these)
     - Single column. No tables, text boxes, headers/footers, images, or multi-column flow.
     - Standard fonts, black text, standard section headings.
     - Bullets are real list paragraphs in .docx, not typed glyphs.
-    - Markdown blockquotes are DROPPED: in this toolkit they are editorial notes to Te,
+    - Markdown blockquotes are DROPPED: in this toolkit they are editorial notes,
       never content for the recipient.
 """
 
@@ -39,6 +40,8 @@ import glob
 import re
 import sys
 from pathlib import Path
+
+MASTER_PATH = Path(__file__).resolve().parent.parent / "resume-master.md"
 
 try:
     import docx
@@ -149,8 +152,11 @@ def parse(md_text):
 # ------------------------------------------------------------------ docx --
 
 
-def render_docx(blocks, out, font, size, margin):
+def render_docx(blocks, out, font, size, margin, applicant_name):
     doc = docx.Document()
+    doc.core_properties.author = applicant_name
+    doc.core_properties.last_modified_by = applicant_name
+    doc.core_properties.title = out.stem
     for s in doc.sections:
         s.top_margin = s.bottom_margin = Inches(margin)
         s.left_margin = s.right_margin = Inches(margin)
@@ -205,7 +211,7 @@ def render_docx(blocks, out, font, size, margin):
 # ------------------------------------------------------------------- pdf --
 
 
-def render_pdf(blocks, out, font, size, margin):
+def render_pdf(blocks, out, font, size, margin, applicant_name):
     from reportlab.lib.enums import TA_CENTER
     from reportlab.lib.pagesizes import LETTER
     from reportlab.lib.styles import ParagraphStyle
@@ -294,7 +300,7 @@ def render_pdf(blocks, out, font, size, margin):
         str(out), pagesize=LETTER,
         topMargin=margin * inch, bottomMargin=margin * inch,
         leftMargin=margin * inch, rightMargin=margin * inch,
-        title=out.stem, author="Te Wilson",
+        title=out.stem, author=applicant_name,
     ).build(story)
 
 
@@ -302,7 +308,7 @@ def render_pdf(blocks, out, font, size, margin):
 
 
 def infer_company(md_path):
-    """2026-08-01-netflix-games-rd-... -> Netflix"""
+    """2026-11-24-company-role -> Company; use --company for the full name."""
     stripped = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", md_path.parent.name)
     first = stripped.split("-")[0]
     return first.capitalize() if first else "Company"
@@ -312,18 +318,48 @@ def infer_kind(md_path):
     return "Cover Letter" if "cover" in md_path.stem.lower() else "Resume"
 
 
+def filename_component(value, label):
+    """Reject empty names and path characters instead of writing outside submitted/."""
+    value = value.strip()
+    if not value or re.search(r'[<>:"/\\|?*\x00-\x1f]', value):
+        raise ValueError(f"{label} must be nonempty and contain no filename/path characters.")
+    return value
+
+
+def resolve_applicant_name(explicit_name=None, master_path=MASTER_PATH):
+    """Use an explicit applicant name or the master heading; never a personal default."""
+    if explicit_name is not None:
+        return filename_component(explicit_name, "Applicant name")
+    try:
+        master_text = master_path.read_text(encoding="utf-8")
+    except OSError as exc:
+        raise ValueError("Cannot read resume-master.md; provide --name 'Applicant Name'.") from exc
+    match = re.search(r"^#\s+(.+?)\s*$", master_text, re.MULTILINE)
+    if not match:
+        raise ValueError("resume-master.md needs a '# Applicant Name' heading, or provide --name.")
+    return filename_component(match.group(1), "Applicant name")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("markdown", nargs="+", help="path(s) to .md — globs allowed")
     ap.add_argument("--company", help="company name for the filename (default: from folder)")
     ap.add_argument("--kind", help='"Resume" or "Cover Letter" (default: from filename)')
-    ap.add_argument("--name", default="Te Wilson", help="applicant name for the filename")
+    ap.add_argument("--name", help="applicant name for filenames and metadata (default: resume-master.md heading)")
     ap.add_argument("--format", choices=["docx", "pdf", "both"], default="both")
     ap.add_argument("--font", default="Calibri")
     ap.add_argument("--size", type=float, default=10.5, help="body point size")
     ap.add_argument("--margin", type=float, default=0.6, help="page margin, inches")
     args = ap.parse_args()
+    try:
+        applicant_name = resolve_applicant_name(args.name)
+        if args.company is not None:
+            args.company = filename_component(args.company, "Company")
+        if args.kind is not None:
+            args.kind = filename_component(args.kind, "Document kind")
+    except ValueError as exc:
+        ap.error(str(exc))
 
     paths = []
     for pattern in args.markdown:
@@ -337,17 +373,17 @@ def main():
         kind = args.kind or infer_kind(md_path)
         out_dir = md_path.parent / "submitted"
         out_dir.mkdir(exist_ok=True)
-        stem = f"{args.name} - {kind} - {company}"
+        stem = f"{applicant_name} - {kind} - {company}"
 
         blocks = parse(md_path.read_text(encoding="utf-8"))
         made = []
         if args.format in ("docx", "both"):
             p = out_dir / f"{stem}.docx"
-            render_docx(blocks, p, args.font, args.size, args.margin)
+            render_docx(blocks, p, args.font, args.size, args.margin, applicant_name)
             made.append(p.name)
         if args.format in ("pdf", "both"):
             p = out_dir / f"{stem}.pdf"
-            render_pdf(blocks, p, args.font, args.size, args.margin)
+            render_pdf(blocks, p, args.font, args.size, args.margin, applicant_name)
             made.append(p.name)
 
         print(f"{md_path.parent.name}/{md_path.name}  ->  {', '.join(made)}")

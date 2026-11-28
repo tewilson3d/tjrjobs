@@ -1,55 +1,20 @@
+# Professional summary
 
-# Executive Summary
+Manufacturing quality and operations leader with experience in quality management systems, supplier quality, audits, customer issue resolution, process improvement, and team development. Most recently served as Quality Manager at Stanley Black & Decker in Bangpakong, following an earlier Quality Engineer role at the same company. Earlier experience covers electronics quality assurance, garment manufacturing engineering, document control, maintenance, and production supervision.
 
-Te Wilson is a technical art director and technical AI R&D lead with 20+ years across
-games, spanning character/creature rigging, animation pipeline architecture, tools
-engineering, and AI-powered content production.
+Sources: [original PDF](../resumes/Thitirat_Supakditnont_Resume___References.pdf), pp. 2–5; detailed chronology in [career-history.md](career-history.md).
 
-## Career Arc
+## Strongest documented evidence
 
-**Phase 1 — Craft Foundation (1996–2005):**
-Started in broadcast animation and modeling at Intelecon, then moved through character
-TD and animation roles at TribeFX, Ronin Entertainment, CritterPix, Namco Hometek, and
-Gener8Xion. Built the hands-on animation and rigging craft — eight martial-arts fighting
-styles for *Bruce Lee*, Massive crowd pipelines for feature film, cinematic work under
-aggressive timelines.
+- Reduced scrap from **over 3.43% in 2022 to 1.88% year to date through September 2026** at Stanley Black & Decker. Preserve the different reporting periods. Do not call 1.88% a full-year result or calculate a precise reduction from an approximate starting value. Source: PDF p. 3.
+- Completed **17 PcX process excellence projects during 2024–2026**, with **approximately US$600,000 per year in savings** reported in the résumé. Preserve the annual basis, period, approximate amount, and USD currency; confirm the savings calculation and individual/team attribution before publication. Source: PDF p. 3.
+- Served as QMR and maintained/renewed plant quality system and product compliance certifications, including ISO 9001:2015, EU/UK material-measure approvals, and Thailand CWM certifications for tape products. These are organizational certifications and approvals, not evidence of personal certification. Source: PDF p. 3.
+- Worked with global quality teams, distribution centers, supplier quality engineers, and technical/design/test centers in Taiwan and the United States. Source: PDF pp. 2–3.
+- Facilitated Q3 Leader Level Set Training in September 2024 for managers, plant leaders, and cross-functional teams at Bang-Pakong and Ayuthaya plants. Source: PDF p. 3.
+- Managed approximately 300 production operators in the Maxima Electronics role, June 2001–June 2003. This headcount does not describe the later SBD quality team. Source: PDF p. 5.
 
-**Phase 2 — AAA Character TD (2005–2012):**
-Senior Character TD at Electronic Arts across *Dante's Inferno*, *Tiger Woods PGA Tour*,
-*Godfather II*, and *The Simpsons* — including hands-on work with the UCap
-performance-capture facial system on *Tiger Woods* (worked with, not built: Te,
-2026-09-18). Then Senior Technical Artist at Blizzard
-building rigging and animation tools for *Overwatch* during its Titan-era origins.
+## Positioning boundaries
 
-**Phase 3 — Technical Art Leadership (2012–2022):**
-Five years at Riot Games across two roles: Lead Character TA on *League of Legends*
-(~2012–2014 — led tech art for champions and skins with 5 direct reports, authored the
-original rigging/animation Maya toolset that Darius and every champion since shipped
-through, and managed the central tech art repo used by 60+ artists), then **promoted to
-Principal** (~2014–2017) for cinematics and *Valorant* — sole rigging TA on the character
-and weapon systems Valorant shipped on, plus a pre-Control-Rig runtime rig and a
-bidirectional Maya↔Unreal environment tool with a custom UE4 plug-in. Moved into
-Technical Art Director roles at Microsoft (Xbox Avatars / first-party publishing
-support), Bonfire Studios, and Tencent TiMi Seattle.
+Quality Manager, QA Manager, Supplier Quality Manager, and Continuous Improvement / Operational Excellence roles are reasonable search hypotheses from this experience. The candidate has not confirmed her target titles or preferred seniority.
 
-**Phase 4 — AI Pipeline R&D (2022–Present):**
-Technical Art Director at Star Atlas managing four external vendor studios and building
-Unreal PCG and vehicle rigging pipelines. Now Technical AI R&D Pipeline Lead at
-Series Entertainment, building prompt-driven AI production tooling — an Avatar Creator running
-across Maya, Blender, and HTML that **cut avatar creation from over a week to roughly
-five minutes**, AI video editing tools, and games prototyped for mobile and HTML5, three taken to public release.
-
-## Key Strengths
-
-• **Character & creature technical art** — rigging systems from craft through architecture
-• **Pipeline engineering** — Python/Qt/PySide tooling that production teams actually adopt
-• **AI-augmented content production** — prompt-driven pipelines, ComfyUI, generative tooling
-• **Technical leadership** — direct reports, cross-studio standards, external vendor management
-• **Cross-engine and cross-DCC fluency** — Maya, Blender, Houdini, Unreal, Unity, web
-• **Production problem solving** — the person who unblocks shipping art teams
-
-## Positioning Note
-
-The rare asset here is the **combination**: 20 years of deep DCC/rigging craft *plus*
-current production AI pipeline work. Most AI-tooling people don't know rigging; most
-riggers haven't shipped AI pipelines. Lead with the intersection, not either half.
+Education, personal certifications, software proficiency, language levels, current work status, availability, and compensation preferences are absent from the supplied résumé. Do not fill these gaps by inference.

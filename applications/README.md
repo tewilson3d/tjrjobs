@@ -1,77 +1,30 @@
-# Applications — Generated Output
+# Application packets
 
-Every application gets its own folder here. This is the only place generated,
-role-specific documents live. Nothing in here is a source of truth — all of it is
-derived from `source-profile/` and the numbered guides, and can be regenerated.
+Applicant: **Thitirat Supakditnont**.
 
-## Layout — three tiers (Te, 2026-08-13)
+**Status: empty.** No packets, applications, or submissions are recorded for this applicant. No job listings have been verified yet.
 
-```
-applications/
-├── <packet>/       ACTIVE   — drafted, awaiting review or send
-├── applied/        APPLIED  — submitted, or in process (interviews, tests)
-└── archive/        DEAD     — posting closed/removed before sending
-```
+Search starts with [JobsDB Thailand](https://th.jobsdb.com/) and [LinkedIn jobs in Thailand](https://www.linkedin.com/jobs/search/?location=Thailand), using the confirmed criteria in [03-jobs-guide.md](../03-jobs-guide.md).
 
-A packet moves **root → applied/** when it's actually submitted (or the process is live,
-e.g. teamLFG's interview pipeline), and **root → archive/** when its posting dies
-unsent. Archived packets are kept as regeneration bases — the tailoring work survives
-the posting. When moving a folder, fix its internal relative links (`../../` becomes
-`../../../`) and update the paths in the trackers.
+## Packet folders
 
-## Naming Convention
+Use `applications/YYYY-MM-DD-company-role/` from the repository root for a newly prepared packet. Create folders when needed; an empty folder is not an application record.
 
-```
-applications/YYYY-MM-DD-company-role/
-```
+A packet can include:
 
-Date is the date you applied (or started the application). Lowercase, hyphenated.
+- `job-description.md`: the full job description verbatim, source URL, retrieval date, and requisition ID when available.
+- `resume.md` and `cover-letter.md`: drafts based only on confirmed facts for this applicant.
+- `notes.md`: fit assessment, unknowns, evidence, and next steps.
+- `submitted/`: generated PDF or Word files for review; the name is an export convention, not a submission status.
 
-```
-applications/
-├── 2026-08-03-anthropic-solutions-architect/
-│   ├── job-description.md     # Full JD, pasted verbatim + source URL + date captured
-│   ├── resume.md              # Tailored variant for THIS role
-│   ├── cover-letter.md        # Tailored letter for THIS role
-│   ├── application-answers.md # Any custom questions the form asked
-│   ├── prep.md                # Interview prep for this specific company
-│   ├── notes.md               # Contacts, timeline, recruiter names, next steps
-│   └── submitted/             # The exact files actually sent — frozen (see below)
-└── 2026-08-05-stripe-staff-engineer/
-    └── ...
-```
+Move a packet to `applied/` only when the user confirms that the application was submitted or an actual submission confirmation is available. Record the submission date and supporting confirmation in `notes.md`. Generating or exporting a document, filling a form, or saving a job does not mean an application was submitted.
 
-Not every folder needs every file. Minimum is `job-description.md` + `resume.md`.
+Use `archive/` for withdrawn, closed, rejected, or no-longer-pursued opportunities. Record why and when; preserve any confirmed submission history.
 
-## `submitted/` — what you actually sent
+## Tracking
 
-Markdown in the folder root is **live**: regenerate it any time `source-profile/` improves.
-`submitted/` holds the exact `.docx` / `.pdf` that went to the employer, and is **frozen**.
+The sole job and application tracker is [03-jobs-guide.md](../03-jobs-guide.md). Update its row when a packet is created or its status changes; link to the packet rather than maintaining a second tracker here.
 
-Never edit or regenerate anything in `submitted/`. If a recruiter replies three months
-later, that folder is the only record of what they actually read — and it will differ from
-the current markdown, by design. The root is what you'd send *today*; `submitted/` is what
-they have.
+Use the tracker statuses defined in [03-jobs-guide.md](../03-jobs-guide.md), such as `drafting`, `ready for review`, `sent`, and `closed`. Unknown submission dates remain blank. Search deduplication lives separately in [scan-state/seen-listings.md](../scan-state/seen-listings.md).
 
-Exports are gitignored (`*.pdf`, `*.docx`), so `submitted/` lives on disk but not in git.
-The markdown is the tracked source of truth.
-
-## Why capture the job description verbatim
-
-Postings get taken down. Once the page is gone you lose the exact keywords you
-tailored against — which you need for interview prep and for understanding why
-something did or didn't land. Always save the raw text and the URL.
-
-## Rules
-
-- **Never edit `source-profile/` to match a job.** Tailoring happens here, in the
-  output. Source stays factual.
-- **Never invent experience.** Tailoring means selecting, reordering, and reframing
-  what's true — never adding what isn't.
-- Log every application in the tracker in [03-jobs-guide.md](../03-jobs-guide.md).
-  This folder holds the documents; that table holds the pipeline state.
-
-## Status Tracking
-
-Folder existence means "started." Actual status lives in the tracker table in
-`03-jobs-guide.md` so there's one place to see the whole pipeline at a glance.
+Review the final documents and obtain the user's explicit instruction before sending messages, uploading applicant information, or submitting an application.

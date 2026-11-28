@@ -1,40 +1,18 @@
+# Education, credentials, and languages
 
-# Education & Credentials
+The [supplied PDF](../resumes/Thitirat_Supakditnont_Resume___References.pdf), pp. 1–5, contains no education section, personal certification list, or language-proficiency statement.
 
-Source of truth for degrees, certifications, licenses, and clearances.
+| Field | Current status |
+|---|---|
+| Degree / qualification | Not supplied |
+| Institution / field of study | Not supplied |
+| Graduation year | Not supplied |
+| Personal professional certifications | Not supplied |
+| Engineering license | Not supplied |
+| Thai proficiency | Not supplied |
+| English proficiency / test scores | Not supplied |
+| Other languages | Not supplied |
 
-## Degrees
+Confirm these with Thitirat before completing application fields or adding résumé/LinkedIn sections. A missing field means unknown, not “none.”
 
-**B.A., Computer Animation**
-- Institution: Art Institute of Dallas
-- Attended: 1994–1998
-- Location: Dallas, TX
-
-## Professional Licenses
-
-*None.*
-
-## Certifications
-
-*None listed.*
-**[NEED — any Unreal, Unity, Nvidia, cloud, or AI certifications worth adding? Optional
-in games hiring, where portfolio and credits outweigh certs.]**
-
-## Security Clearance
-
-*N/A*
-
-## Teaching & Mentorship
-
-**Cogswell Polytechnical College — Character TD Consultant / Mentor (2009)**
-Rebuilt the character rig and pipeline, then mentored students through final-production
-character setups for Project X.
-
-*Worth keeping visible — teaching credibility supports Director and Principal-level
-positioning, and matters for roles with a mentoring component.*
-
-## Publications, Patents, Talks
-
-**[NEED — 20+ years in games usually means GDC talks, SIGGRAPH, studio blog posts,
-podcast appearances, or tech art community contributions. Anything? These are strong
-credibility signals for Principal/Director roles.]**
+SBD plant ISO 9001:2015 certification and EU/UK/Thailand product/system approvals are experience with organizational compliance (PDF p. 3). Wacoal Internal Quality Audit Lead Auditor duties are documented role responsibilities (PDF p. 5). Neither establishes a personal ISO or auditor certification.

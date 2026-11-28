@@ -1,356 +1,98 @@
-# LinkedIn Profile, Paste-Ready Content
-
-> **This file is the *content*. The strategy, audit checklist, and keyword method live
-> in [06-linkedin-guide.md](06-linkedin-guide.md).** Draft copy here; think there.
-
-**Character limits:** Headline 220 · About 2,600 · Experience description 2,000 each · Skills 50 total
-
-**Status (updated 2026-08-02):** Series Entertainment ended June 2026. **Recommended LinkedIn
-posture: quiet, honest, unhurried:**
-
-1. **Keep "Open to Work" recruiters-only. No green banner.** The banner is the one thing
-   on LinkedIn that actually reads as desperate; recruiters-only is invisible to everyone
-   except recruiters, who read it as "approachable," not "desperate."
-2. **Turn OFF "Share profile updates with your network"** (Settings → Visibility);
-   *then* quietly set the Series Entertainment end date to 2026. With sharing off, **nobody is
-   notified**; date edits only announce themselves if that toggle is on.
-3. **Not updating the date doesn't read as desperate, but it does read as a
-   discrepancy** once resumes say 2024–2026 and LinkedIn says Present. Recruiters
-   cross-check exactly this. Leaving it a few weeks is normal; leaving it until a
-   background check is a problem. Update it quietly this month, and **no later than any
-   final-round stage.**
-4. Keep the profile active-looking the free way: the headline test, the Featured links,
-   an occasional post, activity signals momentum better than any date field.
-
----
-
-## 1. HEADLINE OPTIONS (220 char max)
-
-**Option A, Director track (recommended default):**
-```
-Technical Art Director | Character & Pipeline Systems | League of Legends, Valorant, Overwatch | AI-Powered Production Pipelines | Maya · Unreal · Python
-```
-(151 chars)
-
-**Option B, Principal IC track:**
-```
-Principal Technical Artist | Rigging & Character Pipeline Architecture | Python · Maya API · Qt/PySide | Unreal & Unity | 20+ yrs AAA Games
-```
-(138 chars)
-
-**Option C, AI / hybrid track:**
-```
-Technical Artist & Pipeline Developer | AI-Powered Content Pipelines | ComfyUI · Python · Maya · Blender | Three.js · Unity | ex-Riot, Blizzard, Microsoft
-```
-(152 chars)
-
-**Option D, AI R&D track:**
-```
-Technical AI R&D Lead | AI Content Pipelines for Art Teams | PyTorch · LoRA · ComfyUI · Stable Diffusion | 20yr Character TD: League of Legends, Valorant, Overwatch
-```
-(163 chars)
-
-**Recommendation:** **Option A or D.** A carries the franchise names, the
-highest-recall keywords on your profile, and recruiters search studio and title names
-directly. D is the scarcer play: pairing "PyTorch · LoRA" with "20yr Character TD" is a
-combination that almost certainly returns *no one else* in a recruiter search. If you
-want inbound from AI-native companies at the top of the comp range, run D.
-
-*Consider running D for a month and checking Analytics ([Measurement](06-linkedin-guide.md#measurement)).
-The headline is the cheapest thing to A/B test on this whole profile.*
-
----
-
-## 2. ABOUT / SUMMARY (2,600 char max)
-
-*First 275 characters must work standalone; that's the mobile "See more" fold.*
-
-```
-I build the character systems and pipelines that game teams ship on. Twenty years of
-rigging, deformation, and tools engineering across League of Legends, Valorant,
-Overwatch, and Dante's Inferno, and most recently, AI production pipelines that put
-generative tooling directly in artists' hands.
-
-That combination is the point. Most people building AI content tools have never rigged a
-character; most senior technical artists have used ComfyUI at best. I've spent the last
-two years doing both, building a prompt-driven Avatar Creator that runs in Maya,
-Blender, and the browser, training custom LoRAs for style and character consistency, and
-working directly in PyTorch and diffusers to build AI tooling for narrative, art, and
-marketing teams at Series Entertainment.
-
-Before that: technical art director roles at Star Atlas, Tencent TiMi, Bonfire Studios,
-and Microsoft, where I built an RBF-driven system that auto-fit clothing across all 14
-Xbox Avatar proportions. Five years at Riot Games as Lead Character TA on League of
-Legends, where I wrote the original rigging and animation toolset for the champion
-pipeline, and Principal TA building the character and weapon rigging systems for
-Valorant through pre-production. Before that, Blizzard on Overwatch, and five years at
-EA across Dante's Inferno, Tiger Woods, and Godfather II.
-
-What I actually do: turn hard character and pipeline problems into systems other artists
-can use. Rigging architecture, Python and Qt tooling, cross-DCC pipelines, and now
-AI-assisted content workflows.
+# Thitirat Supakditnont — LinkedIn Draft
 
-Open to remote technical art director, principal technical artist, and technical
-artist/developer roles.
-
-Maya · Blender · Houdini · Unreal · Unity · Python · C# · C++ · Qt/PySide · Maya API ·
-ComfyUI · Stable Diffusion · LoRA · PyTorch · Three.js · TypeScript
-```
-
-*(~1,580 chars, room to expand if you want. The trailing keyword line is deliberate:
-it catches recruiter searches for terms that don't fit naturally in prose.)*
+> Draft content based on the [supplied résumé](resumes/Thitirat_Supakditnont_Resume___References.pdf). Supporting facts and page references are in [career-history.md](source-profile/career-history.md). Confirm the candidate's preferred English wording, contact information, achievement figures, and actual LinkedIn URL before publishing.
 
----
+## Headline
 
-## 3. EXPERIENCE SECTION
+Quality Management Leader | QMS, Supplier Quality & Continuous Improvement | Manufacturing Operations
 
-### Technical AI R&D Pipeline Lead / Game Developer, Series Entertainment
-**2024 – 2026** | Remote
+## About
 
-```
-Led AI R&D and pipeline development, building production tooling that put
-generative AI directly into the hands of the narrative, art, character, and marketing
-teams.
+I am a manufacturing quality and operations professional with experience in quality management systems, supplier quality, audits, customer issue resolution, and continuous improvement.
 
-Architected a prompt-driven Avatar Creator that runs in Maya, Blender, and HTML: one
-system targeting two DCC runtimes and the browser. It cut avatar creation from over a
-week to roughly five minutes, serves all game teams, and was designed for community use.
-Developed and managed the Maya and Blender tools for the character and environment teams.
+My most recent role was Quality Manager at Stanley Black & Decker in Bangpakong, following an earlier Quality Engineer role with the company. I worked with local and overseas suppliers, global quality teams, distribution centers, and design and laboratory teams in Taiwan and the United States to improve quality systems, resolve issues, and support new product qualification.
 
-Evaluated and productionized across Stable Diffusion, Flux, Gemini image, Tripo,
-Meshy.ai, and Hunyuan3D, image and 3D mesh generation both.
+My work included reducing scrap from over 3.43% in 2022 to 1.88% year to date through September 2026 and completing 17 PcX process excellence projects during 2024–2026, with approximately US$600,000 in annual savings reported. As QMR, I maintained and renewed plant quality certifications and product compliance approvals, including ISO 9001:2015 and EU, UK, and Thailand approvals relevant to tape products.
 
-Also prototyped games for mobile and HTML5 in Three.js, Phaser, and Unity, taking three to public release, plus
-custom pixel-art tooling.
+Earlier roles in electronics and garment manufacturing developed my experience in industrial engineering, QC/QA, document control, maintenance, production supervision, and team training. I bring a practical approach to root-cause problem solving, supplier collaboration, and developing people.
 
-Python · Qt/PySide · Maya API · ComfyUI · PyTorch · diffusers · LoRA · Three.js ·
-Phaser · Unity · TypeScript
-```
+## Experience
 
-### Technical Art Director, Star Atlas
-**2022 – 2024** | Remote
+### Stanley Black & Decker, Inc. — Quality Manager
 
-```
-Directed technical art across vehicles, environments, and outsourced production for a
-UE5 open-world space title.
+**August 2021–October 2026** · Bangpakong, Chachoengsao, Thailand
 
-Managed external vendor studios spanning the animation, rigging, and vehicle teams. Built
-the vehicle rigging toolset covering all DCC and Unreal vehicle assets, procedural
-environment pipelines using Unreal's PCG system, and an Unreal look-dev review tool that
-handled daily asset approvals. Set quality and performance benchmarks for the art
-pipeline.
+- Led quality management systems, internal/external audits, CAPA, inspection and document control, quality reporting, and team development.
+- Implemented Global Quality Procedures at the Thailand plant and worked across operations, engineering, supply chain, customer service, distribution centers, and global quality teams to resolve quality issues.
+- Managed local and overseas supplier quality, including audits, evaluations, NCMR follow-up, and SPPAP reviews and approvals.
+- Supported NPD Phase Gate/PPAP qualification and laboratory SOP alignment with Taiwan and US technical centers.
+- Reduced scrap from over 3.43% in 2022 to 1.88% YTD through September 2026.
+- Completed 17 PcX projects during 2024–2026, with approximately US$600,000 in annual savings reported, while advancing proactive process controls.
+- Served as QMR and maintained/renewed organizational quality certifications and product compliance approvals.
+- Facilitated September 2024 leadership training on quality culture, root-cause problem solving, and continuous improvement at Bang-Pakong and Ayuthaya plants.
 
-Unreal Engine 5 · PCG · Maya · Blender · Python · vendor management
-```
+### Stanley Black & Decker, Inc. — Quality Engineer
 
-### Technical Art Director, Tencent, TiMi Seattle / Studio J3
-**2020 – 2022** | Seattle, WA
+**October 2010–August 2021** · Bangpakong, Chachoengsao, Thailand
 
-```
-Set the studio's technical art standards alongside the Art and Tech Directors at
-Tencent's Seattle studio.
+- Supported QMS implementation, audits, CAPA, and quality reporting.
+- Investigated customer complaints, process failures, and nonconformances using 8D, 5 Why, PDCA, and Fishbone analysis.
+- Monitored first-pass yield, scrap, defect trends, and SPC results with quality and plant management.
+- Maintained inspection standards, work instructions, Quality Workstation Standards, and quality records.
+- Supported supplier audits, NCMR follow-up, and SPPAP/PPAP review and approval.
+- Trained inspectors, technicians, and operators on standards, defect criteria, and inspection practices.
 
-Designed and built the rigging and animation pipeline toolset, and handled all monster and
-creature rigging. Partnered with engineering on monster pathfinding to define movement
-and game feel. Worked with Tencent HQ to standardize rigging practice across the central
-game teams. Set Unreal quality and performance standards.
+### Majic Link Garment Co., Ltd. — Assistant Engineering Manager / Acting Manager, Engineering Department
 
-Unreal · Maya · Python · creature rigging · cross-studio standards
-```
+**June 2009–July 2010** · Banpho, Chachoengsao, Thailand
 
-### Technical Art Director, Bonfire Studios
-**2019 – 2020** | Irvine, CA
+- Managed Industrial Engineering and Maintenance / Facilities sections and led plant improvement projects.
+- Directed productivity initiatives and reviewed operation breakdowns, staffing, Standard Allowed Minutes, and line layouts.
+- Analyzed efficiency and bottlenecks and implemented improvement plans with engineering and production teams.
+- Managed maintenance budgets, spare parts, facility programs, and equipment reliability.
 
-```
-Built and managed the character rigging and animation pipeline across all DCC applications
-and Unity for Arkheron, serving a 5-person team, and delivered the Unity tooling that
-carried content from DCC into the game through a shipped milestone.
+### Delta Electronics Co., Ltd. — QA Senior Engineer (Engineer Level 4)
 
-Unity · Maya · Python · character pipeline
-```
+**July 2005–May 2009** · Wellgrow Industrial Estate, Chachoengsao, Thailand
 
-### Technical Art Director, Microsoft, Global Publishing / Xbox Avatars
-**2017 – 2019** | Redmond, WA
+- Supported quality assurance for rotor and plastic injection parts through failure analysis, corrective actions, and customer-return investigations using 8D.
+- Worked with engineering, QC, and assembly teams on defect reduction and quality improvement.
+- Coordinated inspection-tool selection, calibration, and use; reviewed FAI and LAI reports.
+- Maintained workmanship standards aligned with customer requirements.
 
-```
-Set visual quality and technical standards across Microsoft's first-party game
-portfolio, and ran the game-content creation pipeline across DCC and Unreal tooling for
-first-party developer support.
+### Wacoal Kabinburi Co., Ltd. — Engineer / Acting Manufacturing Technology & DCC Department Head
 
-Built an RBF-driven clothing system that automatically fit garments across all 14 Xbox
-Avatar body proportions, eliminating per-proportion manual authoring at platform scale.
-
-RBF deformation · Maya · Python · Unreal · first-party technical support
-```
+**September 2003–February 2005** · Sahapat Industrial Park, Kabinburi, Prachinburi, Thailand
 
-### Principal Technical Artist / Lead Character Technical Artist, Riot Games
-**2012 – 2017** | Los Angeles, CA
+- Helped establish ISO 9001:2000 QMS with external consultants and served as Internal Quality Audit Lead Auditor and a management committee member.
+- Managed the Document Control Center, plant calibration system, QC/QA activities, and in-process inspection.
+- Coordinated new-style introductions and manufacturing/process improvements.
+- Supervised industrial sewing-machine maintenance and spare parts and supported company-wide 5S.
 
-```
-Five years across two roles: Lead on League of Legends, then Principal.
+### Maxima Electronics Co., Ltd. — Production Control Staff / Acting Assistant Section Head
 
-Lead Character Technical Artist, League of Legends, leading technical art for the champion
-and skins teams with 5 direct reports. Designed and wrote the original rigging and
-animation Maya toolset for the champion pipeline: Darius, champion #87, was the first
-champion built in it, and every champion since has shipped through it. Managed the
-central tech art code repository used by 60+ artists across Riot.
+**June 2001–June 2003** · Khon Kaen, Thailand
 
-Principal Technical Artist, promoted at the move off League of Legends. Facial and body
-rigging across three cinematic productions, then Valorant: built the character and weapon rigging systems
-covering all agents and weapons, as the sole rigging technical artist supporting a team
-of 6–8. Valorant shipped on that foundation. Also wrote a runtime rig in Unreal 4 driving
-recoil, lean, and first-person actions (before Control Rig existed), and an
-asynchronous, bidirectional Maya↔Unreal environment tool built on Maya scene assembly and
-a custom Unreal plug-in, which placed essentially every object in the environment.
+- Controlled final assembly, re-inspection, and packing operations to meet production plans.
+- Managed approximately 300 production operators.
+- Maintained production areas to clean-room standards and coordinated process improvements and new model introductions.
+- Advised on 5S and QC activities and delivered technical and operational training.
 
-Maya · Python · Maya API · Qt · Unreal 4 · custom engine plug-ins · runtime rigging ·
-character, weapon, and facial rigging
-```
+## Skills supported by the résumé
 
-### Senior Technical Artist, Blizzard Entertainment
-**2010 – 2012** | Irvine, CA
+Quality Management Systems · Quality Assurance · Supplier Quality · Audit Management · CAPA · Root-Cause Analysis · 8D Problem Solving · PDCA · Statistical Process Control · PPAP · Document Control · Inspection · Calibration · Continuous Improvement · Industrial Engineering · Production Management · Team Leadership · Training · 5S
 
-```
-Built the rigging and animation tooling for Overwatch during its Titan-era development:
-modular rigging components, cloth tools and setup, animation workflow tools, and the
-DCC↔engine importers and exporters.
+## Candidate decisions and profile setup notes
 
-Eight characters rigged in that system survived Titan and shipped in Overwatch, including
-Tracer, Reaper, Soldier: 76, Genji, Zenyatta, Widowmaker, and Reinhardt. The toolset served an 8–12 person
-animation and art team, working across the tech art, design, animation, and engineering
-groups.
-
-Maya · Python · modular rigging · cloth · animation tooling · importers/exporters
-```
-
-### Senior Character TD / Animator, Electronic Arts
-**2005 – 2010** | Redwood Shores, CA
-
-```
-Five years across six shipped titles.
-
-Worked with the UCap performance-capture facial system on Tiger Woods PGA Tour. Delivered rigging and animation tools for in-game
-and cinematic production on Dante's Inferno. Character and prop rigging on Godfather II,
-plus character rigging and animation tools across The Simpsons Game, The Godfather, and
-Catch of the Day.
-
-Maya · facial rigging · performance capture · character and prop rigging
-```
-
-*Earlier roles (Gener8Xion, Namco Hometek, Ronin Entertainment, CritterPix, TribeFX,
-Intelecon, 1996–2005), add as short entries or omit. LinkedIn rewards a complete
-history, but these can be one-liners.*
-
----
-
-## 4. FEATURED SECTION
-
-Status confirmed 2026-08-01, see [source-profile/project_01.md](source-profile/project_01.md).
-
-1. **https://tewilson.exe.xyz/**, portfolio site. **Up but unfinished.** It's the URL on
-   every resume and cover letter, so finishing it is the highest-priority item here.
-2. **Avatar Creator demo**, **local version works; hosted web version limited (API keys
-   expired, deliberately unrenewed).** A screen recording of prompt → avatar off the
-   working local version is fully unblocked and would be the single strongest asset on
-   the profile. **A GitHub repo and URL page exist, [NEED: links]**; both belong here
-   once supplied.
-3. **HTML5 game prototypes**, **confirmed public and playable. [NEED: the links.]**
-   Cheapest win available: a verifiable artifact beats another bullet.
-4. **The gamescom talk** (League of Legends), **[NEED: title, year, recording link.]**
-   A conference talk is exactly the third-party credibility signal the Principal/Director
-   ladder looks for, and it's currently invisible across every document.
-5. **GitHub**, **[NEED: username/URL.]** Should be in the contact line too.
-6. **Demo reel**, **almost finished.** Finish it; it gates rigging-heavy applications.
-7. **A post about AI in art pipelines**, a genuinely differentiated point of view, and
-   almost nobody credible is writing about it. High-leverage.
-
----
-
-## 5. SKILLS (50 slots, all of them)
-
-### Pin these 3
-1. **Technical Art**
-2. **Character Rigging**
-3. **Python**
-
-### High priority
-4. Maya · 5. Technical Direction · 6. Unreal Engine · 7. Pipeline Development ·
-8. Blender · 9. Unity · 10. Character TD · 11. Animation Pipeline · 12. Maya API ·
-26. Facial Rigging · 27. Deformation Systems · 28. Skinning · 29. Performance Capture ·
-13. PySide/Qt · 14. Rigging · 15. Tools Development · 16. Generative AI ·
-17. Technical Art Direction · 18. Artificial Intelligence · 19. ComfyUI ·
-20. Stable Diffusion
-
-### Medium priority
-21. PyTorch · 22. LoRA / Fine-Tuning · 23. C# · 24. C++ · 25. Houdini ·
-
-30. Procedural Generation · 31. Team Leadership · 32. Vendor Management ·
-33. Shader Development · 34. Game Development · 35. Technical Standards
-
-### Lower priority
-36. TypeScript · 37. Three.js · 38. Perforce · 39. Real-Time Rendering ·
-40. Look Development · 41. Asset Pipeline · 42. Motion Capture · 43. Prototyping ·
-44. Mentoring · 45. Cross-functional Collaboration · 46. Art Direction ·
-47. Production Pipeline · 48. Software Architecture · 49. Automation · 50. HLSL/GLSL
-
-*Shaders confirmed (HLSL/GLSL), moved up from provisional. AI/ML terms promoted:
-PyTorch and LoRA are rare enough in tech-art profiles that they surface you in searches
-almost nobody else appears in.*
-
----
-
-## 6. "OPEN TO WORK" SETTINGS
-
-### Visibility
-**Recruiters only.** Even between roles, do not use the public
-green banner.
-
-### Job Titles (up to 5)
-1. **Technical Art Director**
-2. **Principal Technical Artist**
-3. **Lead Technical Artist**
-4. **Technical Artist**
-5. **Pipeline Technical Artist** *(or "Tools Engineer" if leaning Track C)*
-
-### Location Preferences
-- **Remote (United States)**
-- Set your profile location to **[NEED, your metro]**. Remote-only still requires a
-  location; recruiters filter by it and a blank or rural setting removes you from results.
-
-> **Note:** location is deliberately off the resume and cover letters (Te's call,
-> 2026-08-01). **LinkedIn is the deliberate exception** — the profile location field is a
-> recruiter *search filter*, not a disclosure, and leaving it blank drops the profile out
-> of results entirely. A metro (not a street address) is all that's needed here.
-
-### Work Types
-- Full-time
-- Contract *(worth enabling, contract-to-hire is common in games right now and the
-  market is soft)*
-
-### Start Date
-- Two weeks from offer
-
-### Industries
-- Computer Games · Entertainment · Software Development · Animation · Artificial Intelligence
-
----
-
-## 7. RECOMMENDATIONS TO REQUEST
-
-Aim for 3–5, ideally validating the craft-plus-AI combination rather than generic praise.
-
-| Person | Relationship | What you want them to validate | Asked | Received |
-|---|---|---|---|---|
-| *(fill from Riot, Blizzard, Microsoft, Tencent networks)* | | | | |
-
-**Request script:**
-
-> Hi [NAME] — I'm updating my LinkedIn as I look at remote technical art roles. Would you
-> be willing to write a short recommendation? The thing I'd most value you speaking to is
-> [SPECIFIC — e.g., "the champion pipeline toolset and how the team actually used it"].
-> Happy to write one for you as well.
-
----
-
-*Copy each section into the matching LinkedIn field. Strategy and audit checklist live in
-[06-linkedin-guide.md](06-linkedin-guide.md).*
+> These notes are for review and are not text to paste into the public profile.
+>
+> - Search country and job boards are confirmed: Thailand, JobsDB, and LinkedIn.
+> - Confirm target titles before selecting “Open to Work” roles. Quality Manager, QA Manager, Supplier Quality Manager, and Continuous Improvement / Operational Excellence are proposed options based on the résumé.
+> - Confirm preferred provinces, commute/relocation/travel limits, work arrangements, employment types, schedules, compensation, and start date. No preset remote-only rule or salary target applies.
+> - Confirm current profile location; the PDF contact address is in Chonburi, Thailand.
+> - Confirm current work status. The latest documented role ends in October 2026; do not select “currently working in this role” without new evidence.
+> - Choose job-search visibility with Thitirat. No visibility preference has been supplied.
+> - Add education, personal certifications, and language levels only after confirmation. Plant ISO certification does not belong in a personal credential entry.
+> - Add an exact LinkedIn URL, website, or featured work only when supplied and approved. No portfolio or featured asset is currently documented.
+> - Contact details in PDF p. 1 are thitirat.supakditnont@outlook.com and 064-539-9422; confirm which details she wants recruiters to see.
+> - Do not upload the original résumé publicly without preparing an appropriate shareable version: its first page includes personal information and referee contact details.

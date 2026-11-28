@@ -1,424 +1,61 @@
-# Seen Listings — Scan Deduplication State
-
-Machine-maintained state file for the scan procedure in [07-scan-guide.md](../07-scan-guide.md).
-The scan guide's Step 1 and Step 5 read and write this file.
-
-**Do not edit by hand** except to remove a stale entry you want re-surfaced.
-
-> # 🔴 THIS FILE WAS DESTROYED AND PARTIALLY REBUILT — 2026-08-31
->
-> **What happened:** during the 2026-08-31 scan, a Python edit script opened this file with
-> mode `'w'` (which truncates immediately) and then failed on a Unicode encode error before
-> writing anything back. The file went to **0 bytes**. Git held only the original empty
-> template (1,346 bytes, never committed with data), and `git fsck` found no dangling blob
-> carrying the real content. **The working-tree version was unrecoverable.**
->
-> **What is below** is reconstructed from fragments captured in that session's own tool output
-> (greps run minutes earlier), plus the 2026-08-31 scan results. It is **incomplete**:
-> roughly a dozen rows survived out of an estimated 150+ lines.
->
-> ## ⚠️ TREAT DEDUP AS UNRELIABLE UNTIL RE-BUILT
-> A listing absent from this file is **no longer evidence it is new.** Expect re-surfacing of
-> already-seen jobs on the next few scans, and cross-check against
-> [03-jobs-guide.md](../03-jobs-guide.md) — **the tracker is intact and is now the better
-> dedup source** (it carries every packeted role with URLs).
->
-> ## What was lost
-> - Most `Seen` rows from the 2026-08-01 → 2026-08-25 scans, including **~45 live listings
->   found in the 2026-08-25 six-arm sweep**
-> - Most of the `Confirmed Dead` list — so dead listings will be re-checked and re-verified
-> - Parts of the scan log, though the four most substantial entries survived below
->
-> ## Prevention (applied same day)
-> **Never edit a state file by truncating it.** Read fully, transform in memory, write to a
-> temp path, verify non-empty and larger than a floor, then replace. Encode with
-> `errors='replace'` so a stray surrogate can never abort a write mid-flight.
-
-## How it's used
-
-- **Step 1 (Load):** Read every URL in the table below. Any URL here is NOT new.
-- **Step 5 (Update):** Append every newly-verified URL found this run.
-
-Dedupe on the **canonical URL** — strip query params like `?gh_src=`, `?utm_source=`,
-`&ref=` before comparing. The same job posted to two boards is still one job; when you
-spot a duplicate, keep the company's own career page URL as canonical.
-
-## Seen
-
-| First Seen | Company | Role | URL | Last Verified | Status |
-|---|---|---|---|---|---|
-| 2026-09-18 | Riot Games | ⭐ **Token correction: Riot's Greenhouse board is `riotgames`, 154 jobs.** Technical Art Manager (🇦🇺 Sydney, `8001082`) · Rendering TA II, LoL, contract (🇸🇬 Singapore, `8142698`) · Senior TA, Animation (🇨🇳 Shanghai, `8082804`) · Staff SWE Engine & Tools (Sydney, `8080761`) | https://boards-api.greenhouse.io/v1/boards/riotgames/jobs | 2026-09-18 | `live` (GH API). ⭐ **`riotgames` was missing from the standing token list** and `riot` 404s, so prior sweeps read Riot only through its rendered careers page. **Technical Art Manager is an exact Track A title**, published 2026-06-19 and refreshed 2026-09-14, but 🔴 Sydney. ✅ **Confirms for the second scan running: Riot has zero US technical-art reqs.** The one US req (Principal 3D Character Artist, LA) is a character artist, not TA |
-| 2026-09-18 | Parallel Domain (Physical AI / autonomous-vehicle simulation) | ⭐ **Principal Technical Artist** — `workplaceType: remote`, anchored 🇨🇦 Vancouver BC | https://jobs.lever.co/paralleldomain/d427e0c6-30f4-40f6-8dc8-9b0d68fbb53c | 2026-09-18 | `live` (Lever API). 🔥 **Track D, non-games**: high-fidelity virtual environments as validation testbeds for autonomous systems, content and rendering pipeline at scale. Exact Track B title. 🔴 **Canada-anchored and work rights confirmed absent**; the posting says remote but the location field is Vancouver BC, so the remote *scope* is the question to ask. No comp published. 📌 New working token `paralleldomain` (Lever), surfaced by web search rather than the token sweep |
-| 2026-09-18 | Unity Technologies | Senior Technical Artist (JOBREQ-2615809, 3 locations) still live · Staff Quality Engineering Lead, **Gaming AI** (Mountain View CA, JOBREQ-2616540) | https://unitytech.wd1.myworkdayjobs.com/Unity | 2026-09-18 | `live` via Workday CXS POST to `/wday/cxs/unitytech/Unity/jobs`, 7 results for "technical artist". The Sr TA req was first logged 2026-08-10 and is **still open 5+ weeks later**. The Gaming AI lead is Track D adjacent and US-located |
-| 2026-09-18 | 🔴 **Source health: tech-artists.org, remoteok** | Re-verified, both still unusable | https://tech-artists.org/c/jobs/9 | 2026-09-18 | 🔴 **tech-artists.org's Discourse JSON API returns 0 topics on all four paths** (`/c/jobs/9.json`, `/latest.json?category=9`, `/c/jobs/9`, `/c/jobs/l/latest.json`), confirming the 2026-09-11 finding. The HTML renders but yields no parseable topic links. 🔴 **remoteok `/api` returns 200 with zero technical-art, games, 3D or pipeline roles** across its full feed, also confirming 2026-09-11. **Neither source has produced a single lead in two consecutive scans** |
-| 2026-09-18 | 🔴 **Source health: the web-search arm re-surfaced a known phantom** | 10 rotating queries per § Secondary | (aggregators only) | 2026-09-18 | 🔴 **Search returned Indeed, ZipRecruiter, Glassdoor, BuiltIn, startup.jobs and ingamejob, and no company board.** Worse, it re-surfaced the **Netflix "Senior Technical Artist, Character and Animation Pipeline"** that the 2026-09-11 scan already killed as a phantom not present on Netflix's board. ⚠️ **A phantom killed in one scan will be resurrected by the next web search.** Search earned its keep only as a *company* pointer, naming PeopleFun and Parallel Domain; Parallel Domain converted into a real verified req above, PeopleFun resolved to no findable ATS token |
-| 2026-09-18 | 🔴 **Thailand: two more aggregators confirmed lying** | jobthai.com · jobtopgun.com | https://www.jobthai.com/en/jobs?keyword=technical%20artist | 2026-09-18 | 🔴 **NEW FINDING, both silently ignore the search keyword.** **jobthai** returned 20 listings for "technical artist" and every one was unrelated (Sales Engineer, IT Operations, Electrical Site Engineer, CNC Engineer): **zero real matches.** **jobtopgun** claimed **1,202 results** and the visible set was BIM, automotive training, healthcare IT and promotional design: **zero real matches.** That is now **five** sources confirmed to ignore their own search parameters (hitmarker, gracklehq, workwithindies, jobthai, jobtopgun) |
-| 2026-09-18 | Colengo Asia Co., Ltd. (Chiang Mai) | Technical 3D Artist — ฿35,000–50,000/mo, full-time — ⚠️ **verified NOT a games role** | https://th.jobsdb.com/job/94417826 | 2026-09-18 | `live` (`isExpired: false`, posted ~14 days). The **only** TA-adjacent title in 42 unique JobsDB hits across 6 queries, and on inspection it is **product-visualization and configurator work** for furniture, DIY and aircraft made-to-order platforms, not games. The other 41 were event, exhibition, packaging and motion-graphics designers. 🇹🇭 **Thailand is empty of games tech art for the seventh consecutive week, now confirmed by inspection rather than by title filtering.** workventure and tga.in.th returned 0 mentions; **tacga.or.th still fails outright** (cert issue unresolved since 2026-08-02) |
-| 2026-09-18 | NetEase Games | ⭐⭐ **Lead Animation Technical Artist — US ONSITE** (Bothell · Irvine · Mountain View · Vancouver) | https://job-boards.greenhouse.io/neteasegames/jobs/5238470007 | 2026-09-18 | `live` (GH API). 🔥 **Freshest req of this scan — first published 2026-09-15, three days old.** A **second, separate req** from the Singapore one logged 2026-09-11 (`5226056007`); this one is US-located. Lead-level with matrix management authority over an animation TA team. 🔴 **Specialty gap to name honestly:** the body is *runtime* animation systems for a dual-perspective shooter (aiming/weapon handling feel, procedural animation, animation graphs, state orchestration), and it asks for *"Call of Duty PvP or equivalent-level"* runtime animation experience. No comp published |
-| 2026-09-18 | Rockstar Games | ⭐ **Senior Technical Artist: Procedural Art — Carlsbad, CA**, full-time **in-office** | https://job-boards.greenhouse.io/rockstargames/jobs/7700435003 | 2026-09-18 | `live` (GH API), updated 2026-09-10, first published 2026-04-14. 🎯 Closest scope match of the scan: DCC + standalone tools and pipelines, automated data processing, **photogrammetry pipelines**, Houdini, Python, USD, and an explicit *"stay informed on ... machine learning"* line. No comp published. Rockstar's new Carlsbad studio |
-| 2026-09-18 | 2K / Visual Concepts (NBA 2K) | ⭐ **Senior Artist, Technical (Rigger) — California, US** — 🔴 **TEMPORARY**, $54–75/hr CA (NY/NJ/MD/CO $48–68) | https://job-boards.greenhouse.io/2k/jobs/7978391003 | 2026-09-18 | `live` (GH API), first published 2026-08-26. ✅ **Requisition `R_118611`. Double-posted: also live at [`visualconcepts/7964938003`](https://job-boards.greenhouse.io/visualconcepts/jobs/7964938003), same req ID, same publish date — ONE seat, apply once.** The pair recorded 2026-09-11 (`2k/7930922003`, `visualconcepts/7930598003`) is **dead**, so this is a repost of that seat and not a new opening. 🎯 **The single best pure-craft match found**: body and face rigging, **FACS**, blendshapes and correctives, skinweight/blendweight maps, math node networks, Maya Python API. Novato team, reports to the Lead TA. 🔴 **Comp straddles the floor** — CA ceiling ≈ $156k annualized, midpoint ≈ $134k. 🔴 No remote language anywhere in the posting; bands are state-tiered, so treat as location-based |
-| 2026-09-18 | Seismic Squirrel LLC | **Senior Unity Technical Artist — ✅ USA or Canada REMOTE** (UTC-4 to UTC-8), $55–70/hr, **contract-to-hire** | https://remotegamejobs.com/jobs/seismic-squirrel-senior-unity-technical-artist-remote-remote-job | 2026-09-18 | `live` (detail page, posted ~1 month). 24-person studio, narrative RPG in 1930s alternate-history New York. 🔴 **Below floor**: $55–70/hr annualizes to roughly $114k–146k, **ceiling under the $150k line** — the same shape as the Unknown Worlds hold. 🔴 Unity, and the role leans art/VFX authoring (modeling, texturing, VFX, lighting) more than pipeline. Portfolio required |
-| 2026-09-18 | Nintendo / Retro Studios | Tools Engineer - Systems — Austin, TX | https://careers.nintendo.com/?gh_jid=4299949009 | 2026-09-18 | `live` (GH API) but **stale**: first published *and* last updated 2026-06-26, unchanged for ~3 months. On-site Austin, no comp published. Engineer-titled systems/tools seat |
-| 2026-09-18 | Jam City | Technical Animator — San Francisco, **onsite** (`workplaceType: onsite`) | https://jobs.lever.co/jamcity/b2dc2180-109a-4486-804e-77fb5e8e51ed | 2026-09-18 | `live` (Lever API). Rigging characters/creatures/props plus animating, for live mobile games. No comp published. ⚠️ **Demo reel with shot breakdown is a stated hard requirement** — portfolio-blocking |
-| 2026-09-18 | Speedway Games | Vehicle Technical Artist (Integration & Setup) — **remote**, full-time | https://remotegamejobs.com/jobs/speedway-games-vehicle-technical-artist-integration-setup-remote-job | 2026-09-18 | `live` (posted 24 days). Roblox-platform studio, 4.1B visits / 2.5M DAU. 🔴 Different lane: Roblox Studio integration, vehicle handling tuning, sound sets, Blender icon renders. No comp published |
-| 2026-09-18 | Tanglewood Games | Open Application — Tech Art (Unreal/UE5) — 🇬🇧 UK, **£68,500 Senior / £80,500 Principal** | https://remotegamejobs.com/jobs/tanglewood-games-open-application-tech-art-remote-job | 2026-09-18 | `live` (posted ~1 month). Co-dev/outsourcing shop: memory and performance captures, scene audits, environment/Niagara/materials optimization, frame-time targets. 🔴 UK band is well below the US floor at current rates |
-| 2026-09-18 | 2K (Hangar 13 · Cloud Chamber · Visual Concepts) | Lead TA — Shaders (🇨🇿 Brno `7533143003`, 🇬🇧 Brighton `7533148003`) · Principal Technical Animator (Brighton `7764371003`) · Senior Technical Animator (🇨🇦 Burnaby BC `7964937003`) | https://job-boards.greenhouse.io/2k/jobs/7764371003 | 2026-09-18 | all `live` (GH API). 🔴 Non-US, **work rights unresolved**; Burnaby is Canada (confirmed no rights). Principal Technical Animator reads strongest on paper (Maya, Python, Houdini, Unreal, MotionBuilder, ML) |
-| 2026-09-18 | Rockstar Games | Animation Tools Programmer, All Levels (🇨🇦 Oakville `7632962003`, 🇬🇧 Edinburgh `7618407003`) · Sr TA Procedural Art (Oakville `7693094003`, Leeds `7694184003`) · Tools Programmer: Audio (Edinburgh) · UI Tools Programmer (Dundee) | https://job-boards.greenhouse.io/rockstargames/jobs/7632962003 | 2026-09-18 | all `live` (GH API). 🔴 Non-US siblings of the Carlsbad req above. The Procedural Art role is **posted in three territories** — same scope, three locations |
-| 2026-09-18 | Behaviour Interactive | Senior Technical Animator — *Dead by Daylight* (two postings) · Build Pipeline Programmer — 🇨🇦 Montreal | https://jobs.lever.co/bhvr/8a155408-95ae-44b2-81d9-e2a0670126fb | 2026-09-18 | `live` (Lever API). 🔴 Canada, work rights confirmed absent. Token is `bhvr` |
-| 2026-09-18 | Tripledot Studios | Lead Technical Artist — 🇨🇦 Toronto (`4950796101`) · Technical Artist — 🇮🇩 Jakarta (`4821131101`) | https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/4950796101 | 2026-09-18 | `live` on the **EU Greenhouse host only**. 🔴 Canada / Indonesia. ⚠️ The per-job EU endpoint returned a connection error where the board listing succeeded — verify in a browser before any packet |
-| 2026-09-18 | Larian Studios | Lead Tools Programmer (🇵🇱 Warsaw, 🇨🇦 Quebec) · Senior Tools Programmer (🇲🇾 Kuala Lumpur) · **open applications** for Technical Animator/Rigger and Technical Artist (location "Any") | https://jobs.lever.co/larian | 2026-09-18 | `live` (Lever API). 🔴 Non-US. 📌 The **"Any" location open applications** are the interesting row here — an ungated intake channel at a studio whose Barcelona TA req is already tracked |
-| 2026-09-18 | Voodoo · Moonactive · Scopely | Technical Director - New Games (🇫🇷 Paris, 🇹🇷 Istanbul, 🇵🇹 Lisboa) · Technical Artist ×2 (🇮🇱 Tel Aviv) · Technical Artist, *Yahtzee! With Buddies* (🇪🇸 Barcelona) | https://jobs.ashbyhq.com/voodoo/59e47326-a55d-4e4b-8ffb-f20be1091628 | 2026-09-18 | `live` (Ashby + GH APIs). 🔴 All non-US, all mobile/casual. Recorded for dedup |
-| 2026-09-18 | Ubisoft | Senior Technical Artist — Tool & Art Pipelines (🇫🇷 Saint-Mandé) · UI Technical Artist (🇨🇦 Montreal) · Technical Animation Director (🇫🇷 Annecy) · Senior UI TA (🇸🇪 Malmö) | https://jobs.smartrecruiters.com/Ubisoft2/ | 2026-09-18 | `live` — **44 hits** for "technical artist" via the Algolia index (app `AVCVYSEJS1`, index `jobs_en-us_default`). 🔴 All non-US. The Technical Art Director (Unreal) Montreal req logged 2026-09-11 is still listed |
-| 2026-09-18 | Netflix Animation Studios | Technical Director — Core Assets · PaFX (Houdini) · Lighting · Pre-Production (🇨🇦 Vancouver) · Technical Supervisor / Associate Technical Supervisor (🇦🇺 Sydney, Vancouver) · Head of Character Effects (Vancouver, Sydney) | https://explore.jobs.netflix.net/careers | 2026-09-18 | `live` (Eightfold API: 37 hits "technical artist", 74 "pipeline", 22 "rigging"). 🔴 **Every technical-art-adjacent Netflix req is Vancouver or Sydney** — zero US-remote TA reqs this sweep. The US-located ones (Visual Development, Story Artist, CG Experimental Artist, LA) are not TA |
-| 2026-09-18 | Blizzard Entertainment | ⚠️ **NOT A NEW REQ — correction.** "Technical Artist, Pipeline \| StarCraft — Irvine, CA" posted 2026-09-16 **is req R027921**, the "Senior Technical Artist I, Pipeline, Unannounced Game" logged 2026-09-11 | https://careers.blizzard.com/global/en/job/R027921/Senior-Technical-Artist-I-Pipeline-Unannounced-Game-Irvine-CA | 2026-09-18 | `live`. The unannounced game **has been revealed as StarCraft** and the Phenom index re-dated the posting to 2026-09-16, but the req page's `datePublished` is still **2026-02-10** — about 7 months open. 🔴 **Dedup on the req ID, never the title or the posted date**: this is the second time a live req changed titles under a stable ID (cf. Tencent R105688) |
-| 2026-09-18 | Electronic Arts | ⚠️ **Four new req IDs, all geo-gated.** Sr Technical Artist `216152` · Tools Engineer III `216149` · Tools Engineer II `216148` · Pipeline Engineer II `216153` | https://jobs.ea.com/en_US/careers/JobDetail/216152-Sr-Technical-Artist/216152 | 2026-09-18 | `live` but **all four are EA SPORTS FC Mobile 🇨🇳 SHANGHAI** — the title list looked like a US tech-art cluster and was not. No bands published. 📌 **EA's search results do not carry location; only the req body does.** Verify before reporting an EA title |
-| 2026-09-11 | ILM / Disney | Senior Technical Artist, ILM San Francisco (**Project Hire**) — onsite SF — $134,300-$171,800 | https://www.disneycareers.com/en/job/san-francisco/senior-technical-artist-expression-of-interest-ilm-san-francisco-project-hire/391/96229134928 | 2026-09-11 | `live` (verified on Disney's own board, not on the forum thread that surfaced it). Python, Maya, Unreal Blueprints and material networks, real-time sim, procedural systems, shaders. 🔴 Band bottom is below floor; **fixed-term project hire**; onsite SF |
-| 2026-09-11 | Frontier Developments | **Lead Technical Artist** — Cambridge UK, in-studio or hybrid min 3 days, **relocation package offered** | https://jobs.eu.lever.co/frontier/4194453b-5448-4132-b074-eed50376c7f4 | 2026-09-11 | `live` (Lever **EU** host). Posted 2026-09-10. 🎯 Level and discipline both match: Python, Maya, pipeline, asset management, leading a TA team. ⚠️ Comp stated only as "competitive"; UK work authorization unknown. Also surfaced via gamesjobsdirect/358232 |
-| 2026-09-11 | Seismic Squirrel | Senior Unity Technical Artist — **USA/Canada remote**, UTC-4 to UTC-8 — $55-70/hr contract-to-hire | https://remotegamejobs.com/jobs/seismic-squirrel-senior-unity-technical-artist-remote-remote-job | 2026-09-11 | `live`. Rigging, Maya, Python, 8+ yrs. 🔴 **Below floor** (roughly $114k-$146k full-time equivalent); contract; Unity rather than Unreal |
-| 2026-09-11 | Keywords Studios AU (Tantalus) | Technical Artist — Fitzroy VIC, **no remote** | https://www.gamesjobsdirect.com/job/keywords-studios-australia/technical-artist/358268 | 2026-09-11 | `live`, posted 2026-09-10. Python/MEL/Maya, rigging, pipeline and tool dev, procedural asset generation, UE4/UE5. 🔴 Australia onsite; pitched mid-senior, not lead |
-| 2026-09-11 | Tanglewood Games | Open Application, Tech Art (Senior / Principal) — **UK remote only** — GBP 68,500 senior / 80,500 principal | https://remotegamejobs.com/jobs/tanglewood-games-open-application-tech-art-remote-job | 2026-09-11 | `live`. 🔴 **UK residency required**, likely disqualifying; below floor (about $108k at principal). UE5, Insights, Niagara; no rigging or Python in scope |
-| 2026-09-11 | PlayStation Studios · VOID Interactive · CI Games | 🔴 **THREE PHANTOMS** — Lead TA reqs that looked ideal in search results | https://remotegamejobs.com/ | 2026-09-11 | 🔴 **All expired on their own detail pages.** The PlayStation Studios Lead TA (San Diego or US/Canada remote) is **roughly 5 years old**. Search-engine-indexed aggregator URLs are the phantom factory; only a board's own index is current |
-| 2026-09-11 | Wonder Studios (AI-native film studio) | ⭐⭐ **Head of AI Workflows / Lead Architect, London / NEW YORK / LOS ANGELES hybrid, $150-200K + equity** | https://job-boards.eu.greenhouse.io/wonderstudios/jobs/4933942101 | 2026-09-11 | `live` (verified on their own Greenhouse board, 4 open reqs). ⭐ **Best Track D match on record**: the stated job is turning experimental generative techniques into reliable production workflows with cost and quality benchmarks. **US-authorized locations, no geo gate.** ⚠️ 109 applicants |
-| 2026-09-11 | Magnopus | ⭐⭐ **AI Tech Artist, LA on-site, project term, $120-180K** — band NEWLY PUBLISHED | https://jobs.lever.co/magnopus/b3a286d3-67c8-4111-9770-22b530563d65 | 2026-09-11 | `live` (Lever). **Team is named "Generative AI."** First seen 2026-08-25 with no band; **still open, and the band now clears the floor at the top.** ⚠️ Magnopus posts ahead of contract award |
-| 2026-09-11 | Magnopus | **AI Artist**, LA on-site, project, $100-160K — sibling req, new to the pipeline | https://jobs.lever.co/magnopus/6721b1c1-23e1-47b4-9289-183c5c0f918c | 2026-09-11 | `live` (Lever), same Generative AI team |
-| 2026-09-11 | General Robotics | Senior 3D Technical Artist / Creative Technologist — Redmond WA, on-site | https://jobs.ashbyhq.com/generalrobotics/0820e878-6778-4840-8491-ff46b6b4d261 | 2026-09-11 | `live` (Ashby, 12 reqs). **The only art seat in a robotics org**, which usually means wide tooling latitude. Comp not published |
-| 2026-09-11 | thatgamecompany | Senior Machine Learning Engineer — ✅ **Remote, US** | https://jobs.ashbyhq.com/thatgamecompany/6eb64738-c5cf-43a7-852e-fac538ed5759 | 2026-09-11 | `live` (Ashby). US-remote, but a **pure ML-engineering req**, not a pipeline-TA one |
-| 2026-09-11 | Netflix | Inference Specialist, Creative Technology (InterPositive) — LA, on-site | https://explore.jobs.netflix.net/careers/job/790315927286 | 2026-09-11 | `live` in Eightfold `positions[]`. ⚠️ `job_description` empty, which per the 2026-08-25 rule is **not** a death |
-| 2026-09-11 | Valicy | AI Technical Artist — Greenville NC, on-site, "AI Studio Department", casino gaming | https://www.linkedin.com/jobs/view/ai-technical-artist-at-valicy-4435304934 | 2026-09-11 | ⚠️ **`unverifiable` — needs a browser.** Their own board is Paycor and unreachable. LinkedIn shows accepting, 43 applicants, ~3 months old. ?? A ZipRecruiter "estimate" of $121-145k is **not a source** and is not recorded as comp |
-| 2026-09-11 | Skechers | Sr. AI Video Technical Artist — Manhattan Beach CA — ?? $100-120K | https://www.linkedin.com/jobs/view/sr-ai-video-technical-artist-at-skechers-4451897897 | 2026-09-11 | `live`. Generative video pipelines, reusable template and prompt systems, versioned reproducible workflows. **Content matches almost exactly, comp does not.** 105 applicants |
-| 2026-09-11 | CapsLock | Generative AI Pipeline Engineer (Tech Lead) — remote, UK/EU-anchored — ?? EUR 30-45K | https://weworkremotely.com/remote-jobs/capslock-generative-ai-pipeline-engineer-tech-lead-2 | 2026-09-11 | `live`. ComfyUI, LoRA training, ControlNet/IP-Adapter, one-click presets. **A perfect content fit at an unusable rate** |
-| 2026-09-11 | COLENGO ASIA (Thailand track) | Technical 3D Artist — Chiang Mai, on-site — THB 35,000-50,000/mo | https://th.jobsdb.com/job/94417826 | 2026-09-11 | `live`, `isExpired: false`, listed 2026-09-04, **expires 2026-10-04**. Blender/3ds Max/Maya, UV, texturing, web-optimized 3D and Verge3D. Not games; interactive/web product 3D. **The only real tech-art find in Thailand this run** |
-| 2026-09-11 | SKY ICT (Thailand track) | Humanoid Teleoperation & Motion-Capture Data Engineer — Bangkok | https://th.jobsdb.com/job/94144479 | 2026-09-11 | `live`, ⏱️ **expires 2026-09-21, a 10-day window**. Robotics R&D: optical/IMU mocap, teleop rigs, data QC. Adjacent to his mocap-pipeline work, not tech art |
-| 2026-09-11 | Hippolime Design · Dezign Format (Thailand track) | Motion Graphics Designer (THB 39,500-58,250/mo, expires 2026-10-03) · 3D Designer, **remote** (THB 23,000-30,000/mo, ⏱️ expires 2026-09-18) | https://th.jobsdb.com/job/94391902 | 2026-09-11 | both `live`. Weak discipline match; recorded for dedup only |
-| 2026-09-11 | Sony Interactive Entertainment (PlayStation Central Tech) | ⭐⭐ **Lead Character Tools Engineer, US REMOTE, $143,700-$215,500** | https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6166111004 | 2026-09-11 | `live` (Greenhouse API, board carries 181 jobs). ⭐ **The best single match of this scan**: character creation, rigging and animation tools, Maya, Python, Houdini, AI mentioned twice. Remote US. Band floor is $6.3k under the $150k line, ceiling well over it |
-| 2026-09-11 | Insomniac Games (SIE) | ⭐ **Senior Facial Character TD, CONTRACT, US REMOTE, $80/hr flat** (about $166k annualized) | https://job-boards.greenhouse.io/insomniac/jobs/6143980004 | 2026-09-11 | `live` (Greenhouse API), **updated 2026-09-10, the freshest req found**. FACS blendshapes, face rigs, 3D/4D scan cleanup, ingesting third-party rigs, Maya/Python/UE. Benefits via Yoh/DZConnex. Their board holds 6 jobs, 4 of them US-remote contracts |
-| 2026-09-11 | World Labs (Fei-Fei Li spatial-intelligence lab) | ⭐ **Pipeline Engineer (Graphics/3D), San Francisco, $200K-$325K + equity** | https://jobs.ashbyhq.com/worldlabs/36cfefe5-8d34-4782-866e-7f5114c637b8 | 2026-09-11 | `live` (Ashby API, comp verified in payload). 🔥 **Track D**: packaging ML and 3D Python pipelines into GPU-backed FastAPI services. Sibling **Research Engineer / Scientist (3D Tech Lead) $250K-$350K** at `/5c52f4ca-4fee-489b-83a7-88455fb832fd` |
-| 2026-09-11 | Roblox | ⭐ **Technical Director, AI Roblox Studio, San Mateo, $399,420-$457,970** (onsite Tue-Thu) | https://careers.roblox.com/jobs/8046794 | 2026-09-11 | `live` (page verified directly, Apply Now active). **Highest band on record, ceiling roughly 1.6x the stretch ask.** Agentic AI at the core of an AI-native IDE, hands-on IC. Siblings at the same band: **TD Content Platform** `/7754152` and **TD Roblox Studio** `/8067424`; **Principal Engineer, Studio Builder Tools** `/7834163` at $345,040-$399,420 |
-| 2026-09-11 | Epic Games | **Senior Tools Programmer, UI & AI Workflows** — Multiple US · NYC $172,736-$253,347 · CA $190,010-$278,682 | https://epicgames.com/careers/jobs/6032230004 | 2026-09-11 | `live` (GH API). 🔥 UI tooling for **AI-powered agentic workflows**. Cary NC twin `/6032228004` publishes no band |
-| 2026-09-11 | EA (Respawn) | **Senior Full Stack Developer, AI & Tools (Apex Legends)** — Chatsworth CA / Vancouver / Montreal · CA $193,100-$296,500 | https://jobs.ea.com/en_US/careers/JobDetail/215696 | 2026-09-11 | `live` (EA board). 🔥 Heaviest AI emphasis of any EA req this sweep |
-| 2026-09-11 | EA SPORTS Tech | **Senior Technical Artist, Character Rigging & Technology** — Orlando FL **or** Vancouver, hybrid onsite | https://jobs.ea.com/en_US/careers/JobDetail/215687 | 2026-09-11 | `live`. 🎯 Rigging-centric with ML, Maya, Unreal, Python, Houdini. 🔴 **Only the Vancouver CAD band is published (CAD $141,400-$204,400); no US/Florida band** |
-| 2026-09-11 | EA (Respawn) | Senior Procedural TA (CA $143,800-$217,200) · Senior Tools Developer (CA $165,000-$256,000) · Principal Materials Artist (CA $153,700-$233,600) | https://jobs.ea.com/en_US/careers/SearchJobs/ | 2026-09-11 | `live`. ⚠️ Dedup against the two EA Respawn packets already in `applied/` from 2026-08-22 before treating any as new |
-| 2026-09-11 | Blizzard Entertainment | **Senior Technical Artist I, Pipeline, Unannounced Game** — Irvine CA, on-site — $39.54-$73.16/hr (about $82k-$152k) | https://careers.blizzard.com/global/en/job/R027921/Senior-Technical-Artist-I-Pipeline-Unannounced-Game-Irvine-CA | 2026-09-11 | ✅ **RESOLVED after being unverifiable since 2026-08-25.** Page renders in full with band and JD; `datePublished` **2026-02-10**, so about 7 months open. 🔴 Below floor at midpoint, on-site. ⚠️ Absent from the `xboxgaming` Workday index that should list it, so **trust the req page over the index** |
-| 2026-09-11 | Hasbro / Wizards of the Coast (Archetype) | Senior Unreal Tools Engineer — Renton WA, on-site — $144,100-$216,100 | https://job-boards.greenhouse.io/hasbro/jobs/4327244009 | 2026-09-11 | `live` (GH API). Band floor just under the line. ⭐ **WotC reqs live under token `hasbro`, not `wizardsofthecoast`** |
-| 2026-09-11 | NetEase Games | **Lead Animation Technical Artist** — Singapore | https://job-boards.greenhouse.io/neteasegames/jobs/5226056007 | 2026-09-11 | `live` (GH API). 🔥 Req states *"ability to use AI/Agents for animation data processing, R&D assistance, tool automation"* as preferred. Lead-level rigging/animation TA. 🌏 Singapore. Token is `neteasegames` |
-| 2026-09-11 | Riot Games | **Staff ML Engineer, 3D** and **Staff ML Engineer, Animation** — Singapore **Efficiency Team** | https://www.riotgames.com/en/work-with-us/job/8078076 | 2026-09-11 | `live`. 🔥 An explicitly art-efficiency ML team, the closest org-shaped match to the Series Entertainment role found anywhere. 🌏 Singapore. ⚠️ **Riot has zero US technical-art reqs this sweep** |
-| 2026-09-11 | Supercell | Studio Tools Lead · Senior Tools Programmer — Helsinki, **full relocation support offered** | https://jobs.ashbyhq.com/supercell/fc3bfdb7-e09a-4a66-b2fe-00e47e57e56b | 2026-09-11 | `live` (Ashby API), posted 2026-09-09. 🌏 Finland, but relocation is stated, which clears the location test under the 2026-08-10 ruling |
-| 2026-09-11 | Ubisoft | **Technical Art Director (Unreal)** — Montreal, office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000137122146 | 2026-09-11 | `live`. ⭐ Exact Track A title. 🔴 **Canada work rights confirmed absent**, so geo-gated. 📌 Ubisoft's real search backend is **Algolia**, not SmartRecruiters |
-| 2026-09-11 | Larian Studios | Technical Artist, Pipeline & Tools — Barcelona, on-site | https://jobs.lever.co/larian/1dc05a1f-50ad-419b-8772-d2c4bd5cad57 | 2026-09-11 | `live` (Lever API). Closest pure title match of the token sweep. 🇪🇸. Larian also runs **open applications** for Technical Animator/Rigger and Technical Artist. Token is `larian` |
-| 2026-09-11 | ArenaNet (NCSOFT) | ⭐ **Technical Artist (Contract) — Remote, 1+ year, $42.26-$61.28/hr** — vault inbox drop, packeted 2026-09-11. ⏱️ **Applications close Mon 2026-09-14, 10:00 PT** | https://jobs.ashbyhq.com/arenanet/d6c330f2-02f4-4ed8-9cb8-d78f523534a2 | 2026-09-11 | `live` (Ashby API, `isListed: true`, published 2026-08-26). 🔴 **Below the $150k floor**: hourly contract annualizes to roughly $88k-$127k. ⚠️ **Location conflict inside one posting** — the board's location field reads `Remote`, the body reads *"remote-friendly contract, but we are currently prioritizing candidates who are local to the Bellevue, WA area"*. LinkedIn view: 4457996981. ⭐ Greenhouse tokens `arenanet`/`ncsoft` 404; **their real board is Ashby `arenanet`** |
-| 2026-09-11 | Mundfish (*Atomic Heart*) | Technical Artist — **Remote**, tagged `#middle` — vault inbox drop, packeted 2026-09-11 | https://mundfish.com/en/careers/technical-artist | 2026-09-11 | `live` (own careers page). 🔴 Pitched at **Middle level, 3+ yrs**, well below a 20-yr lead profile; no comp published. Applies by **email job@mundfish.com / Telegram @MundfishJobs**, no ATS. Shader-writing, UE profiling and optimization, lighting/materials in cutscenes |
-| 2026-09-11 | SD Solutions (staffing agency, for an unnamed gaming client) | Senior Technical Artist — Poland, Unity, premium mobile social-casino project | https://www.linkedin.com/jobs/view/4458753982/ | 2026-09-11 | 🔴 **`dead`** — LinkedIn reports **"No longer accepting applications"**, ~2 weeks after posting. Captured to the vault 2026-09-01, already closed by the time it was processed. Full read kept in the tracker; no packet built |
-| 2026-09-11 | Tencent / LightSpeed Japan | Rigging Technical Artist (R105688) — ⚠️ **SECOND LinkedIn ID for the req already packeted 2026-08-14**, not a new job | https://www.linkedin.com/jobs/view/4336412938/ | 2026-09-11 | `live` — no "no longer accepting" notice, **27 applicants**, posting ~9 months old. **Dedup on R105688, never the URL**: `4336433015` is Osaka-first, `4336412938` is Tokyo-first, one req, studio spans both cities. Raw bilingual JD captured verbatim into the packet 2026-09-11 |
-| 2026-09-01 | Keywords Studios (Keywords Studios Singapore) | ⭐ **Technical Artist - Animation — Malaysia or Indonesia, remote, permanent** — packeted 2026-09-01 (Te-supplied). 🔴 work-rights gate corrected 2026-09-02: no Malaysian work rights held; applying anyway per Te, documents silent on eligibility | https://www.keywordsstudios.com/en/careers/browse-careers/AQT-technical-artist-animation/ | 2026-09-01 | `live` — verified on Keywords' own careers site and their Workable board, not on LinkedIn alone. ⚠️ **Two LinkedIn IDs are ONE req**: `4461718404` (Indonesia-first) and `4461723314` (Malaysia-first). Dedup on the requisition, never the URL |
-| 2026-08-31 | BulletFarm (indep. AAA, GreaterThan Group) | Expert Technical Artist, US Remote, $152-175K — ⛔ **DROPPED 2026-08-31, Te's call: "not a real fit."** Packet archived, never sent | https://jobs.ashbyhq.com/bulletfarm/471a8f4c-66f8-4b6f-899b-5d6238ac1d68 | 2026-08-31 | `live` but **not pursuing**. VFX/Niagara + lighting are 2 of the 3 stated disciplines and neither is held |
-| 2026-08-31 | BulletFarm | ⭐ **Senior AI Tools Engineer, US Remote, $150-180K** — Track D, higher band than their TA seat. **[NEED, Te]: packet?** | https://jobs.ashbyhq.com/bulletfarm | 2026-08-31 | `live` (Ashby API) |
-| 2026-08-31 | BulletFarm | Senior Lighting Artist $130-150K; Lead Gameplay Designer $145-165K | https://jobs.ashbyhq.com/bulletfarm | 2026-08-31 | `live`, not his lane. 📌 **The separate Lighting req is leverage** — it suggests the TA seat's lighting line is support, not authoring |
-| 2026-08-31 | Epic Games | Senior Technical Artist, **Cary NC on-site** (6139762004) | https://epicgames.com/careers/jobs/6139762004 | 2026-08-31 | `live` (GH API). 🔴 Not remote, no band, centred on Substance Designer + world environmental lighting — both gap areas. Low priority |
-| 2026-08-31 | Epic Games | Sr TA + Sr TA World & Content Creation — Montreal 🇨🇦 / Vancouver 🇨🇦 / Porto Alegre 🇧🇷 (6099870004, 6144551004, 6144329004, 6099879004) | https://epicgames.com/careers/jobs/6144551004 | 2026-08-31 | `live` (GH API) but 🔴 no work rights (Canada confirmed no) or wrong market |
-| 2026-08-31 | Epic Games | Sr TA World & Content Creation — Cary NC (6144078004) | https://epicgames.com/careers/jobs/6144078004 | 2026-08-31 | `live` (GH API), on-site NC |
-| 2026-08-31 | Riot Games | Rendering TA II (Singapore, contract); Sr TA Animation (Shanghai); TA Manager (Sydney) | https://www.riotgames.com/en/work-with-us | 2026-08-31 | `live` (GH API), all 🔴 non-US, work-rights gated |
-| 2026-08-31 | Avalanche Studios | Senior Technical Artist — Stockholm 🇸🇪 | https://jobs.lever.co/avalanchestudios/1bcb2598-8253-404a-b897-91b72ad6085c | 2026-08-31 | `live` (Lever API), 🔴 non-US |
-| 2026-08-25 | Hyperverse Studios (Chennai, IN — founded 2025, 2–10 people) | **3D Character & Rigging Artist — contract, remote** — ⭐ packeted 2026-08-25 (vault inbox / Hermes drop) | https://tally.so/r/BzJXQ7 | 2026-08-25 | `live` (Tally form HTTP 200, accepting) — posted ~2026-08-19. 🔴 comp asked in INR/month, far below US floor; 🔴 ZBrush + Advanced Skeleton gaps; ⚠️ studio site `hyper-verse.in` does not resolve |
-| 2026-08-10 | Unity Technologies | Senior Tech Artist — Technical Content Marketing (JOBREQ-2616167) | https://unitytech.wd1.myworkdayjobs.com/Unity/job/Montreal-Canada/Senior-Tech-Artist_JOBREQ-2616167 | 2026-08-12 | `live` (via Workday CXS API; `canApply: true`) |
-| 2026-08-03 | Epic Games | Senior Technical Artist (Materials, Fortnite) — Cary/Montreal/Porto Alegre | https://epicgames.com/careers/jobs/6098902004 | 2026-08-13 | `live` (Greenhouse API; updated 2026-08-13) |
-| 2026-08-03 | Second Dinner | Senior Animator, Unannounced Game (Contract) — US Remote | https://jobs.ashbyhq.com/SecondDinner/a359dce9-0728-41d8-a1fe-4fa83c3ed728 | 2026-08-13 | `live` (Ashby API, isListed true; **comp published: $60–70/hr**) |
-| 2026-08-02 | Debuz | Technical Artist (closed; applying anyway) | https://www.debuz.com/careers | 2026-08-02 | `live` |
-| 2026-08-02 | CORECELL | Open call (invited) | https://www.corecell.co.th/about.html | 2026-08-02 | `live` |
-| 2026-08-01 | Unknown Worlds (KRAFTON) | Senior Technical Animator — *Subnautica 2* | https://job-boards.greenhouse.io/unknownworlds/jobs/8621850002 | 2026-08-14 | `live` (Greenhouse API; updated 2026-08-06) — 🔴 **comp published $113–144k CA, below floor** |
-
-*(Rows above 2026-08-25 are the surviving fragments only. See the damage notice.)*
-
-**Status values:** `live` (confirmed open) · `dead` (404 / removed) · `applied` · `unverifiable` (JS-rendered or login wall)
-
-## Confirmed Dead — Do Not Re-Check
-
-⚠️ **Mostly lost in the 2026-08-31 truncation.** Only these survived; expect dead listings to
-be re-checked until this rebuilds.
-
-| Company | Role | URL | Died |
-|---|---|---|---|
-| BulletFarm | ⭐ **Senior AI Tools Engineer, US Remote, $150-180K** | https://jobs.ashbyhq.com/bulletfarm | ?? **closed by 2026-09-11, verified gone.** Logged live 2026-08-31, so **open for at most 11 days.** Their Ashby board now returns exactly 3 reqs (Expert TA $152-175K, Sr Lighting $130-150K, Lead Gameplay Designer $145-165K) and none is this one. **The highest-band Track D lead on file, lost to latency** |
-| Epic Games | Director, Technical Art (Remote/Montreal) | showbizjobs.com jid-j68e30 | filled 2026-03-24 (checked 2026-08-03) |
-| Netflix | (role per 2026-08-13 sweep) | — | closed 2026-08-13, Te firsthand — **still rendered live to automation** |
-| Riot Games | Sydney req | — | closed 2026-08-13, Te firsthand — rendered page ≠ open intake |
-| Wargaming | WoT Console TA | — | removed 2026-08-13 (URL → careers index) |
-| Zeromatter | both reqs | https://zeromatter.com/job/ | 404 as of 2026-08-13 |
-
-## Scan Log
-
-One line per scan run, so you can see cadence and yield over time.
-
-| Date | Sources Checked | New Found | Notes |
-|---|---|---|---|
-| 2026-09-18 | **ATS token sweep** (62 boards live of 61 known-good tokens probed across Greenhouse US+EU, Ashby, Lever US+EU — **2,080 jobs pulled**) · EA board (4 rotated queries) · Netflix Eightfold (3 queries) · Blizzard Phenom `/widgets` · Ubisoft Algolia · remotegamejobs category pages · th.jobsdb.com · tech-artists.org · gamesjobsdirect | **18 rows · 3 packeted** | ⭐⭐ **Best find: NetEase Lead Animation Technical Artist, US onsite, first published 2026-09-15** — three days old and a *second* req distinct from the Singapore one. ⭐ **Rockstar Sr TA: Procedural Art, Carlsbad CA** — photogrammetry pipelines, Houdini, USD, ML, the closest scope match of the sweep. ⭐ **2K/Visual Concepts Senior Artist, Technical (Rigger), NBA 2K** — FACS, blendshapes, Maya Python API, the best pure-craft match, but **temporary and straddling the floor** ($54–75/hr CA). ✅ **Only one genuinely US-remote TA req surfaced anywhere: Seismic Squirrel, and its ceiling is below floor.** 🔴 **Two false leads killed by verification:** EA's four fresh req IDs are **all Shanghai**, and Blizzard's "new" StarCraft pipeline TA is **req R027921 retitled** (its unannounced game was revealed) — dedup on req ID, not title. 📌 **remotegamejobs' working shape is `/jobs/<slug>-remote-job`, reachable from category pages** (`/remote-game-art-and-animation-jobs`); its own index links are the reliable half, as recorded 2026-09-11. 🔴 **gamesjobsdirect category paths now 404 even with a UA** (was: 403 to WebFetch, 200 direct) — downgrade further. 🔴 **Thailand still empty of tech art** — one "Technical 3D Artist" on JobsDB and nothing else, 6+ weeks running. 🔴 **Netflix has zero US technical-art reqs**; all 4 TDs are Vancouver, supervisors Sydney. ✅ The 2026-09-11 User-Agent rule held: every Ashby board answered on the first probe |
-| 2026-09-11 | **Four-arm parallel sweep — ✅ ALL ARMS COMPLETED**, the re-run the 2026-08-25 scan asked for. Arm 1: **1,452 ATS token probes** across Greenhouse/Ashby/both Lever hosts. Arm 2: major-studio boards (EA, Netflix Eightfold, Unity Workday, Epic, Riot, Blizzard, Ubisoft, PlayStation, Microsoft, Amazon). Arm 3: games and remote job boards. Arm 4: Thailand track + Track D | **61 live boards · 85 TA-adjacent reqs · ~40 new** | ⭐⭐ **Best find: Sony Interactive Entertainment, Lead Character Tools Engineer, US REMOTE, $143,700-$215,500** — the only US-remote *lead* req found anywhere, and it sat on a board earlier scans could not name. ⭐ **Insomniac Senior Facial Character TD, US Remote, $80/hr, updated 2026-09-10** (freshest req found). ⭐ **Track D finally swept and it is the strongest lane**: Wonder Studios **Head of AI Workflows $150-200K (NY/LA)**, Magnopus **AI Tech Artist $120-180K, band now published**, World Labs **Pipeline Engineer $200-325K**. ⭐ **Roblox TD reqs at $399,420-$457,970**, the highest bands ever recorded here. ✅ **Three dead ends solved: Blizzard is verifiable** (Phenom `/widgets` + Workday `xboxgaming`; R027921 live, published 2026-02-10), **PlayStation's real tokens found** (`sonyinteractiveentertainmentglobal`, `siei`), and **six ATS tokens were simply wrong** in every prior sweep. ???? **Ashby silently 403s without a User-Agent header — this made 38 live boards read as dead and cost a full pass. A UA is now mandatory on every probe.** ?? **BulletFarm's Senior AI Tools Engineer closed inside 11 days.** ?? **An arm reported a Netflix band of $360,000-$550,000 that does not exist** — neither the API nor the page publishes any range; **the first time an arm invented a number**, caught by re-verification. ?? **Three more aggregators confirmed lying**: hitmarker (third strike), **gracklehq (new)**, workwithindies (**11 of 11** detail pages closed, worse than August). ?? **Three ideal-looking Lead TA reqs were expired**, one about 5 years old. ???? **Thailand genuinely empty of tech art**; TACGA cert and TGA directory still broken after 5+ weeks. ⚠️ Still unresolved: **Rockstar** and **Microsoft/Xbox first-party**, both unreadable from automation |
-| 2026-08-31 | **Targeted ATS sweep** — known endpoints + Greenhouse/Lever/Ashby token probe across 19 studio boards, filtered to tech-art titles. Scope: work-rights-eligible first | **1 actionable (BulletFarm) + 3 sibling reqs** | ⭐ **BulletFarm Expert TA is the find: US Remote, $152–175K, posted 08-24, Ashby.** Packeted same day. ⭐ Their board also carries a **Senior AI Tools Engineer at $150–180K** — higher band than the TA seat, squarely Track D; flagged for Te. 🔴 Everything else geo-failed: Epic's 6 new reqs are Cary NC on-site or Canada/Brazil; Riot's 3 are Singapore/Shanghai/Sydney; Avalanche is Stockholm. 📌 **The 594-row source list was NOT swept** — this was the cached-endpoint slice only; the list needs the ATS-resolution pass to unlock. 🔴 **This run destroyed this file** (see damage notice). ⚠️ The 2026-08-25 sweep's three dead arms are still dead. |
-| 2026-08-25 | **Six-arm parallel sweep** ⚠️ **2 of 6 arms completed** — games/remote boards · web search + LinkedIn · Thailand (expiry half only). **Died on API session limit: ATS token sweep, major-studio boards, Track D/AI** | **45 new live** | **12 phantoms · 8 Thai expiries** | ⭐ **Best Track D find on record: Magnopus AI Tech Artist** (LA onsite, project term) — node-based generative AI workflows and custom Python nodes, the Series Entertainment work almost verbatim. ⭐ **Highest bands of any scan: Epic Sr TA CA $166,744–277,906** and Sr TA World & Content Creation **CA $166,744–244,558**. ✅ **Netflix JR40381 confirmed genuinely US-Remote** — the "Onsite" work-type is a board-wide default on every Netflix req including remote ones, so `location` is the only truthful field. 🔴 **Three sources were lying:** hitmarker **ignores search params entirely** (same ~6 featured jobs for every query), workwithindies' homepage showed **6 of 6 closed roles**, and a logged-out LinkedIn job ID **resolved to an unrelated Swiss care-assistant posting**. 🔴 **Search 0-for-10 on live reqs; boards/APIs 22-for-22** — search earned its keep once, as a *company* pointer (dead builtin listing → live Magnopus board). 🔴 **Thailand: 8 of 11 expired**, including the 1 OAK/Chakrawiu Rigger **packeted 2026-08-10 and never sent** before its 2026-08-19 window closed. ⚠️ **Blizzard Sr TA I Pipeline is unresolved, not dead** — careers.blizzard.com served an un-rendered JS template; needs a browser check. **Re-run the three dead arms.** |
-| 2026-08-13 (2nd pass) | **Full packet-liveness sweep** — every packet with a URL (15 listings), triggered by Te hitting closed walls applying to Netflix + Riot Sydney | 0 new | **5 dead/closed** | 🔴 **Netflix + Riot Sydney closed** (Te firsthand; both still *rendered* live to automation — LinkedIn public-view staleness confirmed as a real failure mode, and a rendered Riot page ≠ open intake). 🔴 **Wargaming WoT Console TA removed.** 🔴 **Both Zeromatter reqs 404.** ✅ Confirmed live: teamLFG (GH API), Epic (GH API), Second Dinner (Ashby — comp now published $60–70/hr), Asobo, Chakrawiu (expires 08-19), Monk, + 4 LinkedIn-weak (Black Shamrock 122 appl., Skydance 153 appl., UserWise, Playdead). **Folder restructure same day:** dead → `applications/archive/`, applied/in-process → `applications/applied/`. **Lesson: verify at send time, not the day before.** |
-| 2026-08-03 | Web search ×6, Hitmarker, WorkWithIndies, greenhouse/lever sweep, Epic, T-Minus Zero, ProbablyMonsters, Second Dinner, Wonder Dynamics, Inworld | **0** | 6 | Search-engine-indexed listings were uniformly stale (2–6 months). Big boards (Epic, Ashby) block automated fetch (403/JS). Below-floor/ineligible live: Visual Concepts hourly (then removed), Jobgether $85–115k CAD + Blackbird = Canada-resident-only. **ATS public APIs (boards-api.greenhouse.io, api.ashbyhq.com/posting-api) bypass the 403/JS walls — use them first.** 2 live found via APIs: Epic Sr TA (materials), Second Dinner Sr Animator (contract, remote). Genies board: 1 job, no TA. Thai leads queued via Hermes (vault inbox). |
-
-## Reference URLs noted in prior scans
-
-- https://epicgames.com/careers/jobs/6143677004 — Epic Sr TA, **CA $166,744–277,906**
-
-
-## Intake 2026-09-20: Amazon FAR
-
-- Amazon.com Services LLC, Member of Technical Staff - Simulation (Synthetic Data Generation), FAR; 10450289. Verified live September 20, 2026 at https://www.amazon.jobs/en/jobs/10450289/member-of-technical-staff-simulation-synthetic-data-generation-frontier-ai-robotics-far. Drafted packet: applications/2026-09-20-amazon-far-simulation-synthetic-data/. Not exported or sent.
-
-
-## Remaining Obsidian intake, 2026-09-20
-
-- EA SPORTS 215687: existing lead expanded to drafted packet, official page verified live.
-- Side LinkedIn 4465109770: visible talent pool, packet drafted; exact employer ATS destination unverified.
-- Lockwood Workable 0F75CE6A58: closed (not_found redirect), archived JD.
-- Scopely Greenhouse 5011503008: closed (official API 404), archived JD.
-- EA Apex 215737, Mob 5233450007, Visual Concepts NBA 2K: duplicate inbox records reconciled, no new sent or export state.
-
-
-## Job scan, 2026-09-21
-
-28 draft packets (26 vacancies, two talent pools); 14 compensation holds; 12 outside-track records; two duplicate/application reconciliations. [Report](2026-09-21-scan.md). Both inboxes clear.
-
-| Company | Requisition / posting | Role / URL | Outcome |
-|---|---|---|---|
-| 2K / Hangar 13 | R_118064 / 7763604003 | [Senior Animation Engineer](https://job-boards.greenhouse.io/2k/jobs/7763604003) | drafted; applications/2026-09-21-2k-senior-animation-engineer |
-| 2K / Hangar 13 | R_116609 / 7533066003 | [Senior Gameplay and Animation Engineer](https://job-boards.greenhouse.io/2k/jobs/7533066003) | drafted; applications/2026-09-21-2k-senior-gameplay-animation-engineer |
-| 2K / Small Axe | R_118356 / 7803231003 | [Senior Gameplay Animation Software Engineer](https://job-boards.greenhouse.io/2k/jobs/7803231003) | hold: compensation |
-| Behaviour Interactive | e7cd98ec-d9af-406a-b23e-6fba91f0178b / e7cd98ec-d9af-406a-b23e-6fba91f0178b | [Sales & Partnerships Manager / Gestionnaire des ventes et partenariats](https://jobs.lever.co/bhvr/e7cd98ec-d9af-406a-b23e-6fba91f0178b) | recorded |
-| Behaviour Interactive | 27959b6d-7071-4005-99aa-f035b74f0e65 / 27959b6d-7071-4005-99aa-f035b74f0e65 | [Senior Technical Animator - Dead by Daylight / Animateur·rice Technique Sénior·e - Dead by Daylight.](https://jobs.lever.co/bhvr/27959b6d-7071-4005-99aa-f035b74f0e65) | drafted; applications/2026-09-21-behaviour-senior-technical-animator-dbd |
-| Hasbro | 50439 / 4331771009 | [AI Creative Solution Partner ](https://job-boards.greenhouse.io/hasbro/jobs/4331771009) | drafted; applications/2026-09-21-hasbro-ai-creative-solution-partner |
-| Hasbro | 50064 / 4250647009 | [Full Stack Engineer – AI Character Platform](https://job-boards.greenhouse.io/hasbro/jobs/4250647009) | recorded |
-| Larian Studios | f499a22b-9ea6-418b-be66-c0d7b5efaee3 / f499a22b-9ea6-418b-be66-c0d7b5efaee3 | [Technical Animator or Rigger – Open Application / Animateur technique ou de squelettage - candidature ouverte](https://jobs.lever.co/larian/f499a22b-9ea6-418b-be66-c0d7b5efaee3) | drafted talent pool; applications/2026-09-21-larian-technical-animator-rigger-open-application |
-| Larian Studios | 4ef19671-90b0-4cc7-9365-64aa3c671563 / 4ef19671-90b0-4cc7-9365-64aa3c671563 | [Technical Artist – Open Application / Artiste technique - candidature libre](https://jobs.lever.co/larian/4ef19671-90b0-4cc7-9365-64aa3c671563) | drafted talent pool; applications/2026-09-21-larian-technical-artist-open-application |
-| Roblox | 6340 / 7992558 | [Developer Engagement Representative - Thailand (Part-Time Contract)](https://careers.roblox.com/jobs/7992558?gh_jid=7992558) | recorded |
-| Roblox | 23076 / 7629843 | [Principal Machine Learning Engineer, Embodied AI and Smart NPCs](https://careers.roblox.com/jobs/7629843?gh_jid=7629843) | recorded |
-| Roblox | 32809 / 8035873 | [Senior Product Manager, AI Content Safety](https://careers.roblox.com/jobs/8035873?gh_jid=8035873) | recorded |
-| Roblox | 6395 / 8024947 | [Senior Software Engineer, Avatar Animation ](https://careers.roblox.com/jobs/8024947?gh_jid=8024947) | drafted; applications/2026-09-21-roblox-avatar-animation-canada |
-| Roblox | 1578 / 7540219 | [Senior Software Engineer, Avatar Animation ](https://careers.roblox.com/jobs/7540219?gh_jid=7540219) | drafted; applications/2026-09-21-roblox-avatar-animation-us |
-| Roblox | 38087 / 8079795 | [Senior Software Engineer - Studio Tools ](https://careers.roblox.com/jobs/8079795?gh_jid=8079795) | drafted; applications/2026-09-21-roblox-studio-tools |
-| Skydance Animation | 855b4875-4a82-479d-bce1-0fd7a81734bf / 855b4875-4a82-479d-bce1-0fd7a81734bf | [Senior Rigging Artist](https://jobs.lever.co/skydance/855b4875-4a82-479d-bce1-0fd7a81734bf) | existing application |
-| Moon Active | 33a48de5-40cd-4a03-beac-5c2833401a2e / 33a48de5-40cd-4a03-beac-5c2833401a2e | [Technical Artist](https://jobs.ashbyhq.com/moonactive/33a48de5-40cd-4a03-beac-5c2833401a2e) | drafted; applications/2026-09-21-moon-active-technical-artist |
-| Moon Active | e08085a5-f3cf-4c0b-820a-053186774857 / e08085a5-f3cf-4c0b-820a-053186774857 | [Technical Artist (Playable Ads)](https://jobs.ashbyhq.com/moonactive/e08085a5-f3cf-4c0b-820a-053186774857) | drafted; applications/2026-09-21-moon-active-technical-artist-playable-ads |
-| Epic Games | R27350 / 6092597004 | [Senior Tools Programmer, UI & AI Workflows](https://epicgames.com/careers/jobs/6092597004?gh_jid=6092597004) | duplicate location |
-| Epic Games | R27350 / 6092595004 | [Senior Tools Programmer, UI & AI Workflows](https://epicgames.com/careers/jobs/6092595004?gh_jid=6092595004) | drafted; applications/2026-09-21-epic-tools-programmer-ui-ai-workflows |
-| Epic Games | R27408 / 6147154004 | [Tech Art Intern](https://epicgames.com/careers/jobs/6147154004?gh_jid=6147154004) | recorded |
-| Scopely | JR106541 / 5372414008 | [  AI  Artist (2D Generalist ) - Bingo Bash](https://job-boards.greenhouse.io/scopely/jobs/5372414008?gh_jid=5372414008) | recorded |
-| Scopely | JR106628 / 5406471008 | [Technical Artist - Yahtzee! With Buddies](https://job-boards.greenhouse.io/scopely/jobs/5406471008?gh_jid=5406471008) | drafted; applications/2026-09-21-scopely-yahtzee-technical-artist |
-| Parallel Domain | 75b8d8ab-afa3-410e-87c5-db6e37e5eef6 / 75b8d8ab-afa3-410e-87c5-db6e37e5eef6 | [Senior Sensor Simulation Engineer, Radar](https://jobs.lever.co/paralleldomain/75b8d8ab-afa3-410e-87c5-db6e37e5eef6) | recorded |
-| Spaitial | 0ad57fb1-3181-4428-afa1-ef64fb5581fc / 0ad57fb1-3181-4428-afa1-ef64fb5581fc | [Technical Artist](https://jobs.ashbyhq.com/spaitial/0ad57fb1-3181-4428-afa1-ef64fb5581fc) | drafted; applications/2026-09-21-spaitial-technical-artist |
-| Magnopus | d39c93e1-db4a-4bdf-8381-6ea6fc4358d9 / d39c93e1-db4a-4bdf-8381-6ea6fc4358d9 | [Senior Technical Artist - Freelance](https://jobs.lever.co/magnopus/d39c93e1-db4a-4bdf-8381-6ea6fc4358d9) | drafted; applications/2026-09-21-magnopus-senior-technical-artist-freelance |
-| Autodesk | 26WD100629 / 26WD100629 | [Software Developer, Pipeline Integration](https://autodesk.wd1.myworkdayjobs.com/Ext/job/Toronto-ON-CAN/Software-Developer--Pipeline-Integration_26WD100629-1) | hold: compensation |
-| NVIDIA | JR2024987 / JR2024987 | [Senior VFX Artist - Lightspeed Studios](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-VFX-Artist---Lightspeed-Studios_JR2024987-1) | recorded |
-| NVIDIA | JR2019278 / JR2019278 | [Senior Product Manager - Enterprise AI for Game Development](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Manager---Enterprise-AI-for-Game-Development_JR2019278) | recorded |
-| Unity | JOBREQ-2616181 / JOBREQ-2616181 | [Staff Software Developer](https://unitytech.wd1.myworkdayjobs.com/Unity/job/Mountain-View-CA-USA/Staff-Software-Developer_JOBREQ-2616181) | recorded |
-| Electronic Arts | 216143 / 216143 | [Technical Artist - Character](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Character/216143) | drafted; applications/2026-09-21-ea-fc-mobile-technical-artist-character |
-| Electronic Arts | 216145 / 216145 | [Technical Artist - Environment](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Environment/216145) | drafted; applications/2026-09-21-ea-fc-mobile-technical-artist-environment |
-| Electronic Arts | 215623 / 215623 | [Artiste technique principal.e / Principal Technical Artist](https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Artist/215623) | drafted; applications/2026-09-21-ea-principal-technical-artist |
-| Electronic Arts | 215872 / 215872 | [Technical Artist @ EA Sports FC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-EA-Sports-FC/215872) | drafted; applications/2026-09-21-ea-sports-fc-technical-artist-bucharest |
-| Electronic Arts | 215811 / 215811 | [Technical Artist - EA SPORTS™ NHL](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-EA-SPORTS-NHL/215811) | hold: compensation |
-| Electronic Arts | 215827 / 215827 | [Technical Artist - EA SPORTS™ UFC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-EA-SPORTS-UFC/215827) | hold: compensation |
-| Electronic Arts | 215361 / 215361 | [Technical Artist - EA SPORTS FC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-EA-SPORTS-FC/215361) | hold: compensation |
-| Electronic Arts | 215420 / 215420 | [Interactive Technical Artist - EA Sports FC](https://jobs.ea.com/en_US/careers/JobDetail/Interactive-Technical-Artist-EA-Sports-FC/215420) | drafted; applications/2026-09-21-ea-fc-interactive-technical-artist |
-| Electronic Arts | 216030 / 216030 | [Associate Technical Artist - EA SPORTS FC](https://jobs.ea.com/en_US/careers/JobDetail/Associate-Technical-Artist-EA-SPORTS-FC/216030) | hold: compensation |
-| Electronic Arts | 213861 / 213861 | [Technical Artist (Tools) - EA SPORTS Technology](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Tools-EA-SPORTS-Technology/213861) | hold: compensation |
-| Electronic Arts | 214777 / 214777 | [Senior Technical Artist - EA SPORTS FC](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-EA-SPORTS-FC/214777) | hold: compensation |
-| Electronic Arts | 213658 / 213658 | [Technical Artist, UI - EA SPORTS™ FC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-UI-EA-SPORTS-FC/213658) | drafted; applications/2026-09-21-ea-fc-technical-artist-ui |
-| Electronic Arts | 215674 / 215674 | [Technical Artist (DCC) - EA SPORTS FC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-EA-SPORTS-FC-TFT/215674) | hold: compensation |
-| Electronic Arts | 215990 / 215990 | [Senior Technical Artist (DCC/Tools) - UFC](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-DCC-Tools-UFC/215990) | hold: compensation |
-| Electronic Arts | 214967 / 214967 | [Senior Technical Artist - EA SPORTS™ Technology](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-EA-SPORTS-Tech/214967) | hold: compensation |
-| Electronic Arts | 215915 / 215915 | [Associate Technical Art Director](https://jobs.ea.com/en_US/careers/JobDetail/Associate-Technical-Art-Director/215915) | drafted; applications/2026-09-21-ea-associate-technical-art-director |
-| Electronic Arts | 215418 / 215418 | [Animateur.trice technique sénior.e / Senior Technical Animator](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Animator/215418) | hold: compensation |
-| Electronic Arts | 213629 / 213629 | [Lead Animation Engineer (Apex Legends)](https://jobs.ea.com/en_US/careers/JobDetail/Lead-Animation-Engineer-Apex-Legends/213629) | drafted; applications/2026-09-21-ea-apex-lead-animation-engineer |
-| Electronic Arts | 215748 / 215748 | [Senior Technical Artist – Tools and Pipelines – EA SPORTS F1](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-Tools-and-Pipelines-EA-SPORTS-F1/215748) | drafted; applications/2026-09-21-ea-f1-senior-technical-artist-tools-pipelines |
-| Electronic Arts | 216094 / 216094 | [Développeur.se de logiciels sénior.e - outils de moteur génératif / Senior Software Developer - Generative Engine Tools](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Software-Developer-Generative-Engine-Tools/216094) | drafted; applications/2026-09-21-ea-generative-engine-tools |
-| Electronic Arts | 216105 / 216105 | [Développeur.se d’outils / Tools Developer (Apex Legends)](https://jobs.ea.com/en_US/careers/JobDetail/Tools-Developer-Apex-Legends/216105) | drafted; applications/2026-09-21-ea-apex-tools-developer |
-| Electronic Arts | 212777 / 212777 | [Développeur.se sénior.e d’outils /Senior Tools Developer (Apex Legends)](https://jobs.ea.com/en_US/careers/JobDetail/Senior-Tools-Developer-Apex-Legends/212777) | drafted; applications/2026-09-21-ea-apex-senior-tools-developer |
-| Electronic Arts | 215839 / 215839 | [Technical Artist (DCC Tools) - EA SPORTS Technology](https://jobs.ea.com/en_US/careers/JobDetail/RFT-Technical-Artist-DCC-Tools-EA-SPORTS-Technology/215839) | hold: compensation |
-| Electronic Arts | 215403 / 215403 | [Animation Director](https://jobs.ea.com/en_US/careers/JobDetail/Animation-Director/215403) | recorded |
-| Electronic Arts | 216111 / 216111 | [Gameplay Animator - EA Sports FC](https://jobs.ea.com/en_US/careers/JobDetail/Technical-Gameplay-Animator-EA-Sports-FC/216111) | hold: compensation |
-| CI Games | 8413283 / 8413283 | [Senior Technical Animator - Freelance](https://cigames.teamtailor.com/jobs/8413283-senior-technical-animator-freelance) | drafted; applications/2026-09-21-ci-games-senior-technical-animator-freelance |
-
-Rechecked existing leads without creating duplicates: COLENGO 94417826 (unexpired, October 4 expiry); Speedway Vehicle TA; Seismic Squirrel. Genesis unverified; no closed-state inference from missing endpoints.
-
-
-## User-requested follow-up: Scopely Bingo Bash, 2026-09-21
-
-JR106541 / 5372414008: drafted applications/2026-09-21-scopely-ai-artist-bingo-bash/ at explicit user request, superseding scan no-packet decision. Scopely careers page says filled; Greenhouse board and detail/form still available. Availability conflicted; not exported or submitted. https://job-boards.greenhouse.io/scopely/jobs/5372414008
-
-
-## User-requested Riot management packets, 2026-09-21
-
-- REQ-0010142 / 8070760, Singapore: https://www.riotgames.com/en/work-with-us/job/8070760. Drafted applications/2026-09-21-riot-senior-manager-art-management-singapore/. Official ATS verified; no salary published; not exported or submitted.
-- REQ-0010077 / 8001082, Sydney, Australia: https://www.riotgames.com/en/work-with-us/job/8001082. Drafted applications/2026-09-21-riot-technical-art-manager-sydney/. Official ATS verified; no salary published; not exported or submitted.
-
-Sydney 8001082 was already seen; now expanded to a packet. Earlier location-only negative flag is not a screening decision under the standing relocation policy.
-
-
-## Applied-folder audit, 2026-09-21
-
-32 packets: 18 live openings, 5 closed/expired and archived intact, 3 general applications/talent pools, 6 unresolved retained. [Full results](2026-09-21-applied-audit.md). No new send or rejection status inferred.
-
-- Escape Velocity | Lead Rigger: unresolved; https://apply.workable.com/escape-velocity-entertainment-inc/
-- Unknown employer | AI Technical Designer: unresolved; 
-- Black Shamrock | AI Technical Animator: closed; https://www.linkedin.com/jobs/view/4433702305/
-- Skydance Animation | Senior Rigging Artist: live; https://jobs.lever.co/skydance/855b4875-4a82-479d-bce1-0fd7a81734bf
-- Zeromatter | Technical Artist: Environment Generation: live; https://zeromatter.com/jobs
-- Zeromatter | Technical Artist: Pipeline Engineer: live; https://zeromatter.com/jobs
-- Unknown Worlds | Senior Technical Animator: closed; https://boards-api.greenhouse.io/v1/boards/unknownworlds/jobs/8621850002
-- Bit Egg | Open application: open application; https://bitegginc.com/careers
-- The Monk Studios | Pipeline Engineer: live; https://themonkstudios.com/career/pipeline-engineer/
-- RiFF Studio | Rigging / Technical Animator: unresolved; https://riff-studio.com/jobs
-- Chakrawiu / 1 OAK Thailand | Rigger: closed; https://th.jobsdb.com/job/93437182
-- Unity | Senior Tech Artist, Montreal: unresolved; https://unitytech.wd1.myworkdayjobs.com/en-US/Unity/job/Senior-Tech-Artist_JOBREQ-2616167
-- Section 9 Interactive | Open application: open application; https://www.section9interactive.com/
-- AGBO | Expression of Interest: Rigging Artist: open application; https://agbo.breezy.hr/p/4f6087db7f59-expression-of-interest-rigging-artist
-- Alderon Games | Technical Artist: live; https://alderongames.com/work-with-us/technical-artist
-- Eyeline Studios | Lead Rigger, Seoul: unresolved; https://explore.jobs.netflix.net/api/apply/v2/jobs/790316170423?domain=netflix.com
-- Netskope | AI Agent Developer: live; https://www.netskope.com/company/careers/open-positions/?gh_jid=8078752
-- Pixofix | Senior AI Technical Artist: closed; https://www.linkedin.com/jobs/view/4433835251/
-- Riot Games | Senior Technical Artist, Animation, Shanghai: live; https://www.riotgames.com/en/work-with-us/job/8082804
-- SpinPlay Games | Senior Technical Animator: unresolved; https://www.linkedin.com/jobs/view/4449029174/
-- Streamline Studios | 3D Rigger, Freelance: live; https://streamlinestudios.bamboohr.com/careers/168
-- Tencent LIGHTSPEED Japan | Motion Technical Artist: live; https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/Japan-Osaka/-Motion-Technical-Artist_R105686-4
-- Tencent LIGHTSPEED Japan | Rigging Technical Artist: live; https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/Japan-Osaka/-Rigging-Technical-Artist_R105688-6
-- Tencent LIGHTSPEED Japan | Technical Artist: live; https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/Japan-Tokyo-Business-Tower/-Technical-Artist_R107229-3
-- Keywords Studios | Technical Artist, Malaysia: live; https://apply.workable.com/keywords-intl1/j/AFB333BD61/
-- Side | Senior Technical Artist: live; https://apply.workable.com/sideinc/j/1E1E93F4AE
-- EA / Respawn | Principal Technical Artist, Tools, Apex: closed; https://jobs.ea.com/en_US/careers/JobDetail/Principal-Technical-Artist-Tools-Apex-Legends/213480
-- EA / Respawn | Senior Technical Artist, Apex: live; https://jobs.ea.com/en_US/careers/JobDetail/Senior-Technical-Artist-Apex-Legends/215737
-- Hyperverse Studios | 3D Character & Rigging Artist: live; https://tally.so/r/BzJXQ7
-- Keywords Studios | Technical Artist, Animation: live; https://www.keywordsstudios.com/en/careers/browse-careers/AQT-technical-artist-animation/
-- 2K / Visual Concepts | Senior Artist, Technical (Rigger), NBA 2K: live; https://job-boards.greenhouse.io/2k/jobs/7978391003
-- Amazon FAR | Member of Technical Staff, Simulation: live; https://www.amazon.jobs/en/jobs/10450289/member-of-technical-staff-simulation-synthetic-data-generation-frontier-ai-robotics-far
-
-
-## Scan 2026-09-23: verified new records
-
-- Netflix Animation Studios | Associate Technical Supervisor - Netflix Animation Studios | req JR41193; posting JR41193 | drafted vacancy | https://explore.jobs.netflix.net/careers/job/790316455886 | [Full source](verification/2026-09-23/JR41193.md)
-- Netflix Animation Studios | Associate Technical Supervisor (Front End) - Netflix Animation Studios | req JR41170; posting JR41170 | hold: compensation | https://explore.jobs.netflix.net/careers/job/790316431938 | [Full source](verification/2026-09-23/JR41170.md)
-- Netflix Animation Studios | Associate Technical Supervisor (Back-End) - Netflix Animation Studios | req JR39656; posting JR39656 | hold: compensation | https://explore.jobs.netflix.net/careers/job/790315043614 | [Full source](verification/2026-09-23/JR39656.md)
-- Netflix Animation Studios | Technical Supervisor - Netflix Animation Studios | req JR41094; posting JR41094 | drafted vacancy | https://explore.jobs.netflix.net/careers/job/790316291428 | [Full source](verification/2026-09-23/JR41094.md)
-- Netflix Animation Studios | Technical Director Pre-Production - Netflix Animation Studios | req JR32404; posting JR32404 | hold: compensation | https://explore.jobs.netflix.net/careers/job/790301728220 | [Full source](verification/2026-09-23/JR32404.md)
-- Netflix Animation Studios | Technical Director PaFX (Houdini) - Netflix Animation Studios | req JR40392; posting JR40392 | drafted vacancy | https://explore.jobs.netflix.net/careers/job/790315772884 | [Full source](verification/2026-09-23/JR40392.md)
-- Netflix Animation Studios | Expression of Interest - Rigging - Netflix Animation Studios | req JR32089; posting JR32089 | drafted talent pool | https://explore.jobs.netflix.net/careers/job/790301384045 | [Full source](verification/2026-09-23/JR32089.md)
-- Netflix Animation Studios | Expression of Interest - Rigging - Netflix Animation Studios | req JR32090; posting JR32090 | drafted talent pool | https://explore.jobs.netflix.net/careers/job/790301384078 | [Full source](verification/2026-09-23/JR32090.md)
-- Netflix Animation Studios | Technical Director Core Assets - Netflix Animation Studios | req JR40391; posting JR40391 | hold: compensation | https://explore.jobs.netflix.net/careers/job/790315772882 | [Full source](verification/2026-09-23/JR40391.md)
-- Netflix Animation Studios | Head of Character Effects (CFX) - Netflix Animation Studios | req JR41810; posting JR41810 | recorded: outside focus | https://explore.jobs.netflix.net/careers/job/790317396721 | [Full source](verification/2026-09-23/JR41810.md)
-- Netflix Animation Studios | Head of Character Effects (CFX) - Netflix Animation Studios | req JR39105; posting JR39105 | recorded: outside focus | https://explore.jobs.netflix.net/careers/job/790314413902 | [Full source](verification/2026-09-23/JR39105.md)
-- Netflix Animation Studios | Associate Technical Supervisor (Performance) - Netflix Animation Studios | req JR41175; posting JR41175 | hold: compensation | https://explore.jobs.netflix.net/careers/job/790316432046 | [Full source](verification/2026-09-23/JR41175.md)
-- Netflix Animation Studios | Technical Director Lighting - Netflix Animation Studios | req JR40390; posting JR40390 | drafted vacancy | https://explore.jobs.netflix.net/careers/job/790315772885 | [Full source](verification/2026-09-23/JR40390.md)
-- Netflix Animation Studios | Expression of Interest - Technical Directors and R&D Engineers - Netflix Animation Studios | req JR32107; posting JR32107 | drafted talent pool | https://explore.jobs.netflix.net/careers/job/790301385075 | [Full source](verification/2026-09-23/JR32107.md)
-- Steamroller Animation | Rigging TD, Independent Contractor (B.C., Canada) | req c08080dc-ec1d-42d8-8e38-50e2d0882a95; posting c08080dc-ec1d-42d8-8e38-50e2d0882a95 | drafted vacancy | https://ats.rippling.com/steamroller-animation/jobs/c08080dc-ec1d-42d8-8e38-50e2d0882a95 | [Full source](verification/2026-09-23/c08080dc-ec1d-42d8-8e38-50e2d0882a95.md)
-- Steamroller Animation | Mid-Level Software Engineer (Pipeline) | req dab41fdc-d9de-4a4d-9db1-c2b57c08dd66; posting dab41fdc-d9de-4a4d-9db1-c2b57c08dd66 | drafted vacancy | https://ats.rippling.com/steamroller-animation/jobs/dab41fdc-d9de-4a4d-9db1-c2b57c08dd66 | [Full source](verification/2026-09-23/dab41fdc-d9de-4a4d-9db1-c2b57c08dd66.md)
-- Electronic Arts | Technical Artist, EA SPORTS FC | req 215917; posting 215917 | hold: compensation | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-EA-SPORTS-FC/215917 | [Full source](verification/2026-09-23/215917.md)
-- Electronic Arts | Technical Artist, Rigging, EA SPORTS Technology | req 216316; posting 216316 | hold: compensation | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Rigging-EA-SPORTS-Technology/216316 | [Full source](verification/2026-09-23/216316.md)
-- Electronic Arts | AI Engineer (Internship) | req 216236; posting 216236 | recorded: outside focus | https://jobs.ea.com/en_US/careers/JobDetail/AI-Engineer/216236 | [Full source](verification/2026-09-23/216236.md)
-- Electronic Arts | Development Director, AI | req 216197; posting 216197 | recorded: outside focus | https://jobs.ea.com/en_US/careers/JobDetail/Development-Director-AI/216197 | [Full source](verification/2026-09-23/216197.md)
-- Electronic Arts | Technical Interface Designer, EA SPORTS FC | req 216176; posting 216176 | hold: compensation | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Interface-Designer-EA-SPORTS-FC/216176 | [Full source](verification/2026-09-23/216176.md)
-- Certain Affinity | Senior Advanced Technical Artist | req SRSgETy6oX; posting SRSgETy6oX | hold: compensation | https://certainaffinityinc.applytojob.com/apply/SRSgETy6oX/Senior-Advanced-Technical-Artist | [Full source](verification/2026-09-23/SRSgETy6oX.md)
-- Roblox | Senior Software Engineer, Automation Tools | req 43252; posting 8187491 | recorded: outside focus | https://careers.roblox.com/jobs/8187491 | [Full source](verification/2026-09-23/8187491.md)
-- Roblox | Senior Software Engineer, Developer Tools | req 43983; posting 8211271 | recorded: outside focus | https://careers.roblox.com/jobs/8211271 | [Full source](verification/2026-09-23/8211271.md)
-
-### Unverified leads: recheck, do not treat as confirmed openings or closed
-
-- Tencent | Principal Technical Artist | R107762 | unverified lead: needs manual employer check | https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/US-California-Los-Angeles/Principal-Technical-Artist_R107762-1
-- Tencent | Senior Technical Artist, AI Solutions | R106497 | unverified lead: needs manual employer check | https://tencent.wd1.myworkdayjobs.com/en-US/OA_Huoshui_Platform/job/Senior-Software-Engineer_R106497
-- Netflix | Principal Technical Artist, Games R&D, Tech Lab | JR40467 | unverified lead: needs manual employer check | https://netflix.wd108.myworkdayjobs.com/Netflix/job/USA---Remote/Principal-Technical-Artist---Games-R-D---Tech-Lab_JR40467
-
-### Scan log: 2026-09-23
-
-72 responding ATS endpoints; 2,310 job records. Supplemented with direct studio/ATS and web discovery, including paginated Netflix queries. 24 verified new records: 6 vacancy drafts, 3 talent-pool drafts, 9 compensation holds, 6 outside-focus. 3 unverified leads retained for manual checking. Both inboxes clear of new items. No exports or submissions. [Report](2026-09-23-scan.md).
-
-
-## Scan 2026-09-26: new records and reconciliations
-
-- Supercell | Senior Technical Artist, Project R.I.S.E | req 5c0288ab-280c-46cb-844d-297ac2a6ffe8; posting 5c0288ab-280c-46cb-844d-297ac2a6ffe8 | drafted vacancy | https://jobs.ashbyhq.com/supercell/5c0288ab-280c-46cb-844d-297ac2a6ffe8 | [Full read](verification/2026-09-26/5c0288ab-280c-46cb-844d-297ac2a6ffe8.md)
-- Blackbird Interactive | Senior Technical Artist (7-month contract) | req fc427213-d70e-4429-9b73-7be6ae4c3e6e; posting fc427213-d70e-4429-9b73-7be6ae4c3e6e | hold: compensation | https://jobs.lever.co/blackbirdinteractive/fc427213-d70e-4429-9b73-7be6ae4c3e6e | [Full read](verification/2026-09-26/fc427213-d70e-4429-9b73-7be6ae4c3e6e.md)
-- Avalanche Studios | Technical Artist (Profiling) Fixed Term | req 4f61b95e-2bb4-4fa1-a503-b1660a5df114; posting 4f61b95e-2bb4-4fa1-a503-b1660a5df114 | drafted vacancy | https://jobs.lever.co/avalanchestudios/4f61b95e-2bb4-4fa1-a503-b1660a5df114 | [Full read](verification/2026-09-26/4f61b95e-2bb4-4fa1-a503-b1660a5df114.md)
-- Electronic Arts | Technical Artist (UI / Frontend), EA SPORTS NHL | req 215806; posting 215806 | hold: compensation | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist/215806 | [Full read](verification/2026-09-26/215806.md)
-- Electronic Arts | Technical Artist - Asset & World Data Systems | req 216095; posting 216095 | drafted vacancy | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Asset-World-Data-Systems/216095 | [Full read](verification/2026-09-26/216095.md)
-- Electronic Arts | Technical Artist - Rigging and Animation, EA SPORTS F1 | req 216017; posting 216017 | drafted vacancy | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Rigging-and-Animation-EA-SPORTS-F1/216017 | [Full read](verification/2026-09-26/216017.md)
-- Netflix / INK | CG Experimental Artist - Ink | req JR40255; posting 790315702145 | drafted vacancy | https://explore.jobs.netflix.net/careers/job/790315702145 | [Full read](verification/2026-09-26/790315702145.md)
-- Netflix / INK | CG Experimental Artist- Ink | req JR41754; posting 790317300617 | recorded: outside focus | https://explore.jobs.netflix.net/careers/job/790317300617 | [Full read](verification/2026-09-26/790317300617.md)
-- Netflix | Technical Trainer - Netflix Animation Studios | req JR41229; posting 790316474684 | recorded: outside focus | https://explore.jobs.netflix.net/careers/job/790316474684 | [Full read](verification/2026-09-26/790316474684.md)
-- Netflix / INK | Software Engineer 4- Ink | req JR42236; posting 790317940553 | drafted vacancy | https://explore.jobs.netflix.net/careers/job/790317940553 | [Full read](verification/2026-09-26/790317940553.md)
-- Netflix / INK | Software Engineer 3- Ink | req JR41639; posting 790317144081 | recorded: outside focus | https://explore.jobs.netflix.net/careers/job/790317144081 | [Full read](verification/2026-09-26/790317144081.md)
-- Netflix | Software Engineer 6 - Creative Studio | req JR40353; posting 790315757011 | recorded: outside focus | https://explore.jobs.netflix.net/careers/job/790315757011 | [Full read](verification/2026-09-26/790315757011.md)
-- Ubisoft | Expert Technical Artist - Shader  (F/H/NB) | req REF31464G; posting 744000151103220 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000151103220 | [Full read](verification/2026-09-26/744000151103220.md)
-- Ubisoft | Senior UI Technical Artist [Tom Clancy's The Division 2: Survivors] | req REF31809J; posting 744000147277289 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000147277289 | [Full read](verification/2026-09-26/744000147277289.md)
-- Ubisoft | UI Technical Artist (March of Giants) | req REF31803I; posting 744000145284701 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000145284701 | [Full read](verification/2026-09-26/744000145284701.md)
-- Ubisoft | Senior Character Rigger - [Rainbow Six Siege] | req REF31734P; posting 744000140758612 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000140758612 | [Full read](verification/2026-09-26/744000140758612.md)
-- Ubisoft | Technical Animation Director (F/H/NB) [AAA Project] | req REF31643E; posting 744000140063159 | duplicate: existing lead | https://jobs.smartrecruiters.com/Ubisoft2/744000140063159 | [Full read](verification/2026-09-26/744000140063159.md)
-- Ubisoft | Senior Character Rigger - [Assassin's Creed: Codename Invictus] | req REF31683K; posting 744000139610310 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000139610310 | [Full read](verification/2026-09-26/744000139610310.md)
-- Ubisoft | Technical Animation Director (unannounced project) | req REF31686K; posting 744000139154617 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000139154617 | [Full read](verification/2026-09-26/744000139154617.md)
-- Ubisoft | Senior Rigger [Rainbow Six] | req REF31213U; posting 744000132836590 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000132836590 | [Full read](verification/2026-09-26/744000132836590.md)
-- Ubisoft | Senior Technical Animator [Rainbow Six] | req REF31213U; posting 744000120685617 | duplicate: same requisition | https://jobs.smartrecruiters.com/Ubisoft2/744000120685617 | [Full read](verification/2026-09-26/744000120685617.md)
-- Ubisoft | Senior Technical Animator (Assassin's Creed) | req REF24909F; posting 744000111535185 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000111535185 | [Full read](verification/2026-09-26/744000111535185.md)
-- Ubisoft | Senior Technical Artist - (Tool & Art Pipelines) (W/M/NB) | req REF30716Q; posting 744000110207267 | drafted vacancy | https://jobs.smartrecruiters.com/Ubisoft2/744000110207267 | [Full read](verification/2026-09-26/744000110207267.md)
-- Snail Games USA | Senior Technical Artist - Rendering & Shaders | req 1051804; posting 1051804 | hold: compensation | https://snail-games-usa-inc.hiringthing.com/job/1051804/senior-technical-artist-rendering-shaders | [Full read](verification/2026-09-26/1051804.md)
-- MOTIONX Studio | Technical Animator | req motionx-job-technical-animator; posting motionx-job-technical-animator | drafted vacancy | https://www.motionx.studio/career/#job-technical-animator | [Full read](verification/2026-09-26/motionx-job-technical-animator.md)
-- MOTIONX Studio | Technical artist / Visual effect artist | req motionx-job-tech-art; posting motionx-job-tech-art | drafted vacancy | https://www.motionx.studio/career/#job-tech-art | [Full read](verification/2026-09-26/motionx-job-tech-art.md)
-- MOTIONX Studio | AI Engineer | req motionx-job-AI-engineer; posting motionx-job-AI-engineer | recorded: outside focus | https://www.motionx.studio/career/#job-AI-engineer | [Full read](verification/2026-09-26/motionx-job-AI-engineer.md)
-- MOTIONX Studio | Game developer | req motionx-job-game-dev; posting motionx-job-game-dev | recorded: outside focus | https://www.motionx.studio/career/#job-game-dev | [Full read](verification/2026-09-26/motionx-job-game-dev.md)
-- CD PROJEKT RED | Senior Technical Artist | req REF1484E; posting 744000056496125 | closed: expired | https://jobs.smartrecruiters.com/CDPROJEKTRED/744000056496125-senior-technical-artist- | [Full read](verification/2026-09-26/744000056496125.md)
-- Endava | Senior Technical Artist | req REF1437H; posting 744000053368122 | closed: expired | https://jobs.smartrecruiters.com/Endava/744000053368122-senior-technical-artist | [Full read](verification/2026-09-26/744000053368122.md)
-
-- Amazon FAR | 10450289 | duplicate supplied posting; unchanged JD; live recheck; packet now stored in applied/, submission unconfirmed | https://www.amazon.jobs/en/jobs/10450289/member-of-technical-staff-simulation-synthetic-data-generation-frontier-ai-robotics-far
-
-### Scan log: 2026-09-26
-
-72 responding ATS endpoints / 2,303 job records; supplemented by EA, Netflix pagination, Workday, SmartRecruiters, studio and Thailand sources. 17 new vacancy packets; 3 compensation holds; 6 outside-focus; 2 expired; 2 alias reconciliations. Amazon duplicate intake preserved separately, frozen packet unchanged. Both inboxes clear. No exports or submissions. [Report](2026-09-26-scan.md).
-
-
-## User-deferred office/hybrid packets: 2026-09-26
-
-Removed from the active application list at Te's request; preserved for future review. These are not employer closures.
-
-- Supercell | Senior Technical Artist, Project R.I.S.E | 5c0288ab-280c-46cb-844d-297ac2a6ffe8 | archived: remote required | https://jobs.ashbyhq.com/supercell/5c0288ab-280c-46cb-844d-297ac2a6ffe8 | [Packet](../applications/archive/2026-09-26-supercell-senior-technical-artist-rise/notes.md)
-- Avalanche Studios | Technical Artist (Profiling) Fixed Term | 4f61b95e-2bb4-4fa1-a503-b1660a5df114 | archived: remote required | https://jobs.lever.co/avalanchestudios/4f61b95e-2bb4-4fa1-a503-b1660a5df114 | [Packet](../applications/archive/2026-09-26-avalanche-technical-artist-profiling/notes.md)
-- Electronic Arts | Technical Artist - Asset & World Data Systems | 216095 | archived: remote required | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Asset-World-Data-Systems/216095 | [Packet](../applications/archive/2026-09-26-ea-technical-artist-asset-world-data/notes.md)
-- Electronic Arts | Technical Artist - Rigging and Animation, EA SPORTS F1 | 216017 | archived: remote required | https://jobs.ea.com/en_US/careers/JobDetail/Technical-Artist-Rigging-and-Animation-EA-SPORTS-F1/216017 | [Packet](../applications/archive/2026-09-26-ea-f1-technical-artist-rigging-animation/notes.md)
-- Ubisoft | Senior Rigger [Rainbow Six] | REF31213U | archived: remote required | https://jobs.smartrecruiters.com/Ubisoft2/744000132836590 | [Packet](../applications/archive/2026-09-26-ubisoft-senior-rigger-rainbow-six-newcastle/notes.md)
-
-
-## Ubisoft office-based correction: 2026-09-26
-
-Employer customField explicitly says Work flexibility: Office-based for every Ubisoft role reviewed in the latest scan. Prior remote-unconfirmed labels were incorrect. All remaining active Ubisoft draft entries and two older office-based leads deferred.
-
-- Ubisoft | REF31464G / 744000151103220 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000151103220
-- Ubisoft | REF31809J / 744000147277289 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000147277289
-- Ubisoft | REF31803I / 744000145284701 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000145284701
-- Ubisoft | REF31734P / 744000140758612 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000140758612
-- Ubisoft | REF31643E / 744000140063159 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000140063159
-- Ubisoft | REF31683K / 744000139610310 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000139610310
-- Ubisoft | REF31686K / 744000139154617 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000139154617
-- Ubisoft | REF31213U / 744000132836590 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000132836590
-- Ubisoft | REF31213U / 744000120685617 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000120685617
-- Ubisoft | REF24909F / 744000111535185 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000111535185
-- Ubisoft | REF30716Q / 744000110207267 | deferred: Office-based | https://jobs.smartrecruiters.com/Ubisoft2/744000110207267
-
-
-## Amazon FAR on-site exception: 2026-09-26
-
-- Amazon FAR | 10450289 | On-site per Te; explicit role-specific exception to remote requirement. Keep eligible to pursue. Submission unconfirmed. Other Amazon roles still require remote work.
-
-
-## Amazon FAR interview transition: 2026-09-26
-
-- Amazon FAR | 10450289 | Active interview process at Te's request; packet moved to interviews/2026-09-20-amazon-far-simulation-synthetic-data/. On-site exception retained. Interview date and round not recorded.
-
-
-## User-supplied Virtuos exception: 2026-09-26
-
-- Virtuos | Lead Technical Artist | Ho Chi Minh City | Oracle 1955 / LinkedIn 4401924388 | https://www.linkedin.com/jobs/view/4401924388/ | https://fa-exhj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1955 | public posting and employer API checked; on-site; explicit user exception; drafted in applications/2026-09-26-virtuos-lead-technical-artist-hcmc/; not exported or submitted. Distinct from rejected Sparx director role.
-
-
-## User-supplied Snail UE5 role: 2026-09-26
-
-- Snail Games USA | Senior Technical Artist - UE5 | 1055366 / LinkedIn 4461901190 | https://snail-games-usa-inc.hiringthing.com/job/1055366/senior-technical-artist-ue5 | https://www.linkedin.com/jobs/view/4461901190/ | Listed on employer board with full JD; remote 18 U.S. states, geography decision pending; $100,000-$150,000 (USD inferred), only ceiling meets floor; drafted applications/2026-09-26-snail-games-senior-technical-artist-ue5/. Distinct from held rendering/shader req 1051804. No export/submission.
-
-
-## Jobgether probable repost: 2026-09-26
-
-- Jobgether unnamed partner | Senior Technical Animator | LinkedIn 4468778833 | https://www.linkedin.com/jobs/view/4468778833/ | same URL supplied twice, processed once; probable CI Games 8413283 repost, identity unconfirmed; existing CI Games packet refreshed, no duplicate packet. Primary https://cigames.teamtailor.com/jobs/8413283-senior-technical-animator-freelance reverified with Apply now. Europe remote; Thailand/residence/work-rights eligibility held; five-month contract, numeric rate unpublished.
+# Seen listings
+
+Applicant: **Thitirat Supakditnont**.
+
+**Status:** scans ran on 2026-11-26 and 2026-11-27. Two LinkedIn listings have had their detail pages read; the rest are leads.
+
+## Verified listings
+
+| First seen | Company | Role | Location | Canonical URL | Requisition ID | Last verified | Status | Evidence |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-27 | Adecco (for a Tier-1 automotive maker) | Senior Quality Manager | Chonburi | https://www.linkedin.com/jobs/view/4490234298 | LinkedIn 4490234298 | 2026-11-27 | open (apply button; posted ~1 week; 60 applicants) | Guest detail page: Bachelor's Engineering; 10+ yrs automotive quality, 5+ manager at Tier-1/OEM; IATF 16949, VDA 6.3, Core Tools; OEM audits; good English, Japanese a plus. No salary. |
+| 2026-11-27 | ZF LIFETEC | Leader Supplier Quality Assurance | Rayong | https://www.linkedin.com/jobs/view/4492291716 | LinkedIn 4492291716 | 2026-11-27 | open (apply button; posted ~1 week; 38 applicants) | Guest detail page: Bachelor's Engineering/Quality; 5+ yrs supplier quality/QE in automotive/manufacturing; IATF 16949, ISO 9001, APQP, PPAP; supplier audits; Lead Auditor or Six Sigma required. No salary. |
+
+## Unverified leads
+
+| Added | Source URL | Company / role if known | Missing evidence | Next step |
+|---|---|---|---|---|
+| 2026-11-27 | [LinkedIn 4367173215](https://www.linkedin.com/jobs/view/4367173215) | Valeo — APU Quality Manager, Bang Pla Soi, Chonburi | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [LinkedIn 4491294156](https://www.linkedin.com/jobs/view/4491294156) | Electrical Components International — Quality Assurance Manager, Chonburi | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [LinkedIn 4487609691](https://www.linkedin.com/jobs/view/4487609691) | Advanced Energy — Senior Manager, Quality, Bang Lamung, Chonburi | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [LinkedIn 4467182392](https://www.linkedin.com/jobs/view/4467182392) | TE Connectivity — Quality Manager (MQE), Bang Pla Soi, Chonburi | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [LinkedIn 4495006365](https://www.linkedin.com/jobs/view/4495006365) | Global Thaixon Precision Ind. — Medical Quality Manager, Chachoengsao | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [LinkedIn 4489724239](https://www.linkedin.com/jobs/view/4489724239) | Adient — Manager, Supplier Quality Engineer, Rayong | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [LinkedIn 4495246677](https://www.linkedin.com/jobs/view/4495246677) | Donaldson — Supervisor Quality, Mueang Rayong | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [LinkedIn 4474329880](https://www.linkedin.com/jobs/view/4474329880) | Valeo — Customer Quality Manager, Rayong | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [LinkedIn 4417591260](https://www.linkedin.com/jobs/view/4417591260) | Celestica (Thailand) — Manager, Global New Product Quality, Laem Chabang, Chonburi | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [JobsDB CI Manager](https://th.jobsdb.com/ci-manager-jobs) | TE Connectivity — Continuous Improvement Manager (new electronics site), Chonburi | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [JobsDB CI Manager](https://th.jobsdb.com/ci-manager-jobs) | Celestica (Thailand) — Continuous Improvement Manager, Laem Chabang, Chonburi | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [JobsDB CI Manager](https://th.jobsdb.com/ci-manager-jobs) | Alpla Packaging (Thailand) — Continuous Improvement Lead (English speaking, Mon–Fri), Chachoengsao | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [JobsDB CI Manager](https://th.jobsdb.com/ci-manager-jobs) | Mars Petcare (Thailand) — Continuous Improvement & Focused Improvement Leader, Chonburi | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [JobsDB ผู้จัดการฝ่ายคุณภาพ](https://th.jobsdb.com/th/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%9E-jobs) | Thai Mitsui Specialty Chemicals — Chief of Quality Management System (QMS), Wellgrow Industrial Estate, Chachoengsao | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [JobThai](https://www.jobthai.com/th/company/job/1931084) | Taino Refrigeration Technology (Thailand) — ผู้จัดการฝ่ายคุณภาพ (Quality Manager), Nong Yai, Chonburi | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [JobsDB ผู้จัดการฝ่ายคุณภาพ](https://th.jobsdb.com/th/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%9E-jobs) | Thai XM — Quality Manager, Ban Khai, Rayong | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [JobsDB ผู้จัดการฝ่ายคุณภาพ](https://th.jobsdb.com/th/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B8%B8%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%9E-jobs) | Burapa Prosper — QA Manager, Chonburi | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [JobsDB Quality System Manager](https://th.jobsdb.com/quality-system-manager-jobs) | Summit Auto Body Industry — QA Manager – QMS, Pluak Daeng, Rayong (2 Saturdays/month) | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | [JobsDB Quality System Manager](https://th.jobsdb.com/quality-system-manager-jobs) | Fabrinet — Quality Manager, Chonburi | Detail page, requirements, pay | Open detail page |
+| 2026-11-27 | https://www.linkedin.com/jobs/view/4476153740 | Signode — QA Manager, Si Racha (same as JobsDB Signode lead) | Detail page | Open detail page |
+| 2026-11-26 | https://th.jobsdb.com/quality-manager-jobs/in-Eastern-Region | Air Radiators (Thailand) — Quality Manager, Chon Buri; snippet pay 80,000–120,000 THB/month | Job ID, detail page, posting date, requirements | Open detail page in a browser |
+| 2026-11-26 | https://th.jobsdb.com/quality-manager-jobs/in-Eastern-Region | Signode (Thailand) — QA Manager, Chon Buri; snippet pay 80,000–120,000 THB/month | Job ID, detail page, posting date, requirements | Open detail page in a browser |
+| 2026-11-26 | https://th.jobsdb.com/supplier-quality-jobs | Celestica (Thailand) — Manager, Supplier Quality, Chon Buri (electronics, NPI) | Job ID, detail page, posting date, pay | Open detail page in a browser |
+| 2026-11-26 | https://th.jobsdb.com/quality-manager-jobs/in-Eastern-Region | PLEXUS (Thailand) — Quality Assurance Manager, Chachoengsao (EMS/PCBA) | Job ID, detail page, posting date, pay | Open detail page in a browser |
+| 2026-11-26 | https://th.jobsdb.com/quality-manager-jobs/in-Eastern-Region | Ziehl-Abegg (Thailand) — Quality Manager (urgent), Pluak Daeng, Rayong | Job ID, detail page, posting date, pay | Open detail page in a browser |
+| 2026-11-26 | https://th.jobsdb.com/quality-manager-jobs/in-Eastern-Region | BASF Chemcat (Thailand) — Quality Manager, Pluak Daeng, Rayong | Job ID, detail page, posting date, pay; chemical-sector requirements | Open detail page in a browser |
+| 2026-11-26 | https://th.jobsdb.com/quality-manager-jobs/in-Eastern-Region | ARC Automotive (Thailand) — Quality Manager (QA-QC-QMS), Rayong; snippet pay 100,000–120,000 THB/month; snippet says open about 1 year | Job ID, current status; automotive/IATF requirement likely a gap | Open detail page in a browser |
+| 2026-11-26 | https://th.jobsdb.com/supplier-quality-jobs | Asian Leaders Career Recruitment (agency) — Supplier Quality Manager, Rayong; snippet pay 150,000–200,000 THB/month; automotive APQP/PPAP | Job ID, end employer; automotive experience is an unsupported requirement | Open detail page in a browser |
+| 2026-11-26 | https://th.jobsdb.com/supplier-quality-jobs | Pandora Production — Manager, Supplier Quality, Prawet, Bangkok (hybrid) | Job ID, detail page, pay; jewellery sector | Open detail page in a browser |
+| 2026-11-26 | https://th.jobsdb.com/quality-manager-jobs/in-Eastern-Region | Reeracoen (agency) — QC Department Manager, Plaeng Yao, Chachoengsao; snippet pay 80,000–90,000 THB/month | Job ID, end employer, requirements | Open detail page in a browser |
+
+## Scan log
+
+| Date | Sources and queries | Coverage and access limits | New verified listings | Evidence |
+|---|---|---|---|---|
+| 2026-11-27 | LinkedIn guest search: Quality Manager, Supplier Quality Manager, QA Manager (Thailand). Web search (JobsDB/JobThai): Continuous Improvement/OPEX, Thai ผู้จัดการฝ่ายคุณภาพ in Chonburi/Chachoengsao/Rayong, QMS/Quality Systems Manager | LinkedIn: first page of cards only; 2 detail pages read, 2 hit HTTP 429. JobsDB still snippets only. Skipped clearly junior/low-pay roles (Asia Golden Rice QMR 25–30k, Union Inta QC/QA Manager 35–45k THB/month). | 2 | Verified table and leads above |
+| 2026-11-26 | JobsDB search pages (Quality Manager, Supplier Quality Manager, QA Manager, Continuous Improvement Manager); LinkedIn Thailand searches (Quality Manager, Supplier Quality Manager, QA Manager); web search restricted to JobsDB/LinkedIn/JobThai | JobsDB returned HTTP 403 to automated fetches. LinkedIn fetches were refused by the fetch agent's permission mode, so LinkedIn is unchecked. Leads come from search snippets only; dates in snippets are inconsistent. | 0 | Leads table above |
+
+## Maintenance
+
+- Compare canonical URLs and employer/requisition IDs before adding a duplicate.
+- Record actual verification dates. Do not carry a previous check forward as a current one.
+- A missing entry is not proof that the applicant has never applied; check the application tracker and ask when necessary.
+- Update safely: read the existing file, prepare the complete replacement, validate it, and replace atomically. Preserve previously recorded evidence.

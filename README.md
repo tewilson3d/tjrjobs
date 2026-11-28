@@ -1,122 +1,39 @@
-# Get Me a Job — AI-Powered Job Search Toolkit
+# Job search toolkit for Thitirat Supakditnont
 
-A structured, AI-assisted job search system designed to be used with [Claude Code](https://claude.ai/claude-code). Clone this repo, fill in your information, and let Claude Code help you build tailored resumes, cover letters, company research, LinkedIn optimization, and automated job scanning.
+This workspace supports Thitirat's search for manufacturing quality and operational improvement roles in Thailand. The user is helping her manage the search; the user and applicant are different people.
 
-## What This Is
+The factual baseline is [her original résumé and references](resumes/Thitirat_Supakditnont_Resume___References.pdf), imported on 2026-11-24. [JobsDB Thailand](https://th.jobsdb.com/) and [LinkedIn Thailand](https://www.linkedin.com/jobs/search/?location=Thailand) are the requested job boards. No job scan or application has been completed for her in this workspace.
 
-This toolkit gives you a complete job search infrastructure:
+## Start here
 
-- **Source Profile** (`source-profile/`) — Structured files capturing your identity, career history, skills, projects, education, and goals. Claude Code uses these as source material to generate everything else.
-- **Resume Guide** (`01-resume-guide.md`) — Tailoring procedure, ATS rules, and the bullet formula
-- **Cover Letter Guide** (`02-cover-letter-guide.md`) — Template structure and talking points by role type
-- **Jobs Guide** (`03-jobs-guide.md`) — Your search criteria, target roles, and application tracker
-- **Companies Guide** (`04-companies-guide.md`) — Research framework and tiered company list
-- **QoL Guide** (`05-qol-guide.md`) — Quality of life priorities, deal breakers, and offer comparison matrix
-- **LinkedIn Guide** (`06-linkedin-guide.md`) — How recruiter search works, keyword strategy, profile audit
-- **Scan Guide** (`07-scan-guide.md`) — Job scanning procedure with verification and deduplication
-- **Interview Guide** (`08-interview-guide.md`) — STAR story bank, question coverage map, per-company prep
-- **Negotiation Guide** (`09-negotiation-guide.md`) — Comp targets, scripts, and offer comparison
-- **Outreach Guide** (`10-outreach-guide.md`) — Referrals, cold outreach, follow-ups, network inventory
-- **Automation Guide** (`11-automation-guide.md`) — Batch document generation for queued applications
-- **Resume Template** (`resume-master.md`) — Your master resume, ready to generate role-specific variants
-- **LinkedIn Template** (`linkedin-template.md`) — Ready-to-paste LinkedIn profile content
+1. Review [FILL-IN.md](FILL-IN.md) for the remaining questions about roles, location, salary, availability, education, and languages.
+2. Review the [master résumé](resume-master.md) and [LinkedIn draft](linkedin-template.md).
+3. Use [03-jobs-guide.md](03-jobs-guide.md) for search criteria and the sole application tracker.
+4. Add a job link or description to [inbox/](inbox/README.md), or request a job scan.
 
-### Guides vs. Templates
+The profile can support drafting now. Missing preferences remain unknown; they are not rejection criteria. The original PDF includes personal and referee details and is kept as source evidence. Use a tailored résumé for applications rather than uploading the complete source PDF by default.
 
-Guides hold **method**; templates hold **content**. `01-resume-guide.md` explains *how*
-to tailor a resume; `resume-master.md` holds the actual resume. Keeping these separate
-is what stops the two from drifting out of sync.
+## Files and workflow
 
-## Who This Is For
+| Location | Purpose |
+|---|---|
+| [source-profile/](source-profile/00_identity.md) | Facts, provenance, and application answers |
+| [resume-master.md](resume-master.md) | Full evidence-based résumé for selecting application content |
+| [linkedin-template.md](linkedin-template.md) | Draft profile copy |
+| [01-resume-guide.md](01-resume-guide.md) / [02-cover-letter-guide.md](02-cover-letter-guide.md) | Tailoring methods |
+| [03-jobs-guide.md](03-jobs-guide.md) / [04-companies-guide.md](04-companies-guide.md) | Search criteria, tracker, employer research |
+| [05-qol-guide.md](05-qol-guide.md) / [09-negotiation-guide.md](09-negotiation-guide.md) | Working conditions and compensation |
+| [06-linkedin-guide.md](06-linkedin-guide.md) / [10-outreach-guide.md](10-outreach-guide.md) | Profiles and outreach drafts |
+| [07-scan-guide.md](07-scan-guide.md) / [scan-state/](scan-state/README.md) | Job verification and deduplication |
+| [08-interview-guide.md](08-interview-guide.md) | Interview preparation |
+| [11-automation-guide.md](11-automation-guide.md) | Document generation and export |
+| [applications/](applications/README.md) | Draft, submitted, and archived packets |
+| [inbox/](inbox/README.md) | Local intake queue |
 
-- Technical Artist looking for their next role
-- Career changers moving into tech, engineering leadership, or adjacent fields
-- Technical professionals who want a systematic, AI-assisted approach to job searching
-- Anyone who wants their AI assistant to have deep context on their background
+Flow: source evidence → factual profile → master résumé → tailored application. A job description never becomes evidence that the applicant has a skill.
 
-## How It Works
-
-1. **Clone this repo**
-2. **Run onboarding** — Open the project in Claude Code and say *"Let's do the onboarding."* Claude will walk you through `ONBOARDING.md` section by section, asking questions and populating all files.
-3. **Research & target** — Use Claude Code to research companies, find open roles, and build your pipeline
-4. **Apply** — Generate tailored resumes and cover letters for each application using your source profile as context
-5. **Track** — Use the built-in trackers in each guide file to manage your pipeline
-6. **Scan** — Optionally set up automated job scans to catch new listings
-
-## Getting Started
-
-```bash
-git clone https://github.com/YOUR_USERNAME/get-me-a-job.git
-cd get-me-a-job
-# Open in Claude Code and say "Let's do the onboarding"
-```
-
-Start with [`ONBOARDING.md`](ONBOARDING.md) — it walks you through everything you need to provide, organized by section, with explanations of what each piece is used for.
-
-## File Structure
-
-```
-job-hunt-package/
-├── README.md                    # This file
-├── ONBOARDING.md                # Interactive setup guide
-├── CLAUDE.md                    # Instructions for Claude Code
-│
-├── resume-master.md             # Your master resume (content)
-├── linkedin-template.md         # Your LinkedIn profile (content)
-│
-├── 01-resume-guide.md           # Resume playbook — tailoring, ATS, bullets
-├── 02-cover-letter-guide.md     # Cover letter framework
-├── 03-jobs-guide.md             # SSOT: search criteria & application tracker
-├── 04-companies-guide.md        # Company research & tiers
-├── 05-qol-guide.md              # Quality of life & offer comparison
-├── 06-linkedin-guide.md         # LinkedIn playbook — keywords, audit
-├── 07-scan-guide.md             # Job scan procedure
-├── 08-interview-guide.md        # STAR bank, coverage map, prep
-├── 09-negotiation-guide.md      # Comp targets, scripts, offer math
-├── 10-outreach-guide.md         # Referrals, networking, follow-ups
-├── 11-automation-guide.md       # Batch document generation
-│
-├── source-profile/              # FACTS — single source of truth
-│   ├── CLAUDE_CONTEXT.md         # How Claude should use these files
-│   ├── 00_identity.md            # Name, location, credentials
-│   ├── 01_executive_summary.md   # Career arc & strengths
-│   ├── 02_core_capabilities.md   # Skills by domain
-│   ├── career_goals.md           # Target roles & industries
-│   ├── education.md              # Degrees, licenses, certs, clearance
-│   ├── technical_programming.md  # Languages, tools, platforms
-│   ├── experience_01.md          # Work experience (one file per job)
-│   └── project_01.md             # Notable projects (one file per project)
-│
-├── inbox/                       # INTAKE — drop raw material here, then
-│   ├── resumes/                 #   say "process the inbox"
-│   ├── job-descriptions/
-│   ├── notes/
-│   └── processed/
-│
-├── applications/                # OUTPUT — one folder per application
-│   └── YYYY-MM-DD-company-role/
-│       ├── job-description.md    # Posting saved verbatim
-│       ├── resume.md             # Tailored for this role
-│       ├── cover-letter.md
-│       ├── application-answers.md
-│       ├── prep.md
-│       └── notes.md
-│
-└── scan-state/                  # Scan deduplication state
-    └── seen-listings.md
-```
-
-**The one-way flow:** `inbox/` (raw) → `source-profile/` (facts) → guides (method) →
-`applications/` (output). Never edit your source profile to match a job posting —
-tailoring happens in the output.
-
-## Tips
-
-- **Keep source-profile/ up to date** — These files are the ground truth. When Claude generates resumes or cover letters, it pulls from here.
-- **Use the trackers** — Each guide has a tracking table. Use them to stay organized.
-- **Tailor everything** — The guides are designed to help you create role-specific variants, not one-size-fits-all documents.
-- **Let Claude do the heavy lifting** — Once your profile is complete, Claude can generate tailored resumes, cover letters, and company research in seconds.
+External accounts, browser sessions, vaults, and scheduled tasks are not configured for this applicant. [WATCHER.md](WATCHER.md) records the disabled automation state.
 
 ## License
 
-MIT — Use it, fork it, share it. Good luck with your search.
+MIT for the toolkit. Applicant documents and personal information are not a public sample dataset.

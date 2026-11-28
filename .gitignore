@@ -1,26 +1,23 @@
-# macOS cruft (this package originated on a Mac)
+# OS metadata
 .DS_Store
 ._*
-
-# Windows cruft
 Thumbs.db
 desktop.ini
 
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
 
-# ...but keep source documents you actually authored
-!resumes/**
-!templates/**/*.docx
-
-# Claude Code tooling cache
+# Local assistant settings and cache
+.claude/settings.local.json
 .claude/tsc-cache/
 
-# Local secrets: API keys, webhooks, Notion tokens, Discord IDs
+# Secrets and private application details
 .env
-.env.local
+.env.*
 secrets.local.md
-
-# Personal details for application forms — phone, address, work auth, EEO.
-# Stays local by Te's call (2026-08-17); the shareable half is application-answers.md.
 source-profile/private-answers.md
 
 # Scratch
