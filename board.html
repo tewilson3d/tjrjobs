@@ -58,7 +58,19 @@
     #count { color: var(--muted); font-size: 14px; white-space: nowrap; }
     article, .empty { margin-top: 10px; background: var(--white); border: 1px solid #d7ddd4; border-radius: 10px; }
     article { padding: 15px; }
-    .title { font: 700 19px/1.35 system-ui, sans-serif; margin: 5px 0 9px; word-wrap: break-word; }
+    .title { font: 700 20px/1.3 system-ui, sans-serif; margin: 4px 0 8px; word-wrap: break-word; }
+    .company { color: var(--green); font-size: 14px; font-weight: 750; word-wrap: break-word; }
+    .job-meta { color: var(--muted); font-size: 13px; margin: -3px 0 9px; word-wrap: break-word; }
+    .job-tools { display: flex; flex-wrap: wrap; align-items: center; }
+    .job-tools > * { margin: 0 8px 8px 0; }
+    .select-job { display: inline-flex; min-height: 44px; align-items: center; cursor: pointer; }
+    .select-job input { width: 20px; height: 20px; margin: 0 7px 0 0; accent-color: var(--green); }
+    .export-bar {
+      background: var(--wash); border: 1px solid var(--line); border-radius: 10px;
+      padding: 12px; margin-bottom: 14px;
+    }
+    .export-bar .actions { margin-top: 8px; }
+    #selectedCount { font-size: 14px; font-weight: 700; }
     .empty { padding: 18px; color: var(--muted); }
     summary {
       cursor: pointer; font-weight: 700; padding: 11px 0; min-height: 44px;
@@ -92,25 +104,37 @@
   <main>
     <p class="eyebrow">Your search board</p>
     <h1>Find your next role.</h1>
-    <p class="intro">Search for openings and process anything you’ve added to the inbox. Review each job and make the résumé your own.</p>
+    <p class="intro">Search for openings or process items you’ve added to the inbox. Review each job, then select the ones you want to export.</p>
     <div class="actions">
-      <button type="button" class="primary" id="refresh" disabled>Search &amp; process inbox</button>
-      <button type="button" id="process" disabled>Prepare résumés</button>
+      <button type="button" class="primary" id="scan" disabled>Search jobs</button>
+      <button type="button" id="inbox" disabled>Process inbox</button>
       <button type="button" id="retry" hidden>Refresh board</button>
     </div>
     <p id="status" role="status"><span class="dot" aria-hidden="true"></span><span id="statusText">Loading your board…</span></p>
-    <p class="notice" id="processHint"></p>
     <p class="notice" id="actionMessage" role="status"></p>
     <section class="board" aria-labelledby="jobsTitle">
       <div class="board-heading"><h2 id="jobsTitle">Your jobs</h2><span id="count"></span></div>
+      <div class="export-bar" id="exportBar" hidden>
+        <p id="selectedCount" role="status">No jobs selected</p>
+        <p class="notice" id="exportHint"></p>
+        <div class="actions">
+          <button type="button" class="primary" id="export" disabled>Export selected (Word + PDF)</button>
+          <a class="button" id="bundle" download hidden>Download selected as ZIP</a>
+        </div>
+      </div>
       <p class="empty" id="empty">Loading jobs…</p>
       <div id="jobs"></div>
     </section>
   </main>
   <template id="jobTemplate">
     <article>
-      <span class="badge"></span>
+      <p class="company" hidden></p>
       <h3 class="title"></h3>
+      <p class="job-meta" hidden></p>
+      <div class="job-tools">
+        <label class="select-job"><input type="checkbox">Select for export</label>
+        <span class="badge"></span>
+      </div>
       <div class="notes" hidden></div>
       <div class="card-body">
         <section>
@@ -131,7 +155,8 @@
         <div class="actions">
           <button type="button" class="show" aria-expanded="false" hidden></button>
           <button type="button" class="edit"></button>
-          <a class="button download" hidden>Download résumé</a>
+          <a class="button docx" download hidden>Download Word</a>
+          <a class="button pdf" download hidden>Download PDF</a>
         </div>
         <pre class="copy document description" tabindex="0" hidden></pre>
       </div>
@@ -154,9 +179,11 @@
     const jobs = byId('jobs');
     const cards = new Map();
     const el = {
-      refresh: byId('refresh'), process: byId('process'), retry: byId('retry'),
+      scan: byId('scan'), inbox: byId('inbox'), retry: byId('retry'),
       status: byId('status'), statusText: byId('statusText'), actionMessage: byId('actionMessage'),
-      processHint: byId('processHint'), count: byId('count'), empty: byId('empty'),
+      export: byId('export'), bundle: byId('bundle'), exportBar: byId('exportBar'),
+      selectedCount: byId('selectedCount'), exportHint: byId('exportHint'),
+      count: byId('count'), empty: byId('empty'),
       template: byId('jobTemplate'), editorTemplate: byId('editorTemplate')
     };
     const fields = {
@@ -167,10 +194,16 @@
       },
       resume: {
         heading: 'Résumé', label: 'Résumé text',
-        empty: 'No résumé yet. Write your own or prepare a draft from a full posting.',
+        empty: 'No résumé yet. Write your own, or save the full posting and select this job for export.',
         add: 'Create résumé', update: 'Edit résumé', name: 'résumé', path: 'save'
       }
     };
+    const actions = {
+      scan: ['Search jobs', 'Searching…', 'Starting the job search…'],
+      inbox: ['Process inbox', 'Starting inbox…', 'Starting inbox processing…'],
+      export: ['Export selected (Word + PDF)', 'Starting export…', 'Starting export for selected jobs…']
+    };
+    const selected = new Set();
     let board = null, active = null, reading = false, refreshQueued = false, failed = false, awaitingFresh = false;
     let generation = 0, serial = 0;
     const normalize = value => (value || '').replace(/\r\n?/g, '\n');
@@ -178,7 +211,10 @@
     const dirty = editor => editor.editing && editor.input.value !== normalize(editor.original);
     const changedUpstream = editor => editor.editing && editor.original !== savedValue(editor);
     const hasPosting = job => Boolean(job.posting && job.posting.trim());
-    const canProcess = () => board && board.configured && board.jobs.some(hasPosting);
+    const hasResume = job => Boolean(job.resume && job.resume.trim());
+    const exported = (job, format) => Array.isArray(job.exports) && job.exports.indexOf(format) >= 0;
+    const selectedJobs = () => board ? board.jobs.filter(job => selected.has(job.id)) : [];
+    const hasUnsaved = job => cards.get(job.id).editors.some(dirty);
     const canWrite = () => board && !board.busy && !active && !failed && !awaitingFresh;
     const text = (node, value) => { if (node.textContent !== value) node.textContent = value; };
     const warnOnLeave = event => { event.preventDefault(); event.returnValue = ''; };
@@ -188,10 +224,25 @@
     }
 
     function renderCard(card) {
-      text(card.title, card.job.title);
+      const parts = String(card.job.title || card.job.id).split(/\s+[—–]\s+/);
+      const company = card.job.company || (parts.length > 1 ? parts.shift() : '');
+      // Titles from older packets have the form Company — Role — Location — Source.
+      if (card.job.company && parts.length > 1 && parts[0] === card.job.company) parts.shift();
+      const titleRole = parts.shift();
+      const role = card.job.role || titleRole || String(card.job.title || card.job.id);
+      const meta = parts.join(' · ') || card.job.location || '';
+      text(card.company, company);
+      card.company.hidden = !company;
+      text(card.title, role);
+      text(card.meta, meta);
+      card.meta.hidden = !meta;
+      card.select.setAttribute('aria-label', `Select ${role}${company ? ' at ' + company : ''} for export`);
+      card.select.disabled = !card.present;
+      card.select.checked = selected.has(card.job.id);
       text(card.desc, card.job.description || 'No description available.');
       text(card.badge, !card.present ? 'Removed' : card.editors.some(dirty) ? 'Unsaved changes'
-        : !hasPosting(card.job) ? 'Needs full posting' : card.job.resume && card.job.resume.trim() ? 'Résumé ready' : 'Ready to process');
+        : exported(card.job, 'docx') && exported(card.job, 'pdf') ? 'Word + PDF ready'
+        : hasResume(card.job) ? 'Résumé saved' : !hasPosting(card.job) ? 'Needs full posting' : 'Ready for export');
       if (card.sourceValue !== card.job.sourceUrl) {
         card.sourceValue = card.job.sourceUrl;
         card.source.removeAttribute('href');
@@ -238,7 +289,8 @@
       editor.show.setAttribute('aria-expanded', editor.expanded ? 'true' : 'false');
       editor.document.hidden = !hasValue || !editor.expanded;
       text(editor.document, editor.expanded && hasValue ? value : '');
-      editor.download.hidden = editor.field !== 'resume' || !hasValue || !exists;
+      editor.docx.hidden = editor.field !== 'resume' || !hasValue || !exists || !exported(editor.card.job, 'docx');
+      editor.pdf.hidden = editor.field !== 'resume' || !hasValue || !exists || !exported(editor.card.job, 'pdf');
       text(editor.edit, hasValue ? spec.update : spec.add);
       editor.edit.disabled = !exists;
       editor.view.hidden = editor.editing;
@@ -257,27 +309,41 @@
     }
 
     function render() {
-      const configured = board && board.configured, busy = board && board.busy, count = board ? board.jobs.length : 0;
-      el.refresh.disabled = !canWrite();
-      el.process.disabled = !canWrite() || !canProcess();
+      const busy = board && board.busy, count = board ? board.jobs.length : 0;
+      for (const action of ['scan', 'inbox']) el[action].disabled = !canWrite();
+      for (const action of Object.keys(actions)) text(el[action], actions[action][active === action ? 1 : 0]);
       el.retry.hidden = !failed;
       el.retry.disabled = reading || !!active;
-      text(el.refresh, active === 'refresh' ? 'Starting search…' : 'Search & process inbox');
-      text(el.process, active === 'process' ? 'Starting preparation…' : 'Prepare résumés');
       el.status.dataset.state = failed ? 'error' : active || busy ? 'busy' : 'idle';
       text(el.statusText, failed ? 'Couldn’t refresh the board. Retrying automatically.'
-        : !board ? 'Loading your board…' : active === 'refresh' ? 'Starting the search and inbox processing…'
-        : active === 'process' ? 'Requesting résumé preparation…' : busy ? (board.status || 'A task is running…')
+        : !board ? 'Loading your board…' : actions[active] ? actions[active][2] : busy ? (board.status || 'A task is running…')
         : awaitingFresh ? 'Refreshing the board…' : (board.status || 'Ready.'));
-      const hint = !board ? '' : !configured ? 'Automatic résumé preparation isn’t set up yet. You can still search and edit.'
-        : count && !canProcess() ? 'Save a full job posting to enable résumé preparation.' : '';
-      text(el.processHint, hint);
-      el.processHint.hidden = !hint;
       text(el.count, board ? `${count} ${count === 1 ? 'job' : 'jobs'}` : '');
       el.empty.hidden = cards.size > 0;
       text(el.empty, !board ? (failed ? 'Jobs couldn’t be loaded.' : 'Loading jobs…')
-        : 'No jobs yet. Start with Search & process inbox.');
+        : 'No jobs yet. Search for jobs or process the inbox to get started.');
       for (const card of cards.values()) renderCard(card);
+      renderExport();
+    }
+
+    function renderExport() {
+      const selection = selectedJobs();
+      const needsPosting = selection.filter(job => !hasResume(job) && !hasPosting(job)).length;
+      const needsDrafting = selection.some(job => !hasResume(job) && hasPosting(job));
+      const unsaved = selection.some(hasUnsaved);
+      el.exportBar.hidden = !board || !board.jobs.length;
+      el.export.disabled = !canWrite() || !selection.length || unsaved;
+      text(el.selectedCount, !selection.length ? 'No jobs selected'
+        : `${selection.length} ${selection.length === 1 ? 'job' : 'jobs'} selected`);
+      text(el.exportHint, unsaved ? 'Save or discard edits to selected jobs before exporting.'
+        : needsPosting ? `${needsPosting === 1 ? 'One selected job needs' : needsPosting + ' selected jobs need'} a full posting or saved résumé before it can be exported.`
+        : needsDrafting && !board.configured ? 'Automatic drafting isn’t set up. You can create and save a résumé before exporting.'
+        : 'Export makes Word and PDF files and drafts missing résumés where full postings are available.');
+      const bundleReady = selection.length > 1 && !unsaved && !awaitingFresh && !failed
+        && selection.every(job => exported(job, 'docx') && exported(job, 'pdf'));
+      el.bundle.hidden = !bundleReady;
+      if (bundleReady) el.bundle.href = '/api/bundle?ids=' + selection.map(job => encodeURIComponent(job.id)).join(',');
+      else el.bundle.removeAttribute('href');
     }
 
     function edit(editor) {
@@ -300,6 +366,7 @@
         render();
       } else {
         renderCard(card);
+        renderExport();
         if (card.present) editor.edit.focus();
       }
       syncLeaveWarning();
@@ -309,7 +376,12 @@
       const root = el.template.content.firstElementChild.cloneNode(true);
       const get = selector => root.querySelector(selector);
       const card = { job, root, present: true, title: get('.title'), badge: get('.badge'), desc: get('.description'),
-        source: get('.source'), notes: get('.notes') };
+        source: get('.source'), notes: get('.notes'), company: get('.company'), meta: get('.job-meta'), select: get('input') };
+      card.select.onchange = () => {
+        if (card.select.checked) selected.add(card.job.id);
+        else selected.delete(card.job.id);
+        renderExport();
+      };
       card.editors = Object.keys(fields).map(field => createEditor(card, field, get('.card-body')));
       cards.set(job.id, card);
       jobs.appendChild(root);
@@ -323,7 +395,7 @@
         view: get('.saved-view'), savedText: get('.saved-text'), edit: get('.edit'), form: get('form'),
         input: get('textarea'), cancel: get('.cancel'), latest: get('.latest'), save: get('.save'),
         draftState: get('.draft-state'), feedback: get('.feedback'),
-        show: get('.show'), document: get('.document'), download: get('.download') };
+        show: get('.show'), document: get('.document'), docx: get('.docx'), pdf: get('.pdf') };
       const spec = fields[field];
       text(get('h4'), spec.heading);
       text(get('label'), spec.label);
@@ -335,13 +407,12 @@
       editor.input.spellcheck = field === 'resume';
       get('label').htmlFor = editor.input.id;
       if (field === 'resume') {
-        editor.download.href = '/api/download/' + encodeURIComponent(card.job.id);
         // Older Safari can follow the link using the server's attachment header.
-        editor.download.setAttribute('download', '');
+        for (const format of ['docx', 'pdf']) editor[format].href = '/api/file/' + encodeURIComponent(card.job.id) + '/' + format;
       }
       editor.show.onclick = () => { editor.expanded = !editor.expanded; renderEditor(editor); };
       editor.edit.onclick = () => edit(editor);
-      editor.input.oninput = () => { renderCard(card); syncLeaveWarning(); };
+      editor.input.oninput = () => { renderCard(card); renderExport(); syncLeaveWarning(); };
       editor.cancel.onclick = () => {
         if (!dirty(editor) || confirm(`Discard your unsaved ${spec.name} changes?`)) {
           message(editor.feedback, '');
@@ -361,6 +432,7 @@
       const ids = new Set(next.jobs.map(job => job.id));
       for (const [id, card] of cards) {
         if (ids.has(id)) continue;
+        selected.delete(id);
         if (card.editors.some(editor => editor.editing)) card.present = false;
         else { card.root.remove(); cards.delete(id); }
       }
@@ -431,12 +503,15 @@
     }
 
     function run(action) {
-      if (!canWrite() || (action === 'process' && !canProcess())) return;
+      if (!canWrite() || !actions[action]) return;
+      const selection = action === 'export' ? selectedJobs() : [];
+      if (action === 'export' && (!selection.length || selection.some(hasUnsaved))) return;
       generation++;
       active = action;
       message(el.actionMessage, '');
       render();
-      return post(action, {}).then(
+      const payload = action === 'export' ? { ids: selection.map(job => job.id) } : {};
+      return post(action, payload).then(
         result => message(el.actionMessage, result),
         error => message(el.actionMessage, error.message, true)
       ).then(finishWrite);
@@ -454,6 +529,8 @@
       render();
       return post(fields[field].path, { id: card.job.id, [field]: value, original }).then(result => {
         card.job = Object.assign({}, card.job, { [field]: value });
+        if (field === 'resume') card.job.exports = [];
+        board.jobs = board.jobs.map(job => job.id === card.job.id ? card.job : job);
         closeEditor(editor);
         message(editor.feedback, result);
       }, error => {
@@ -464,8 +541,7 @@
       });
     }
 
-    el.refresh.onclick = () => run('refresh');
-    el.process.onclick = () => run('process');
+    for (const action of Object.keys(actions)) el[action].onclick = () => run(action);
     el.retry.onclick = refresh;
     document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
     setInterval(() => { if (!document.hidden) refresh(); }, 5000);

@@ -1,5 +1,8 @@
 import http.client
 import json
+import io
+import zipfile
+import time
 import os
 import sys
 import tempfile
@@ -39,7 +42,51 @@ class BoardTest(unittest.TestCase):
     def test_access(self):
         self.assertEqual(self.req("/api/board", user="other@example.org")[0], 403)
         self.assertEqual(self.req("/.git/config")[0], 404)
-        self.assertEqual(self.req("/api/process", {}, Origin="https://elsewhere.example")[0], 403)
+        self.assertEqual(self.req("/api/inbox", {}, Origin="https://elsewhere.example")[0], 403)
+
+    def test_export_routes(self):
+        self.assertEqual(self.req("/api/export", {"ids": ["../"]})[0], 400)
+        self.assertEqual(self.req("/api/export", {"ids": []})[0], 400)
+        self.assertEqual(self.req("/api/export", {"ids": ["role", "role"]})[0], 400)
+        self.assertEqual(self.req("/api/file/role/pdf", user="")[0], 403)
+        self.assertEqual(self.req("/api/file/role/pdf")[0], 404)
+        self.assertEqual(self.req("/api/bundle?ids=role")[0], 409)
+
+    def test_actions_separate(self):
+        with patch.object(s, "process_inbox", return_value="Inbox checked") as intake, \
+             patch.object(s.board_worker, "run", return_value="Search complete") as search, \
+             patch.object(s.board_export, "export_selected", return_value="Export complete") as export:
+            for action in ("inbox", "scan", "export"):
+                self.assertEqual(self.req("/api/" + action, {"ids": ["role"]} if action == "export" else {})[0], 202)
+                deadline = time.monotonic() + 2
+                while s.busy and time.monotonic() < deadline:
+                    time.sleep(.005)
+                self.assertFalse(s.busy)
+                if action == "inbox":
+                    search.assert_not_called()
+            intake.assert_called_once_with()
+            search.assert_called_once_with("scan")
+            export.assert_called_once_with(["role"])
+
+    def test_serves_selected_files(self):
+        folder = s.APPS / "role"
+        for fmt in ("pdf", "docx"):
+            (folder / fmt).write_bytes(("fixture " + fmt).encode())
+        with patch.object(s.board_export, "file_path", side_effect=lambda p, f: p / f):
+            for url in ("/api/file/role/pdf", "/api/file/role/docx", "/api/bundle?ids=role"):
+                c = http.client.HTTPConnection(*self.server.server_address)
+                c.request("GET", url, headers={"X-ExeDev-Email": "test@example.org"})
+                r = c.getresponse()
+                self.assertEqual(r.status, 200)
+                data = r.read()
+                self.assertIn("attachment", r.getheader("Content-Disposition"))
+                if "bundle" in url:
+                    with zipfile.ZipFile(io.BytesIO(data)) as z:
+                        self.assertEqual(z.read("1-role/resume.docx"), b"fixture docx")
+                        self.assertEqual(z.read("1-role/resume.pdf"), b"fixture pdf")
+                else:
+                    self.assertEqual(data, ("fixture " + url.rsplit("/", 1)[1]).encode())
+                c.close()
 
     def test_documents(self):
         for field, path in [("resume", "save"), ("posting", "posting")]:

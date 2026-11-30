@@ -19,9 +19,18 @@ authenticated email header.
 ## On a phone
 
 1. Open the private board while signed into the invited account.
-2. Scan to look for leads. An old or unverified listing is not proof of an
-   active vacancy.
-3. Open a role and read its evidence. If only a summary is available, verify
-   the listing and paste its full description before requesting a draft.
-4. Process jobs, review the draft, edit it, and save. Your edits do not change
-   the master résumé. The board does not apply for jobs or contact employers.
+2. **Search jobs** looks online for leads. **Process inbox** separately imports
+   supported local job descriptions from `inbox/job-descriptions/`; it does
+   not search online or read anyone's email. See `inbox/README.md` for formats.
+3. Open a role and review its company, description, and fit notes. An old listing
+   or a summary is not proof of an active vacancy. If there is no saved résumé
+   yet, verify the listing and paste the full current posting to enable tailoring.
+4. Select the roles you want and choose **Export**. The app uses saved résumés
+   first, and tries to prepare missing drafts for those roles only. Edit and
+   save a draft on the board, then export again to download the updated files.
+5. Download Word (`.docx`) or PDF from each ready job, or a ZIP when a
+   multi-job selection has both files ready. Exports never submit applications.
+
+The service runs with system Python. Install `python3-docx` and
+`python3-reportlab` on Ubuntu for document rendering; install `weasyprint` and `fonts-tlwg-garuda` for Thai PDF output. Keep generated
+documents out of source control.

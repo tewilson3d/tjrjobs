@@ -23,3 +23,11 @@ source-profile/private-answers.md
 # Scratch
 scratch/
 tmp/
+
+# Private runtime data created by Job Desk (already tracked seed files unaffected)
+/applications/*/submitted/
+/applications/*/resume.md
+/applications/*/full-posting.txt
+/applications/*/draft-review.md
+/inbox/processed/*
+!/inbox/processed/.gitkeep

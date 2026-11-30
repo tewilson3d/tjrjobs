@@ -34,6 +34,10 @@ class WorkerError(Exception):
     pass
 
 
+class EvidenceError(WorkerError):
+    """A packet requires more or updated source evidence before drafting."""
+
+
 def _config():
     key = os.environ.get('OPENAI_API_KEY', '').strip()
     model = os.environ.get('TJRJOBS_OPENAI_MODEL', '').strip()
@@ -443,71 +447,98 @@ def _packet_tracking(tracker, folder, update=False):
     return None
 
 
+def _draft_packet(path):
+    """Create one draft, using only the selected packet and approved résumé evidence."""
+    desc, full, result = (path / name for name in ('job-description.md', 'full-posting.txt', 'resume.md'))
+    if os.path.lexists(result):
+        return False
+    if not desc.is_file() or desc.is_symlink() or not full.is_file() or full.is_symlink():
+        raise EvidenceError('Paste the full current detail-page posting before generating a résumé.')
+    try:
+        description, posting = _read(desc, MAX_SOURCE), _read(full, MAX_SOURCE)
+    except (OSError, UnicodeError, WorkerError):
+        raise EvidenceError('The saved posting or source metadata could not be read.') from None
+    meta = _posting_meta(description)
+    if len(posting.strip()) < 150:
+        raise EvidenceError('Paste the full current detail-page posting, not a snippet or summary.')
+    if not meta:
+        raise EvidenceError('The job record needs company, role, location, source URL and job ID before drafting.')
+    tracker_path = ROOT / TRACKER
+    if _packet_tracking(_read(tracker_path), path.name) is None:
+        raise WorkerError('The job is not eligible for automatic drafting in the application tracker.')
+    if not configured():
+        raise WorkerError('GPT drafting is not configured.')
+    try:
+        parts = _resume_parts(_read(ROOT / 'resume-master.md', MAX_SOURCE))
+    except ValueError:
+        raise WorkerError('Résumé master is missing its expected evidence sections.') from None
+    document, selected = _compose(parts, posting)
+    new_tracker = _packet_tracking(_read(tracker_path), path.name, update=True)
+    if not new_tracker or _read(full, MAX_SOURCE) != posting or _read(desc, MAX_SOURCE) != description:
+        raise EvidenceError('The posting or tracker changed while drafting. Retry with the latest version.')
+    supplied_on = dt.datetime.fromtimestamp(full.stat().st_mtime, THAILAND).date().isoformat()
+    _, _, location, board, ident, url = meta
+    review = (
+        '# Automated draft review\n\n'
+        f'- Source: {url}\n- Job ID: {board} {ident}\n- Location: {location}\n'
+        f'- Full detail-page copy supplied: {supplied_on} (local save date; not an independent live check).\n'
+        '- Saved text: [full-posting.txt](full-posting.txt), as supplied by the reviewer.\n'
+        f'- Selected exact bullet IDs from [the résumé master](../../resume-master.md), in relevance order: {", ".join(selected)}.\n'
+        '- Before use, reconfirm the listing and posting completeness, assess essential versus preferred criteria and gaps, '
+        'and review applicant facts and contact details. Selection is neither a fit decision nor a submission.\n')
+    try:
+        _atomic(result, document, create=True)
+    except FileExistsError:
+        return False
+    notes = path / 'notes.md'
+    if notes.exists() or notes.is_symlink():
+        notes = path / 'draft-review.md'
+    try:
+        _atomic(notes, review, create=True)
+    except FileExistsError:
+        pass
+    _atomic(tracker_path, new_tracker)
+    return True
+
+
+def prepare_selected(folder: str) -> bool:
+    """Prepare only this packet. Return False if a draft already exists; raise WorkerError if blocked."""
+    if not isinstance(folder, str) or not re.fullmatch(r'\d{4}-\d\d-\d\d-[a-z0-9-]+', folder):
+        raise WorkerError('Invalid job folder.')
+    apps = ROOT / 'applications'
+    path = apps / folder
+    if apps.is_symlink() or path.is_symlink() or not path.is_dir():
+        raise WorkerError('Job folder is unavailable.')
+    fd = os.open(ROOT, os.O_RDONLY | os.O_DIRECTORY)
+    try:
+        try:
+            fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            raise WorkerError('A board task is already running.') from None
+        return _draft_packet(path)
+    finally:
+        os.close(fd)
+
+
 def _process():
     if not configured():
         return 'GPT drafting is not configured. Set OPENAI_API_KEY or a working TJRJOBS_OPENAI_MODEL for the VM gateway.'
-    tracker_path = ROOT / TRACKER
-    tracker = _read(tracker_path)
+    tracker = _read(ROOT / TRACKER)
     root = ROOT / 'applications'
     if root.is_symlink():
         raise WorkerError('Unsafe application directory.')
     waiting = drafted = 0
-    parts = None
     for path in sorted(root.iterdir()):
         if path.is_symlink() or not path.is_dir() or not re.fullmatch(r'\d{4}-\d\d-\d\d-[a-z0-9-]+', path.name):
             continue
-        desc, full, result = (path / name for name in ('job-description.md', 'full-posting.txt', 'resume.md'))
-        if result.exists() or result.is_symlink() or not _packet_tracking(tracker, path.name):
-            continue
-        if not desc.is_file() or desc.is_symlink() or not full.is_file() or full.is_symlink():
-            waiting += 1
+        if os.path.lexists(path / 'resume.md') or not _packet_tracking(tracker, path.name):
             continue
         try:
-            description, posting = _read(desc, MAX_SOURCE), _read(full, MAX_SOURCE)
-        except (OSError, UnicodeError, WorkerError):
+            drafted += _draft_packet(path)
+        except EvidenceError:
             waiting += 1
-            continue
-        meta = _posting_meta(description)
-        if not meta or len(posting.strip()) < 150:
-            waiting += 1
-            continue
-        if parts is None:
-            try:
-                parts = _resume_parts(_read(ROOT / 'resume-master.md', MAX_SOURCE))
-            except ValueError:
-                raise WorkerError('Résumé master is missing its expected evidence sections.') from None
-        try:
-            document, selected = _compose(parts, posting)
         except WorkerError as exc:
             return f'Prepared {drafted} résumé drafts. {exc} Nothing submitted.'
-        tracker = _read(tracker_path)
-        new_tracker = _packet_tracking(tracker, path.name, update=True)
-        if not new_tracker or _read(full, MAX_SOURCE) != posting or _read(desc, MAX_SOURCE) != description:
-            waiting += 1
-            continue
-        supplied_on = dt.datetime.fromtimestamp(full.stat().st_mtime, THAILAND).date().isoformat()
-        _, _, location, board, ident, url = meta
-        review = (
-            '# Automated draft review\n\n'
-            f'- Source: {url}\n- Job ID: {board} {ident}\n- Location: {location}\n'
-            f'- Full detail-page copy supplied: {supplied_on} (local save date; not an independent live check).\n'
-            '- Saved text: [full-posting.txt](full-posting.txt), as supplied by the reviewer.\n'
-            f'- Selected exact bullet IDs from [the résumé master](../../resume-master.md), in relevance order: {", ".join(selected)}.\n'
-            '- Before use, reconfirm the listing and posting completeness, assess essential versus preferred criteria and gaps, '
-            'and review applicant facts and contact details. Selection is neither a fit decision nor a submission.\n')
-        try:
-            _atomic(result, document, create=True)
-        except FileExistsError:
-            continue
-        drafted += 1
-        notes = path / 'notes.md'
-        if notes.exists() or notes.is_symlink():
-            notes = path / 'draft-review.md'
-        try:
-            _atomic(notes, review, create=True)
-        except FileExistsError:
-            pass
-        _atomic(tracker_path, new_tracker)
         if drafted >= MAX_DRAFTS:
             return f'Prepared {drafted} résumé drafts (batch limit; run Process again for more). Nothing submitted.'
     return (f'Prepared {drafted} résumé drafts. {waiting} eligible listings need a complete current detail-page copy '

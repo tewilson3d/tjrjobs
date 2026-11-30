@@ -4,9 +4,13 @@ import os
 import re
 import tempfile
 import threading
+import io
+import zipfile
+from urllib.parse import unquote, parse_qs, urlsplit
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import board_worker
+import board_export
 from board_inbox import process_inbox
 
 ROOT = Path(__file__).resolve().parent
@@ -34,18 +38,16 @@ def job(p):
     return dict(id=p.name, title=match[1] if match else p.name, description=desc,
                 sourceUrl=url[0].rstrip(".,;") if url else None,
                 notes="\n\n".join(filter(None, (read(p / "notes.md"), read(p / "draft-review.md")))),
-                resume=read(p / "resume.md"), posting=read(p / "full-posting.txt"))
+                exports=board_export.formats(p), resume=read(p / "resume.md"), posting=read(p / "full-posting.txt"))
 
 
-def run(action):
+def run(action, ids=None):
     global status, busy
     try:
-        if action == "refresh":
-            intake = process_inbox()
-            try:
-                result = intake + " " + board_worker.run("scan")
-            except Exception:
-                result = intake + " Online search did not finish. Try again later."
+        if action == "inbox":
+            result = process_inbox()
+        elif action == "export":
+            result = board_export.export_selected(ids)
         else:
             result = board_worker.run(action)
     except Exception:
@@ -55,6 +57,16 @@ def run(action):
 
 
 class Handler(BaseHTTPRequestHandler):
+    def attachment(self, data, filename, mime):
+        self.send_response(200)
+        self.send_header("Content-Type", mime)
+        self.send_header("Content-Disposition", f'attachment; filename="{filename}"')
+        self.send_header("Content-Length", str(len(data)))
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.end_headers()
+        self.wfile.write(data)
+
     def reply(self, code, value, html=False):
         data = value if html else json.dumps(value, ensure_ascii=False).encode()
         self.send_response(code)
@@ -81,7 +93,6 @@ class Handler(BaseHTTPRequestHandler):
         if self.path == "/":
             self.reply(200, (ROOT / "board.html").read_bytes(), True)
         elif self.path.startswith("/api/download/"):
-            from urllib.parse import unquote
             folder = packets().get(unquote(self.path[len("/api/download/"):]))
             draft = read(folder / "resume.md") if folder else None
             if not draft:
@@ -96,6 +107,31 @@ class Handler(BaseHTTPRequestHandler):
             self.send_header("Content-Length", str(len(data)))
             self.end_headers()
             self.wfile.write(data)
+        elif self.path.startswith("/api/file/"):
+            parts = self.path.split("/")
+            folder = packets().get(unquote(parts[3])) if len(parts) == 5 else None
+            fmt = parts[-1]
+            path = board_export.file_path(folder, fmt) if folder and fmt in ("pdf", "docx") else None
+            if not path:
+                return self.msg(404, "Export the current résumé first.")
+            stem = re.sub("[^a-zA-Z0-9_-]", "-", folder.name)[:96]
+            mime = "application/pdf" if fmt == "pdf" else "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+            self.attachment(path.read_bytes(), f"{stem}-resume.{fmt}", mime)
+        elif urlsplit(self.path).path == "/api/bundle":
+            ids = parse_qs(urlsplit(self.path).query).get("ids", [""])[0].split(",")
+            lookup = packets()
+            if len(ids) > len(lookup) or len(ids) != len(set(ids)) or any(i not in lookup for i in ids):
+                return self.msg(400, "Invalid job selection.")
+            out = io.BytesIO()
+            with zipfile.ZipFile(out, "w") as archive:
+                for n, i in enumerate(ids, 1):
+                    stem = re.sub("[^a-zA-Z0-9_-]", "-", i)[:96]
+                    for fmt in ("docx", "pdf"):
+                        path = board_export.file_path(lookup[i], fmt)
+                        if not path:
+                            return self.msg(409, "Export the selected résumés first.")
+                        archive.write(path, f"{n}-{stem}/resume.{fmt}")
+            self.attachment(out.getvalue(), "selected-resumes.zip", "application/zip")
         elif self.path == "/api/board":
             with lock:
                 self.reply(200, dict(jobs=[job(p) for p in sorted(packets().values())],
@@ -121,12 +157,15 @@ class Handler(BaseHTTPRequestHandler):
         with lock:
             if busy:
                 return self.msg(409, "A task is already running.")
-            if self.path in ("/api/refresh", "/api/scan", "/api/process"):
-                if self.path == "/api/process" and not board_worker.configured():
-                    return self.msg(503, "GPT is not configured.")
+            if self.path in ("/api/inbox", "/api/scan", "/api/export"):
                 action = self.path.split("/")[-1]
+                ids = data.get("ids")
+                if action == "export":
+                    lookup = packets()
+                    if not isinstance(ids, list) or not ids or len(ids) > len(lookup) or not all(isinstance(i, str) and i in lookup for i in ids) or len(set(ids)) != len(ids):
+                        return self.msg(400, "Select one or more listed jobs.")
                 busy, status = True, f"Running {action}…"
-                threading.Thread(target=run, args=(action,), daemon=True).start()
+                threading.Thread(target=run, args=(action, ids), daemon=True).start()
                 return self.msg(202, status)
             if self.path not in ("/api/save", "/api/posting"):
                 return self.msg(404, "Not found.")
