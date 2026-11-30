@@ -39,7 +39,7 @@ Preserve the scope and period of every metric. The supplied résumé reports scr
 
 Maintaining a plant's ISO or product compliance certification does not establish a personal auditor certification. PPAP experience does not establish IATF 16949, automotive experience, Six Sigma certification, or a degree.
 
-Use exact month/year employment dates over the source's inconsistent parenthetical durations. Her last listed role ends October 2026, which does not establish present employment status or immediate availability.
+Use exact month/year employment dates over the source's inconsistent parenthetical durations. Her last listed role ended October 2026 through a restructuring/layoff. She confirmed on 2026-11-30 that she is not working and is available immediately. Her ISO 9001 IQA Lead Auditor and Lean Six Sigma Green Belt are company training with records held by SBD: describe them as in source-profile/education.md, never as externally accredited certificates.
 
 Job listings require a current detail-page check. Search snippets, blocked pages, and old indexed results do not establish that a vacancy is open or closed. Record access limitations.
 

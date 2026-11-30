@@ -1,40 +1,18 @@
-# Remaining setup questions for Thitirat
+# Remaining questions for Thitirat
 
-Updated 2026-11-24. The résumé supplies her work history and professional contact details. The user confirmed Thailand, JobsDB, and LinkedIn, and requested removal of the previous applicant's identity. The following answers have not been supplied.
+Updated 2026-11-30. Her questionnaire answers resolved the search choices, education, languages, contact details, availability, and most evidence questions. Her answers are recorded in [source-profile/](source-profile/CLAUDE_CONTEXT.md), and the verbatim copy is in the git-ignored `source-profile/private-answers.md`.
 
-## Search choices
+## Still open
 
-| Question | Current state |
+| Question | Why it matters |
 |---|---|
-| Which roles and seniority does she want? | Quality Manager, QA Manager, Supplier Quality Manager, and Continuous Improvement roles are suggested from experience, not confirmed preferences |
-| Preferred provinces and acceptable commute? | Unknown; résumé lists Chonburi as her contact location |
-| Relocation, travel, on-site/hybrid/remote preferences? | Unknown; do not exclude plant-based work by default |
-| Permanent, contract, or both? | Unknown |
-| Minimum and target compensation? | Unknown; record gross monthly THB, annual bonus and allowances separately |
-| Five- or six-day week, Saturday work, shift/overtime limits? | Unknown |
-| Industries or employers to include/exclude? | Unknown |
-| Start date and current employment status? | Unknown; last listed employment ended October 2026 |
-
-Search country is Thailand. Until narrower choices arrive, keep location, salary, schedule, and role breadth visible in results rather than making assumptions.
-
-## Profile completion
-
-- Education: degree/diploma, field, institution, graduation year.
-- Personal certifications and training: issuer, date, and expiry if applicable. Plant certifications in the résumé are not personal qualifications.
-- Thai and English proficiency, including spoken business English and written reporting; any other languages.
-- Confirm preferred English name, Thai-script name if desired, and any preferred nickname.
-- Confirm résumé contact email `thitirat.supakditnont@outlook.com` and phone ending `9422`.
-- LinkedIn URL, JobsDB profile if useful, and the additional email/message or website mentioned by the user.
-- Preferred application language: current drafts use English because the supplied résumé is English.
-- Work eligibility and any restrictions, only as needed for a specific application.
-
-## Stronger evidence to collect when available
-
-- Quality team size, direct reports, laboratory/supplier scope, and production scale.
-- Her precise contribution to the 17 PcX projects and basis of the approximately USD 600,000/year savings figure.
-- Scrap calculation basis and any later result after September 2026.
-- Relevant software, ERP, statistical tools, or laboratory systems actually used.
-- Reason for leaving and an agreed short explanation for interviews.
-- Confirmation before sharing referee details.
+| Target salary above the 120,000 THB/month minimum? | She gave one figure, her previous base. A target helps when a range goes higher (e.g. 150,000–200,000) |
+| What does "limit on shifts" mean: no night shifts, no rotating shifts, or a limit on how often? | Decides whether shift-based plant roles are excluded |
+| Would she consider Rayong, Si Racha, Laem Chabang, Bang Lamung, or Nong Yai if the role were strong? | Several pipeline jobs are there, including ZF LIFETEC, Valeo Customer Quality, and Advanced Energy |
+| Can she get copies or dates of her Lean Six Sigma Green Belt and ISO 9001 IQA Lead Auditor training records from SBD? | Some postings (ZF LIFETEC, Signode) ask for certificates |
+| How many direct reports were in the 38-person team, and what were their roles (engineers, inspectors, lab staff)? | Strengthens leadership claims |
+| How confident is she with SAP, ETQ, and Minitab: daily use or occasional? | Lets the résumé state proficiency |
+| Production scale at SBD (volume, lines, headcount) | Requested in Q28 but not answered |
+| Any automotive, IATF 16949, GMP/HACCP, or EMS/PCBA exposure not on the résumé? | These are the most common gaps in the current pipeline |
 
 These are requests for clarification, not claims to insert in documents. Continue drafting from supported facts while answers are pending.

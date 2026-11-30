@@ -11,3 +11,8 @@ Status: **verified, not started**. Tracker: [03-jobs-guide.md](../../03-jobs-gui
 ## Next step
 
 Lower priority.
+
+## Update 2026-11-30 (her questionnaire answers)
+
+- She has a Lean Six Sigma Green Belt (SBD program); the posting says Black Belt desirable.
+- Bang Lamung is outside her named areas, so check the commute. Electronics/EMS is one of her preferred industries.

@@ -1,6 +1,6 @@
 # Thitirat Supakditnont — LinkedIn Draft
 
-> Draft content based on the [supplied résumé](resumes/Thitirat_Supakditnont_Resume___References.pdf). Supporting facts and page references are in [career-history.md](source-profile/career-history.md). Confirm the candidate's preferred English wording, contact information, achievement figures, and actual LinkedIn URL before publishing.
+> Draft content based on the [supplied résumé](resumes/Thitirat_Supakditnont_Resume___References.pdf). Supporting facts and page references are in [career-history.md](source-profile/career-history.md). Contact details, education, and LinkedIn URL were confirmed on 2026-11-30. Confirm her preferred English wording before publishing.
 
 ## Headline
 
@@ -86,13 +86,11 @@ Quality Management Systems · Quality Assurance · Supplier Quality · Audit Man
 
 > These notes are for review and are not text to paste into the public profile.
 >
-> - Search country and job boards are confirmed: Thailand, JobsDB, and LinkedIn.
-> - Confirm target titles before selecting “Open to Work” roles. Quality Manager, QA Manager, Supplier Quality Manager, and Continuous Improvement / Operational Excellence are proposed options based on the résumé.
-> - Confirm preferred provinces, commute/relocation/travel limits, work arrangements, employment types, schedules, compensation, and start date. No preset remote-only rule or salary target applies.
-> - Confirm current profile location; the PDF contact address is in Chonburi, Thailand.
-> - Confirm current work status. The latest documented role ends in October 2026; do not select “currently working in this role” without new evidence.
-> - Choose job-search visibility with Thitirat. No visibility preference has been supplied.
-> - Add education, personal certifications, and language levels only after confirmation. Plant ISO certification does not belong in a personal credential entry.
-> - Add an exact LinkedIn URL, website, or featured work only when supplied and approved. No portfolio or featured asset is currently documented.
-> - Contact details in PDF p. 1 are thitirat.supakditnont@outlook.com and 064-539-9422; confirm which details she wants recruiters to see.
+> - Her profile URL is https://www.linkedin.com/in/thitirat-supakditnont-52490a446 (supplied 2026-11-30).
+> - "Open to Work" titles: Quality Manager, QA Manager, Supplier Quality Manager, Continuous Improvement Manager, Production Manager. Locations: Chonburi, Chachoengsao, Bangkok. Type: full-time, permanent. On-site, hybrid, and remote are all acceptable.
+> - Current status: not working since October 2026. Do not mark the SBD role as current.
+> - Education to add: B.Eng. Industrial Engineering, Khon Kaen University, 2001.
+> - Licenses & certifications: list training as in [education.md](source-profile/education.md). SBD holds the records, so leave issue dates blank rather than guess them. Plant ISO certification does not belong here.
+> - Languages: Thai (native or bilingual), English (full professional). Skills may add SAP, ETQ, Minitab.
+> - Choose job-search visibility with Thitirat. No preference has been supplied.
 > - Do not upload the original résumé publicly without preparing an appropriate shareable version: its first page includes personal information and referee contact details.
