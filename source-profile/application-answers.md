@@ -1,29 +1,31 @@
 # Application answer facts
 
-Use the [identity record](00_identity.md), [career history](career-history.md), and [search preferences](career_goals.md) to prepare answers. This file is a factual checklist, not authorization to submit applications or contact anyone.
+Use the [identity record](00_identity.md), [career history](career-history.md), [education](education.md), and [search preferences](career_goals.md) to prepare answers. "Questionnaire" means Thitirat's answers of 2026-11-30, kept verbatim in the git-ignored `private-answers.md`. This file is a factual checklist. It does not authorize submitting applications or contacting anyone.
 
-| Common field | Supported answer or action |
+| Common field | Answer |
 |---|---|
-| Full name | Thitirat Supakditnont |
-| Email | thitirat.supakditnont@outlook.com — confirm preferred application email |
-| Phone | 064-539-9422 — confirm current number |
-| Latest recorded title | Quality Manager |
-| Latest recorded employer | Stanley Black & Decker, Inc. |
-| Latest recorded employment dates | August 2021–October 2026 |
-| Current employer / employment status | Ask; do not answer “currently employed” or “unemployed” from end date alone |
-| Search country | Thailand — user-confirmed |
-| Current location | PDF p. 1 gives Chonburi, Thailand; confirm before using as current |
-| Desired role / location / work arrangement | Ask; unconfirmed |
-| Expected / current salary | Ask; no amount supplied; use THB and state monthly/annual basis explicitly |
-| Notice period / availability | Ask; not supplied |
-| Education / personal certifications | Ask; not supplied |
-| Languages / English level | Ask; not supplied |
-| Citizenship / work authorization / sponsorship | Confirm exact answer with candidate; do not infer permission from name, address, or work history |
-| Management experience | Quality, engineering, maintenance, QC/QA, and production leadership documented; approximately 300 operators applies only to Maxima (June 2001–June 2003) |
-| Reason for leaving | Ask; not supplied |
-| References | Original PDF p. 1; confirm consent before sharing referee names or contact details |
-| LinkedIn / website | Ask; no URL supplied |
+| Full name | Thitirat Supakditnont (Thai: ฐิติรัตน์ สุภัคดิตถ์นนท์; nickname Jay) |
+| Email | thitirat.supakditnont@outlook.com |
+| Phone | 064-539-9422 |
+| LinkedIn | https://www.linkedin.com/in/thitirat-supakditnont-52490a446 |
+| Latest title / employer / dates | Quality Manager, Stanley Black & Decker, Inc., August 2021–October 2026 |
+| Current employment status | Not currently employed |
+| Notice period / earliest start | Immediately |
+| Reason for leaving | "After more than 16 years with Stanley Black & Decker, my role was affected by a company-wide restructuring in October 2026. I'm now looking to bring my quality leadership and process improvement experience to a new challenge." (polished from her answer) |
+| Search country / location | Thailand; based in Chonburi |
+| Desired roles | Quality Manager, QA Manager, Supplier Quality Manager, Continuous Improvement, Production Manager, Operations / QA leadership; Manager, Senior Manager, or Head of Quality level |
+| Work arrangement | On-site, hybrid, or remote are all acceptable; travel is OK |
+| Employment type | Permanent only |
+| Working days | 5-day week |
+| Expected salary | Minimum 120,000 THB/month gross base. See [09-negotiation-guide.md](../09-negotiation-guide.md) |
+| Current / previous salary | Supplied privately. Disclose only with her agreement for a specific application |
+| Education | B.Eng. Industrial Engineering, Khon Kaen University, 2001 |
+| Certifications / training | ISO 9001 IQA Lead Auditor training; Lean Six Sigma Green Belt (SBD program); PPAP/SPPAP, 8D, SPC. Certificate records held by SBD; no dates supplied. See [education.md](education.md) |
+| Languages | Thai native; English fluent (business) |
+| Software | SAP, ETQ, Minitab |
+| Citizenship / work permit | Thai citizen; no work permit required |
+| Management experience | Led a quality team of 38 people at SBD (direct reports not specified); about 300 operators at Maxima (June 2001–June 2003) |
+| References | Consent given 2026-11-30. Confirm with her before sending to each employer. Details in the original PDF p. 1 |
+| Application language | English preferred; Thai if the employer requires it |
 
-Source for contact facts: [original PDF](../resumes/Thitirat_Supakditnont_Resume___References.pdf), p. 1. Employment facts: pp. 2–5.
-
-Never invent a salary, degree, certification, software tool, language level, reason for leaving, or start date to satisfy a required field. Report the missing information and keep the application in draft.
+Never invent a salary, degree, certification date, software proficiency, or other fact to satisfy a required field. Report the missing information and keep the application in draft.

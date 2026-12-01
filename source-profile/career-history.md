@@ -14,7 +14,7 @@ Source: [Thitirat Supakditnont — Resume & References](../resumes/Thitirat_Supa
 - Partnered with global and regional supplier quality engineers to standardize local/overseas supplier procedures and improve supplier performance.
 - Led local and overseas supplier evaluations and audits, NCMR follow-up, and final SPPAP review/approval, including NPD cooperation with Taiwan and US teams.
 - Supported NPD Phase Gate milestones and PPAP qualification; managed document control, inspection processes, quality records, data integrity, and traceability.
-- Led and developed the quality team; team size is not given.
+- Led and developed a quality team of **38 people** (questionnaire 2026-11-30; number of direct reports not specified). Scope covered the laboratory, production lines, customers, QMS and compliance, local and overseas supplier quality, and cross-functional NPD collaboration (questionnaire 2026-11-30).
 
 ### Documented achievements and projects
 
@@ -22,8 +22,8 @@ The PDF labels these achievements “Stanley Black & Decker / HTAS Thailand.” 
 
 - **QMR and organizational compliance:** Maintained and renewed ISO 9001:2015 certification, EU and UK quality system approvals for material measures of length, and Central Bureau of Weights and Measures (CWM Thailand) certifications for tape products sold in Thailand. The PDF's approval labels are “CE-346 UKCA / UK-346.” Do not present these as personal certifications.
 - **Laboratory and NPD:** Aligned internal laboratory testing SOPs with Taiwan and US global technical centers; planned upgrades to precision measuring instruments and test devices to support new products through Phase Gate/PPAP qualification. Planning equipment upgrades is supported; completed installation is not stated.
-- **Scrap:** Reduced scrap from **over 3.43% in 2022 to 1.88% YTD through September 2026**. The source says results consistently outperformed plant targets, but gives no target values.
-- **PcX:** Completed **17 process excellence projects in 2024–2026**, applying concepts with engineering teams and reporting **approximately US$600,000 per year in savings**. The annual figure is the résumé's claim; there is no calculation, project breakdown, or cumulative total. Confirm these before publication; do not multiply by three or recast as THB.
+- **Scrap:** Reduced plant scrap from **over 3.43% in 2022 to 1.88% YTD through September 2026**. The source says results consistently outperformed plant targets, but gives no target values. Thitirat confirms this is the plant scrap rate and says the trend kept falling after September 2026. No later figure was supplied, so do not state one (questionnaire 2026-11-30).
+- **PcX:** Completed **17 process excellence projects in 2024–2026** as **Project Leader** (questionnaire 2026-11-30), applying concepts with engineering teams and reporting **approximately US$600,000 per year in savings**. She says the savings were derived from the percentage of scrap reduction across the overall process. There is no project breakdown or cumulative total. Do not multiply by three or recast as THB.
 - **Proactive control:** Helped move manufacturing lines from reactive toward proactive controls. The PDF's PcX level sequence is unclear, so do not assert a certified or achieved maturity level.
 - **Leadership training:** Led/facilitated “Q3 Leader Level Set Training” in **September 2024** at the **Bang-Pakong and Ayuthaya plants**, for managers, plant leaders, and cross-functional teams, covering quality culture, root-cause problem solving, and continuous improvement.
 
@@ -103,4 +103,4 @@ Scope: Final Assembly, Re-Inspection, and Packing.
 
 ## Chronology limits
 
-The six roles above are the complete work history in the supplied PDF. The two SBD roles share August 2021 as the transition month. Do not invent exact start/end days, add undocumented roles, explain gaps, or treat the October 2026 end date as present employment. Current work status, reason for leaving, and earliest start date require confirmation.
+The six roles above are the complete work history in the supplied PDF. The two SBD roles share August 2021 as the transition month. Do not invent exact start/end days, add undocumented roles, explain gaps, or treat the October 2026 end date as present employment. She confirmed on 2026-11-30 that the SBD role ended in October 2026 through a company-wide restructuring/layoff, that she is not currently working, and that she can start immediately.

@@ -2,9 +2,9 @@
 
 **Quality Management · Supplier Quality · Continuous Improvement**
 
-Chonburi, Thailand · thitirat.supakditnont@outlook.com · 064-539-9422
+Chonburi, Thailand · thitirat.supakditnont@outlook.com · 064-539-9422 · linkedin.com/in/thitirat-supakditnont-52490a446
 
-> Working master for tailoring to individual vacancies. Confirm contact details, current location, target roles, and the reported achievement figures with Thitirat before use. The [original résumé](resumes/Thitirat_Supakditnont_Resume___References.pdf) and [career evidence](source-profile/career-history.md) support the content below. Education, personal certifications, language levels, and LinkedIn URL remain unconfirmed and are omitted.
+> Working master for tailoring to individual vacancies. Contact details, education, training, languages, and tools were confirmed by Thitirat on 2026-11-30. The [original résumé](resumes/Thitirat_Supakditnont_Resume___References.pdf), [career evidence](source-profile/career-history.md), and [education record](source-profile/education.md) support the content below.
 
 ## Professional Summary
 
@@ -12,7 +12,7 @@ Manufacturing quality and operations leader experienced in quality management sy
 
 ## Core Capabilities
 
-Quality Management Systems (QMS) · Audit Management · Corrective and Preventive Action (CAPA) · Root-Cause Analysis · 8D / PDCA / 5 Why / Fishbone · Statistical Process Control (SPC) · Supplier Quality · PPAP / SPPAP · New Product Quality · Document and Inspection Control · Calibration · Process Improvement · Team Development · Industrial Engineering · 5S
+Quality Management Systems (QMS) · ISO 9001 Internal Audit · Lean Six Sigma · Audit Management · Corrective and Preventive Action (CAPA) · Root-Cause Analysis · 8D / PDCA / 5 Why / Fishbone · Statistical Process Control (SPC) · Supplier Quality · PPAP / SPPAP · New Product Quality · Document and Inspection Control · Calibration · Process Improvement · Team Development · Industrial Engineering · 5S
 
 ## Professional Experience
 
@@ -26,12 +26,12 @@ Bangpakong, Chachoengsao, Thailand
 - Implemented Global Quality Procedures at the Thailand plant and worked with operations, engineering, supply chain, customer service, distribution centers, and global quality teams to resolve nonconformances and customer complaints.
 - Led local and overseas supplier audits, evaluations, NCMR follow-up, and SPPAP reviews and approvals; collaborated with global and regional supplier quality engineers on common procedures and supplier improvement.
 - Supported NPD Phase Gate milestones and PPAP qualification with Taiwan and US teams; aligned laboratory testing SOPs with global technical centers and planned test-equipment upgrades.
-- Developed quality team members and promoted quality awareness across manufacturing functions.
+- Led a 38-person quality function covering the laboratory, production lines, customer quality, QMS and compliance, and local and overseas supplier quality; promoted quality awareness across manufacturing functions.
 
 **Selected achievements**
 
-- Reduced scrap from **over 3.43% in 2022 to 1.88% year to date through September 2026**.
-- Completed **17 PcX process excellence projects during 2024–2026**, with approximately **US$600,000 in annual savings** reported, and advanced proactive manufacturing process controls.
+- Reduced plant scrap from **over 3.43% in 2022 to 1.88% year to date through September 2026**.
+- Led **17 PcX process excellence projects during 2024–2026** as Project Leader, delivering approximately **US$600,000 in annual savings** from scrap reduction, and advanced proactive manufacturing process controls.
 - Served as QMR, maintaining and renewing plant ISO 9001:2015 certification, EU/UK quality system approvals for material measures of length, and Thailand CWM certifications for tape products.
 - Facilitated Q3 Leader Level Set Training in **September 2024** for managers, plant leaders, and cross-functional teams at Bang-Pakong and Ayuthaya plants, covering quality culture, root-cause problem solving, and continuous improvement.
 
@@ -84,4 +84,16 @@ Khon Kaen, Thailand
 - Developed and maintained production areas to meet clean-room standards and coordinated process improvements and new model introductions.
 - Advised on 5S and QC activities and designed and delivered technical and operational training.
 
-> Tailoring notes: Keep the full chronology in this master. Select and order relevant evidence for each application without altering facts. The latest source employment ends in October 2026; current work status and availability are unconfirmed. The scrap figures compare a 2022 result with a September 2026 YTD result. The US$600,000 figure is approximate annual savings reported in the source, not a cumulative three-year total. Organizational certifications belong under work experience, not personal credentials. Do not add referees or sensitive personal details from PDF p. 1 to application copies by default.
+## Education
+
+**Bachelor of Engineering, Industrial Engineering** · Khon Kaen University · 2001
+
+## Training
+
+ISO 9001 Internal Quality Audit (IQA) Lead Auditor · Lean Six Sigma Green Belt (Stanley Black & Decker program) · PPAP / SPPAP · 8D · Statistical Process Control
+
+## Languages and Tools
+
+Thai (native) · English (fluent, business) · SAP · ETQ · Minitab
+
+> Tailoring notes: Keep the full chronology in this master. Select and order relevant evidence for each application without altering facts. The SBD role ended in October 2026 (restructuring); she is available immediately. Training items are company programs with records held by SBD: do not relabel them as externally accredited certifications. The scrap figures compare a 2022 result with a September 2026 YTD result. The US$600,000 figure is approximate annual savings reported in the source, not a cumulative three-year total. Organizational certifications belong under work experience, not personal credentials. Do not add referees or sensitive personal details from PDF p. 1 to application copies by default.

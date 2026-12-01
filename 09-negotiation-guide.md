@@ -4,11 +4,11 @@
 
 | Item | Confirmed value |
 |---|---|
-| Minimum gross monthly base, THB | 80,000 (user-confirmed search minimum, excluding bonus and allowances) |
-| Target gross monthly base, THB | Pending |
-| Expected annual bonus / allowances | Pending |
-| Current or previous compensation | Not supplied |
-| Start date / notice period | Pending |
+| Minimum gross monthly base, THB | **120,000** (questionnaire 2026-11-30) |
+| Target gross monthly base, THB | Not given separately; she named only the 120,000 figure. Aim above it where the range allows |
+| Expected annual bonus / allowances | Usual allowances welcome (transport, housing, meals); an annual bonus alone is acceptable |
+| Current or previous compensation | Supplied privately (`source-profile/private-answers.md`). Do not disclose without her agreement |
+| Start date / notice period | Immediately; not currently employed |
 
 This is the source of truth for compensation preferences. Do not derive salary expectations from project savings, job title, previous employers, or another applicant's preferences.
 
@@ -24,6 +24,6 @@ Consider commute and schedule alongside compensation using [05-qol-guide.md](05-
 
 “Could you share the budgeted salary range and the overall package for this role, including bonus, allowances, and working schedule?”
 
-Once her target is confirmed, draft a specific THB response for the role. Do not supply a minimum, salary history, competing offer, or immediate start date without evidence.
+When asked for an expectation, a reasonable draft is: "I'm looking for a base salary from 120,000 THB per month, depending on the overall package." Adjust upward when the posted range allows. Do not volunteer salary history or claim a competing offer. Her immediate availability is confirmed and may be stated.
 
 No offers or negotiations are recorded. Evaluate actual terms and questions when an offer arrives; this guide does not assert legal entitlements.
