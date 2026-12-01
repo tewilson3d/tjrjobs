@@ -5,6 +5,7 @@ Applicant: **Thitirat Supakditnont**. Setup updated 2026-11-24.
 ## Confirmed criteria
 
 - Country: Thailand.
+- Minimum gross monthly base salary: **THB 80,000**. Keep roles whose published range reaches the minimum. If base pay is undisclosed or unclear, keep the lead and flag pay for confirmation.
 - Primary boards: [JobsDB Thailand](https://th.jobsdb.com/) and [LinkedIn Thailand](https://www.linkedin.com/jobs/search/?location=Thailand).
 - Background: manufacturing quality management, supplier quality, QMS, and operational improvement, supported by [the factual profile](source-profile/career-history.md).
 
@@ -25,7 +26,7 @@ Her documented sectors include tools/manufacturing, electronics, and garments. O
 
 Preferred provinces, commute radius, relocation, travel, on-site/hybrid/remote preference, working days/shifts, employment type, desired seniority, exclusions, and availability are unknown. Chonburi is the résumé contact location; it is not a confirmed geographic restriction.
 
-Compensation figures are pending in [09-negotiation-guide.md](09-negotiation-guide.md). Do not apply an invented salary floor. Capture gross monthly THB, any bonus/allowances, and the source's original pay period.
+Target pay and benefit preferences are pending in [09-negotiation-guide.md](09-negotiation-guide.md). Record gross monthly base separately from bonuses and allowances, preserving the source's original pay period.
 
 Use [FILL-IN.md](FILL-IN.md) for remaining questions. Until answered, show these uncertainties alongside potential matches.
 

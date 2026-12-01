@@ -4,7 +4,7 @@
 
 | Item | Confirmed value |
 |---|---|
-| Minimum gross monthly base, THB | Pending |
+| Minimum gross monthly base, THB | 80,000 (user-confirmed search minimum, excluding bonus and allowances) |
 | Target gross monthly base, THB | Pending |
 | Expected annual bonus / allowances | Pending |
 | Current or previous compensation | Not supplied |

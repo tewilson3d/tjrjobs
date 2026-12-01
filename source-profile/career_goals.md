@@ -23,11 +23,11 @@ These options follow the experience in [career-history.md](career-history.md); t
 - Preferred role titles, seniority, industries, and industries to avoid.
 - Acceptable provinces/cities, commuting distance, relocation, and travel.
 - On-site, hybrid, remote, shift, weekend, and working-day preferences.
-- Minimum and target compensation in **THB per month**, and relevant bonus/benefit expectations.
+- Target compensation in **THB per month**, and relevant bonus/benefit expectations.
 - Employment type and any contractual restrictions.
 - Current employment status and earliest available start date.
 - Language proficiency and ability/willingness to work in Thai/English.
 - Education and personal professional certifications.
 - Preferred email/phone, LinkedIn profile, and any additional website or email context the user intends to supply.
 
-No salary floor, remote-only restriction, relocation agreement, current availability, or role-specific exception has been confirmed for this candidate. Do not carry another person's preferences into screening or application answers.
+The user subsequently confirmed a search floor of THB 80,000 gross monthly base. No remote-only restriction, relocation agreement, current availability, or role-specific exception has been confirmed for this candidate.

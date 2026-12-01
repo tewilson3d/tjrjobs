@@ -10,7 +10,7 @@ Updated 2026-11-24. The résumé supplies her work history and professional cont
 | Preferred provinces and acceptable commute? | Unknown; résumé lists Chonburi as her contact location |
 | Relocation, travel, on-site/hybrid/remote preferences? | Unknown; do not exclude plant-based work by default |
 | Permanent, contract, or both? | Unknown |
-| Minimum and target compensation? | Unknown; record gross monthly THB, annual bonus and allowances separately |
+| Target compensation? | Minimum confirmed at THB 80,000 gross monthly base; target, bonus and allowance expectations still open |
 | Five- or six-day week, Saturday work, shift/overtime limits? | Unknown |
 | Industries or employers to include/exclude? | Unknown |
 | Start date and current employment status? | Unknown; last listed employment ended October 2026 |
